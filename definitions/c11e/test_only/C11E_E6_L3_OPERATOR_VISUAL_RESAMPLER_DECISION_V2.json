@@ -1,0 +1,62 @@
+{
+  "schema": "C11E-E6-L3-OPERATOR-VISUAL-RESAMPLER-DECISION-V2",
+  "decision_id": "C11E_E6_L3_VISUAL_RESAMPLER_DECISION_V2",
+  "revision": 2,
+  "status": "ACCEPTED_VISUAL_RESAMPLER_ONLY",
+  "decision": "ACCEPT_SMOOTH_TRANSFORMATION",
+  "recorded_utc": "2026-11-20T18:53:07Z",
+  "decision_basis": "Explicit operator message in the active conversation turn",
+  "review_scope": {
+    "predecessor_l3_receipt": {
+      "path": "artifacts/tests/c11e/e6_l3_loop_negative_controls_v1/E6L3NCV1_20261120T115843Z_14E0F410/C11E_E6_L3_LOOP_NEGATIVE_CONTROLS_RECEIPT_V1.json",
+      "sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52"
+    },
+    "predecessor_l2_v5_receipt": {
+      "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/C11E_E6_L2_QIMAGE_COMPOSITION_RECEIPT_V5.json",
+      "sha256": "192182958c08bf5c00b4756181481ebfea974eea06f9fe88af3cd9597e0fd340"
+    },
+    "reviewed_images": [
+      {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/source_frame.png",
+        "sha256": "39ae0a4df012faf1b2fd087443ccadf963bb59610affc2756c1732fa42669908",
+        "bytes": 590089,
+        "role": "source frame"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/composited_frame.png",
+        "sha256": "6e2039590b086d0c93f66f848be833175618606368ecba14f7b1e200cb5e333c",
+        "bytes": 326107,
+        "role": "QImage SmoothTransformation result"
+      }
+    ],
+    "qimage_composition_receipt_sha256": "192182958c08bf5c00b4756181481ebfea974eea06f9fe88af3cd9597e0fd340",
+    "geometry": {
+      "canvas": [
+        720,
+        1280
+      ],
+      "content_rect": [
+        108,
+        192,
+        504,
+        896
+      ],
+      "top_band_height": 192,
+      "bottom_band_height": 192,
+      "side_gutter_width": 108
+    },
+    "accepted_operation": "QImage SmoothTransformation at the existing L2 V5 composition seam"
+  },
+  "operator_visual_review": "ACCEPTED_RESAMPLER_ONLY",
+  "notes": "The operator explicitly accepted SmoothTransformation. This record closes only the visual resampler-quality gate for the referenced L2 V5 frame pair. It does not claim a separate full-scene review of the six L4 captures.",
+  "effects": {
+    "l2_l3_resampler_gate": "CLOSED_ACCEPTED",
+    "l4_execution_authorized": false,
+    "l4_manifest_armed": false,
+    "successor_policy_approved": false,
+    "e6_accepted": 0,
+    "renderer": "OFF",
+    "dispatch": "OFF",
+    "release_authority": "NONE"
+  }
+}

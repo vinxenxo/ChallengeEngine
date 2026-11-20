@@ -1,0 +1,171 @@
+{
+    "schema":  "C11E-E6-L4-LOOP-SELECTOR-READINESS-INSTALL-RECEIPT-V1",
+    "install_id":  "E6L4READYV1INST_20261120T123510Z_9C44101B",
+    "created_utc":  "2026-11-20T12:35:11.1013862Z",
+    "status":  "PASS_ADD_ONLY",
+    "package_zip_sha256":  "029ee394637c6e56054d70bc5b11df7698c6ab9b67ac471cd21f2581ac67bbe0",
+    "package_members":  29,
+    "destination_count":  24,
+    "add_count":  24,
+    "skip_identical_count":  0,
+    "installed_files":  [
+                            {
+                                "path":  "definitions/c11e/test_only/C11E_E6_L3_OPERATOR_VISUAL_REVIEW_DECISION_SCHEMA_V1.json",
+                                "sha256":  "dae284053e833129fd8b510df859a4de3c8cd7a4dff7bd0009fae776ca8515e4",
+                                "bytes":  1150,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SELECTOR_READINESS_REPORT_SCHEMA_V1.json",
+                                "sha256":  "bea969766cebf487e06948c2a8aa435ec9e0e2d339fa7afaaf09729add7479c1",
+                                "bytes":  1036,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V1.json",
+                                "sha256":  "0695a48069e80ea7c9fd4a7dbe577a4ee1d6c9574151a9b4f9409924249f8daf",
+                                "bytes":  5695,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SCOPE_DRAFT_V1.json",
+                                "sha256":  "a2ec0ae1a6fe2201eb716cbc93ff54a17a674cfb1743659c82f7387d05bc52bf",
+                                "bytes":  4898,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11D_TO_C11E_FULL_FAMILY_ROADMAP_20261120_V135.md",
+                                "sha256":  "3aa7759c16d99581627fcf2882db41cb7badf8becd899704a323751e3ac36f66",
+                                "bytes":  1219,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261120_V190.md",
+                                "sha256":  "0cbece888a3ed914331f8598e159d2a4d8b7ab701c90b07d8b1f3762d425782f",
+                                "bytes":  1437,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_CURRENT_DOC_INDEX_20261120_V187.md",
+                                "sha256":  "ede6f1e35a317f8aba5652a79e82812adce3c94b56beb1b16e5cc81c01844af2",
+                                "bytes":  634,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_E6_NEXT_GATES_20261120_V15.md",
+                                "sha256":  "c962b5912bfc4a0f3e60a82c7835b94fc9beac5fd67f255f17aa58cb96ea0bad",
+                                "bytes":  1046,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261120_V36.md",
+                                "sha256":  "086f4432cfc8464e0d1bbe7699c71bf00df8d9735227e096dc42616a2f23702b",
+                                "bytes":  1051,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_GATES_ACCEPTANCE_MATRIX_20261120_V186.md",
+                                "sha256":  "138532d9a6b14d287e34ae887fd84f7f814216f4ee5f4ef12a0f10a8ead5376d",
+                                "bytes":  1010,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_INSTALLER_INCIDENT_REGISTER_20261120_V67.md",
+                                "sha256":  "a0e19717b9e25232d975b7e0be6a7c5ea5e4b7c904747559ddddafe4033fdc82",
+                                "bytes":  897,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_20261120/01_L3_TECHNICAL_CLOSEOUT.md",
+                                "sha256":  "819404fa7295e225ab6884494842f5b8ab4b7405e81dfe5e61b5f357ef096151",
+                                "bytes":  622,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_20261120/02_VISUAL_REVIEW_RECORD.md",
+                                "sha256":  "e4f4c9dd33d620b943f865196c3933d76bea8e9ad3f4e8cb2d6d61e1fcbf2bfc",
+                                "bytes":  662,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_20261120/03_LOCKED_SIX_SELECTOR_MATRIX.md",
+                                "sha256":  "b8516cb126f607ecfa62f72eeac6418d372e1b353b8e51b0ac5dd4cdd12571bd",
+                                "bytes":  934,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_20261120/04_DIRECT_SCENE_CAPTURE_FEASIBILITY.md",
+                                "sha256":  "a81218883729e19862b5a144f7173af404455bae537ddc90999d31c660f5fbe0",
+                                "bytes":  748,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_20261120/05_L4_POLICY_AND_MANIFEST_UNARMED.md",
+                                "sha256":  "a442b18ac5685ee4f67452d66451abbe7f82754698cbf33c27a2452cec83380f",
+                                "bytes":  687,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_20261120/06_INSTALLER_AND_READINESS_AUDIT.md",
+                                "sha256":  "b0784fc2fcf1237de5d6a47350b7df636fe1dde9f267562cc4af45bcdf2a5df9",
+                                "bytes":  707,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261120_V203.md",
+                                "sha256":  "72ad6bac851ed3773f302be9484a2a4f0cfa18e40ce7ccebf7e7ef171e6b777e",
+                                "bytes":  1380,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "prompts/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_START_PROMPT.md",
+                                "sha256":  "a8e85ef5a606fa3b133206e3dfe0bbc9e7f18b7dbdccc569f145b005d2456737",
+                                "bytes":  922,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261120_V203.md",
+                                "sha256":  "88080604dab299d3af2c9d91c0e5f245f80d0caf6c244d5acf0099df69cbe3e0",
+                                "bytes":  1035,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "tests/c11e/e6_l4_loop_selector_readiness_v1/__init__.py",
+                                "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                                "bytes":  0,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "tests/c11e/e6_l4_loop_selector_readiness_v1/test_l4_loop_selector_readiness_v1.py",
+                                "sha256":  "e8f0ad3fd149c0bb0bf87e8c21fb3be3b6061d93f23d6ac9fa7b24c90c0ebc25",
+                                "bytes":  10459,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "tools/c11d/d9/RUN_C11E_E6_L4_LOOP_SELECTOR_READINESS_V1.ps1",
+                                "sha256":  "a931290cf4e68ad2dde9ed8c2db71b954956dbc7fc6081db3d693b5d7643786e",
+                                "bytes":  1526,
+                                "status":  "ADDED_AND_VERIFIED"
+                            },
+                            {
+                                "path":  "tools/c11d/d9/c11e_e6_l4_loop_selector_readiness_v1.py",
+                                "sha256":  "d969dff4ffb661ba7db7b985ebeaca6c0b5d4b9ecbede35d6d8afa716482ce4a",
+                                "bytes":  23343,
+                                "status":  "ADDED_AND_VERIFIED"
+                            }
+                        ],
+    "c11c_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "c11c_modified":  false,
+    "d4_8_v2_modified":  false,
+    "source_files_modified":  false,
+    "godot_invoked":  false,
+    "qimage_invoked":  false,
+    "ffmpeg_invoked":  false,
+    "ffprobe_invoked":  false,
+    "audio_generated":  false,
+    "mux_invoked":  false,
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}

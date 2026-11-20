@@ -1,0 +1,177 @@
+{
+  "schema": "C11E-E6-L4-MANIFEST-PREPARATION-REPORT-V1",
+  "run_id": "E6L4PREPV1_20261120T194028Z_0E1D75BF",
+  "created_utc": "2026-11-20T19:40:28.608453+00:00",
+  "status": "PASS_VISUAL_DECISION_RECORDED_EXECUTION_PREPARATION_ONLY",
+  "checks_passed": 15,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "id": "c11c_freeze",
+      "result": {
+        "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+        "bytes": 796318
+      }
+    },
+    {
+      "id": "d4_8_v2_unchanged",
+      "result": {
+        "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+        "bytes": 12996
+      }
+    },
+    {
+      "id": "l4_v1_1_readiness_receipt",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l4_loop_selector_readiness_v1_1/E6L4READYV1_1_20261120T183329Z_AC1A17CC/C11E_E6_L4_LOOP_SELECTOR_READINESS_RECEIPT_V1_1.json",
+        "sha256": "6e80c6a2bbf55a9358a999e32177c3a8ee225d7dda6b34d2b8b8eec6d020895f",
+        "bytes": 1558,
+        "status": "PASS_L4_SOURCE_READINESS_PREPARED_NOT_EXECUTION_AUTHORIZED"
+      }
+    },
+    {
+      "id": "l4_v1_1_report",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l4_loop_selector_readiness_v1_1/E6L4READYV1_1_20261120T183329Z_AC1A17CC/L4_SELECTOR_READINESS_REPORT_V1_1.json",
+        "sha256": "683b19049058ed672d9a07b587537ff49fee7c91b48db36e4a185c491aeb1e9e",
+        "bytes": 27332
+      }
+    },
+    {
+      "id": "l4_v1_1_install_receipt",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l4_loop_selector_readiness_v1_1_install/E6L4READYV1_1INST_20261120T183306Z_82FB3934/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_1_INSTALL_RECEIPT.json",
+        "sha256": "d3146f2cc7460a1bb6f455f4bdde95634bac36030c6c933c7669ae33ca6488c7",
+        "bytes": 6491
+      }
+    },
+    {
+      "id": "l3_technical_receipt",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l3_loop_negative_controls_v1/E6L3NCV1_20261120T115843Z_14E0F410/C11E_E6_L3_LOOP_NEGATIVE_CONTROLS_RECEIPT_V1.json",
+        "sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52",
+        "bytes": 5245,
+        "status": "PASS_L3_TECHNICAL_NEGATIVE_CONTROLS_PENDING_OPERATOR_VISUAL_REVIEW"
+      }
+    },
+    {
+      "id": "l2_v5_composition_receipt",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/C11E_E6_L2_QIMAGE_COMPOSITION_RECEIPT_V5.json",
+        "sha256": "192182958c08bf5c00b4756181481ebfea974eea06f9fe88af3cd9597e0fd340",
+        "bytes": 4044,
+        "status": "PASS_L2_QIMAGE_COMPOSITION_FROM_V4_CAPTURE_PENDING_OPERATOR_VISUAL_REVIEW"
+      }
+    },
+    {
+      "id": "loop_source_closure_v2",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_loop_source_closure_v2/E6LOOPSRCV2_20261120T073829Z_F66E421D/C11E_E6_LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+        "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+        "bytes": 61412,
+        "status": "PASS_LOOP_SOURCE_PROVENANCE_RECONCILED_WITH_COLORIMETRY_AND_VISUAL_REVIEW_PENDING"
+      }
+    },
+    {
+      "id": "reviewed_image_source_frame",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/source_frame.png",
+        "sha256": "39ae0a4df012faf1b2fd087443ccadf963bb59610affc2756c1732fa42669908",
+        "bytes": 590089
+      }
+    },
+    {
+      "id": "reviewed_image_QImage_SmoothTransformation_result",
+      "result": {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/composited_frame.png",
+        "sha256": "6e2039590b086d0c93f66f848be833175618606368ecba14f7b1e200cb5e333c",
+        "bytes": 326107
+      }
+    },
+    {
+      "id": "operator_visual_decision",
+      "result": {
+        "path": "definitions/c11e/test_only/C11E_E6_L3_OPERATOR_VISUAL_RESAMPLER_DECISION_V2.json",
+        "sha256": "f2aee8bf32e0c5931ffaa95609bca8434d00d15d8129bc70ddb43681d5ee655a",
+        "bytes": 2620
+      }
+    },
+    {
+      "id": "qimage_nested_module",
+      "result": {
+        "path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+        "sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+        "bytes": 6483
+      }
+    },
+    {
+      "id": "l4_v1_1_auditor_source",
+      "result": {
+        "path": "tools/c11d/d9/c11e_e6_l4_loop_selector_readiness_v1_1.py",
+        "sha256": "0377216d81d151f28d3c8e2f9efbc137f3b1137f2343393d65b0937ac99383e7",
+        "bytes": 23948
+      }
+    },
+    {
+      "id": "l4_execution_manifest_draft",
+      "result": {
+        "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V1_2.json",
+        "sha256": "2b6c8068271e0d987f18a86640fffba515c78c04840caf5eebe5b186b993cd14",
+        "bytes": 9111
+      }
+    },
+    {
+      "id": "l4_successor_policy_draft",
+      "result": {
+        "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V1_2.json",
+        "sha256": "fc7e72b50ac4f7853c526c542676675086d91da315c26fb7391df2852f6f7122",
+        "bytes": 3403
+      }
+    }
+  ],
+  "operator_visual_decision": {
+    "decision": "ACCEPT_SMOOTH_TRANSFORMATION",
+    "status": "ACCEPTED_VISUAL_RESAMPLER_ONLY",
+    "record_sha256": "f2aee8bf32e0c5931ffaa95609bca8434d00d15d8129bc70ddb43681d5ee655a",
+    "scope": "resampler-quality gate only"
+  },
+  "l4_execution_manifest": {
+    "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V1_2.json",
+    "sha256": "2b6c8068271e0d987f18a86640fffba515c78c04840caf5eebe5b186b993cd14",
+    "status": "DRAFT_UNARMED_VISUAL_RESAMPLER_ACCEPTED_EXECUTOR_AND_TOOLCHAIN_PINS_PENDING",
+    "execution_authorized": false
+  },
+  "pending_execution_pins": [
+    "LIVE_GODOT_EXECUTABLE_PATH_AND_SHA256_REVALIDATION",
+    "LIVE_PYTHON_EXE_PATH_AND_SHA256_REVALIDATION",
+    "LIVE_PYSIDE6_RUNTIME_CONFIRMATION",
+    "IMPLEMENTED_AND_SHA_PINNED_TWO_PROCESS_CAPTURE_HARNESS",
+    "EXACT_GODOT_AND_PYTHON_ARGUMENT_VECTORS",
+    "TEMPORARY_PROJECT_FILE_CLOSURE_MANIFEST_AND_SHA256",
+    "FINAL_OUTPUT_ROOT_AND_RUN_ID_POLICY_REVIEW",
+    "SEPARATE_L4_SUCCESSOR_POLICY_APPROVAL",
+    "SEPARATE_EXACT_EXECUTION_MANIFEST_APPROVAL"
+  ],
+  "governance": {
+    "l4_ready": false,
+    "execution_authorized": false,
+    "godot_invocations": 0,
+    "qimage_compositions": 0,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "dispatch": false,
+    "batch_id": 0,
+    "c11c_modified": false,
+    "d4_8_v2_modified": false,
+    "d4_8_v2": "BLOCKED_UNCHANGED",
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  }
+}

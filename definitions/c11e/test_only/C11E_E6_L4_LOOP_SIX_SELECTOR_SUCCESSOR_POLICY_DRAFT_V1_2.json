@@ -1,0 +1,94 @@
+{
+  "schema": "C11E-E6-L4-LOOP-SIX-SELECTOR-SUCCESSOR-POLICY-DRAFT-V1_2",
+  "policy_id": "C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_V1_2",
+  "revision": 2,
+  "status": "DRAFT_UNARMED_NOT_APPROVED",
+  "supersedes": null,
+  "relationship_to_d4_8_v2": "Separate narrowly scoped TEST_ONLY proposal; does not edit, replace, override or unblock D4.8 V2",
+  "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+  "execution_authorized": false,
+  "scope": {
+    "phase": "E6_L4_LOOP_SIX_SELECTOR_VISUAL_CAPTURE_AND_COMPOSITION",
+    "selector_count": 6,
+    "selector_ids": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "source_mode": "DIRECT_C11C_SCENE_VIEWPORT_RECAPTURE_NOT_HISTORICAL_MP4_DECODE",
+    "capture_per_selector": 1,
+    "frame_index": 0,
+    "viewport": [
+      720,
+      1280
+    ],
+    "pixel_contract": {
+      "source": "OPAQUE_RGBA8",
+      "consumer": "RGB24",
+      "stride": 2160,
+      "bytes": 2764800,
+      "color_transform": false,
+      "bt709_assumed": false
+    },
+    "qimage_operation": "ONE_SMOOTH_TRANSFORMATION_COMPOSITION_PER_SELECTOR"
+  },
+  "proposed_maximum_processes": {
+    "godot": 2,
+    "qimage_compositions": 6,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0
+  },
+  "allowed_after_approval_only": [
+    "Create a temporary read-only project copy from the exact pinned project file closure",
+    "Run one isolated Godot import/class-scan process against the temporary project",
+    "Run one Godot multi-selector direct SubViewport frame-capture process against the temporary project",
+    "Run exactly six existing QImage compositions from opaque RGBA8-derived RGB24 frame buffers",
+    "Write receipts and PNG/RGB24 artifacts only under the declared TEST_ONLY output root"
+  ],
+  "prohibited": [
+    "write to active checkout source files",
+    "modify C11-C files or frozen manifest",
+    "modify or unblock D4.8 V2",
+    "historical MP4 decode as pixel input",
+    "assume BT.709 or invent source colorimetry",
+    "perform color transform or YUV conversion without a separately approved contract",
+    "FFmpeg",
+    "FFprobe",
+    "audio generation",
+    "mux",
+    "renderer production",
+    "production dispatch",
+    "BatchId",
+    "Smoke18 integration",
+    "production media",
+    "release promotion"
+  ],
+  "preconditions": [
+    "Operator ACCEPT_SMOOTH_TRANSFORMATION record is present and hash-pinned",
+    "L4 V1.1 source-readiness receipt and report pins pass",
+    "Godot executable path/version/hash/bytes are revalidated live on the active Windows machine",
+    "Python 3.13.14 and PySide6 6.11.2 exact runtime are revalidated",
+    "Capture harness, its two Godot entrypoints and QImage adapter are implemented and SHA-pinned",
+    "Exact process argument vectors, timeouts and stop-on-first-failure rules are pinned",
+    "Temporary project file closure is complete and SHA-pinned",
+    "Exact output root and run identity policy are approved",
+    "This successor policy and a separate exact execution manifest receive explicit operator approval"
+  ],
+  "approval": "NOT_GRANTED",
+  "governance": {
+    "c11c_modified": false,
+    "d4_8_v2_modified": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "renderer": "OFF",
+    "dispatch": "OFF",
+    "media": "OFF"
+  }
+}

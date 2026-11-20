@@ -1,0 +1,35 @@
+{
+  "schema": "C11E-E6-L4-LOOP-SELECTOR-READINESS-REPORT-SCHEMA-V1",
+  "required_status": "PASS_L4_SOURCE_READINESS_PREPARED_NOT_EXECUTION_AUTHORIZED",
+  "required_selector_rows": 6,
+  "required_source_checks": [
+    "L3 technical receipt and report",
+    "L2 V5 composition receipt",
+    "Loop source closure V2 six selector rows",
+    "six pinned R1P receipts",
+    "R1P prototype and launcher source pins",
+    "six scene-to-script references",
+    "seed and grammar environment override support",
+    "C11-C and D4.8 immutable anchors"
+  ],
+  "required_pending": [
+    "operator SmoothTransformation decision",
+    "exact L4 execution manifest authorization",
+    "Godot executable path on operator machine",
+    "active checkout scene/source pin postimages"
+  ],
+  "process_limits": {
+    "godot": 0,
+    "qimage": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0
+  },
+  "l4_ready": false,
+  "execution_authorized": false,
+  "e6_accepted": 0,
+  "release_authority": "NONE"
+}

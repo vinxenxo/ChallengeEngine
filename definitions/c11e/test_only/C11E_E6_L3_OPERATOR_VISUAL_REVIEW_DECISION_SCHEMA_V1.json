@@ -1,0 +1,31 @@
+{
+  "schema": "C11E-E6-L3-OPERATOR-VISUAL-REVIEW-DECISION-SCHEMA-V1",
+  "decision_id": "C11E_E6_L3_VISUAL_REVIEW_DECISION_V1",
+  "status": "PENDING_OPERATOR_DECISION",
+  "required_predecessor": {
+    "l3_receipt_sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52",
+    "l2_v5_receipt_sha256": "192182958c08bf5c00b4756181481ebfea974eea06f9fe88af3cd9597e0fd340"
+  },
+  "allowed_decisions": [
+    "ACCEPT_SMOOTH_TRANSFORMATION",
+    "DECLINE_SMOOTH_TRANSFORMATION",
+    "REQUEST_REWORK"
+  ],
+  "required_review_points": [
+    "header_text_legibility_and_edges",
+    "body_detail_and_fractal_line_quality",
+    "content_rect_fit_without_distortion_or_clipping",
+    "black_reserved_bands_and_side_gutters",
+    "visible_scaling_artifacts_or_ringing",
+    "overall_visual_acceptability"
+  ],
+  "fields": {
+    "decision": "PENDING",
+    "reviewed_utc": null,
+    "notes": "",
+    "operator_visual_review": "PENDING_OPERATOR_VISUAL_REVIEW"
+  },
+  "effects": {
+    "acceptance_only_closes_visual_resampler_gate_for_this_one_frame": "Does not grant L4 execution, Smoke18, E6 acceptance, renderer, dispatch or release authority"
+  }
+}

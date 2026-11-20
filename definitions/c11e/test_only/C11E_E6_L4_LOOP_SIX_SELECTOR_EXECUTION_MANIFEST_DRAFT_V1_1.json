@@ -1,0 +1,174 @@
+{
+  "schema": "C11E-E6-L4-LOOP-SIX-SELECTOR-EXECUTION-MANIFEST-DRAFT-V1_1",
+  "manifest_id": "C11E_E6_L4_LOOP_SIX_SELECTOR_VISUAL_V1_1",
+  "revision": 2,
+  "status": "DRAFT_UNARMED_PENDING_OPERATOR_VISUAL_DECISION_AND_EXACT_EXECUTION_APPROVAL",
+  "execution_authorized": false,
+  "selected_selector_count": 6,
+  "selectors": [
+    {
+      "selector_id": "E6-L-01",
+      "family_id": "c11c_fractal_bloom_v1",
+      "grammar_id": "radial_bloom",
+      "gameplay_seed": 100006,
+      "music_seed": 500006,
+      "duration_seconds": 22,
+      "fps": 30,
+      "r1p_index": 6,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-02",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "harmonic_membrane",
+      "gameplay_seed": 100001,
+      "music_seed": 500001,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_index": 1,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-03",
+      "family_id": "c11c_invisible_forces_v1",
+      "grammar_id": "dipole_field",
+      "gameplay_seed": 100021,
+      "music_seed": 500021,
+      "duration_seconds": 22,
+      "fps": 30,
+      "r1p_index": 21,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-04",
+      "family_id": "c11c_living_particles_v1",
+      "grammar_id": "swarm",
+      "gameplay_seed": 100016,
+      "music_seed": 500016,
+      "duration_seconds": 20,
+      "fps": 30,
+      "r1p_index": 16,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-05",
+      "family_id": "c11c_sacred_symmetry_v1",
+      "grammar_id": "astrolabe",
+      "gameplay_seed": 100011,
+      "music_seed": 500011,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_index": 11,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-06",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "interference_plane",
+      "gameplay_seed": 100002,
+      "music_seed": 500002,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_index": 2,
+      "origin": "LOOP22",
+      "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd"
+    }
+  ],
+  "source_mode": "DIRECT_C11C_SCENE_VIEWPORT_RECAPTURE_NOT_HISTORICAL_MP4_DECODE",
+  "scene_controls": {
+    "seed_environment": "C11C_SEED",
+    "grammar_environment": "C11C_VISUAL_GRAMMAR",
+    "footer_environment": "C11C_SHOW_FOOTER",
+    "sound_environment": "C11C_SOUND_ENABLED"
+  },
+  "capture": {
+    "frame_index": 0,
+    "viewport_width": 720,
+    "viewport_height": 1280,
+    "source_format": "RGBA8",
+    "alpha_required": "ALL_OPAQUE",
+    "rgb24_stride": 2160,
+    "rgb24_bytes": 2764800,
+    "color_transform": false,
+    "colorimetry": "UNDECLARED_NO_BT709_ASSUMPTION"
+  },
+  "consumer": {
+    "module": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+    "module_sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+    "operation": "ONE_SMOOTH_TRANSFORMATION_COMPOSITION_PER_SELECTOR",
+    "geometry": {
+      "canvas": [
+        720,
+        1280
+      ],
+      "content_rect": [
+        108,
+        192,
+        504,
+        896
+      ],
+      "black_reserved_bands": true,
+      "black_side_gutters": true
+    },
+    "module_bytes": 6483,
+    "module_path_source": "definitions/c11e/test_only/C11E_E6_L2_QIMAGE_REPAIR_SOURCE_MANIFEST_V5.json:qimage_module.path",
+    "copy_or_relocation": "NONE; existing nested source is rehashed in place"
+  },
+  "proposed_process_budget": {
+    "godot_import_class_scan": 1,
+    "godot_multi_selector_capture": 1,
+    "godot_total": 2,
+    "qimage_compositions": 6,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0
+  },
+  "tool_identity": {
+    "godot_version": "4.7.1.stable.mono.official.a13da4feb",
+    "godot_executable_sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "godot_executable_bytes": 179589128,
+    "godot_executable_path": null,
+    "python_version": "3.13.14",
+    "pyside6_version": "6.11.2"
+  },
+  "input_roots": [],
+  "output_root": null,
+  "per_selector_output_files": [
+    "source_frame.png",
+    "source_frame.rgb24",
+    "composited_frame.png",
+    "composited_frame.rgb24",
+    "capture_metadata.json",
+    "selector_receipt.json"
+  ],
+  "stop_on_first_failure": true,
+  "source_writes": false,
+  "temporary_project_only": true,
+  "approval": {
+    "l2_l3_visual_resampler": "PENDING_OPERATOR_DECISION",
+    "exact_l4_scope": "USER_APPROVED_PREPARATION_ONLY_EXECUTION_NOT_ARMED",
+    "successor_policy": "DRAFT_NOT_APPROVED",
+    "operator_execution_authorization": "NOT_GRANTED"
+  },
+  "governance": {
+    "c11c_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "d4_8_v2": "BLOCKED_UNCHANGED",
+    "e6_accepted": 0,
+    "release_authority": "NONE"
+  }
+}

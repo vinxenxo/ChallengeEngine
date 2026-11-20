@@ -1,0 +1,7 @@
+# Continuation prompt — C11-E E6 L4 selector readiness V1.1
+
+Continue from the active checkout `C:\Users\vinxe\Projects\ChallengeEngineV01_STATELESS`. ZIPs are package/evidence only; never extract over the checkout. The L4 V1 installer passed 24/24 ADD_ONLY and its test suite passed 66/66, but its readiness runner failed closed because it hard-coded the wrong root-level QImage path. V1.1 corrects this by validating the V5 manifest-declared nested path `tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py`, SHA-256 `850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1`, 6,483 bytes. Do not copy or relocate the module.
+
+Install the V1.1 overlay ADD_ONLY, run its complete focused test suite, then run its read-only readiness runner with PythonExe explicitly supplied. Preserve full outputs, receipt paths and hashes. If the corrected nested path fails its pin, stop and report the actual error; do not patch source ad hoc.
+
+Governance: `GIT_CHECKS=SKIPPED; COMMITS=OPERATOR_MANAGED; SOURCE_FILE_PINS=ENFORCED`. C11-C and D4.8 immutable. Renderer/media/dispatch OFF. No Godot/QImage/FFmpeg/FFprobe/audio/mux during readiness. `E6_ACCEPTED=0`; `release_authority=NONE`. Do not infer SmoothTransformation acceptance from a broad continue instruction; wait for one of the three explicit visual decisions and separate exact L4 execution approval.

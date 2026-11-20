@@ -1,0 +1,240 @@
+{
+  "schema": "C11E-E6-L4-LOOP-SIX-SELECTOR-EXECUTION-MANIFEST-DRAFT-V1_2",
+  "manifest_id": "C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_V1_2",
+  "revision": 3,
+  "status": "DRAFT_UNARMED_VISUAL_RESAMPLER_ACCEPTED_EXECUTOR_AND_TOOLCHAIN_PINS_PENDING",
+  "execution_authorized": false,
+  "selected_selector_count": 6,
+  "selectors": [
+    {
+      "selector_id": "E6-L-01",
+      "family_id": "c11c_fractal_bloom_v1",
+      "grammar_id": "radial_bloom",
+      "gameplay_seed": 100006,
+      "music_seed": 500006,
+      "duration_seconds": 22,
+      "fps": 30,
+      "r1p_index": 6,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-02",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "harmonic_membrane",
+      "gameplay_seed": 100001,
+      "music_seed": 500001,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_index": 1,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-03",
+      "family_id": "c11c_invisible_forces_v1",
+      "grammar_id": "dipole_field",
+      "gameplay_seed": 100021,
+      "music_seed": 500021,
+      "duration_seconds": 22,
+      "fps": 30,
+      "r1p_index": 21,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-04",
+      "family_id": "c11c_living_particles_v1",
+      "grammar_id": "swarm",
+      "gameplay_seed": 100016,
+      "music_seed": 500016,
+      "duration_seconds": 20,
+      "fps": 30,
+      "r1p_index": 16,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-05",
+      "family_id": "c11c_sacred_symmetry_v1",
+      "grammar_id": "astrolabe",
+      "gameplay_seed": 100011,
+      "music_seed": 500011,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_index": 11,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd"
+    },
+    {
+      "selector_id": "E6-L-06",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "interference_plane",
+      "gameplay_seed": 100002,
+      "music_seed": 500002,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_index": 2,
+      "origin": "LOOP22",
+      "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd"
+    }
+  ],
+  "source_mode": "DIRECT_C11C_SCENE_VIEWPORT_RECAPTURE_NOT_HISTORICAL_MP4_DECODE",
+  "source_roots": {
+    "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "selector_scene_and_prototype_paths": "Relative to active checkout; each is independently pinned by the six R1P receipts and rechecked by the L4 readiness report",
+    "r1p_root": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C"
+  },
+  "scene_controls": {
+    "seed_environment": "C11C_SEED",
+    "grammar_environment": "C11C_VISUAL_GRAMMAR",
+    "footer_environment": "C11C_SHOW_FOOTER",
+    "sound_environment": "C11C_SOUND_ENABLED"
+  },
+  "capture": {
+    "frame_index": 0,
+    "viewport_width": 720,
+    "viewport_height": 1280,
+    "source_format": "RGBA8",
+    "alpha_required": "ALL_OPAQUE",
+    "rgb24_stride": 2160,
+    "rgb24_bytes": 2764800,
+    "color_transform": false,
+    "colorimetry": "UNDECLARED_NO_BT709_ASSUMPTION",
+    "captures_per_selector": 1
+  },
+  "consumer": {
+    "module": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+    "module_sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+    "module_bytes": 6483,
+    "operation": "ONE_SMOOTH_TRANSFORMATION_COMPOSITION_PER_SELECTOR",
+    "geometry": {
+      "canvas": [
+        720,
+        1280
+      ],
+      "content_rect": [
+        108,
+        192,
+        504,
+        896
+      ],
+      "black_reserved_bands": true,
+      "black_side_gutters": true
+    },
+    "copy_or_relocation": "NONE; rehash manifest-declared nested module in place"
+  },
+  "predecessor_evidence": {
+    "source_closure_v2_receipt_sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+    "l2_v5_composition_receipt_sha256": "192182958c08bf5c00b4756181481ebfea974eea06f9fe88af3cd9597e0fd340",
+    "l3_technical_receipt_sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52",
+    "l4_readiness_v1_1_receipt_sha256": "6e80c6a2bbf55a9358a999e32177c3a8ee225d7dda6b34d2b8b8eec6d020895f",
+    "l4_readiness_v1_1_report_sha256": "683b19049058ed672d9a07b587537ff49fee7c91b48db36e4a185c491aeb1e9e"
+  },
+  "tool_identity": {
+    "godot": {
+      "version": "4.7.1.stable.mono.official.a13da4feb",
+      "expected_sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "expected_bytes": 179589128,
+      "executable_path": null,
+      "path_status": "PENDING_LIVE_WINDOWS_PATH_PIN",
+      "hash_status": "EXPECTED_HISTORICAL_PIN_REQUIRES_LIVE_REHASH"
+    },
+    "python": {
+      "version": "3.13.14",
+      "path_template": "%LOCALAPPDATA%\\Programs\\Python\\Python313\\python.exe",
+      "sha256": null,
+      "status": "PENDING_LIVE_PIN"
+    },
+    "pyside6": {
+      "version": "6.11.2",
+      "status": "PENDING_LIVE_CONFIRMATION"
+    }
+  },
+  "executor": {
+    "status": "NOT_IMPLEMENTED_NOT_PINNED",
+    "planned_godot_import_class_scan_entrypoint": null,
+    "planned_godot_capture_entrypoint": null,
+    "planned_qimage_consumer_entrypoint": null,
+    "godot_argument_vectors": null,
+    "python_argument_vector": null,
+    "reason": "The L4 readiness stage proves scene/prototype feasibility only; it does not supply a six-selector capture harness. Exact arguments cannot be frozen before that harness is implemented and source-pinned."
+  },
+  "temporary_project": {
+    "required": true,
+    "root_template": "%TEMP%\\C11E_E6_L4_<RUN_ID>\\project",
+    "file_closure_manifest_path": null,
+    "file_closure_manifest_sha256": null,
+    "status": "PENDING_CAPTURE_HARNESS_PROJECT_CLOSURE",
+    "source_checkout_mutation": false
+  },
+  "process_budget": {
+    "godot_import_class_scan_max": 1,
+    "godot_multi_selector_capture_max": 1,
+    "godot_total_max": 2,
+    "qimage_compositions_max": 6,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0
+  },
+  "output": {
+    "root_template": "artifacts/tests/c11e/e6_l4_loop_six_selector_capture_v1_2/<RUN_ID>",
+    "per_selector_files": [
+      "source_frame.png",
+      "source_frame.rgb24",
+      "composited_frame.png",
+      "composited_frame.rgb24",
+      "capture_metadata.json",
+      "selector_receipt.json"
+    ],
+    "aggregate_receipt": "C11E_E6_L4_SIX_SELECTOR_CAPTURE_RECEIPT_V1_2.json",
+    "stop_on_first_failure": true,
+    "source_writes": false,
+    "production_media": false
+  },
+  "approval": {
+    "l2_l3_visual_resampler": {
+      "decision": "ACCEPT_SMOOTH_TRANSFORMATION",
+      "decision_record_path": "definitions/c11e/test_only/C11E_E6_L3_OPERATOR_VISUAL_RESAMPLER_DECISION_V2.json",
+      "decision_record_sha256": "f2aee8bf32e0c5931ffaa95609bca8434d00d15d8129bc70ddb43681d5ee655a",
+      "status": "ACCEPTED"
+    },
+    "six_selector_scope": "PREPARED_IN_L4_V1_1; EXECUTION_NOT_AUTHORIZED",
+    "successor_policy": "DRAFT_NOT_APPROVED",
+    "exact_execution_manifest": "DRAFT_NOT_APPROVED",
+    "operator_execution_authorization": "NOT_GRANTED"
+  },
+  "unresolved_execution_pins": [
+    "LIVE_GODOT_EXECUTABLE_PATH_AND_SHA256_REVALIDATION",
+    "LIVE_PYTHON_EXE_PATH_AND_SHA256_REVALIDATION",
+    "LIVE_PYSIDE6_RUNTIME_CONFIRMATION",
+    "IMPLEMENTED_AND_SHA_PINNED_TWO_PROCESS_CAPTURE_HARNESS",
+    "EXACT_GODOT_AND_PYTHON_ARGUMENT_VECTORS",
+    "TEMPORARY_PROJECT_FILE_CLOSURE_MANIFEST_AND_SHA256",
+    "FINAL_OUTPUT_ROOT_AND_RUN_ID_POLICY_REVIEW",
+    "SEPARATE_L4_SUCCESSOR_POLICY_APPROVAL",
+    "SEPARATE_EXACT_EXECUTION_MANIFEST_APPROVAL"
+  ],
+  "governance": {
+    "c11c_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "d4_8_v2": "BLOCKED_UNCHANGED",
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "renderer": "OFF",
+    "dispatch": "OFF",
+    "media": "OFF",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  }
+}

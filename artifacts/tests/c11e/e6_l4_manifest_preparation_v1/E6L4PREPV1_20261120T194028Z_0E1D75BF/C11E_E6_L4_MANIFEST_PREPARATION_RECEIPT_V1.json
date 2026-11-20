@@ -1,0 +1,40 @@
+{
+  "schema": "C11E-E6-L4-MANIFEST-PREPARATION-RECEIPT-V1",
+  "run_id": "E6L4PREPV1_20261120T194028Z_0E1D75BF",
+  "created_utc": "2026-11-20T19:40:28.608453+00:00",
+  "status": "PASS_VISUAL_DECISION_RECORDED_EXECUTION_PREPARATION_ONLY",
+  "checks": "15/15_PASS",
+  "execution_authorized": false,
+  "l4_ready": false,
+  "godot_invocations": 0,
+  "qimage_compositions": 0,
+  "ffmpeg_invoked": false,
+  "ffprobe_invoked": false,
+  "audio_generated": false,
+  "mux_invoked": false,
+  "report": {
+    "path": "L4_MANIFEST_PREPARATION_REPORT_V1.json",
+    "bytes": 7069,
+    "sha256": "942a03614d8de5198dc010d409f006c5a4cd6f5a41402d911c1f5d70a9a97e5e"
+  },
+  "governance": {
+    "l4_ready": false,
+    "execution_authorized": false,
+    "godot_invocations": 0,
+    "qimage_compositions": 0,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "dispatch": false,
+    "batch_id": 0,
+    "c11c_modified": false,
+    "d4_8_v2_modified": false,
+    "d4_8_v2": "BLOCKED_UNCHANGED",
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  }
+}

@@ -1,0 +1,66 @@
+{
+    "audio_generated":  false,
+    "d4_8_v2_modified":  false,
+    "e6_accepted":  0,
+    "ffmpeg_invoked":  false,
+    "package_zip_sha256":  "02fea10267b608325248624480b3bc3cfefa052e7bc683c69c2ab3667c1fe943",
+    "mux_invoked":  false,
+    "schema":  "C11E-E6-L4-MANIFEST-PREPARATION-INSTALL-RECEIPT-V1_1",
+    "release_authority":  "NONE",
+    "qimage_compositions":  0,
+    "addition_count":  4,
+    "installed_files":  [
+                            {
+                                "action":  "GUARDED_REPLACE",
+                                "postimage_sha256":  "10782a9358a046d59ad6b34bcb6350b081f359a29ceff59889c0e9d24c2b7363",
+                                "path":  "tests/c11e/e6_l4_manifest_preparation_v1/test_l4_manifest_preparation_v1.py",
+                                "disposition":  "REPLACE_EXACT_PREIMAGE",
+                                "preimage_sha256":  "7c58240334464c9d2bf97e6bf43dbfdacacc7444504b4a885bdf9d9fd7cc5a89",
+                                "bytes":  9735
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_MANIFEST_PREPARATION_V1_1_PACKAGE_MANIFEST_ROOT_FIX_20261120/01_TEST_39_ROOT_LOCATION_FIX.md",
+                                "disposition":  "ADD",
+                                "postimage_sha256":  "d13f3d971fae1b3617ee0059e056d65c628e34956de0a397c828046b634650d4",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1530
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_MANIFEST_PREPARATION_V1_1_PACKAGE_MANIFEST_ROOT_FIX_20261120/02_INSTALLER_AND_TEST_CONTRACT.md",
+                                "disposition":  "ADD",
+                                "postimage_sha256":  "d3761b12658ed02fd5f34a223d4057516935304854d92acc3c3c6d523385b790",
+                                "action":  "ADD_ONLY",
+                                "bytes":  2108
+                            },
+                            {
+                                "path":  "docs/history/c11e/overlays/C11E_E6_L4_MANIFEST_PREPARATION_V1_1_PACKAGE_MANIFEST_ROOT_FIX_20261120/03_RUNBOOK.md",
+                                "disposition":  "ADD",
+                                "postimage_sha256":  "d6d364dc7400f97b44fed96be6eb792f5ea24c703706df5db967ab0fbbdd2e03",
+                                "action":  "ADD_ONLY",
+                                "bytes":  2208
+                            },
+                            {
+                                "path":  "prompts/C11E_E6_L4_MANIFEST_PREPARATION_V1_1_START_PROMPT.md",
+                                "disposition":  "ADD",
+                                "postimage_sha256":  "9e610b5c2ac2d570a0959667dd60034ad942637c242bdb14ac5a5df59be7c93b",
+                                "action":  "ADD_ONLY",
+                                "bytes":  2227
+                            }
+                        ],
+    "replacement_count":  1,
+    "ffprobe_invoked":  false,
+    "dispatch":  false,
+    "godot_invoked":  false,
+    "status":  "PASS_GUARDED_REPLACEMENT_PLUS_ADD_ONLY",
+    "backups":  [
+                    {
+                        "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_l4_manifest_preparation_v1_1_install\\E6L4MANPREPV1_1INST_20261120T193958Z_566831EF\\backups\\PREIMAGE_1b5688fca6524b9ea58659d5a85d9b92.bak",
+                        "sha256":  "7c58240334464c9d2bf97e6bf43dbfdacacc7444504b4a885bdf9d9fd7cc5a89",
+                        "original_path":  "tests/c11e/e6_l4_manifest_preparation_v1/test_l4_manifest_preparation_v1.py"
+                    }
+                ],
+    "patch_manifest_sha256":  "11c461291b4b113d078b9a695b92d4fb0fd98c57cb3111c7162fbac777ae7409",
+    "created_utc":  "2026-11-20T19:39:58.7784633Z",
+    "c11c_modified":  false,
+    "run_id":  "E6L4MANPREPV1_1INST_20261120T193958Z_566831EF"
+}
