@@ -1,0 +1,101 @@
+{
+  "schema": "C11E-E6-L4-LOOP-SIX-SELECTOR-SUCCESSOR-POLICY-DRAFT-V2",
+  "schema_version": "1.0",
+  "policy_id": "C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V2",
+  "revision": 2,
+  "created_date": "2026-11-20",
+  "status": "DRAFT_PREPARED_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+  "execution_authorized": false,
+  "proposal_scope_against_immutable_policy": {
+    "original_policy_id": "C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2",
+    "original_policy_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "original_policy_status": "IMMUTABLE_BLOCKED_UNCHANGED",
+    "relationship": "THIS_DRAFT_DOES_NOT_SUPERSEDE_EDIT_OR_BYPASS_D4_8_V2; it only requests a separately governed narrow exception for the six first-frame Loop TEST_ONLY captures and QImage compositions described here"
+  },
+  "purpose": "Propose a bounded one-frame visual proof for the six Loop selectors after L4 source readiness and explicit SmoothTransformation acceptance; not Smoke18, not full-duration video rendering and not production activation.",
+  "scope": {
+    "selector_count": 6,
+    "selector_ids": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "per_selector_frames": 1,
+    "frame_index": 0,
+    "direct_scene_viewport_recapture": true,
+    "historical_mp4_decode": false,
+    "godot_process_budget": 2,
+    "qimage_composition_budget": 6,
+    "duration_seconds_and_fps_are_case_metadata_only_not_render_duration": true,
+    "full_duration_video_rendering": false,
+    "audio_generation": false,
+    "family_music_execution": false,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0
+  },
+  "pixel_contract": {
+    "viewport": [
+      720,
+      1280
+    ],
+    "source": "RGBA8_OPAQUE",
+    "consumer": "RGB24",
+    "stride_bytes": 2160,
+    "bytes_per_frame": 2764800,
+    "color_transform": false,
+    "colorimetry": "UNDECLARED_NO_BT709_ASSUMPTION"
+  },
+  "consumer": {
+    "module_path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+    "module_sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+    "module_bytes": 6483,
+    "backend": "PYSIDE6_QIMAGE_CPP_SMOOTH_TRANSFORMATION_V1",
+    "operation": "ONE_COMPOSITION_PER_SELECTOR"
+  },
+  "execution_conditions": [
+    "The six exact R1P receipts and 30 transitive source pins must rehash against the active checkout.",
+    "All 20 exact L2 V4 presentation/capture dependency pins must rehash independently; do not treat them as included implicitly in the R1P pin set.",
+    "The Godot executable path/hash/bytes/version must be live revalidated; historical observations are not sufficient.",
+    "The Python executable/version and PySide6 version must be live revalidated.",
+    "The two-process capture harness and its complete isolated-project source closure must be SHA/bytes pinned.",
+    "A separate policy approval and a separate exact execution-manifest approval must reference their final SHA-256 values.",
+    "Stop on first failure; do not retry; preserve all completed and partial evidence."
+  ],
+  "prohibited": [
+    "C11-C writes",
+    "D4.8 V2 edits",
+    "historical MP4 decoding",
+    "YUV/RGB conversion",
+    "color transforms",
+    "BT.709 assumption",
+    "audio generation",
+    "family music generation",
+    "FFmpeg",
+    "FFprobe",
+    "mux",
+    "production renderer",
+    "dispatch",
+    "BatchId",
+    "Smoke18",
+    "E6 acceptance",
+    "release promotion"
+  ],
+  "governance": {
+    "c11c_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2": "BLOCKED_IMMUTABLE_UNCHANGED",
+    "d4_8_conflict_resolution": "NOT_APPROVED_NOT_RECORDED",
+    "renderer": "OFF",
+    "dispatch": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  }
+}
