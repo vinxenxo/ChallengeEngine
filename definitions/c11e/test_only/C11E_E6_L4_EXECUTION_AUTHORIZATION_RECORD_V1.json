@@ -1,0 +1,45 @@
+{
+    "schema":  "C11E-E6-L4-EXECUTION-AUTHORIZATION-RECORD-V1",
+    "schema_version":  "1.0",
+    "scope_id":  "E6_L4_SIX_LOOP_SELECTORS_FRAME_ZERO_QIMAGE_SIX",
+    "execution_authorized":  true,
+    "operator_identity":  "CREATE_AND_RUN_L4_FRAME_ZERO_ONLY",
+    "approvals":  {
+                      "successor_policy":  {
+                                               "status":  "APPROVED",
+                                               "sha256":  "947801b99814b2e2d10b53b1c73672ec4ad050c5887f662aea87a05e405d5867",
+                                               "approved_at_utc":  "2026-11-22T21:25:48.6373054Z"
+                                           },
+                      "exact_execution_manifest":  {
+                                                       "status":  "APPROVED",
+                                                       "sha256":  "c214466f858784b03b3a10b6c581221337430326ce1e52b2c5deb6244f294701",
+                                                       "approved_at_utc":  "2026-11-22T21:25:57.6529252Z"
+                                                   }
+                  },
+    "scope":  {
+                  "selector_ids":  [
+                                       "E6-L-01",
+                                       "E6-L-02",
+                                       "E6-L-03",
+                                       "E6-L-04",
+                                       "E6-L-05",
+                                       "E6-L-06"
+                                   ],
+                  "frame_index":  0,
+                  "godot_processes_max":  2,
+                  "qimage_compositions":  6,
+                  "historical_mp4_decode":  false,
+                  "color_transform":  false,
+                  "ffmpeg":  false,
+                  "ffprobe":  false,
+                  "audio":  false,
+                  "mux":  false,
+                  "dispatch":  false,
+                  "batch_id":  false,
+                  "production_renderer":  false,
+                  "smoke18":  false,
+                  "e6_acceptance":  false,
+                  "release_authority":  "NONE"
+              },
+    "operator_note":  "Two separate exact-hash approvals were entered interactively; this record authorizes only six Loop frame-zero QImage TEST_ONLY captures."
+}

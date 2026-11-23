@@ -1,0 +1,38 @@
+C11-E E6 L4 SIX-SELECTOR EXECUTOR V1 — BUILD VALIDATION
+DATE=2026-11-21
+
+IMPLEMENTATION
+- Corrected read-only preparation auditor V1.7: exact L3 emitted receipt leaf includes _L3_; exposes deterministic source-closure handoff.
+- Added bounded L4 executor: six exact Loop selector frame-zero captures, two Godot processes maximum, six QImage operations maximum, independent receipts and PNG/RGB24 verification.
+- QImage function signature is byte-bound to the L2 V5 tested call: compose_rgb24_image(source_bytes, width, height); strict 720x1280 RGB888 / 2160-byte stride / 2,764,800-byte output checks.
+- No heuristics for function parameters; no color transform; color space/primaries/transfer remain UNDECLARED.
+
+TESTS AND STATIC VALIDATION
+- Focused suite: 48/48 PASS (Python 3.13.5 build interpreter; local contract tests).
+- Python source compile: PASS (all packaged .py files).
+- Installer static regressions cover package-source containment before reads, reparse-chain checks, path-temp preflight, rollback ownership and no Expand-Archive/Git.
+- The active-checkout test suite receives the exact external installer path via C11E_L4_EXEC_INSTALLER_SOURCE; installer is intentionally external to ZIP and is validated by hash/sidecar.
+- ZIP member/hash/byte verification is performed by independent package build validation after archive creation.
+- Windows PowerShell 5.1 AST: NOT RUN IN BUILD ENVIRONMENT (no PowerShell executable available here); installer and wrapper self-parse with the native PS 5.1 parser before any active-checkout mutation.
+- Target Windows Python 3.13.14 / PySide6 6.11.2 and Godot 4.7.1 identity: MUST be checked at execution host.
+
+GOVERNANCE
+- The package installs but does not create/approve the exact-hash authorization record.
+- Policy SHA-256: 947801b99814b2e2d10b53b1c73672ec4ad050c5887f662aea87a05e405d5867 (draft; separate explicit approval required).
+- Execution manifest SHA-256: c214466f858784b03b3a10b6c581221337430326ce1e52b2c5deb6244f294701 (draft/unarmed; separate explicit approval required).
+- No Godot process or QImage composition executed in builder: 0 / 0.
+- No FFmpeg, FFprobe, audio/music, mux, production renderer, dispatch, BatchId, Smoke18, E6 acceptance or release authority.
+- C11-C frozen manifest unchanged; D4.8 V2 unchanged/BLOCKED.
+- GIT_CHECKS=SKIPPED; COMMITS=OPERATOR_MANAGED; SOURCE_FILE_PINS=ENFORCED.
+
+ZIP_SHA256=EXTERNAL_SIDECAR (archive self-reference intentionally avoided)
+POWERSHELL_5_1_AST=TARGET_HOST_SELF_PARSE_REQUIRED
+ACTIVE_CHECKOUT_INSTALL=NOT_RUN
+L4_CAPTURE=NOT_RUN
+E6_ACCEPTED=0
+RELEASE_AUTHORITY=NONE
+PATH_BUDGET_AT_TARGET_ROOT_C11_USERS_VINXE_PROJECTS_CHALLENGEENGINEV01_STATELESS
+- Maximum destination path: 164 characters.
+- Maximum destination same-directory temporary path (32-hex suffix): 201 characters.
+- Maximum install-receipt temporary path: 184 characters.
+- Runtime cap: 220 characters; measured maxima remain within budget.

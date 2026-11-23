@@ -1,0 +1,37 @@
+C11-E L4 OPERATOR AUTHORIZATION GATE V3 — BUILD VALIDATION
+Date: 2026-11-22
+
+BASELINE
+Snapshot: ChallengeEngineV01_STATELESS-LATEST-SNAPSHOT.zip
+SHA256: 72f5492f1599d577272c00e208169d45b4cca681e7b0b9c4ece90c7bf47f5f00
+Bytes: 77302360
+ZIP members: 25091
+CRC: PASS
+PowerShell guide: docs/current/e/C11E_POWERSHELL_RUNNER_STYLE_GUIDE_20261119_V38.md
+Guide SHA256: 7e31f6d805ad67325173f8d88c5ae4524f7db3f9da7096399013921f518f3e60
+Apply standard: docs/current/e/C11E_APPLY_AND_INSTALLER_STANDARD_20261104_V1.md
+Standard SHA256: b0a0dd071a27eaa9b44870b60b254a05e5740806d0a9d86d9a6a87d0b887ddb8
+
+ACCEPTED PREDECESSOR
+L4 executor install: PASS_ADD_ONLY 20/20; receipt SHA256 fdb5874c15d9d6c48c6704e5750ccf98294e9c6890aeca3c773d11b05c6505a5
+L4 executor tests: 48/48 PASS on target Windows; do not rerun.
+
+PACKAGE DESIGN
+All repository payload parents exist in the supplied snapshot. No destination is a repository-root path. No new repository directory is created. 16 ADD_ONLY payloads. All version numbers allocated after inventorying the supplied snapshot. Exact package and payload sizes/SHA256 values are embedded in both manifests.
+Predecessors: 10 pinned files (executor, auth template, L4 policy, exact execution manifest, C11-C frozen manifest, D4.8 V2, Style V38, installer standard, L4 install receipt and its sidecar).
+
+TEST/COMMIT ORDER
+1. PowerShell 5.1 parser checks bootstrap, installer and gate runner before checkout write.
+2. Package archive inventory/CRC and all payload SHA256/byte counts verified in TEMP.
+3. Python py_compile of staged contract suite.
+4. Exact focused unittest suite from TEMP.
+5. Only after all preinstall tests PASS, invoke ADD_ONLY installer.
+6. Installer performs independent PS5.1 AST, pin, destination-parent, reparse, path-budget, collision aggregation and immutable plan/journal preflight.
+7. Commit using same-directory CreateNew, Flush(true), verify, non-overwriting File.Move; rollback only exact owned postimages.
+8. Bootstrap verifies final immutable install receipt, sidecar and all payload postimages before emitting PASS.
+
+AUTHORING-ENVIRONMENT VALIDATION
+Python source was compiled and the focused contract suite was run in the build environment. ZIP CRC/inventory, manifest equivalence, predecessor hashes and destination-parent existence were validated against the exact supplied snapshot. Windows PowerShell 5.1 is not available in the build environment; native AST execution remains a required target-side gate and is not claimed here.
+
+EXECUTION BOUNDARY
+No checkout writes were performed by this build validation. No authorization record, Godot process, QImage composition, media/audio, FFmpeg/FFprobe, mux, Smoke18, dispatch, production renderer, E6 acceptance or release action occurred. release_authority=NONE.

@@ -1,0 +1,24 @@
+C11-E L4 Operator Gate V3.1 — Installer Receipt Guard Correction — BUILD VALIDATION
+Date: 2026-11-22
+
+SOURCE / PATCH
+- Original installer member: 28,093 bytes; SHA-256 fd70a274ac2f88cb281554ece0cc130d1709bf9d529ca7bc6a51c95e8f315649
+- Corrected installer: 28097 bytes; SHA-256 e45e7c2d8ad23af12169a3c6bf75e3868083bf7f0f6f0206640b0c7d2836e9b5
+- Exact source change: parenthesize both Test-Path invocations in the receipt-final-collision check at former line 301. No other installer behavior changed.
+- New regression test: test_91_installer_receipt_collision_uses_parenthesized_test_path_invocations.
+- Revised target suite requirement: 91/91.
+
+LOCAL PACKAGE CHECKS
+- Original archive verified as source; rebuilt archive has exactly 21 unique members and CRC PASS.
+- Both manifests byte-identical; both sidecars match the final manifest bytes.
+- Installer size/SHA and all 16 payload lengths/SHA values match manifest.
+- Python compile PASS; full staged suite 91/91 PASS in local build environment (Python 3.13.5).
+- Local environment does not provide Windows PowerShell 5.1. Target-native AST, PowerShell parameter-binding, installer ADD_ONLY transaction and final receipt must be observed on operator Windows.
+
+TARGET RUN STATUS
+- Prior Stage Copy V2 run: target 90/90 PASS; installer was launched. Preflight 13/13 source pins, 16 destinations ADD_ONLY, 7/7 atomic probes PASS.
+- Prior transaction failed at receipt-final-collision expression and reported exact-owned-postimage rollback PASS. No final Gate V3.1 receipt.
+- Corrected 91-test package has not yet been run on target. No L4 execution, Godot, QImage, Smoke18, media, audio, mux, dispatch or release.
+
+ACCEPTANCE
+Require the outer receipt-guard bootstrap wrapper, native PS5.1 AST, 91/91 staged tests before installer launch, 13/13 source pins, 16/16 ADD_ONLY, plan/journal and sidecars, install receipt/sidecar and every postimage. No PASS on incomplete evidence.

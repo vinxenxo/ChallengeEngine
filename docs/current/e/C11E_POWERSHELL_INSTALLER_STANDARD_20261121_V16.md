@@ -1,0 +1,7 @@
+# C11-E PowerShell installer standard — 2026-11-21 V16
+
+The standard remains Windows PowerShell 5.1. Before any filesystem mutation, parse the installer with `System.Management.Automation.Language.Parser`, verify the installer sidecar, ZIP SHA/bytes/sidecar, both package manifests, exact physical archive inventory, all payload SHA/bytes, all predecessor pins, exact C11-C/D4.8 lock pins, package/project disjointness, path containment, no reparse-point path chain and the 220-character destination/temp/receipt path budget.
+
+ADD_ONLY is strict: a pre-existing destination is reusable only when its byte count and SHA-256 equal the package row. Any differing or unknown preimage aborts before writes. Never overwrite an existing file. Use a same-directory temporary created with `CreateNew`, write exact bytes, `Flush(true)`, hash/byte verify, then same-directory atomic move. Track only transaction-owned postimages and directories. Rollback may remove a file only when its current hash and byte count still equal the owned postimage; mismatching files are preserved. Receipt-directory creation and receipt/sidecar writes belong inside the transaction. Require at least 128 bits of run-ID entropy.
+
+Every overlay includes documentation and prompts plus its own installer. Build-time PowerShell 5.1 AST cannot be claimed from a non-Windows builder; the target installer must self-parse natively. No Git/HEAD/branch/commit checks in installers or runners; commits are operator-managed; source pins are enforced.
