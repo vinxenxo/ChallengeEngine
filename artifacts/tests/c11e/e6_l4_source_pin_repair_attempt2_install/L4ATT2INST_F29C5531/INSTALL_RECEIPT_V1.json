@@ -1,0 +1,110 @@
+{
+    "schema":  "C11E-E6-L4-SOURCE-PIN-REPAIR-ATTEMPT2-INSTALL-RECEIPT-V1",
+    "run_id":  "L4ATT2INST_F29C5531",
+    "created_utc":  "2026-11-23T20:12:17.4459725Z",
+    "status":  "PASS_ADD_ONLY",
+    "payload_count":  14,
+    "added":  14,
+    "identical_skipped":  0,
+    "tests":  "24/24_PASS",
+    "python_compile":  "PASS",
+    "ps51_ast":  "PASS/INSTALLER_AND_RUNNER",
+    "source_pins":  "9/9_PASS",
+    "source_mutations":  0,
+    "c11c_mutation":  false,
+    "d4_8_v2_mutation":  false,
+    "renderer":  "UNCHANGED",
+    "l4_executor":  "UNCHANGED",
+    "l4_preparation_v1_7":  "UNCHANGED",
+    "l3_receipt":  "UNCHANGED",
+    "execution_authority":  "NONE",
+    "smoke18_authorized":  false,
+    "e6_accepted":  0,
+    "release_authority":  "NONE",
+    "destinations":  [
+                         {
+                             "path":  "definitions\\c11e\\test_only\\C11E_E6_L4_SOURCE_PIN_REPAIR_ATTEMPT2_CONTRACT_V1.json",
+                             "disposition":  "ADD",
+                             "bytes":  4488,
+                             "sha256":  "e3e245705369adaa39063a76c79a08c3eb4634be6182849268704f8feca4c70e"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_CURRENT_AUTHORITY_20261123_V217.md",
+                             "disposition":  "ADD",
+                             "bytes":  6242,
+                             "sha256":  "8409c03f7bce55e5496edbe7edde460d2f6127e3fc5a22a7ae652b4f3f374f0a"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_CURRENT_DOC_INDEX_20261123_V178.md",
+                             "disposition":  "ADD",
+                             "bytes":  1473,
+                             "sha256":  "cae0996045cd663612f0352d740dd38adf6892ff015d20722f0a069971e16a6c"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_L4_SOURCE_PIN_REPAIR_ATTEMPT2_RUNBOOK_20261123_V2.md",
+                             "disposition":  "ADD",
+                             "bytes":  4227,
+                             "sha256":  "924b8cd6d2ad5e09e5695d106bf3f12adae902aaeac82fe483396faeedb56e7c"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_PHASE_LEDGER_20261123_V27.md",
+                             "disposition":  "ADD",
+                             "bytes":  2811,
+                             "sha256":  "f463d112677d930dc2683f9000405c8641d4cab4dd7e6be9ac2ce2129d40e301"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261123_V122.md",
+                             "disposition":  "ADD",
+                             "bytes":  4476,
+                             "sha256":  "e8e83b3d93411eeb61268eaf70c89f84117fd5a659f51456432b67a138f0cc02"
+                         },
+                         {
+                             "path":  "docs\\history\\c11e\\overlays\\C11E_E6_L4_SOURCE_PIN_REPAIR_ATTEMPT2_V2_20261123_INSTALLER_NATIVE_STDERR_INCIDENT.md",
+                             "disposition":  "ADD",
+                             "bytes":  2485,
+                             "sha256":  "e18eed8112dd73302b4d0b6fb38399d55903e477f362919020252dd965948428"
+                         },
+                         {
+                             "path":  "docs\\history\\c11e\\overlays\\C11E_E6_L4_SOURCE_PIN_REPAIR_ATTEMPT2_V2_20261123_README.md",
+                             "disposition":  "ADD",
+                             "bytes":  797,
+                             "sha256":  "be757f8bfe6d7164f28341cd64e0cca4bac06a49b52f2292c1ef3694c6b63d2b"
+                         },
+                         {
+                             "path":  "docs\\master-prompts\\C11E_MASTER_HANDOVER_20261123_V22.md",
+                             "disposition":  "ADD",
+                             "bytes":  6174,
+                             "sha256":  "11d6f789825ceefe942e2883fedb9528c4e4a76cbbfc5a12a5eb5e46fa570c75"
+                         },
+                         {
+                             "path":  "prompts\\C11E_FIRST_PROMPT_20261123_V112.md",
+                             "disposition":  "ADD",
+                             "bytes":  2143,
+                             "sha256":  "e3df4d06e1bb220592898e0692050041bda5813fc18ccf7f6a958f5f23faa14e"
+                         },
+                         {
+                             "path":  "prompts\\C11E_NEXT_WINDOW_START_PROMPT_20261123_V222.md",
+                             "disposition":  "ADD",
+                             "bytes":  2853,
+                             "sha256":  "03f2d2bea346641fb48319fcc32487640886b52e3532c4f44bce94d3abbee0ac"
+                         },
+                         {
+                             "path":  "tests\\c11e\\test_c11e_e6_l4_source_pin_repair_attempt2_v1.py",
+                             "disposition":  "ADD",
+                             "bytes":  16659,
+                             "sha256":  "a15215d5e8bc41d73f4e0d30d2fc1604624c421db17bb3b4578d847b157eda2b"
+                         },
+                         {
+                             "path":  "tools\\c11d\\d9\\RUN_C11E_E6_L4_SOURCE_PIN_REPAIR_ATTEMPT2_V2.ps1",
+                             "disposition":  "ADD",
+                             "bytes":  16722,
+                             "sha256":  "7f0c55a2c5700d56f33c618480ca9f18184bad44294df90752508b69dae5e264"
+                         },
+                         {
+                             "path":  "tools\\c11d\\d9\\c11e_e6_l4_source_pin_repair_attempt2_v1.py",
+                             "disposition":  "ADD",
+                             "bytes":  22674,
+                             "sha256":  "78d9bfa6f7cbecd15c3b40c9463e02d0e532d25ed420c121b7f098a65fd03fc9"
+                         }
+                     ]
+}

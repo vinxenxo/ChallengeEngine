@@ -1,0 +1,23 @@
+{
+  "schema": "C11E-E6-L4-ATTEMPT5-EXECUTION-LAUNCH-V5-BUILD-VALIDATION",
+  "status": "PASS_LOCAL_BUILD_QA",
+  "runner": "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_EXECUTION_LAUNCH_V5.ps1",
+  "runner_sha256": "558a38ebaa963ab4118cbafa7455c423c5bc1759e3411586d8e7934f81f3856f",
+  "runner_bytes": 6282,
+  "adapter": "tools/c11d/d9/c11e_e6_l4_attempt5_execution_launch_v5/c11e_e6_l4_attempt5_execution_launch_v5.py",
+  "adapter_sha256": "347cf71303e178ec40af0762c4dcabd28aa51ca5e4e0b49380c135c00bd8ae5a",
+  "adapter_bytes": 39216,
+  "v4_adapter_predecessor_sha256": "f87422bdbf08e42942d2bf4fddec6d06b29546f430a8c3977452a2bb3d9ceee1",
+  "v4_adapter_predecessor_bytes": 39232,
+  "adapter_patches": 3,
+  "adapter_patch_cardinality": "PASS_EXACTLY_ONE_EACH",
+  "payload_count": 19,
+  "focused_tests_expected": 36,
+  "v4_policy_sha256": "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+  "v4_manifest_sha256": "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+  "godot_launched_during_build": false,
+  "authorization_created_during_build": false,
+  "smoke18": false,
+  "e6_accepted": 0,
+  "release_authority": "NONE"
+}

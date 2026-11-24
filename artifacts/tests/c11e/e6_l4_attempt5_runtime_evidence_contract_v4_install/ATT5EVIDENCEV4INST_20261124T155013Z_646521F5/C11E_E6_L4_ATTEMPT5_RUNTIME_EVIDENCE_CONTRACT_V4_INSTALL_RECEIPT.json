@@ -1,0 +1,108 @@
+﻿{
+    "schema":  "C11E-E6-L4-ATTEMPT5-RUNTIME-EVIDENCE-CONTRACT-V4-ADD-ONLY-INSTALL-RECEIPT",
+    "status":  "PASS_ADD_ONLY",
+    "created_utc":  "2026-11-24T15:50:13.5505650Z",
+    "payload_count":  17,
+    "added":  17,
+    "identical_skipped":  0,
+    "python_version":  "3.13.14",
+    "pyside6_version":  "6.11.2",
+    "powershell":  "5.1",
+    "immutable_c11c_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "attempt5_harness_sha256":  "80e03f99f98bb8a4f14a1800dcf05bcf7b523df4a87f01c0b62e1b076c787c1e",
+    "policy_v4_sha256":  "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+    "manifest_v4_sha256":  "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+    "runtime_evidence":  "SEMANTIC_VALIDATION",
+    "source_mutation":  "NONE",
+    "c11c_mutation":  "NONE",
+    "d4_8_mutation":  "NONE",
+    "execution_authorization":  "NONE",
+    "smoke18":  "FALSE",
+    "files":  [
+                  {
+                      "path":  "ATTEMPT5_EVIDENCE_CONTRACT_V4_BUILD_VALIDATION.json",
+                      "bytes":  410,
+                      "sha256":  "2b98024a46ca16b5960ec10da241173c5c19586ee552e8b673c72532474eaf36"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261124_V225.md",
+                      "bytes":  2452,
+                      "sha256":  "c9fb3b684b7ebd3017d5e267be35b19ad5ee6bf4f6461556ee4ae99e7fb5b122"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_DOCUMENT_INDEX_20261124_V186.md",
+                      "bytes":  735,
+                      "sha256":  "7e79a95de624de3f4066630fd401ee87b3967deadb3b5a1ae7abc81337ef770b"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_L4_ATTEMPT5_RUNTIME_EVIDENCE_CONTRACT_V4_RUNBOOK_20261124_V6.md",
+                      "bytes":  2231,
+                      "sha256":  "6a9f47f3a2f19d6f561617a0ee6c5751e43a599916bc9dff81d95dec91a1d7a8"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261124_V35.md",
+                      "bytes":  1207,
+                      "sha256":  "22e94f07ec8d84f86ad2ddeec2cea64eb1ecad26e3687a1c34b5b268c10441ff"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261124_V9.md",
+                      "bytes":  1101,
+                      "sha256":  "7d6da7fbd9e097ad9a5e3d79aa8cd2a77f76904271f87901ca715c2da23a646a"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V130.md",
+                      "bytes":  1198,
+                      "sha256":  "4faaecb55863625ee5db2ff11d940bcb2d1f097132e10e4821a85b2aef925ccd"
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_RUNTIME_EVIDENCE_CONTRACT_V4_20261124/01_V3_ADAPTER_RAW_RUNTIME_LOG_PIN_FAILURE.md",
+                      "bytes":  1096,
+                      "sha256":  "393ec413ee9a7c901df32e1a2a1b9c27d290155b505163835c5ae4df727e01c5"
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_RUNTIME_EVIDENCE_CONTRACT_V4_20261124/02_EVIDENCE_CONTRACT_V4_VALIDATION.md",
+                      "bytes":  957,
+                      "sha256":  "247d18ec250cf9d15c106b9f4fef0577b0c64a30b45f42d71ced63069b417651"
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261124_V120.md",
+                      "bytes":  497,
+                      "sha256":  "7dd19dc52b7b90e15f7347e5deff239f81c1e2cb78db0e2ec4eed45179a32320"
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261124_V30.md",
+                      "bytes":  1625,
+                      "sha256":  "7fa2f17c7d4b559042666499c5aa9539eda821356f209f4bbc6ec3535a33171a"
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261124_V230.md",
+                      "bytes":  652,
+                      "sha256":  "0028bcedf4c44ce328bbc2d3f68c4dd006221f5fdd1d74011a5636d345daeda4"
+                  },
+                  {
+                      "path":  "prompts/C11E_E6_L4_ATTEMPT5_RUNTIME_EVIDENCE_CONTRACT_V4_EXECUTION_PROMPT.md",
+                      "bytes":  856,
+                      "sha256":  "03a95e954de2f02af19fc3a819ec3fb4620c01086cc6643793ed7c6836c7220c"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_RUNTIME_EVIDENCE_CONTRACT_V4.ps1",
+                      "bytes":  4543,
+                      "sha256":  "081578f4726cb09ad185d073942ba099ffaa3d67108ba5d39a952923c891f544"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_RUNTIME_EVIDENCE_CONTRACT_V4.ps1.sha256",
+                      "bytes":  123,
+                      "sha256":  "551c2d4daf525d90512306a53f9aa88eebd850b54784643f4ba5e48cd1c18f15"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_runtime_evidence_contract_v4/c11e_e6_l4_attempt5_runtime_evidence_contract_v4.py",
+                      "bytes":  39232,
+                      "sha256":  "f87422bdbf08e42942d2bf4fddec6d06b29546f430a8c3977452a2bb3d9ceee1"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_runtime_evidence_contract_v4/test_c11e_e6_l4_attempt5_runtime_evidence_contract_v4.py",
+                      "bytes":  12176,
+                      "sha256":  "efd3a3af8d71fddd37a4ae27ae27b499b4550979d89b4d32f292b92c3d2ed3a2"
+                  }
+              ]
+}

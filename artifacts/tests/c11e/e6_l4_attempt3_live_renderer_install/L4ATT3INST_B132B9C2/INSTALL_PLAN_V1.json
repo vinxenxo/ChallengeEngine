@@ -1,0 +1,104 @@
+{
+    "schema":  "C11E-E6-L4-ATTEMPT3-LIVE-RENDERER-INSTALL-PLAN-V1",
+    "run_id":  "L4ATT3INST_B132B9C2",
+    "created_utc":  "2026-11-23T20:46:14.5110777Z",
+    "package_id":  "C11E_E6_L4_ATTEMPT3_LIVE_RENDERER_FIX_V1_20261123",
+    "project_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "payload_count":  15,
+    "add_count":  15,
+    "skip_identical_count":  0,
+    "destinations":  [
+                         {
+                             "path":  "definitions\\c11e\\test_only\\C11E_E6_L4_ATTEMPT3_RENDERER_FIX_CONTRACT_V1.json",
+                             "disposition":  "ADD",
+                             "bytes":  3008,
+                             "sha256":  "b5c4200e55106b8299483f97adc32abfc12afb04fff71eba88b225ee8646e594"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_CURRENT_AUTHORITY_20261123_V218.md",
+                             "disposition":  "ADD",
+                             "bytes":  5699,
+                             "sha256":  "ab2d7f753fddc995be3354adfeec61fba713059ecad5d7899cbdc0a2d1b3c12b"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_CURRENT_DOC_INDEX_20261123_V179.md",
+                             "disposition":  "ADD",
+                             "bytes":  1588,
+                             "sha256":  "4a6eb70c628bfff33a2ac221153c09a6b0ab3eedd08304acdc0da02445e5199d"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_L4_ATTEMPT3_LIVE_RENDERER_RUNBOOK_20261123_V1.md",
+                             "disposition":  "ADD",
+                             "bytes":  5923,
+                             "sha256":  "4144b4b01477882cf4b05b218ae2c44f5e60ef00952a62f4648a75f3783eeb82"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_PHASE_LEDGER_20261123_V28.md",
+                             "disposition":  "ADD",
+                             "bytes":  2486,
+                             "sha256":  "a105f9118614a7f1fc0d8e8b03a24896578514cd0020b999e8ecbf5d398357aa"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261123_V2.md",
+                             "disposition":  "ADD",
+                             "bytes":  2037,
+                             "sha256":  "1b460cdc69ef5dcec0b3eff4ba4360a9483326690a61823955fbd1f22efae4fd"
+                         },
+                         {
+                             "path":  "docs\\current\\e\\C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261123_V123.md",
+                             "disposition":  "ADD",
+                             "bytes":  4255,
+                             "sha256":  "52cea6dfafc84afee89d2cdfc5cc06d2ca0c064f82295617a52332e7cafa4f14"
+                         },
+                         {
+                             "path":  "docs\\history\\c11e\\overlays\\C11E_E6_L4_ATTEMPT2_GODOT_HEADLESS_CAPTURE_TIMEOUT_ROOT_CAUSE_20261123_V1.md",
+                             "disposition":  "ADD",
+                             "bytes":  3066,
+                             "sha256":  "19709bf2e2b44429e87884724db8af80088cdcda437764361baff73ce98f0f4e"
+                         },
+                         {
+                             "path":  "docs\\history\\c11e\\overlays\\C11E_E6_L4_ATTEMPT3_LIVE_RENDERER_FIX_V1_20261123_README.md",
+                             "disposition":  "ADD",
+                             "bytes":  996,
+                             "sha256":  "72bd2e113bebadd1372953911326d7ca735ea0ce7125db468dbdb594e0b394bb"
+                         },
+                         {
+                             "path":  "docs\\master-prompts\\C11E_MASTER_HANDOVER_20261123_V23.md",
+                             "disposition":  "ADD",
+                             "bytes":  3052,
+                             "sha256":  "9c454496859b6be75c63e4e5aff7bca25d9cfd4417cb962e361046f39b5ec0ce"
+                         },
+                         {
+                             "path":  "prompts\\C11E_FIRST_PROMPT_20261123_V113.md",
+                             "disposition":  "ADD",
+                             "bytes":  1835,
+                             "sha256":  "ae4fd6ae8f3207d102af2ff1ab79fe76a09478d6953acd72cfe3855cf88c357c"
+                         },
+                         {
+                             "path":  "prompts\\C11E_NEXT_WINDOW_START_PROMPT_20261123_V223.md",
+                             "disposition":  "ADD",
+                             "bytes":  2019,
+                             "sha256":  "17e7a87bf0c8a966888aeee7802cc3f1c29a01beb5e95a1623b5ecb577262924"
+                         },
+                         {
+                             "path":  "tests\\c11e\\test_c11e_e6_l4_attempt3_live_renderer_adapter_v1.py",
+                             "disposition":  "ADD",
+                             "bytes":  4464,
+                             "sha256":  "c4ae8050c6c570777fba44f3b832e80f2ae3a4bbf542c4b246cb2ef995ad9f6e"
+                         },
+                         {
+                             "path":  "tools\\c11d\\d9\\RUN_C11E_E6_L4_ATTEMPT3_LIVE_RENDERER_V1.ps1",
+                             "disposition":  "ADD",
+                             "bytes":  15769,
+                             "sha256":  "7480adfff0edaee287bc4261a767ec90dfa2c53bdc8fa2093d0eb929124a90e5"
+                         },
+                         {
+                             "path":  "tools\\c11d\\d9\\c11e_e6_l4_attempt3_live_renderer_adapter_v1.py",
+                             "disposition":  "ADD",
+                             "bytes":  29419,
+                             "sha256":  "fe3c0bcc15dfc4276c6b3a142e3f786cc01f76e9fa724ec0f1c06cff005fcef8"
+                         }
+                     ],
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED"
+}

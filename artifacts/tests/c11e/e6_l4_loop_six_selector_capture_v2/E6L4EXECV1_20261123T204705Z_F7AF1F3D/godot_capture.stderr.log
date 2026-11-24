@@ -1,0 +1,13 @@
+.NET: Failed to load project assembly
+SCRIPT ERROR: Parse Error: Preload file "res://tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd" does not exist.
+   at: GDScript::reload (res://tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd:9)
+   GDScript backtrace (most recent call first):
+       [0] _capture_all (res://tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_v2/CaptureLoopSelectors.gd:101)
+ERROR: Failed to load script "res://tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] _capture_all (res://tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_v2/CaptureLoopSelectors.gd:101)
+SCRIPT ERROR: Invalid call. Nonexistent 'int' constructor.
+   at: _capture_all (res://tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_v2/CaptureLoopSelectors.gd:126)
+   GDScript backtrace (most recent call first):
+       [0] _capture_all (res://tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_v2/CaptureLoopSelectors.gd:126)

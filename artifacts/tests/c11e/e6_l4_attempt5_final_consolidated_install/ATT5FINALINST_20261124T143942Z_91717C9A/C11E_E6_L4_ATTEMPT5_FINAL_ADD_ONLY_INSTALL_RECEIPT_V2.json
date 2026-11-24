@@ -1,0 +1,178 @@
+﻿{
+    "schema":  "C11E-E6-L4-ATTEMPT5-FINAL-ADD-ONLY-INSTALL-RECEIPT-V2",
+    "status":  "PASS_ADD_ONLY",
+    "created_utc":  "2026-11-24T14:39:42.8332447Z",
+    "payload_count":  31,
+    "added":  31,
+    "identical_skipped":  0,
+    "python_version":  "3.13.14",
+    "pyside6_version":  "6.11.2",
+    "powershell":  "5.1",
+    "policy_v4_sha256":  "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+    "manifest_v4_sha256":  "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+    "immutable_predecessor_pins":  17,
+    "runtime_evidence_semantic_checks":  8,
+    "frozen_c11c_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "source_mutation":  "NONE",
+    "c11c_mutation":  "NONE",
+    "d4_8_mutation":  "NONE",
+    "execution_authorization":  "NONE",
+    "smoke18":  "FALSE",
+    "files":  [
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/C11C_TRANSITIVE_DEPENDENCY_PINS_V1.json",
+                      "sha256":  "04198bb35b65ba6c3b922348e1ada7ace9cfeff96638a72391c4620df32000aa",
+                      "bytes":  2013
+                  },
+                  {
+                      "path":  "definitions/c11e/test_only/C11E_E6_L4_ATTEMPT5_EXECUTION_CONTRACT_V1.json",
+                      "sha256":  "8cf3ff9500950641f522aebe5388140689bd97f63e50235811279dcf60d96066",
+                      "bytes":  5873
+                  },
+                  {
+                      "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V4.json",
+                      "sha256":  "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+                      "bytes":  23306
+                  },
+                  {
+                      "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4.json",
+                      "sha256":  "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+                      "bytes":  12534
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/01_ATTEMPT3_DIAGNOSTIC_AND_ROOT_CAUSE.md",
+                      "sha256":  "33c72369ebc524bb7243219788461294ab61a1ebe62c4a1829e772f452386057",
+                      "bytes":  3597
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/01_ATTEMPT4_DIAGNOSTIC_AND_ROOT_CAUSE.md",
+                      "sha256":  "165b160975ba653363fa61d924d4c491efb82612fdf1bdf1fe7b4a3902a725ef",
+                      "bytes":  2671
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/02_ATTEMPT4_ARCHITECTURE_AND_TEMPORARY_CLOSURE.md",
+                      "sha256":  "75520bbb800abace5a89e9f22a80bf48d077ca3fda66e1f7f9bb55f40ca373fa",
+                      "bytes":  2234
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/02_ATTEMPT5_NAMESPACE_ALIGNMENT_ARCHITECTURE.md",
+                      "sha256":  "f53f6942b6db9afd3c74b963ce935355897370d561154fed38dfe2a0768ad27f",
+                      "bytes":  1569
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/03_ATTEMPT4_INSTALLER_AND_GOVERNANCE.md",
+                      "sha256":  "91c753fe54d026cf96f92032adf5665ef145178692a2fe74fe190bf780544638",
+                      "bytes":  1629
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/03_ATTEMPT5_INSTALLER_AND_GOVERNANCE.md",
+                      "sha256":  "4de219652d55e76fc93b433d62bee15a221c672737fa305c58fffb78b9688795",
+                      "bytes":  903
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/04_ATTEMPT4_BUILD_VALIDATION.md",
+                      "sha256":  "4a95c9ab218e4bd05c469d0a4d596a4381aac4a4eb5c237707d3441016394279",
+                      "bytes":  1451
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1_20261123/04_ATTEMPT5_BUILD_VALIDATION.md",
+                      "sha256":  "93766a9bccc770af86dd2abe21495ca5efa87d6f36d1acdb897ef6b1b138d25d",
+                      "bytes":  2188
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1.ps1",
+                      "sha256":  "3eeb0537fdfdddb1f7f76f52fb08581a1f5a9799439defd2f197508551ee4271",
+                      "bytes":  4311
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_CAPTURE_NAMESPACE_ALIGNMENT_V1.ps1.sha256",
+                      "sha256":  "3d88afa71259b000523893010363422f1eaf2d4519eccdc11518a69580521309",
+                      "bytes":  125
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/CaptureLoopSelectorsAttempt5.gd",
+                      "sha256":  "80e03f99f98bb8a4f14a1800dcf05bcf7b523df4a87f01c0b62e1b076c787c1e",
+                      "bytes":  16278
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/c11e_e6_l4_attempt5_adapter_v1.py",
+                      "sha256":  "feefcda05c8ad5362c46da9c4d40322e9d8ddda166031eb5091180ec8b9ef42e",
+                      "bytes":  31893
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/test_c11e_e6_l4_attempt5_adapter_v1.py",
+                      "sha256":  "050e7ec601e02c5a5be9569087dbd4ddf2a3d0ce66bf9d636a4b97440bb6c4ed",
+                      "bytes":  14708
+                  },
+                  {
+                      "path":  "tools/c11d/d9/INSTALL_C11E_E6_L4_ATTEMPT5_FINAL_CONSOLIDATED_V3.ps1",
+                      "sha256":  "9e42dc191e4f483830497357a357e0ee6fc0deb61e046a4ff43405d2e820d023",
+                      "bytes":  15370
+                  },
+                  {
+                      "path":  "tools/c11d/d9/INSTALL_C11E_E6_L4_ATTEMPT5_FINAL_CONSOLIDATED_V3.ps1.sha256",
+                      "sha256":  "b3158fd41e0450e5944561eaada3904d51a04e76dc14f3fde9187a36cb56780e",
+                      "bytes":  120
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261124_V222.md",
+                      "sha256":  "bcf5c8a07c746e98d0c5abc1e98ec93404f38a4a731a0eaed470531bb9624443",
+                      "bytes":  4550
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_DOCUMENT_INDEX_20261124_V183.md",
+                      "sha256":  "83f686796d8ea701212caefc968b8b694483157f5a7c53a0b27a9def5e11978b",
+                      "bytes":  3047
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261124_V32.md",
+                      "sha256":  "1c15bb6c8b547f99a3cb9c77a0dfd9d84360a0ff7d51bb31354dca5365167bcf",
+                      "bytes":  3298
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261124_V6.md",
+                      "sha256":  "a316d0c5bf22cbe6b3eb81e6523b70e9adedd04810b107cc382a5ad4156c3a1e",
+                      "bytes":  3740
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V127.md",
+                      "sha256":  "0233f329bf84edbae7f5ef6106b0254e893e51d511face9ab38c5c1a6a9002bf",
+                      "bytes":  3999
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_L4_ATTEMPT5_RUNBOOK_20261124_V3.md",
+                      "sha256":  "914e958481a08418025ce598070d7efa4409419ebd994ff65d10a86db73dcc2a",
+                      "bytes":  5755
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261124_V117.md",
+                      "sha256":  "5484a36266e0bc18294daa7b12e8788beb1762dd264c7b258ddd386383c02393",
+                      "bytes":  1103
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261124_V27.md",
+                      "sha256":  "f2307c9ab30037d808310c503bd1ced3fbffd67a8d44d6ad90a2f98fd4739599",
+                      "bytes":  3493
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261124_V227.md",
+                      "sha256":  "cef089c36f1e8565845e92e0a153b7065a69fab574c911a70c05f253ec8bedc6",
+                      "bytes":  1562
+                  },
+                  {
+                      "path":  "prompts/C11E_E6_L4_ATTEMPT5_EXECUTION_START_PROMPT_V3.md",
+                      "sha256":  "104d8797fb5afeca553b69190c3d41e2010c2672e8e670f8307858879d6f0c34",
+                      "bytes":  1575
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_FINAL_CONSOLIDATED_V3_20261124/01_ATTEMPT5_INSTALLER_V2_PIPE_DEADLOCK_ROOT_CAUSE.md",
+                      "sha256":  "9aada532d273d03de4a0563fec5890970521ddd0fe70d362d8bbc3fbec4811f2",
+                      "bytes":  1638
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT5_FINAL_CONSOLIDATED_V3_20261124/02_ATTEMPT5_FINAL_CONSOLIDATED_V3_BUILD_VALIDATION.md",
+                      "sha256":  "9e955aed83ab27be66d0ea0e38af32b3cfab74c758519b05a3a65e59769abf1a",
+                      "bytes":  953
+                  }
+              ]
+}

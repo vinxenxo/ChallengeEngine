@@ -1,0 +1,3 @@
+# Next Window Start Prompt V224 — 2026-11-23
+
+Resume from `C11E_MASTER_HANDOVER_20261123_V24.md`. Active checkout remains authoritative; no ZIP overlay extraction. First inspect Attempt 4 installation receipt and, if executed, exact authorization/report/receipt/evidence. Do not rerun Attempt 4 if it launched Godot and failed; preserve partial evidence and diagnose. On full L4 pass, conduct human visual review of all 12 PNGs before G0/G1. Then proceed G0–G5 from Smoke18 Roadmap V124. Smoke18 remains 18 rows, 6 Challenge/6 Loop/6 Drill; nested Challenge A/B/C subruns are not extra rows. Keep E6 accepted 0 until every row predicate and separate Smoke18 authority are satisfied. Preserve frozen C11-C manifest and D4.8 V2; no Git checks.

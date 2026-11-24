@@ -1,0 +1,662 @@
+{
+  "schema": "C11E-E6-L4-SIX-SELECTOR-CAPTURE-PREPARATION-REPORT-V1",
+  "run_id": "E6L4SIXPREP_20261123T202155Z_4CC6766A",
+  "created_utc": "2026-11-23T20:21:55.354899+00:00",
+  "status": "PASS_SIX_SELECTOR_CAPTURE_SOURCE_CLOSURE_PREPARED_NOT_EXECUTION_AUTHORIZED",
+  "checks_passed": 17,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "id": "c11c_freeze",
+      "status": "PASS",
+      "result": {
+        "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "bytes": 796318,
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+      }
+    },
+    {
+      "id": "d4_8_v2_immutable",
+      "status": "PASS",
+      "result": {
+        "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "bytes": 12996,
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+      }
+    },
+    {
+      "id": "l4_manifest_preparation_v1_1",
+      "status": "PASS",
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_l4_manifest_preparation_v1/E6L4PREPV1_20261120T194028Z_0E1D75BF/C11E_E6_L4_MANIFEST_PREPARATION_RECEIPT_V1.json",
+        "bytes": 1197,
+        "sha256": "a4b94fe2a40d400c8c7e2fb34ebf38b957d7712eab7ffc2ac4e1ee7ee123e587",
+        "sidecar_sha256": "6abcba7f58878779e70363132ad0964dcdcf87ab2c5294d3c28152384d15b8df"
+      },
+      "report": {
+        "path": "artifacts/tests/c11e/e6_l4_manifest_preparation_v1/E6L4PREPV1_20261120T194028Z_0E1D75BF/L4_MANIFEST_PREPARATION_REPORT_V1.json",
+        "bytes": 7069,
+        "sha256": "942a03614d8de5198dc010d409f006c5a4cd6f5a41402d911c1f5d70a9a97e5e"
+      },
+      "install_receipt": {
+        "path": "artifacts/tests/c11e/e6_l4_manifest_preparation_v1_1_install/E6L4MANPREPV1_1INST_20261120T193958Z_566831EF/C11E_E6_L4_MANIFEST_PREPARATION_V1_1_INSTALL_RECEIPT.json",
+        "bytes": 4073,
+        "sha256": "ec7824daee70029c3503819e638ac48ade8b25ca3f4dfc73796282c4327f95e7"
+      }
+    },
+    {
+      "id": "l4_source_readiness_v1_1",
+      "status": "PASS",
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_l4_loop_selector_readiness_v1_1/E6L4READYV1_1_20261120T183329Z_AC1A17CC/C11E_E6_L4_LOOP_SELECTOR_READINESS_RECEIPT_V1_1.json",
+        "bytes": 1558,
+        "sha256": "6e80c6a2bbf55a9358a999e32177c3a8ee225d7dda6b34d2b8b8eec6d020895f",
+        "sidecar_sha256": "614413fe8d897f2fe7b6df24172720469ba4d97c913727a2690631a5c3221d81"
+      },
+      "report": {
+        "path": "artifacts/tests/c11e/e6_l4_loop_selector_readiness_v1_1/E6L4READYV1_1_20261120T183329Z_AC1A17CC/L4_SELECTOR_READINESS_REPORT_V1_1.json",
+        "bytes": 27332,
+        "sha256": "683b19049058ed672d9a07b587537ff49fee7c91b48db36e4a185c491aeb1e9e"
+      },
+      "install_receipt": {
+        "path": "artifacts/tests/c11e/e6_l4_loop_selector_readiness_v1_1_install/E6L4READYV1_1INST_20261120T183306Z_82FB3934/C11E_E6_L4_LOOP_SELECTOR_READINESS_V1_1_INSTALL_RECEIPT.json",
+        "bytes": 6491,
+        "sha256": "d3146f2cc7460a1bb6f455f4bdde95634bac36030c6c933c7669ae33ca6488c7"
+      }
+    },
+    {
+      "id": "l3_technical",
+      "status": "PASS",
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_l3_loop_negative_controls_v1/E6L3NCV1_20261120T115843Z_14E0F410/C11E_E6_L3_LOOP_NEGATIVE_CONTROLS_RECEIPT_V1.json",
+        "bytes": 5245,
+        "sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52",
+        "sidecar_sha256": "2477da6dee5570c0c3edb6e23544c4d44d39faf4a57cf3fe8575b47139833b95"
+      }
+    },
+    {
+      "id": "l2_v5_composition",
+      "status": "PASS",
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/C11E_E6_L2_QIMAGE_COMPOSITION_RECEIPT_V5.json",
+        "bytes": 4044,
+        "sha256": "192182958c08bf5c00b4756181481ebfea974eea06f9fe88af3cd9597e0fd340",
+        "sidecar_sha256": "50b731e81e5dd7ba208f2ec8af5bdad0f126a94896a75d7bf6c7490135735b06"
+      }
+    },
+    {
+      "id": "loop_source_closure_v2",
+      "status": "PASS",
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_loop_source_closure_v2/E6LOOPSRCV2_20261120T073829Z_F66E421D/C11E_E6_LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+        "bytes": 61412,
+        "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+        "sidecar_sha256": "d3ef82c84a5bf0d18b3a2c29f56b4e192fd13cb77a1f9034d18c1d0c130e2bf6"
+      }
+    },
+    {
+      "id": "operator_visual_decision",
+      "status": "PASS",
+      "result": {
+        "path": "definitions/c11e/test_only/C11E_E6_L3_OPERATOR_VISUAL_RESAMPLER_DECISION_V2.json",
+        "bytes": 2620,
+        "sha256": "f2aee8bf32e0c5931ffaa95609bca8434d00d15d8129bc70ddb43681d5ee655a"
+      }
+    },
+    {
+      "id": "l2_reviewed_pngs",
+      "status": "PASS",
+      "source": {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/source_frame.png",
+        "bytes": 590089,
+        "sha256": "39ae0a4df012faf1b2fd087443ccadf963bb59610affc2756c1732fa42669908"
+      },
+      "composited": {
+        "path": "artifacts/tests/c11e/e6_l2_direct_rgb24_qimage_composition_v5/E6L2QIMGV5_20261120T104658Z_1B5CBDC6/composited_frame.png",
+        "bytes": 326107,
+        "sha256": "6e2039590b086d0c93f66f848be833175618606368ecba14f7b1e200cb5e333c"
+      }
+    },
+    {
+      "id": "qimage_nested_module",
+      "status": "PASS",
+      "result": {
+        "path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+        "bytes": 6483,
+        "sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1"
+      },
+      "manifest": {
+        "path": "definitions/c11e/test_only/C11E_E6_L2_QIMAGE_REPAIR_SOURCE_MANIFEST_V5.json",
+        "bytes": 4948,
+        "sha256": "bda926f2d455024dd306c4615b70f1549da969c16094fda2b9b27735dcbb2d2a"
+      }
+    },
+    {
+      "id": "l2_v4_capture_source_dependencies",
+      "status": "PASS",
+      "source_pin_count": 20,
+      "pins": [
+        {
+          "path": "core/presentation/C11CVisualEditorialLayer.gd",
+          "bytes": 19047,
+          "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+        },
+        {
+          "path": "core/presentation/C11CVisualTypography.gd",
+          "bytes": 2211,
+          "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+        },
+        {
+          "path": "core/presentation/components/TypographyLabel.gd",
+          "bytes": 1240,
+          "sha256": "d7c6ec47b33baec983a239dfe6218037d4126dc1532130c92d4202d56e6e8866"
+        },
+        {
+          "path": "core/presentation/PresentationProfile.gd",
+          "bytes": 8837,
+          "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+        },
+        {
+          "path": "core/presentation/UnifiedSocialFrame.gd",
+          "bytes": 2087,
+          "sha256": "d80c07103f56a2abfe34be60547285e61b0d03b50a5ed93c3c72d4241f6585ba"
+        },
+        {
+          "path": "core/presentation/UnifiedSocialFrame.tscn",
+          "bytes": 1471,
+          "sha256": "a89051019ab78bc35757acaa8b46a3b62526432bfa86582f07a66187e80e1b4b"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CColorBoost.gd",
+          "bytes": 478,
+          "sha256": "ea585997b03aba00a13c3cb87640a7c626081316b43306093265757dd09c6607"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CEditorialColors.gd",
+          "bytes": 1827,
+          "sha256": "46326fbd732d514b5bfa2d964b99bdd14f2933dd01ec65689749bf40fda32632"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CHeaderAnimatorV2.gd",
+          "bytes": 9631,
+          "sha256": "44c4a9a11c334e6e84fcc1413667accac175781787866c3d6b894beeba3ea255"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CPaletteBank.gd",
+          "bytes": 16138,
+          "sha256": "6b64d99afb148b0dc5b0f8e27b50558e9b77df4d2fdff98d52495d81d53fdd14"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CTheme.gd",
+          "bytes": 255,
+          "sha256": "7e73c62221ca8149a174b4633900b732b67047e0eddd20ee73e9d8f2f83cab64"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CVariationProfile.gd",
+          "bytes": 13703,
+          "sha256": "f7df994d8842183275bc331decd75762a153f3100248c7cc8b590e34c1347e2d"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CVisualLoopDuration.gd",
+          "bytes": 1048,
+          "sha256": "4ea0b0decbd3a22ade42023e819a74872f312b63facc1163dc73a7c656fdbaf8"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/TechnobabbleGenerator.gd",
+          "bytes": 7054,
+          "sha256": "f2fbef4ee4b8b07d1b4ebe7781bc5d987e37c43a5f5eb317397a377288890c9f"
+        },
+        {
+          "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloom.gdshader",
+          "bytes": 10052,
+          "sha256": "38288d4342afa2196b0e40aad7eddbbc012fab7e7664499ce2b0c302f658ba7c"
+        },
+        {
+          "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd",
+          "bytes": 11196,
+          "sha256": "b596ecba5eeae80ba615d7cb8a741dffcab9db4c44296e660f4f9d6919cc5c55"
+        },
+        {
+          "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+          "bytes": 224,
+          "sha256": "806bed600f7550e7aa5c10175359c7ce545581ce206dc73e31c7c265cc398d5e"
+        },
+        {
+          "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomRenderer.gd",
+          "bytes": 3478,
+          "sha256": "78102f64829bda24ae56d50b5ad16a69b8674569b22133509e335649f08861f7"
+        },
+        {
+          "path": "assets/fonts/Inter-Bold.otf",
+          "bytes": 631880,
+          "sha256": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d"
+        },
+        {
+          "path": "assets/fonts/NotoSansMono-Regular.ttf",
+          "bytes": 510612,
+          "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+        }
+      ]
+    },
+    {
+      "id": "six_selector_source_matrix",
+      "status": "PASS",
+      "selector_checks": [
+        {
+          "selector_id": "E6-L-01",
+          "r1p_receipt": {
+            "path": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C/receipts/06_E4B_R1P_20261107_032743_5F75045C_06.json",
+            "bytes": 11604,
+            "sha256": "ae2c4e61c8cac93af28872fe46037d178f15d6fb96c7e30ed2d90be9144c303c"
+          },
+          "prototype": {
+            "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd",
+            "bytes": 11196,
+            "sha256": "b596ecba5eeae80ba615d7cb8a741dffcab9db4c44296e660f4f9d6919cc5c55"
+          },
+          "launcher": {
+            "path": "tools/prototypes/c11c_fractal_bloom_v1/run_prototype.ps1",
+            "bytes": 12922,
+            "sha256": "02e3721c92046f1f69119e5bbc6c69709dd0b97fad7191c08213ecc233930801"
+          },
+          "scene": {
+            "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+            "bytes": 224,
+            "sha256": "806bed600f7550e7aa5c10175359c7ce545581ce206dc73e31c7c265cc398d5e"
+          },
+          "r1p_transitive_pin_count": 30
+        },
+        {
+          "selector_id": "E6-L-02",
+          "r1p_receipt": {
+            "path": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C/receipts/01_E4B_R1P_20261107_032743_5F75045C_01.json",
+            "bytes": 11821,
+            "sha256": "aee4ce82d046ea20c1caf4a46029f02d9562b161fb4398c2e91c78998d7cd444"
+          },
+          "prototype": {
+            "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+            "bytes": 11359,
+            "sha256": "ab2560cbe7fa42c5cad3b143aa59d1f2a0dc047682f7667983c7c0a0f6dbb61c"
+          },
+          "launcher": {
+            "path": "tools/prototypes/c11c_geometric_waves_v1/run_prototype.ps1",
+            "bytes": 12946,
+            "sha256": "661bd61df61bc633e4b87cd4b9413c4317c8d4b6068194245aea7d40fcb5c7cd"
+          },
+          "scene": {
+            "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+            "bytes": 230,
+            "sha256": "11e214c6d8bba6003d7ef734477fdfc22cbe8238cae49c98692bd9b7487745fc"
+          },
+          "r1p_transitive_pin_count": 30
+        },
+        {
+          "selector_id": "E6-L-03",
+          "r1p_receipt": {
+            "path": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C/receipts/21_E4B_R1P_20261107_032743_5F75045C_21.json",
+            "bytes": 11642,
+            "sha256": "54d69c33bcbfcd8bee62c4c80b053319252d63bfdfa7b1d139ded3d71920aec8"
+          },
+          "prototype": {
+            "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd",
+            "bytes": 11442,
+            "sha256": "a68661a5fdf792aa7fe701afa6fbf1631a2b8215c214032f58ecfe0c69d8374a"
+          },
+          "launcher": {
+            "path": "tools/prototypes/c11c_invisible_forces_v1/run_prototype.ps1",
+            "bytes": 12972,
+            "sha256": "88924dd86ebdc9b51a51f354ec22f40beb75cf6daafbe869283fa187568b6f60"
+          },
+          "scene": {
+            "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.tscn",
+            "bytes": 233,
+            "sha256": "85401c7c5a45283f90f090a28a1d0bb639d78dec4800e6eb730d60080972cb1c"
+          },
+          "r1p_transitive_pin_count": 30
+        },
+        {
+          "selector_id": "E6-L-04",
+          "r1p_receipt": {
+            "path": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C/receipts/16_E4B_R1P_20261107_032743_5F75045C_16.json",
+            "bytes": 11766,
+            "sha256": "c6ad01b6cac403a8d08e1240dccdb664fb524caadab3ad208bf5f4d69008ae5a"
+          },
+          "prototype": {
+            "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd",
+            "bytes": 11423,
+            "sha256": "835ba0df2c160a259be39bd1977bfac0e6a66f903ce1aa6b4247af7c508ad94a"
+          },
+          "launcher": {
+            "path": "tools/prototypes/c11c_living_particles_v1/run_prototype.ps1",
+            "bytes": 12973,
+            "sha256": "3674fdf778927022d2ebc1d1a96865b441479c5e4e71802e90837d654278a638"
+          },
+          "scene": {
+            "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+            "bytes": 233,
+            "sha256": "b574dd963ea6556eff08ef1d6924f54e0b027238f98b717dc02e07584f22dfa1"
+          },
+          "r1p_transitive_pin_count": 30
+        },
+        {
+          "selector_id": "E6-L-05",
+          "r1p_receipt": {
+            "path": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C/receipts/11_E4B_R1P_20261107_032743_5F75045C_11.json",
+            "bytes": 11465,
+            "sha256": "44d15e63ca6bfc976e8aa9326eb6add7f0f18381da3ecd706bb66974959c18f3"
+          },
+          "prototype": {
+            "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd",
+            "bytes": 11376,
+            "sha256": "12fdbc13e05df28b26cf95fe1907d150bd41f29196287700153521e9baee336b"
+          },
+          "launcher": {
+            "path": "tools/prototypes/c11c_sacred_symmetry_v1/run_prototype.ps1",
+            "bytes": 12961,
+            "sha256": "8eea21f7b72f679d8951410597f0ecf968ac0a6f1ee629a48de965ea62b60b6e"
+          },
+          "scene": {
+            "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.tscn",
+            "bytes": 230,
+            "sha256": "231e24928f0e4e8287b2fccc8fae4e6deec45eea4dbf4f7ac5cd9bec0676ffa5"
+          },
+          "r1p_transitive_pin_count": 30
+        },
+        {
+          "selector_id": "E6-L-06",
+          "r1p_receipt": {
+            "path": "artifacts/tests/c11e/e4b_r1p/E4B_R1P_20261107_032743_5F75045C/receipts/02_E4B_R1P_20261107_032743_5F75045C_02.json",
+            "bytes": 11724,
+            "sha256": "b7f230e69e251798aa426a8c818dddcb5c278acdb5590f854e46f42b1caa0679"
+          },
+          "prototype": {
+            "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+            "bytes": 11359,
+            "sha256": "ab2560cbe7fa42c5cad3b143aa59d1f2a0dc047682f7667983c7c0a0f6dbb61c"
+          },
+          "launcher": {
+            "path": "tools/prototypes/c11c_geometric_waves_v1/run_prototype.ps1",
+            "bytes": 12946,
+            "sha256": "661bd61df61bc633e4b87cd4b9413c4317c8d4b6068194245aea7d40fcb5c7cd"
+          },
+          "scene": {
+            "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+            "bytes": 230,
+            "sha256": "11e214c6d8bba6003d7ef734477fdfc22cbe8238cae49c98692bd9b7487745fc"
+          },
+          "r1p_transitive_pin_count": 30
+        }
+      ]
+    },
+    {
+      "id": "r1p_transitive_source_closure",
+      "status": "PASS",
+      "unique_pin_count": 30,
+      "pins": [
+        {
+          "path": "c11c-suite/c11c-producer/producer_schema.json",
+          "bytes": 32714,
+          "sha256": "564f11fb4fee9221910dc373550650172eda4f106d6dc25532cc43cb8e6314a0"
+        },
+        {
+          "path": "definitions/c11d/personalization/C11D_UNIVERSAL_EDITORIAL_MODEL_V1.json",
+          "bytes": 12932,
+          "sha256": "dabb458fc2215156ddb5ebea7e8ebec811098886ce2858733ba9fb13f6075ccb"
+        },
+        {
+          "path": "definitions/c11d/production/C11D_EDITORIAL_RENDER_BRIDGE_D9_10_V1.json",
+          "bytes": 4990,
+          "sha256": "5726310b48e9a85540d48b1e78784571ba04c3f900a5c09add35b49ce5575504"
+        },
+        {
+          "path": "definitions/c11d/production/C11E_E4B_LOOP_EDITORIAL_COMPOSITION_PROPOSAL_V1.json",
+          "bytes": 5528,
+          "sha256": "9e206704665ea85226ecc10854be9f679c32fe9ed7efb690a829f6e8456d43da"
+        },
+        {
+          "path": "definitions/c11d/production/D_RENDERER_LOOP_DRILL_EDITORIAL_FIELD_WINDOW_PROPOSAL_V1.json",
+          "bytes": 8376,
+          "sha256": "609a4d183aac07c2cbe1abaf41444160fdd137217faffbead3aef618320d57dc"
+        },
+        {
+          "path": "definitions/c11d/production/D_RENDERER_UNIFIED_AUDIO_MUSIC_DELIVERY_POLICY_PROPOSAL_V1.json",
+          "bytes": 7457,
+          "sha256": "3dd4874e1b6506de6d9ddbe6ad1b567a284b94cc00ef1bac0d35d1731af05e23"
+        },
+        {
+          "path": "definitions/c11d/production/D_RENDERER_UNIFIED_DELIVERY_TIMEBASE_POLICY_PROPOSAL_V1.json",
+          "bytes": 9507,
+          "sha256": "41a62b0766db47cd99772f28642ef67766314f20f0f7891789d6b7497bbfee85"
+        },
+        {
+          "path": "definitions/c11d/production/D_RENDERER_UNIFIED_PRESENTATION_REGION_POLICY_PROPOSAL_V1.json",
+          "bytes": 9440,
+          "sha256": "101092bb32127bb8854a501a9215c0b6cf69581594383903716907d49719c01a"
+        },
+        {
+          "path": "profiles/presentation/c11c_visual_music_profiles.json",
+          "bytes": 7038,
+          "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+        },
+        {
+          "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+          "bytes": 796318,
+          "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+        },
+        {
+          "path": "tools/c11d/d9/c11e_e4b_loop_family_stage_contract.py",
+          "bytes": 19331,
+          "sha256": "bfbfa0cc108f00b78003e5480c86af1ee5ca63772d24a7792f8cdb6953b6af5d"
+        },
+        {
+          "path": "tools/c11d/d9/d_render_adapter.py",
+          "bytes": 15051,
+          "sha256": "222742677cd498368429a3ec0dcdd922c44197bb5ada3638081138fb77c31bf1"
+        },
+        {
+          "path": "tools/c11d/d9/editorial_render_bridge.py",
+          "bytes": 10868,
+          "sha256": "fe9d40052b0f4ff6f1c862c010ae7b3b13070b6ce935be6d62f9dcaec63a644a"
+        },
+        {
+          "path": "tools/c11d/d9/test_c11e_e4b_r1p_family_grammar_static_audit.py",
+          "bytes": 12315,
+          "sha256": "600c22dafe2e377cb02b4a69f8823a44745d705b71cdb0d6bcec38da52df3e92"
+        },
+        {
+          "path": "tools/c11d/d9/universal_producer.py",
+          "bytes": 19692,
+          "sha256": "9ad2adbf54946f2225ae2ed36b88abfc5717387f2ff03bbed684aa8bd32d87d1"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CEditorialColors.gd",
+          "bytes": 1827,
+          "sha256": "46326fbd732d514b5bfa2d964b99bdd14f2933dd01ec65689749bf40fda32632"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CPaletteBank.gd",
+          "bytes": 16138,
+          "sha256": "6b64d99afb148b0dc5b0f8e27b50558e9b77df4d2fdff98d52495d81d53fdd14"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CVariationProfile.gd",
+          "bytes": 13703,
+          "sha256": "f7df994d8842183275bc331decd75762a153f3100248c7cc8b590e34c1347e2d"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/C11CVisualLoopDuration.gd",
+          "bytes": 1048,
+          "sha256": "4ea0b0decbd3a22ade42023e819a74872f312b63facc1163dc73a7c656fdbaf8"
+        },
+        {
+          "path": "tools/prototypes/c11c_common/TechnobabbleGenerator.gd",
+          "bytes": 7054,
+          "sha256": "f2fbef4ee4b8b07d1b4ebe7781bc5d987e37c43a5f5eb317397a377288890c9f"
+        },
+        {
+          "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd",
+          "bytes": 11196,
+          "sha256": "b596ecba5eeae80ba615d7cb8a741dffcab9db4c44296e660f4f9d6919cc5c55"
+        },
+        {
+          "path": "tools/prototypes/c11c_fractal_bloom_v1/run_prototype.ps1",
+          "bytes": 12922,
+          "sha256": "02e3721c92046f1f69119e5bbc6c69709dd0b97fad7191c08213ecc233930801"
+        },
+        {
+          "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+          "bytes": 11359,
+          "sha256": "ab2560cbe7fa42c5cad3b143aa59d1f2a0dc047682f7667983c7c0a0f6dbb61c"
+        },
+        {
+          "path": "tools/prototypes/c11c_geometric_waves_v1/run_prototype.ps1",
+          "bytes": 12946,
+          "sha256": "661bd61df61bc633e4b87cd4b9413c4317c8d4b6068194245aea7d40fcb5c7cd"
+        },
+        {
+          "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd",
+          "bytes": 11442,
+          "sha256": "a68661a5fdf792aa7fe701afa6fbf1631a2b8215c214032f58ecfe0c69d8374a"
+        },
+        {
+          "path": "tools/prototypes/c11c_invisible_forces_v1/run_prototype.ps1",
+          "bytes": 12972,
+          "sha256": "88924dd86ebdc9b51a51f354ec22f40beb75cf6daafbe869283fa187568b6f60"
+        },
+        {
+          "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd",
+          "bytes": 11423,
+          "sha256": "835ba0df2c160a259be39bd1977bfac0e6a66f903ce1aa6b4247af7c508ad94a"
+        },
+        {
+          "path": "tools/prototypes/c11c_living_particles_v1/run_prototype.ps1",
+          "bytes": 12973,
+          "sha256": "3674fdf778927022d2ebc1d1a96865b441479c5e4e71802e90837d654278a638"
+        },
+        {
+          "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd",
+          "bytes": 11376,
+          "sha256": "12fdbc13e05df28b26cf95fe1907d150bd41f29196287700153521e9baee336b"
+        },
+        {
+          "path": "tools/prototypes/c11c_sacred_symmetry_v1/run_prototype.ps1",
+          "bytes": 12961,
+          "sha256": "8eea21f7b72f679d8951410597f0ecf968ac0a6f1ee629a48de965ea62b60b6e"
+        }
+      ]
+    },
+    {
+      "id": "capture_harness_source_pin",
+      "status": "PASS",
+      "result": {
+        "path": "tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_v2/CaptureLoopSelectors.gd",
+        "bytes": 15789,
+        "sha256": "a1e33d63da3a7e258bde90cf8184eb5dc4860b1126652e8c6c2392afb87fbaab"
+      }
+    },
+    {
+      "id": "temporary_project_closure",
+      "status": "PASS",
+      "result": {
+        "member_count": 49,
+        "closure_sha256": "55a9354fb85c8b08ddf8c594ac6ca8c5748fbff68883b1834e21de83af759a8d"
+      }
+    },
+    {
+      "id": "draft_policy_and_execution_manifest",
+      "status": "PASS",
+      "policy": {
+        "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V2.json",
+        "bytes": 4005,
+        "sha256": "947801b99814b2e2d10b53b1c73672ec4ad050c5887f662aea87a05e405d5867"
+      },
+      "manifest": {
+        "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V2.json",
+        "bytes": 15080,
+        "sha256": "c214466f858784b03b3a10b6c581221337430326ce1e52b2c5deb6244f294701"
+      }
+    },
+    {
+      "id": "python_pyside6_qimage_runtime_identity",
+      "status": "PASS",
+      "result": {
+        "python": {
+          "path": "C:\\Users\\vinxe\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+          "bytes": 105696,
+          "sha256": "ef8f51028ac5329641985112f8efb1c2d4c47c86b8011ddf7e6fae21e2b4e5a1",
+          "version": "3.13.14"
+        },
+        "pyside6_version": "6.11.2",
+        "qimage_backend": "PYSIDE6_QIMAGE_CPP_SMOOTH_TRANSFORMATION_V1",
+        "qimage_module": {
+          "path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+          "bytes": 6483,
+          "sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1"
+        },
+        "godot": {
+          "status": "NOT_PROBED_NO_GODOT_PROCESS_IN_PREPARATION"
+        }
+      }
+    }
+  ],
+  "selector_count": 6,
+  "selector_ids": [
+    "E6-L-01",
+    "E6-L-02",
+    "E6-L-03",
+    "E6-L-04",
+    "E6-L-05",
+    "E6-L-06"
+  ],
+  "capture_mode": "SIX_DIRECT_C11C_SCENE_FRAME_ZERO_RGB24_CAPTURES_NOT_FULL_DURATION_VIDEO",
+  "qimage_compositions_proposed": 6,
+  "godot_processes_proposed": 2,
+  "godot_tool_identity": {
+    "status": "NOT_PROBED_NO_GODOT_PROCESS_IN_PREPARATION"
+  },
+  "python_tool_identity": {
+    "path": "C:\\Users\\vinxe\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "bytes": 105696,
+    "sha256": "ef8f51028ac5329641985112f8efb1c2d4c47c86b8011ddf7e6fae21e2b4e5a1",
+    "version": "3.13.14"
+  },
+  "pyside6_version": "6.11.2",
+  "project_closure": {
+    "path": "project_closure_manifest.json",
+    "bytes": 11489,
+    "sha256": "5c960e07b453755809609ebedc67a9351ef9d233250cb09fe98907a2ae8ab429",
+    "member_count": 49,
+    "closure_sha256": "55a9354fb85c8b08ddf8c594ac6ca8c5748fbff68883b1834e21de83af759a8d"
+  },
+  "approval": {
+    "visual_resampler": "ACCEPTED_OPERATOR_RECORD_ONLY",
+    "successor_policy": "DRAFT_NOT_APPROVED",
+    "exact_execution_manifest": "DRAFT_UNARMED_NOT_APPROVED",
+    "execution_authorized": false
+  },
+  "pending_execution_pins": [
+    "GODOT_VERSION_BANNER_NOT_PROBED_NO_GODOT_PROCESS_IN_PREPARATION",
+    "SUCCESSOR_POLICY_EXACT_SHA_APPROVAL_PENDING",
+    "EXECUTION_MANIFEST_EXACT_SHA_APPROVAL_PENDING",
+    "SIX_SELECTOR_RUNTIME_NOT_EXECUTED",
+    "FINAL_OUTPUT_ROOT_RUN_ID_REVIEW_PENDING"
+  ],
+  "governance": {
+    "godot_invocations": 0,
+    "qimage_compositions": 0,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "dispatch": false,
+    "batch_id": 0,
+    "c11c_modified": false,
+    "d4_8_v2_modified": false,
+    "d4_8_v2": "BLOCKED_UNCHANGED",
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "C11E-E6-L4-ATTEMPT3-LIVE-RENDERER-FIX-CONTRACT-V1",
+  "package_id": "C11E_E6_L4_ATTEMPT3_LIVE_RENDERER_FIX_V1_20261123",
+  "status": "PREPARED_ADD_ONLY_NOT_INSTALLED_NOT_EXECUTED",
+  "root_cause": {
+    "signature": "GODOT_CAPTURE_TIMEOUT_AFTER_180S",
+    "cause": "The pinned executor invokes both import and capture with --headless, while the capture script awaits RenderingServer.frame_post_draw and reads a SubViewport texture.",
+    "authoritative_behavior": "Godot headless mode disables rendering and window management; RenderingServer returns dummy values.",
+    "correction": "Keep the import process headless. Remove --headless only from GODOT_CAPTURE; use --display-driver windows --rendering-method gl_compatibility --audio-driver Dummy, a 320x240 host window, and a per-run --log-file."
+  },
+  "source_pins": {
+    "c11c_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "executor_v1_sha256": "4c9c0aa552e48af49c957f63106d2f6987ca2175975ba9409b4d39aba7af4249",
+    "preparation_v1_7_sha256": "91e9124098b2d2e7b976407215f105cd098a27bd6a083084d4d396470c0eb889",
+    "capture_gd_sha256": "a1e33d63da3a7e258bde90cf8184eb5dc4860b1126652e8c6c2392afb87fbaab",
+    "qimage_module_sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+    "attempt2_authorization_sha256": "f8c1f2e0932f38072a0fe09be035125cd5db5203e11cfd93d91a6e906b1769e7"
+  },
+  "attempt2": {
+    "preparation_report_sha256": "bece95c6e12ebb3f482d58dda6d3c52c82b0c88f64e1554702db3c11a1062958",
+    "preparation_receipt_sha256": "4de40f95a0eaa98a23ed5f64da10997a83086031f78f91f7102540fd077c9c5e",
+    "authorization_sha256": "f8c1f2e0932f38072a0fe09be035125cd5db5203e11cfd93d91a6e906b1769e7",
+    "failure": "ExecutorError:GODOT_CAPTURE_TIMEOUT_AFTER_180S",
+    "godot_import_process_started": true,
+    "godot_capture_process_started": true,
+    "qimage_compositions": 0,
+    "preserve_evidence_no_automatic_retry": true
+  },
+  "attempt3_scope": {
+    "selector_ids": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "frame_index": 0,
+    "godot_processes_max": 2,
+    "qimage_compositions": 6,
+    "capture_renderer": "WINDOWS_DISPLAY_GL_COMPATIBILITY",
+    "audio_driver": "Dummy",
+    "ffmpeg": false,
+    "ffprobe": false,
+    "audio_generation": false,
+    "mux": false,
+    "dispatch": false,
+    "batch_id": false,
+    "smoke18": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE"
+  },
+  "governance": {
+    "execution_authority": "NONE_UNTIL_ATTEMPT3_TOKEN",
+    "c11c_mutation": false,
+    "d4_8_v2_mutation": false,
+    "original_executor_mutation": false,
+    "preparation_source_mutation": false,
+    "capture_gd_mutation": false,
+    "source_renderer_mutation": false,
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  }
+}

@@ -1,0 +1,3 @@
+# C11E Next Window Start Prompt V231
+
+Read Current Authority V226, Phase Ledger V36, Roadmap V131, Evidence Ledger V10, Master Handover V31 and Attempt 5 Runbook V7. Do not request already supplied evidence or repeat L2/L3/L4 prep. Confirm V4 install receipt `73fb0ab830861cf313d1baeb523b3b7af51ea0e4a1e2fe428a7ee74e1d78ce84`. Install/verify the V5 runner overlay; run its read-only evidence preflight before asking approval. Keep all assistant failure chronology and operator feedback. Never reuse the V3 runner. No attempt-5 Godot launch has yet succeeded. Do not claim Smoke18 has run; E6_ACCEPTED=0 and release_authority=NONE.

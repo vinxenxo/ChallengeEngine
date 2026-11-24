@@ -1,0 +1,92 @@
+﻿{
+    "schema":  "C11E-E6-L4-ATTEMPT5-PIN-CORRECTION-V3-ADD-ONLY-INSTALL-RECEIPT",
+    "status":  "PASS_ADD_ONLY",
+    "created_utc":  "2026-11-24T15:00:39.0730912Z",
+    "payload_count":  14,
+    "added":  14,
+    "identical_skipped":  0,
+    "python_version":  "3.13.14",
+    "pyside6_version":  "6.11.2",
+    "powershell":  "5.1",
+    "capture_harness_sha256":  "80e03f99f98bb8a4f14a1800dcf05bcf7b523df4a87f01c0b62e1b076c787c1e",
+    "policy_v4_sha256":  "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+    "manifest_v4_sha256":  "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+    "focused_tests":  25,
+    "source_mutation":  "NONE",
+    "c11c_mutation":  "NONE",
+    "d4_8_mutation":  "NONE",
+    "execution_authorization":  "NONE",
+    "smoke18":  "FALSE",
+    "files":  [
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_pin_correction_v3/c11e_e6_l4_attempt5_pin_correction_v3.py",
+                      "bytes":  32153,
+                      "sha256":  "f5c557f4395190542969e8a8595fb0e28ee782093e18d0ffb1328cb7d5c91107"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt5_pin_correction_v3/test_c11e_e6_l4_attempt5_pin_correction_v3.py",
+                      "bytes":  6261,
+                      "sha256":  "e0139496df0c06d2ceb41a261f3c844b8e0ac36e8d408d3c5538fa3fd9ef06dd"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_PIN_CORRECTION_V3.ps1",
+                      "bytes":  4472,
+                      "sha256":  "95cd0a832281a1d1015476bed4ba0201a10c2c76311c09198db3671050bf9ea2"
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT5_PIN_CORRECTION_V3.ps1.sha256",
+                      "bytes":  112,
+                      "sha256":  "68ce410688b7c7b9834e9808a04bdce21fa9980a4971af03464a02ec0914b4b5"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261124_V224.md",
+                      "bytes":  8363,
+                      "sha256":  "5fd0f38f608366ce16a4168deeb8233f4304a974b82cea105662f16e5b06b553"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_DOCUMENT_INDEX_20261124_V185.md",
+                      "bytes":  7333,
+                      "sha256":  "5bd97acec9ccecc2ccb73bc95b4bd145ea4b315c76a35d134980f6158247ed83"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261124_V34.md",
+                      "bytes":  7111,
+                      "sha256":  "38124660f5715156cff3cb4e9182739829209d678de2941d948b1c2f9b5a34d1"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261124_V8.md",
+                      "bytes":  7553,
+                      "sha256":  "a53bb64df439263015872043de8d93ecc92aa34179c19776ee3b0af6c61dcd03"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V129.md",
+                      "bytes":  7812,
+                      "sha256":  "3a6ede92179349727dcea49775a373bf899b54d25e65e0ecfad38ef5d7ad4a06"
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_L4_ATTEMPT5_RUNBOOK_20261124_V5.md",
+                      "bytes":  2603,
+                      "sha256":  "35b733dfabe057af9c38b6d831dda0822c112e17d87540f9f1fe42afa590e7ef"
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261124_V119.md",
+                      "bytes":  4916,
+                      "sha256":  "8aac72a5011c1ff7250d68fc58a92e019f995d9fcfb9b7862e2de8bfae29d48d"
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261124_V29.md",
+                      "bytes":  7306,
+                      "sha256":  "ca81cb87d3e55828dba1620edd7065f8c4fb04047abc4262cdf96e572f327498"
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261124_V229.md",
+                      "bytes":  5683,
+                      "sha256":  "f1e53d9f36ac30b428ca6dea24dba3c7b5ba07b4a1ff290c086d2f303cccc758"
+                  },
+                  {
+                      "path":  "prompts/C11E_E6_L4_ATTEMPT5_EXECUTION_START_PROMPT_V5.md",
+                      "bytes":  1711,
+                      "sha256":  "a08737416590d3bea6184df6854d4a8e56556d838cab0ba8fdea9c18e87e320c"
+                  }
+              ]
+}

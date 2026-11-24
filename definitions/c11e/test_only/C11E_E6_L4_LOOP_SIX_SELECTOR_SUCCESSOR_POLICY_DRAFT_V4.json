@@ -1,0 +1,268 @@
+{
+  "schema": "C11E-E6-L4-LOOP-SIX-SELECTOR-SUCCESSOR-POLICY-DRAFT-V4",
+  "schema_version": "1.0",
+  "policy_id": "C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4",
+  "revision": 4,
+  "created_date": "2026-11-23",
+  "status": "DRAFT_PREPARED_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+  "execution_authorized": false,
+  "proposal_scope_against_immutable_policy": {
+    "original_policy_id": "C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2",
+    "original_policy_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "original_policy_status": "IMMUTABLE_BLOCKED_UNCHANGED",
+    "relationship": "THIS_DRAFT_DOES_NOT_SUPERSEDE_EDIT_OR_BYPASS_D4_8_V2; it only requests a separately governed narrow exception for the six first-frame Loop TEST_ONLY captures and QImage compositions described here"
+  },
+  "purpose": "Attempt 5 bounded six-Loop selector frame-zero visual capture and six QImage compositions. Align the capture harness output-root allowlist with the executor in-memory run-root namespace. Preserve Attempt-4 transitive C11-C dependency closure and fail-fast checks. Not Smoke18 or full-duration render.",
+  "scope": {
+    "selector_count": 6,
+    "selector_ids": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "per_selector_frames": 1,
+    "frame_index": 0,
+    "direct_scene_viewport_recapture": true,
+    "historical_mp4_decode": false,
+    "godot_process_budget": 2,
+    "qimage_composition_budget": 6,
+    "duration_seconds_and_fps_are_case_metadata_only_not_render_duration": true,
+    "full_duration_video_rendering": false,
+    "audio_generation": false,
+    "family_music_execution": false,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0,
+    "capture_process_mode": "WINDOWED_WINDOWS_DISPLAY_GL_COMPATIBILITY_DUMMY_AUDIO",
+    "capture_window_resolution": [
+      320,
+      240
+    ],
+    "capture_headless": false,
+    "import_headless": true,
+    "temporary_project_source_members": 59,
+    "additional_c11c_transitive_source_pins": 9,
+    "capture_content_audit_required": true,
+    "fatal_scene_load_errors_abort_immediately": true,
+    "capture_output_namespace": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1",
+    "capture_namespace_check": "/artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/"
+  },
+  "pixel_contract": {
+    "viewport": [
+      720,
+      1280
+    ],
+    "source": "RGBA8_OPAQUE",
+    "consumer": "RGB24",
+    "stride_bytes": 2160,
+    "bytes_per_frame": 2764800,
+    "color_transform": false,
+    "colorimetry": "UNDECLARED_NO_BT709_ASSUMPTION"
+  },
+  "consumer": {
+    "module_path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+    "module_sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+    "module_bytes": 6483,
+    "backend": "PYSIDE6_QIMAGE_CPP_SMOOTH_TRANSFORMATION_V1",
+    "operation": "ONE_COMPOSITION_PER_SELECTOR"
+  },
+  "execution_conditions": [
+    "The six exact R1P receipts and 30 transitive source pins must rehash against the active checkout.",
+    "All 20 exact L2 V4 presentation/capture dependency pins must rehash independently; do not treat them as included implicitly in the R1P pin set.",
+    "The Godot executable path/hash/bytes/version must be live revalidated; historical observations are not sufficient.",
+    "The Python executable/version and PySide6 version must be live revalidated.",
+    "The two-process capture harness and its complete isolated-project source closure must be SHA/bytes pinned.",
+    "A separate policy approval and a separate exact execution-manifest approval must reference their final SHA-256 values.",
+    "Stop on first failure; do not retry; preserve all completed and partial evidence."
+  ],
+  "prohibited": [
+    "C11-C writes",
+    "D4.8 V2 edits",
+    "historical MP4 decoding",
+    "YUV/RGB conversion",
+    "color transforms",
+    "BT.709 assumption",
+    "audio generation",
+    "family music generation",
+    "FFmpeg",
+    "FFprobe",
+    "mux",
+    "production renderer",
+    "dispatch",
+    "BatchId",
+    "Smoke18",
+    "E6 acceptance",
+    "release promotion",
+    "headless Godot capture process",
+    "C11-C source mutation",
+    "C11-C manifest mutation",
+    "continue after scene script/preload error",
+    "accept flat grayscale or blank source frame",
+    "capture outputs outside artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1",
+    "namespace mismatch between executor and capture harness",
+    "write frozen C11-C sources into active checkout"
+  ],
+  "governance": {
+    "c11c_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2": "BLOCKED_IMMUTABLE_UNCHANGED",
+    "d4_8_conflict_resolution": "NOT_APPROVED_NOT_RECORDED",
+    "renderer": "OFF",
+    "dispatch": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED",
+    "policy_v3": "APPROVED_FOR_ATTEMPT4_ONLY_NOT_REUSABLE",
+    "execution_manifest_v3": "APPROVED_FOR_ATTEMPT4_ONLY_NOT_REUSABLE",
+    "policy_v4": "DRAFT_NOT_APPROVED",
+    "execution_manifest_v4": "DRAFT_NOT_APPROVED"
+  },
+  "attempt3_incident": {
+    "diagnostics_zip": "C11E_ATTEMPT3_RUNTIME_DIAGNOSTICS_20261123.zip",
+    "diagnostics_zip_sha256": "fbc1ff24701e0130f20a3e8683d10852938533c73ebb6582725f29f8eaf7eac4",
+    "renderer_initialization": "PASS_OPENGL_3_3_INTEL_ARC_GL_COMPATIBILITY",
+    "selector_1": "PASS_SUBVIEWPORT_FRAME_ZERO_CAPTURE_AND_RGB24_WRITE",
+    "selector_2": "BLOCKED_MISSING_GEOMETRIC_WAVES_RENDERER_PRELOAD_DEPENDENCY",
+    "follow_on": "GDSCRIPT_LINE_126_INVALID_INT_CONSTRUCTOR_AFTER_SCRIPT_PARSE_FAILURE; EXECUTOR_TIMED_OUT_AFTER_180S",
+    "operator_observation": "HOST_WINDOW_APPEARED_GREY",
+    "evidence_qualification": "Saved E6-L-01 source_frame.png is color-rich (720x1280, 12018 unique sampled RGB values, not gray); the visible host window appearance is separately recorded and is not substituted for SubViewport output."
+  },
+  "source_closure": {
+    "predecessor_closure_member_count": 49,
+    "additional_frozen_c11c_source_dependencies": [
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWaves.gdshader",
+        "bytes": 10073,
+        "sha256": "737149389a37d92f1f6947de93d89903aa5429eda23b1c8b261cc1ce3d6e7154"
+      },
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd",
+        "bytes": 3918,
+        "sha256": "4cf42e5e464e9aec86d7dd38caca226c1c451543c17ea87197d9acf8e8659783"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForces.gdshader",
+        "bytes": 7919,
+        "sha256": "7bd96b5dc504a7e64a4d1ba75505a71dd89e81accf175992a7299a8730d22f8d"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesRenderer.gd",
+        "bytes": 3069,
+        "sha256": "82c6a8d6913d462842258480010c44dceab439dc81a65d5517345bf948891c19"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticles.gdshader",
+        "bytes": 8871,
+        "sha256": "b1ec5c82d8905617cb78d9a905d1d2194c1a5d54e6b3ee049ad6a6cd6c54305f"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesRenderer.gd",
+        "bytes": 4259,
+        "sha256": "99d6eada955e37b0273134117441dd4494e196d238277f18b4bbba7ad22b1b4c"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesTronRoad.gd",
+        "bytes": 3849,
+        "sha256": "6e530a529f902a10bc3b9dacc580fd3c416da085c785c4aea2b2f3ddded91f54"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetry.gdshader",
+        "bytes": 11602,
+        "sha256": "4874060302443196a1c8646a4790670ff61c1b6b04d66d275989ab1bf9551d5d"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryRenderer.gd",
+        "bytes": 3205,
+        "sha256": "4cb914ccdab0f7a4ec2f85670691ea90ac24e045ac1e5a8e696344a702397a26"
+      }
+    ],
+    "attempt4_capture_script": {
+      "path": "tools/c11d/d9/c11e_e6_l4_attempt4_transitive_renderer_closure_v1/CaptureLoopSelectorsAttempt4.gd",
+      "bytes": 16267,
+      "sha256": "1ca9275580a4ae9aa17bf173c4d2c072f5da7df6b3f8323bfe94d79404c4d996"
+    },
+    "total_project_source_members": 59,
+    "copy_policy": "COPY_ONLY_INTO_INVOCATION_OWNED_TEMP_PROJECT; NEVER_WRITE_FROZEN_C11C_SOURCES_TO_ACTIVE_CHECKOUT",
+    "static_dependency_scan": "ALL_STATIC_RES_REFERENCES_OF_FIVE_LOOP_SCENE_AND_PROTOTYPE_GRAPHS_MUST_RESOLVE_WITHIN_EXPANDED_CLOSURE; DYNAMIC_AUTHORING_OUTPUT_PATHS_ARE_NOT_SOURCE_DEPENDENCIES"
+  },
+  "capture_runtime": {
+    "import_process": [
+      "--headless",
+      "--editor",
+      "--path",
+      "{TEMP_PROJECT_ROOT}",
+      "--import",
+      "--quit"
+    ],
+    "capture_process": [
+      "--path",
+      "{TEMP_PROJECT_ROOT}",
+      "--script",
+      "res://tools/c11d/d9/c11e_e6_l4_attempt4_transitive_renderer_closure_v1/CaptureLoopSelectorsAttempt4.gd",
+      "--display-driver",
+      "windows",
+      "--rendering-method",
+      "gl_compatibility",
+      "--audio-driver",
+      "Dummy",
+      "--windowed",
+      "--resolution",
+      "320x240",
+      "--verbose",
+      "--log-file",
+      "{RUN_ROOT}/godot_capture.live.log"
+    ],
+    "fatal_log_markers": [
+      "SCRIPT ERROR:",
+      "ERROR: Failed to load script",
+      "ERROR: Failed to load resource",
+      "ERROR: Invalid call."
+    ],
+    "timeout_seconds": 180,
+    "timeout_action": "PRESERVE_LOGS_AND_PARTIAL_EVIDENCE; NO_RETRY"
+  },
+  "content_integrity": {
+    "source_png": "720x1280 RGB24 decode must be pixel-identical to source_frame.rgb24",
+    "minimum_sampled_unique_rgb_values": 16,
+    "minimum_sampled_chromatic_pixels": 50,
+    "chromatic_pixel_channel_spread_minimum": 10,
+    "sample_step_pixels": 37,
+    "flat_grey_or_blank_frame": "REJECT_BEFORE_QIMAGE_COMPOSITION"
+  },
+  "attempt4_incident": {
+    "evidence_archive": "e6_l4_attempt4_transitive_renderer_closure_and_install.zip",
+    "evidence_run_id": "E6L4EXECV1_20261123T212245Z_44A510BA",
+    "authorization_sha256": "b33531a78c724064a5e04222a623c53f88a8774282d77876c434d819f4b2e0f7",
+    "report_sha256": "f2929d25d6492bfe75f6a9fe076e2f6964ccb7a78e5a8c7cd41e0a9ff175747c",
+    "receipt_sha256": "7d87f3d79e6ae85b48bcdc9c0f9f300d96b8c6daf4339fa785594aef7fa91cd7",
+    "capture_live_log_sha256": "3c74a10e3c4f0f2f1213f0fccf1e15446acd59105c28cc57f3169accde9a85c6",
+    "capture_stdout_sha256": "9a7f34a8bd16608418dfc34a543afc6d706dc5ecc741cc7f1fa9d624e94dc414",
+    "capture_stderr_sha256": "1763a3dd675eb139e840b3488759e1f0b80da67bde5b49827caf82d89955f952",
+    "capture_launch_sha256": "ba28d5cc11aec490a97c9af59f8ab33e54f64b79ab8ddefddc107ddce163d377",
+    "project_closure_manifest_sha256": "11f6f2e03ae5e2e8437c24de977a302b7e9b743b312227e9b206b1aecb84f17a",
+    "status": "BLOCKED_PARTIAL_EVIDENCE_PRESERVED",
+    "renderer_initialization": "PASS_OPENGL_3_3_INTEL_ARC_GL_COMPATIBILITY",
+    "capture_script_load": "PASS_GDSCRIPT_HARNESS_LOADED_AND_EXECUTED",
+    "blocking_marker": "C11E_L4_CAPTURE=BLOCKED/CAPTURE_OUTPUT_ROOT_OUTSIDE_APPROVED_TEST_ONLY_NAMESPACE",
+    "qimage_compositions": 0,
+    "dotnet_message": "The verbose log contains .NET: Failed to load project assembly; Godot then loads and executes the GDScript capture harness. Upstream GDMono comments state project assembly loading does not need to succeed for projects not using .NET or editor projects whose assembly is not built. This was not the blocking exit in Attempt 4; keep as non-causal observation, not suppressed as a general error."
+  },
+  "namespace_contract": {
+    "single_authorized_namespace": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1",
+    "executor_run_root_patch": {
+      "from": "artifacts/tests/c11e/e6_l4_loop_six_selector_capture_v2/",
+      "to": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/"
+    },
+    "capture_harness_allowlist_contains": "/artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/",
+    "must_match_across": "EXECUTOR_IN_MEMORY_RUN_ROOT; CAPTURE_GDSCRIPT_ALLOWLIST; POLICY_V4; MANIFEST_V4; EXECUTION_CONTRACT_V1; ADAPTER_PREFLIGHT",
+    "fail_closed_on_mismatch": true,
+    "must_remain_under_test_only_artifacts": true,
+    "must_remain_outside_temporary_project": true
+  }
+}

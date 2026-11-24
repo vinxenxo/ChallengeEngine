@@ -1,0 +1,3 @@
+# C11E First Prompt V121
+
+Continue ChallengeEngine from the active checkout only: `C:\Users\vinxe\Projects\ChallengeEngineV01_STATELESS`. Read Current Authority V226, Phase Ledger V36, Smoke18 Roadmap V131, Evidence Ledger V10, Master Handover V31 and Attempt 5 Runbook V7 first. Preserve `GIT_CHECKS=SKIPPED; COMMITS=OPERATOR_MANAGED; SOURCE_FILE_PINS=ENFORCED`. Do not repeat L2/L3/L4 prep accepted tests. L4 Attempt 5 has not yet launched Godot; install the V5 execution-launch overlay and use only the new V5 runner after its read-only audit. Document all assistant-generated errors in history without attributing them to operator. No Smoke18 full execution until separate G4/G5 gates; E6 accepted remains 0.

@@ -1,0 +1,60 @@
+{
+  "schema": "C11E-E6-L4-EXECUTION-AUTHORIZATION-RECORD-V1",
+  "record_id": "C11E_E6_L4_EXECUTION_AUTHORIZATION_RECORD_ATTEMPT5_EXECUTION_LAUNCH_V5",
+  "created_at_utc": "2026-11-24T16:04:54.652473Z",
+  "operator_identity": "Vicente",
+  "execution_authorized": true,
+  "scope_id": "E6_L4_SIX_LOOP_SELECTORS_FRAME_ZERO_QIMAGE_SIX",
+  "scope": {
+    "selector_ids": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "frame_index": 0,
+    "godot_processes_max": 2,
+    "qimage_compositions": 6,
+    "historical_mp4_decode": false,
+    "color_transform": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "audio": false,
+    "mux": false,
+    "dispatch": false,
+    "batch_id": false,
+    "production_renderer": false,
+    "smoke18": false,
+    "e6_acceptance": false,
+    "release_authority": "NONE"
+  },
+  "approvals": {
+    "successor_policy": {
+      "status": "APPROVED",
+      "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4.json",
+      "sha256": "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+      "approved_at_utc": "2026-11-24T16:04:54.652473Z"
+    },
+    "exact_execution_manifest": {
+      "status": "APPROVED",
+      "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V4.json",
+      "sha256": "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+      "approved_at_utc": "2026-11-24T16:04:54.652473Z"
+    }
+  },
+  "attempt_predecessor": {
+    "attempt3_authorization_sha256": "8c44d30ae1ac8eb1a415f374b3de00cabfed3c3a82d0661742457a7c9f8766b8",
+    "attempt3_status": "BLOCKED_PARTIAL_EVIDENCE_PRESERVED",
+    "attempt4_authorization_sha256": "b33531a78c724064a5e04222a623c53f88a8774282d77876c434d819f4b2e0f7",
+    "attempt4_status": "BLOCKED_PARTIAL_EVIDENCE_PRESERVED",
+    "attempt5_reason": "PREDECESSOR_RUNTIME_LOGS_SEMANTICALLY_VALIDATED; GODOT_NOT_YET_LAUNCHED"
+  },
+  "source_authority": {
+    "c11c_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "c11c_mutation": "NONE",
+    "d4_8_v2": "IMMUTABLE_BLOCKED_UNCHANGED"
+  },
+  "execution_contract": "FRAME_ZERO_ONLY_SIX_LOOP_SELECTORS_SIX_QIMAGE_COMPOSITIONS_NO_SMOKE18_NO_MEDIA_RELEASE"
+}

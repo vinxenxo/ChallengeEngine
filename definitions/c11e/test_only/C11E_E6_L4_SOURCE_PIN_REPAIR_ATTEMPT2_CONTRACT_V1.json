@@ -1,0 +1,89 @@
+{
+  "schema": "C11E-E6-L4-SOURCE-PIN-REPAIR-ATTEMPT2-CONTRACT-V2",
+  "schema_version": "1.0",
+  "status": "PREPARE_AND_SCOPED_L4_ATTEMPT2_BRIDGE_ONLY_NOT_SMOKE18_AUTHORIZATION",
+  "created_date": "2026-11-23",
+  "root_cause": {
+    "file": "tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_preparation_v1_7.py",
+    "file_bytes": 40034,
+    "file_sha256": "91e9124098b2d2e7b976407215f105cd098a27bd6a083084d4d396470c0eb889",
+    "pin_array": "L2_V4_SOURCE_PINS",
+    "pin_count": 20,
+    "affected_source": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomRenderer.gd",
+    "source_bytes": 3478,
+    "transcribed_expected_sha256": "78102f64829dba24ae56d50b5ad16a69b8674569b22133509e335649f08861f7",
+    "verified_source_sha256": "78102f64829bda24ae56d50b5ad16a69b8674569b22133509e335649f08861f7",
+    "difference": "EXPECTED_DIGEST_HAS_CHARACTER_TRANSPOSITION_AT_ZERO_BASED_INDEX_11_DB_VS_BD",
+    "repair": "ONE_IN_MEMORY_TUPLE_REPLACEMENT_AFTER_EXACT_SOURCE_HASH_AND_SIZE_VERIFICATION",
+    "source_file_mutation": false
+  },
+  "l3_compatibility": {
+    "receipt_path": "artifacts/tests/c11e/e6_l3_loop_negative_controls_v1/E6L3NCV1_20261120T115843Z_14E0F410/C11E_E6_L3_LOOP_NEGATIVE_CONTROLS_RECEIPT_V1.json",
+    "receipt_sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52",
+    "actual_shape": "negative_controls[9] STRUCTURED_ROWS_ID_AND_STATUS",
+    "legacy_preparation_expectation": "negative_control_count_AND_negative_controls_passed_SCALARS",
+    "repair": "DERIVE_BOTH_SCALARS_IN_MEMORY_ONLY_AFTER_VALIDATING_EXACT_9_IDS_AND_REJECTED_AS_EXPECTED_STATUS",
+    "receipt_mutation": false,
+    "negative_controls": 9
+  },
+  "immutable_pins": {
+    "c11c_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "executor_sha256": "4c9c0aa552e48af49c957f63106d2f6987ca2175975ba9409b4d39aba7af4249",
+    "preparation_sha256": "91e9124098b2d2e7b976407215f105cd098a27bd6a083084d4d396470c0eb889",
+    "l3_receipt_sha256": "da17c1ca823e28b53d2260842a93bf35dd0ea71ba87aaac26d5b2c29338d8f52",
+    "prior_authorization_sha256": "57430133e4e6a4bbee2937c4b3cc046435d451cac4338239e02dcc408bc8e9fe",
+    "successor_policy_sha256": "947801b99814b2e2d10b53b1c73672ec4ad050c5887f662aea87a05e405d5867",
+    "execution_manifest_sha256": "c214466f858784b03b3a10b6c581221337430326ce1e52b2c5deb6244f294701"
+  },
+  "focused_tests": 24,
+  "adapter": {
+    "path": "tools/c11d/d9/c11e_e6_l4_source_pin_repair_attempt2_v1.py",
+    "sha256": "78d9bfa6f7cbecd15c3b40c9463e02d0e532d25ed420c121b7f098a65fd03fc9",
+    "behavior": "COMPILE_PINNED_SOURCE_BYTES_DIRECTLY; NO_PYC_CACHE; EXACT_ONE_PIN_REPAIR; EXACT_L3_SCHEMA_COMPATIBILITY; QIMAGE_SOURCE_BYTES_NO_PYC; NO_SOURCE_MUTATION"
+  },
+  "scoped_l4_execution": {
+    "selectors": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "frame_index": 0,
+    "godot_processes_max": 2,
+    "qimage_compositions": 6,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "audio": false,
+    "mux": false,
+    "dispatch": false,
+    "batch_id": false,
+    "smoke18": false,
+    "e6_acceptance": false,
+    "release_authority": "NONE",
+    "human_visual_review": "REQUIRED_AFTER_SUCCESS"
+  },
+  "smoke18_boundary": {
+    "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_SCENARIO_MATRIX_20261119_V1.json",
+    "matrix_sha256": "98e391738c0409c5d9d94576195d48cabcd885957434858062a44a44fe77fb75",
+    "matrix_status": "DRAFT_CANDIDATE_NOT_FROZEN",
+    "top_level_rows": 18,
+    "challenge": 6,
+    "visual_loop": 6,
+    "visual_drill": 6,
+    "e6_accepted": 0,
+    "smoke18_render_authorized": false,
+    "note": "L4 frame-zero repair does not authorize Smoke18 or substitute for a Smoke18-specific successor policy, exact execution manifest, approvals and explicit operator execution authorization."
+  },
+  "installer_execution": {
+    "installer_version": "V2",
+    "cause_of_v1_stop": "WINDOWS_POWERSHELL_5_1_NATIVE_STDERR_TO_ERROR_RECORD_WITH_ERRORACTIONPREFERENCE_STOP",
+    "correction": "SYSTEM_DIAGNOSTICS_PROCESS_REDIRECT_STANDARD_OUTPUT_AND_ERROR_ASYNC_CAPTURE; CHECK_EXIT_CODE_AND_TEST_SUMMARY",
+    "process_streams": "CAPTURED_TO_FILES_WITHOUT_POWERSHELL_NATIVE_PIPELINE_BRIDGE",
+    "project_writes_before_focused_tests": false,
+    "test_count": 24
+  },
+  "runner_path": "tools/c11d/d9/RUN_C11E_E6_L4_SOURCE_PIN_REPAIR_ATTEMPT2_V2.ps1"
+}

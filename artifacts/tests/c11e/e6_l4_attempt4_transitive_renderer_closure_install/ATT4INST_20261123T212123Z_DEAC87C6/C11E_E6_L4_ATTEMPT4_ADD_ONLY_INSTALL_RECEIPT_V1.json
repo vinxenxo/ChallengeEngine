@@ -1,0 +1,146 @@
+﻿{
+    "schema":  "C11E-E6-L4-ATTEMPT4-ADD-ONLY-INSTALL-RECEIPT-V1",
+    "status":  "PASS_ADD_ONLY",
+    "created_utc":  "2026-11-23T21:21:23.6741529Z",
+    "payload_count":  25,
+    "added":  25,
+    "identical_skipped":  0,
+    "python_version":  "3.13.14",
+    "pyside6_version":  "6.11.2",
+    "powershell":  "5.1",
+    "policy_v3_sha256":  "eb6af5552902169d94a26005a3d16e85cee5ebdf11124571fddb59dc3c49da87",
+    "manifest_v3_sha256":  "5894c56a3a6048d28d6d31a01ec691abae36aec72e0aa8d3eac970d775805c97",
+    "frozen_c11c_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "source_mutation":  "NONE",
+    "c11c_mutation":  "NONE",
+    "d4_8_mutation":  "NONE",
+    "execution_authorization":  "NONE",
+    "smoke18":  "FALSE",
+    "files":  [
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt4_transitive_renderer_closure_v1/C11C_TRANSITIVE_DEPENDENCY_PINS_V1.json",
+                      "sha256":  "e96b5a3f7ed05bb663a7421fe0dc56a2d994bd5646150eb12680d12194cce278",
+                      "bytes":  2013
+                  },
+                  {
+                      "path":  "tools/c11d/d9/INSTALL_C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1.ps1",
+                      "sha256":  "c7291de71575b33753443208a001b8831bb75ef0d7d600833934af886092b8fa",
+                      "bytes":  11342
+                  },
+                  {
+                      "path":  "tools/c11d/d9/INSTALL_C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1.ps1.sha256",
+                      "sha256":  "93782231c57e0050a148c6b75a6d734e076e62eccc1a2cb6b5502baaa644adf8",
+                      "bytes":  129
+                  },
+                  {
+                      "path":  "definitions/c11e/test_only/C11E_E6_L4_ATTEMPT4_EXECUTION_CONTRACT_V1.json",
+                      "sha256":  "41be33eaf324f550723bc8083fa65936beb532c35719d2640135b7cf1f504efc",
+                      "bytes":  7398
+                  },
+                  {
+                      "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V3.json",
+                      "sha256":  "5894c56a3a6048d28d6d31a01ec691abae36aec72e0aa8d3eac970d775805c97",
+                      "bytes":  19462
+                  },
+                  {
+                      "path":  "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V3.json",
+                      "sha256":  "eb6af5552902169d94a26005a3d16e85cee5ebdf11124571fddb59dc3c49da87",
+                      "bytes":  9599
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261123_V219.md",
+                      "sha256":  "7fba29eb889b57c0f55d3da834ab5bc91b8f8327feff8288f705a229fe5034bf",
+                      "bytes":  2113
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_CURRENT_DOCUMENT_INDEX_20261123_V180.md",
+                      "sha256":  "537ac8beef2fbbd002465d5435f06578c1ff0f3eafc56b8fdd58154a88ea443c",
+                      "bytes":  996
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_L4_ATTEMPT4_RUNBOOK_20261123_V1.md",
+                      "sha256":  "bf45c113e176b5f3160724b12e54969ff19e0db0a0bcfdba5ed71e1ef50bca29",
+                      "bytes":  1864
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261123_V29.md",
+                      "sha256":  "df55f447c6823af58ff06a1dc9109a38b7635eb1997744830819e6da1b57be0b",
+                      "bytes":  1221
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261123_V3.md",
+                      "sha256":  "0c322c594bc2c1f13d0c5dc043b5fbcd5b91aa297bee414ce696efb33fa81c13",
+                      "bytes":  1367
+                  },
+                  {
+                      "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261123_V124.md",
+                      "sha256":  "33a362636705ff57439a67fc7978fe3b2afdbdec52337322b6a9769a2ef1c6da",
+                      "bytes":  1691
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1_20261123/01_ATTEMPT3_DIAGNOSTIC_AND_ROOT_CAUSE.md",
+                      "sha256":  "33c72369ebc524bb7243219788461294ab61a1ebe62c4a1829e772f452386057",
+                      "bytes":  3597
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1_20261123/02_ATTEMPT4_ARCHITECTURE_AND_TEMPORARY_CLOSURE.md",
+                      "sha256":  "75520bbb800abace5a89e9f22a80bf48d077ca3fda66e1f7f9bb55f40ca373fa",
+                      "bytes":  2234
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1_20261123/03_ATTEMPT4_INSTALLER_AND_GOVERNANCE.md",
+                      "sha256":  "91c753fe54d026cf96f92032adf5665ef145178692a2fe74fe190bf780544638",
+                      "bytes":  1629
+                  },
+                  {
+                      "path":  "docs/history/c11e/overlays/C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1_20261123/04_ATTEMPT4_BUILD_VALIDATION.md",
+                      "sha256":  "4a95c9ab218e4bd05c469d0a4d596a4381aac4a4eb5c237707d3441016394279",
+                      "bytes":  1451
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261123_V114.md",
+                      "sha256":  "c6ee5418933ca9581e710a3b0a6addcf0f6d98d6f69b3e465476db09f0dfde97",
+                      "bytes":  812
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261123_V24.md",
+                      "sha256":  "78750fe55a32aca91b71bbb875cb5ec7cba948e48607b201bbca6b0cddbb24a3",
+                      "bytes":  2618
+                  },
+                  {
+                      "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261123_V224.md",
+                      "sha256":  "fae831602d34c3102580febfded21e1091efe61af2af6ee5e0babfffac1b2aaa",
+                      "bytes":  746
+                  },
+                  {
+                      "path":  "prompts/C11E_E6_L4_ATTEMPT4_EXECUTION_START_PROMPT_V1.md",
+                      "sha256":  "4bcd9497417ff5420d9145ce377b885bce9b6fc5eee05f9adbcaf29275080e31",
+                      "bytes":  948
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1.ps1",
+                      "sha256":  "ad80698bae650f049632d593c9fbe2c8e6efd46fbfe8a16d7837195d79019672",
+                      "bytes":  4270
+                  },
+                  {
+                      "path":  "tools/c11d/d9/RUN_C11E_E6_L4_ATTEMPT4_TRANSITIVE_RENDERER_CLOSURE_V1.ps1.sha256",
+                      "sha256":  "29405daeb6aea65e817a3629049f1f669cd82c8ef9ba5ebe291ea91979c59325",
+                      "bytes":  139
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt4_transitive_renderer_closure_v1/CaptureLoopSelectorsAttempt4.gd",
+                      "sha256":  "1ca9275580a4ae9aa17bf173c4d2c072f5da7df6b3f8323bfe94d79404c4d996",
+                      "bytes":  16267
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt4_transitive_renderer_closure_v1/c11e_e6_l4_attempt4_adapter_v1.py",
+                      "sha256":  "e232a391d0e73962fd7aca2bfe9bd92c3be07cf63f1b0b0809df542a3dd868a2",
+                      "bytes":  28095
+                  },
+                  {
+                      "path":  "tools/c11d/d9/c11e_e6_l4_attempt4_transitive_renderer_closure_v1/test_c11e_e6_l4_attempt4_adapter_v1.py",
+                      "sha256":  "4b8839b88ea182d81c4693aa45f473dbb327570df4a0d3887f62108b9dc4c2b6",
+                      "bytes":  8347
+                  }
+              ]
+}

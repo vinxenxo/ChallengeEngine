@@ -1,0 +1,71 @@
+{
+    "schema":  "C11E-E6-L4-EXECUTION-AUTHORIZATION-RECORD-V1",
+    "schema_version":  "1.0",
+    "scope_id":  "E6_L4_SIX_LOOP_SELECTORS_FRAME_ZERO_QIMAGE_SIX",
+    "execution_authorized":  true,
+    "operator_identity":  "Vicente",
+    "approvals":  {
+                      "successor_policy":  {
+                                               "status":  "APPROVED",
+                                               "sha256":  "947801b99814b2e2d10b53b1c73672ec4ad050c5887f662aea87a05e405d5867",
+                                               "approved_at_utc":  "2026-11-22T21:25:48.6373054Z"
+                                           },
+                      "exact_execution_manifest":  {
+                                                       "status":  "APPROVED",
+                                                       "sha256":  "c214466f858784b03b3a10b6c581221337430326ce1e52b2c5deb6244f294701",
+                                                       "approved_at_utc":  "2026-11-22T21:25:57.6529252Z"
+                                                   }
+                  },
+    "scope":  {
+                  "selector_ids":  [
+                                       "E6-L-01",
+                                       "E6-L-02",
+                                       "E6-L-03",
+                                       "E6-L-04",
+                                       "E6-L-05",
+                                       "E6-L-06"
+                                   ],
+                  "frame_index":  0,
+                  "godot_processes_max":  2,
+                  "qimage_compositions":  6,
+                  "historical_mp4_decode":  false,
+                  "color_transform":  false,
+                  "ffmpeg":  false,
+                  "ffprobe":  false,
+                  "audio":  false,
+                  "mux":  false,
+                  "dispatch":  false,
+                  "batch_id":  false,
+                  "production_renderer":  false,
+                  "smoke18":  false,
+                  "e6_acceptance":  false,
+                  "release_authority":  "NONE"
+              },
+    "attempt":  3,
+    "supersedes_authorization_record_sha256":  "f8c1f2e0932f38072a0fe09be035125cd5db5203e11cfd93d91a6e906b1769e7",
+    "executor_source_sha256":  "4c9c0aa552e48af49c957f63106d2f6987ca2175975ba9409b4d39aba7af4249",
+    "preparation_source_sha256":  "91e9124098b2d2e7b976407215f105cd098a27bd6a083084d4d396470c0eb889",
+    "compatibility_adapter_sha256":  "fe3c0bcc15dfc4276c6b3a142e3f786cc01f76e9fa724ec0f1c06cff005fcef8",
+    "operator_review_acknowledged":  true,
+    "operator_review_acknowledgement":  "ACKNOWLEDGE_ATTEMPT_2_GODOT_CAPTURE_TIMED_OUT_IN_HEADLESS_MODE_PARTIAL_EVIDENCE_PRESERVED",
+    "operator_review_acknowledged_utc":  "2026-11-23T20:47:04.4146498Z",
+    "operator_attempt3_consent":  "AUTHORIZE_ATTEMPT_3_L4_FRAME_ZERO_WINDOWED_RENDERER_ONLY",
+    "godot_executable":  {
+                             "path":  "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+                             "bytes":  179589128,
+                             "sha256":  "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d"
+                         },
+    "capture_renderer":  {
+                             "display_driver":  "windows",
+                             "rendering_method":  "gl_compatibility",
+                             "audio_driver":  "Dummy",
+                             "headless":  false,
+                             "host_window":  "320x240",
+                             "capture_viewport":  "720x1280"
+                         },
+    "attempt2_failure":  "GODOT_CAPTURE_TIMEOUT_AFTER_180S",
+    "attempt2_authorization_sha256":  "f8c1f2e0932f38072a0fe09be035125cd5db5203e11cfd93d91a6e906b1769e7",
+    "smoke18":  false,
+    "e6_accepted":  0,
+    "release_authority":  "NONE"
+}

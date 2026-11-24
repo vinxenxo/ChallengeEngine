@@ -1,0 +1,128 @@
+{
+  "schema": "C11E-E6-L4-ATTEMPT5-EXECUTION-CONTRACT-V1",
+  "contract_id": "C11E_E6_L4_ATTEMPT5_EXECUTION_CONTRACT_V1",
+  "created_date": "2026-11-23",
+  "status": "PREPARED_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+  "execution_authorized": false,
+  "predecessor": {
+    "attempt4_status": "BLOCKED_PARTIAL_EVIDENCE_PRESERVED",
+    "diagnostic_archive": "e6_l4_attempt4_transitive_renderer_closure_and_install.zip",
+    "attempt4_authorization_sha256": "b33531a78c724064a5e04222a623c53f88a8774282d77876c434d819f4b2e0f7",
+    "attempt4_report_sha256": "f2929d25d6492bfe75f6a9fe076e2f6964ccb7a78e5a8c7cd41e0a9ff175747c",
+    "attempt4_receipt_sha256": "7d87f3d79e6ae85b48bcdc9c0f9f300d96b8c6daf4339fa785594aef7fa91cd7",
+    "attempt4_capture_log_sha256": "3c74a10e3c4f0f2f1213f0fccf1e15446acd59105c28cc57f3169accde9a85c6"
+  },
+  "cause_and_fix": {
+    "root_cause": "Attempt-4 executor.run was remapped in memory to emit captures under artifacts/tests/c11e/e6_l4_attempt4_transitive_renderer_closure_v1/<run-id>/captures, but CaptureLoopSelectorsAttempt4.gd still allowed only /artifacts/tests/c11e/e6_l4_loop_six_selector_capture_v2/. Godot initialized GL, loaded and executed GDScript, then rejected the capture output root and returned exit 2. No selectors completed and no QImage compositions were attempted.",
+    "correction": "Attempt 5 uses one exact output namespace shared by policy, manifest, execution contract, adapter preflight, in-memory executor run-root remap, and capture GDScript allowlist. Adapter verifies the harness contains the exact namespace token and patches exactly one executor namespace reference before launching Godot."
+  },
+  "dotnet_observation": {
+    "message": ".NET: Failed to load project assembly",
+    "causality": "NOT_THE_ATTEMPT4_EXIT_CAUSE; the same log subsequently shows GDScript harness resource loaded and executed to a specific policy marker",
+    "handling": "Preserve as warning/observation; do not add to fatal markers for this GDScript-only harness. If later errors mention managed types or script compile failures, stop and diagnose separately.",
+    "upstream_reference": "https://github.com/godotengine/godot/issues/119802"
+  },
+  "namespace_alignment": {
+    "namespace": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1",
+    "normalized_check": "/artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/",
+    "executor_patch_from": "artifacts/tests/c11e/e6_l4_loop_six_selector_capture_v2/",
+    "executor_patch_to": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/",
+    "capture_harness_path": "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/CaptureLoopSelectorsAttempt5.gd",
+    "single_source_assertion": "Adapter preflight and focused tests must fail if these strings diverge."
+  },
+  "source_closure": {
+    "predecessor_members": 49,
+    "additional_frozen_c11c": 9,
+    "additional_e6_harness": 1,
+    "expected_total_members": 59,
+    "static_res_dependencies_resolved": true,
+    "c11c_mutation": "NONE"
+  },
+  "processes": {
+    "import": {
+      "count": 1,
+      "headless": true,
+      "argv": [
+        "--headless",
+        "--editor",
+        "--path",
+        "{TEMP_PROJECT_ROOT}",
+        "--import",
+        "--quit"
+      ]
+    },
+    "capture": {
+      "count": 1,
+      "headless": false,
+      "display_driver": "windows",
+      "renderer": "gl_compatibility",
+      "audio": "Dummy",
+      "host_window": "320x240",
+      "output_namespace": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1",
+      "timeout_seconds": 180,
+      "fatal_log_markers": [
+        "SCRIPT ERROR:",
+        "ERROR: Failed to load script",
+        "ERROR: Failed to load resource",
+        "ERROR: Invalid call."
+      ]
+    }
+  },
+  "capture_scope": {
+    "selectors": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "frame_index": 0,
+    "source_size": [
+      720,
+      1280
+    ],
+    "rgb24_bytes": 2764800,
+    "qimage_compositions": 6,
+    "visual_review_required": true
+  },
+  "forbidden": {
+    "full_duration_render": false,
+    "audio": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "mux": false,
+    "dispatch": false,
+    "batch_id": false,
+    "smoke18": false,
+    "e6_acceptance": false,
+    "release_authority": "NONE",
+    "C11C_mutations": false,
+    "D4_8_mutations": false
+  },
+  "authorization": {
+    "policy_path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4.json",
+    "policy_sha256": "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+    "manifest_path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V4.json",
+    "manifest_sha256": "498cfcb7e40fe1af8761daca3ab20c2ad5276b20d57afa0428071f50635c762d",
+    "drafts_unarmed": true,
+    "exact_hash_approvals_required": true
+  },
+  "attempt5_adapter": {
+    "path": "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/c11e_e6_l4_attempt5_adapter_v1.py",
+    "sha256": "ddce1abac2290488e7bb79bba4f38f345dfee29aba409ff8ffd4f5757313d6fb",
+    "bytes": 31875
+  },
+  "policy_manifest": {
+    "policy_path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4.json",
+    "policy_sha256": "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+    "manifest_path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V4.json",
+    "manifest_sha256": "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+    "drafts_unarmed": true
+  },
+  "attempt5_capture_harness": {
+    "path": "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/CaptureLoopSelectorsAttempt5.gd",
+    "sha256": "c70cf6106bd53af76aca4695b2e11ada8dec7971e7e4f3735afbb53bea5b05d6",
+    "bytes": 16278
+  }
+}

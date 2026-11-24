@@ -1,0 +1,62 @@
+{
+  "schema": "C11E-E6-L4-SIX-SELECTOR-EXECUTOR-REPORT-V1",
+  "run_id": "E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+  "status": "BLOCKED_PARTIAL_EVIDENCE_PRESERVED",
+  "created_utc": "2026-11-24T16:04:55.021629+00:00",
+  "prep_audit_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_l4_loop_six_selector_capture_preparation_v1\\E6L4SIXPREP_20261123T204705Z_66BBD22E",
+  "authorization": {
+    "path": "definitions/c11e/test_only/C11E_E6_L4_EXECUTION_AUTHORIZATION_RECORD_ATTEMPT5_EXECUTION_LAUNCH_V5.json",
+    "sha256": "bd635c636de505771c64b069866766e1eebebc63f339bdba0a1cee749ccdb7f2",
+    "bytes": 2292,
+    "operator_identity": "Vicente",
+    "approvals": {
+      "successor_policy": {
+        "status": "APPROVED",
+        "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4.json",
+        "sha256": "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535",
+        "approved_at_utc": "2026-11-24T16:04:54.652473Z"
+      },
+      "exact_execution_manifest": {
+        "status": "APPROVED",
+        "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V4.json",
+        "sha256": "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e",
+        "approved_at_utc": "2026-11-24T16:04:54.652473Z"
+      }
+    }
+  },
+  "tool_identity": {
+    "python": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "version": "3.13.14",
+      "sha256": "ef8f51028ac5329641985112f8efb1c2d4c47c86b8011ddf7e6fae21e2b4e5a1"
+    },
+    "pyside6": {
+      "version": "6.11.2"
+    },
+    "godot": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "bytes": 179589128,
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "version_required": "4.7.1.stable.mono.official.a13da4feb"
+    }
+  },
+  "selector_ids": [
+    "E6-L-01",
+    "E6-L-02",
+    "E6-L-03",
+    "E6-L-04",
+    "E6-L-05",
+    "E6-L-06"
+  ],
+  "godot_processes": 2,
+  "qimage_composition_attempts": 1,
+  "qimage_compositions": 0,
+  "completed_selectors": [],
+  "selector_receipts": [],
+  "failure": {
+    "type": "ExecutorError",
+    "message": "QIMAGE_API_SIGNATURE_MISMATCH_EXPECTED_source_bytes_width_height:(source_rgb24: 'bytes', source_width: 'int', source_height: 'int') -> 'QImage'"
+  },
+  "godot_capture_status": "PASS/6_OF_6",
+  "temporary_project_cleanup": "PASS_REMOVED_INVOCATION_OWNED_TEMP_PROJECT"
+}
