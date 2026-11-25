@@ -1,0 +1,165 @@
+{
+    "schema":  "C11E-E6-CHALLENGE-DRILL-READBACK-AUDIT-INSTALL-RECEIPT-V1",
+    "run_id":  "E6CDREADBACKINSTALL_20261125T191722Z_B9815E22",
+    "status":  "PASS_ADD_ONLY_INSTALL_PROTECTED_BASELINE_VERIFIED",
+    "package_manifest_sha256":  "c0790565133c4e5086b25e04214739117c0018792f5aecafdc0ab5d994cb9bba",
+    "installer_sha256":  "de657ab26bdc8179ba095136364065c03e93b97afaaa68113bba1066a133c633",
+    "payload_count":  17,
+    "postimages":  [
+                       {
+                           "path":  "docs/current/e/C11D_TO_C11E_FULL_FAMILY_ROADMAP_20261125_V151.md",
+                           "bytes":  3528,
+                           "sha256":  "88eb71087e14cd9d10120a347a527a6d37e6bc901889f1189ebce35d470389af",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261125_V12.md",
+                           "bytes":  3044,
+                           "sha256":  "103c6dcad8d4ef73ea67627d15ff6d7cfc5008e8789fae6edef2029281e0f1be",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_20261125_V1.md",
+                           "bytes":  6896,
+                           "sha256":  "ea60d02c54e3b33f40747045c54b198e015fb573748f9cfc95577a693bcac923",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_NEXT_GATES_20261125_V32.md",
+                           "bytes":  2987,
+                           "sha256":  "5ce709d4aac1c1ef5ac0b4ae7bea06780a99504208c477ea00ccdd92529974e1",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261125_V42.md",
+                           "bytes":  2528,
+                           "sha256":  "f38edfc500fd14e8fff9d5484c8e4283682d3d70766702cd172d7436da165457",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261125_V16.md",
+                           "bytes":  2588,
+                           "sha256":  "2bbfa61e48da68b9b1bfdbf4baf1d233a8e9b75643845d1ddba0282f108ad310",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261125_V12.md",
+                           "bytes":  3073,
+                           "sha256":  "ff57acbef6a551b4dcc5b96b2852c539ad1caaf1da8a314f3b690fbbe6c21b63",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_CONTINUATION_MASTER_PROMPT_20261125_V10.md",
+                           "bytes":  2825,
+                           "sha256":  "49c29cf276ceac0e0477cd161534ad45e47b1d7636540489dc67c4dd82608dc0",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_CONTINUATION_RULES_20261125_V22.md",
+                           "bytes":  2191,
+                           "sha256":  "57444adec1f04085c5c3ef9b6e63a35d157726e4059a88a960a5335eec42d228",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261125_V10.md",
+                           "bytes":  1532,
+                           "sha256":  "8c3c55b3eb05bcd5bd7c2750a95be0624de5d5f8d1db508a7340624f193787a7",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261125_V29.md",
+                           "bytes":  3995,
+                           "sha256":  "194c7e78f20af61faf58311d797e2f7a512569d29a5abacc821562bac1aade31",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261125_V10.md",
+                           "bytes":  1269,
+                           "sha256":  "221dc20124207ecb8ff77a0de3a49f3eae6111772c8d488f7918802b45aaf174",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py",
+                           "bytes":  4747,
+                           "sha256":  "da2446c38a13681474258ef24b6970ccf0f3df07401016c2acc4a74f6f71ef34",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tools/c11d/d9/RUN_C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_V1.ps1",
+                           "bytes":  5241,
+                           "sha256":  "6b8d1b34aa7037f7d04cc85982add556e09f16b366cee662a69d9953a36639bf",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tools/c11d/d9/RUN_C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_V1.ps1.sha256",
+                           "bytes":  116,
+                           "sha256":  "679a47ed0a8e2bb43f8b566d986ac882616494c423f331d0678294df8b14d034",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py",
+                           "bytes":  48385,
+                           "sha256":  "bab22a8d9876ad4cf68c909b7a549f5899984788cfa158483abe73659f665579",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py.sha256",
+                           "bytes":  111,
+                           "sha256":  "5cdc34547993b6b4239ab2bd5abd415fce5e21e434dda60f5938d43d89b8e8b2",
+                           "status":  "PASS"
+                       }
+                   ],
+    "protected_baseline_files":  [
+                                     {
+                                         "path":  "AGENTS.md",
+                                         "present":  true,
+                                         "pre_sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                         "post_sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\rules\\CONTINUE.md",
+                                         "present":  true,
+                                         "pre_sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                         "post_sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\rules\\AGENTS.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\AGENTS.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  "CONTINUE.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     }
+                                 ],
+    "c11c_frozen_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "source_mutation":  "NONE",
+    "runtime":  "NOT_RUN_BY_INSTALLER",
+    "godot":  "NOT_RUN",
+    "ffmpeg":  "NOT_RUN",
+    "ffprobe":  "NOT_RUN",
+    "audio":  "NOT_RUN",
+    "mux":  "NOT_RUN",
+    "dispatch":  "NOT_RUN",
+    "smoke18":  false,
+    "e6_accepted":  0,
+    "release_authority":  "NONE",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}

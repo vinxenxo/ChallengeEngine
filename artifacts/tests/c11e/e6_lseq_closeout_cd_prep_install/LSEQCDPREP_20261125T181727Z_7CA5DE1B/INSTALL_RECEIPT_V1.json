@@ -1,0 +1,171 @@
+{
+    "schema":  "C11E-LSEQ-CLOSEOUT-CD-PREP-INSTALL-RECEIPT-V2",
+    "run_id":  "LSEQCDPREP_20261125T181727Z_7CA5DE1B",
+    "status":  "PASS_ADD_ONLY_INSTALL_PROTECTED_BASELINE_VERIFIED",
+    "package_manifest_sha256":  "5a76400d360ff681f20e4eeb997bfb5bdd4a3bcb15533730414ca83e5ebed628",
+    "installer_sha256":  "84b629b7e3fc49af42d63a639385c67002c5e5f77a96c206c60b5067d101ccd0",
+    "payload_count":  18,
+    "postimages":  [
+                       {
+                           "path":  "docs/current/e/C11D_TO_C11E_FULL_FAMILY_ROADMAP_20261125_V150.md",
+                           "bytes":  6546,
+                           "sha256":  "68876a9fee3c94b345d5f792c9b06541c04bcff8bb2df8bc1952c575c78ac678",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261125_V11.md",
+                           "bytes":  3528,
+                           "sha256":  "54d0e768f3099f31df5c212741acfdf9224e72e5ebea68b8735160e176232659",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_CHALLENGE_DRILL_NEXT_PHASE_20261125_V1.md",
+                           "bytes":  2387,
+                           "sha256":  "5b0b68e91650509841e2de5e1d3ddcea7a7f1b3ce43c127fef08aa18746ce934",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_LOOP_SEQUENCE_V9_RUNBOOK.md",
+                           "bytes":  2226,
+                           "sha256":  "9cd8a99d2aa7cac8512dc6a5b7cad2bb1c57fc00c29aff67463beb93884f4204",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_NEXT_GATES_20261125_V31.md",
+                           "bytes":  1899,
+                           "sha256":  "227dace853c7e3c9e29c9c612fe79261ffdafdb0c05ea600caeab3b9555e43c4",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261125_V41.md",
+                           "bytes":  2548,
+                           "sha256":  "71e2de8ce14decca63e6bbe547ea4bd999515aa8db67a6bf2e750232895284a3",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_SMOKE18_EVIDENCE_LEDGER_20261125_V15.md",
+                           "bytes":  2599,
+                           "sha256":  "da66ff0551bc6a45572e1b4e8f376314086d5e77861a9fedd9fa7ac961cefefd",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261125_V11.md",
+                           "bytes":  2432,
+                           "sha256":  "4179966cfaa1386b3daf9943f1ff966cbcb7eed5a462fe0cc6a799f686051f7f",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_INSTALLER_INCIDENT_REGISTER_20261125_V82.md",
+                           "bytes":  1684,
+                           "sha256":  "89156c0fd97ea7fa6e9b46b82e4b7f01df4877fb8db5758f46052b22c1583e53",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_LOOP_SEQUENCE_INCIDENT_REGISTER_20261125_V9.md",
+                           "bytes":  2336,
+                           "sha256":  "13f62bc1efa697eb19a727615925b334bb7eb707c61ebdc1741288313a1f9257",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_CONTINUATION_MASTER_PROMPT_20261125_V9.md",
+                           "bytes":  2141,
+                           "sha256":  "38652629da9191740189ccea892da7cbf9b4d7ca2c532b7ec9ae4028d0a7b11d",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_CONTINUATION_RULES_20261125_V21.md",
+                           "bytes":  1987,
+                           "sha256":  "96a92821924f63938ccfd891bbcc1f794f423b15ab467dbcac27a479b6ce2695",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261125_V9.md",
+                           "bytes":  1349,
+                           "sha256":  "2c37681a8704d7ff076d89bd93cead1009809e605361551e00774ec029be08be",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261125_V28.md",
+                           "bytes":  2954,
+                           "sha256":  "a58aece5f9b34bfe97ad332df4038826f92ee1acae6ee4e7088c57756392a04c",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261125_V9.md",
+                           "bytes":  1486,
+                           "sha256":  "036eb39936f886cc0fa3ef816a7778b458bf8d6012408eaf26f5442e9f924bcb",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tests/test_export_c11e_e6_loop_sequence_evidence_v1.py",
+                           "bytes":  2823,
+                           "sha256":  "3c0196e43079b948d3b149edd1f88b07c94c8559567f8a268f9160e3ced0eb2a",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tools/c11d/d9/RUN_C11E_E6_LSEQ_EVIDENCE_EXPORT_V1.ps1",
+                           "bytes":  1625,
+                           "sha256":  "a0001a5642a0e37741256544107b45a10fd0e55543cc1623e83a44ed6794079b",
+                           "status":  "PASS"
+                       },
+                       {
+                           "path":  "tools/c11d/d9/export_c11e_e6_loop_sequence_evidence_v1.py",
+                           "bytes":  14513,
+                           "sha256":  "bf3ec1c0eb9f4de445cc40fe5b75ebef302cba39894fb92600a57313d6467442",
+                           "status":  "PASS"
+                       }
+                   ],
+    "protected_baseline_files":  [
+                                     {
+                                         "path":  "AGENTS.md",
+                                         "present":  true,
+                                         "pre_sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                         "post_sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\rules\\CONTINUE.md",
+                                         "present":  true,
+                                         "pre_sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                         "post_sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\rules\\AGENTS.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\AGENTS.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  "CONTINUE.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     }
+                                 ],
+    "c11c_frozen_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "source_mutation":  "NONE",
+    "godot":  "NOT_RUN",
+    "qimage":  "NOT_RUN",
+    "ffmpeg":  "NOT_RUN",
+    "ffprobe":  "NOT_RUN",
+    "audio":  "NOT_RUN",
+    "mux":  "NOT_RUN",
+    "dispatch":  "NOT_RUN",
+    "smoke18":  false,
+    "e6_accepted":  0,
+    "release_authority":  "NONE",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}

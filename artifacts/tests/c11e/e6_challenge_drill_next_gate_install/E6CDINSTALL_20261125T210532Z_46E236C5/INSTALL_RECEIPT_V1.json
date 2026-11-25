@@ -1,0 +1,220 @@
+{
+    "schema":  "C11E-E6-CHALLENGE-DRILL-NEXT-GATE-PREP-INSTALL-RECEIPT-V1",
+    "run_id":  "E6CDINSTALL_20261125T210532Z_46E236C5",
+    "status":  "PASS_ADD_ONLY",
+    "project_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "package_manifest_sha256":  "4be055c4ee39c91e2745c9686039b72b9ad05949525bebc0c2fc89e36b441dce",
+    "installer_sha256":  "9efd9f4e3be78bf45f889f24c386c42f299f7d1c9bb13a4405a80d04bf17eddc",
+    "python_version":  "3.13.14",
+    "powershell_version":  "5.1",
+    "payload_count":  18,
+    "added_count":  18,
+    "replaced_count":  0,
+    "payloads":  [
+                     {
+                         "path":  "docs/history/c11e/overlays/C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREP_V2_20261125/C11D_TO_C11E_FULL_FAMILY_ROADMAP_20261125_V149_ARCHIVED.md",
+                         "bytes":  5938,
+                         "sha256":  "f5571ae01c439239551a0574986c2d683aa3888bd60442c555153041de16eb97",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261125_V230.md",
+                         "bytes":  5333,
+                         "sha256":  "a2025f112d6be1f0f560debfb9deeaa8bb904c4417acc7fae585f906b8163cd1",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREP_V2_RUNBOOK.md",
+                         "bytes":  4824,
+                         "sha256":  "1f30829d84aba8a3f7c5e0c2d60a08e5ecfa970c93b7df429d8edebf1e4fafcb",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/history/c11e/overlays/C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREP_V2_20261125/C11E_E6_NEXT_GATES_20261125_V30_ARCHIVED.md",
+                         "bytes":  3277,
+                         "sha256":  "9fbde0527a11a1832dfdeafa46b2b24db2ee19122d88f619a1c14eaeec29342e",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/history/c11e/overlays/C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREP_V2_20261125/C11E_E6_PHASE_LEDGER_20261125_V40_ARCHIVED.md",
+                         "bytes":  2972,
+                         "sha256":  "9b6aca08c1ebfd74f2941035b092528dd4491efd0eef2f728bc9a8dd580d2bf3",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261125_V135.md",
+                         "bytes":  2935,
+                         "sha256":  "cd03045488619c2f7a3d97e92ffd4224708263cf75cc0e752bd4bb44ab420e04",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/history/c11e/overlays/C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREP_V2_20261125/C11E_INSTALLER_INCIDENT_REGISTER_20261125_V81_ARCHIVED.md",
+                         "bytes":  2719,
+                         "sha256":  "a47052d741e878c0ce525cae6cb75021eea365b6945c58b80899ccc8da70c070",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_POWERSHELL_RUNNER_STYLE_GUIDE_20261125_V44.md",
+                         "bytes":  2405,
+                         "sha256":  "9bc2473d8fd4db21a4de1de3d5969fdc6563abc6a7ec0e5fba11834e8f4c9a8e",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261125_V35.md",
+                         "bytes":  4000,
+                         "sha256":  "38f15784e948f1df8cbfc4a899f63d75a0f44399a235a0bbce28dece74a2af72",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261125_V230.md",
+                         "bytes":  2959,
+                         "sha256":  "105140b5e09d800b90f4e4a7388364323307a5f1f7b02bdb41268f240a4e6a61",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "prompts/C11E_FIRST_PROMPT_20261125_V230.md",
+                         "bytes":  1946,
+                         "sha256":  "2b9f3c87afa5f414d89607697fb407a4031a28808c7d89b9f11cfdf385f1c91a",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261125_V235.md",
+                         "bytes":  2425,
+                         "sha256":  "be4d1e8d723ff6127cbe2722317a6043e45256e2a98b04b083fffec4a95b4f40",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "tests/c11e/test_c11e_e6_challenge_drill_next_gate_prepare_v1.py",
+                         "bytes":  12022,
+                         "sha256":  "2ce9f37574a957f74414a0dcc8197c67f368afa9ca3c94c39fe7b0370205bd27",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/APPROVE_C11E_E6_CHALLENGE_RUNTIME_READBACK_V1.ps1",
+                         "bytes":  22165,
+                         "sha256":  "b4d913950cc4a775c44363019c43f5976b4b0a45bbaea66a214ebd15043d5cf7",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/RUN_C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_V1.ps1",
+                         "bytes":  4094,
+                         "sha256":  "2de641dc801e3073c8cb27f1005c551bd929fa9c96b2a5f1a8b0cfc207f40ab5",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/RUN_C11E_E6_CHALLENGE_RUNTIME_READBACK_V1.ps1",
+                         "bytes":  6548,
+                         "sha256":  "8aa910af245ebb055789e3f0cace5506e735d52e1299f275c0b616f616dfa48f",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/c11e_e6_challenge_drill_next_gate_prepare_v1.py",
+                         "bytes":  44935,
+                         "sha256":  "927c06d275d1613364b70bc35404d703ebbce6a3293f1b048df6a3bd638436ed",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/c11e_e6_challenge_runtime_readback_execute_v1.py",
+                         "bytes":  31825,
+                         "sha256":  "df6ac0648a3df3d326d29259545891a994b407e6683bbce2057ae1a8c4fd2bab",
+                         "status":  "ADDED_POSTIMAGE_VERIFIED"
+                     }
+                 ],
+    "protected_files_before":  [
+                                   {
+                                       "path":  "AGENTS.md",
+                                       "exists":  true,
+                                       "bytes":  4181,
+                                       "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5"
+                                   },
+                                   {
+                                       "path":  "CONTINUE.md",
+                                       "exists":  false,
+                                       "bytes":  0,
+                                       "sha256":  ""
+                                   },
+                                   {
+                                       "path":  ".continue/AGENTS.md",
+                                       "exists":  false,
+                                       "bytes":  0,
+                                       "sha256":  ""
+                                   },
+                                   {
+                                       "path":  ".continue/rules/CONTINUE.md",
+                                       "exists":  true,
+                                       "bytes":  2176,
+                                       "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+                                   },
+                                   {
+                                       "path":  ".continue/rules/AGENTS.md",
+                                       "exists":  false,
+                                       "bytes":  0,
+                                       "sha256":  ""
+                                   }
+                               ],
+    "protected_files_after":  [
+                                  {
+                                      "path":  "AGENTS.md",
+                                      "exists":  true,
+                                      "bytes":  4181,
+                                      "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5"
+                                  },
+                                  {
+                                      "path":  "CONTINUE.md",
+                                      "exists":  false,
+                                      "bytes":  0,
+                                      "sha256":  ""
+                                  },
+                                  {
+                                      "path":  ".continue/AGENTS.md",
+                                      "exists":  false,
+                                      "bytes":  0,
+                                      "sha256":  ""
+                                  },
+                                  {
+                                      "path":  ".continue/rules/CONTINUE.md",
+                                      "exists":  true,
+                                      "bytes":  2176,
+                                      "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+                                  },
+                                  {
+                                      "path":  ".continue/rules/AGENTS.md",
+                                      "exists":  false,
+                                      "bytes":  0,
+                                      "sha256":  ""
+                                  }
+                              ],
+    "protected_authorities_before":  {
+                                         "c11c":  {
+                                                      "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                                      "exists":  true,
+                                                      "bytes":  796318,
+                                                      "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                                                  },
+                                         "d4_8":  {
+                                                      "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                                                      "exists":  true,
+                                                      "bytes":  12996,
+                                                      "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                                                  }
+                                     },
+    "protected_authorities_after":  {
+                                        "c11c":  {
+                                                     "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                                     "exists":  true,
+                                                     "bytes":  796318,
+                                                     "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                                                 },
+                                        "d4_8":  {
+                                                     "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                                                     "exists":  true,
+                                                     "bytes":  12996,
+                                                     "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                                                 }
+                                    },
+    "py_compile":  "PASS_3_OF_3",
+    "targeted_tests":  "PASS_27_OF_27",
+    "source_mutation":  "NONE",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED"
+}

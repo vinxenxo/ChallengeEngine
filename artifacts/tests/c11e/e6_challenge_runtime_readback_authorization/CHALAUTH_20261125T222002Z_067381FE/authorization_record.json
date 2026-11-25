@@ -1,0 +1,79 @@
+{
+    "schema":  "C11E-E6-CHALLENGE-RUNTIME-READBACK-AUTHORIZATION-V1",
+    "authorization_id":  "CHALAUTH_20261125T222002Z_067381FE",
+    "status":  "APPROVED_ONE_SHOT_TEST_ONLY",
+    "execution_authorized":  true,
+    "operator_identity":  "Vicente",
+    "approvals":  {
+                      "policy_sha256":  "7d047bef42c8d0009d55325a3883dd66a8f52a76f03e3e083ba6ac73e9d2ae28",
+                      "manifest_sha256":  "a723e5a22a4a4bcf09feee1012d65f72eff1f6e8347853bf2ab50b31bc9fd7c0",
+                      "d4_8_successor_governance":  "APPROVE_D4_8_SUCCESSOR_FOR_CHALLENGE_ONE_IMPORT_PLUS_18_RUNTIME_READBACK_ONLY_NO_MEDIA_TEST_ONLY"
+                  },
+    "governance_approval":  "APPROVE_D4_8_SUCCESSOR_FOR_CHALLENGE_ONE_IMPORT_PLUS_18_RUNTIME_READBACK_ONLY_NO_MEDIA_TEST_ONLY",
+    "final_consent":  "AUTHORIZE_E6_CHALLENGE_ONE_EDITOR_IMPORT_PLUS_18_NESTED_HEADLESS_D_CONSUMER_READBACK_NO_MEDIA_TEST_ONLY",
+    "scope":  {
+                  "selectors":  [
+                                    "CHALLENGE_001",
+                                    "CHALLENGE_002",
+                                    "CHALLENGE_004",
+                                    "CHALLENGE_005",
+                                    "CHALLENGE_006",
+                                    "CHALLENGE_007"
+                                ],
+                  "variants":  [
+                                   "A",
+                                   "B_REPEAT",
+                                   "C_CHANGED_MUSIC_SEED"
+                               ],
+                  "godot_processes_total":  19,
+                  "editor_import_processes":  1,
+                  "challenge_runtime_invocations":  18,
+                  "max_processes_per_attempt":  19,
+                  "max_concurrent_godot_processes":  1,
+                  "media_output":  false,
+                  "audio":  false,
+                  "ffmpeg":  false,
+                  "ffprobe":  false,
+                  "mux":  false,
+                  "production_dispatch":  false,
+                  "smoke18":  false,
+                  "batch_id":  false,
+                  "release_authority":  "NONE"
+              },
+    "policy_sha256":  "7d047bef42c8d0009d55325a3883dd66a8f52a76f03e3e083ba6ac73e9d2ae28",
+    "manifest_sha256":  "a723e5a22a4a4bcf09feee1012d65f72eff1f6e8347853bf2ab50b31bc9fd7c0",
+    "protected_baseline_path_snapshot":  [
+                                             {
+                                                 "path":  "AGENTS.md",
+                                                 "exists":  true,
+                                                 "bytes":  4181,
+                                                 "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5"
+                                             },
+                                             {
+                                                 "path":  "CONTINUE.md",
+                                                 "exists":  false,
+                                                 "bytes":  0,
+                                                 "sha256":  ""
+                                             },
+                                             {
+                                                 "path":  ".continue/AGENTS.md",
+                                                 "exists":  false,
+                                                 "bytes":  0,
+                                                 "sha256":  ""
+                                             },
+                                             {
+                                                 "path":  ".continue/rules/CONTINUE.md",
+                                                 "exists":  true,
+                                                 "bytes":  2176,
+                                                 "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+                                             },
+                                             {
+                                                 "path":  ".continue/rules/AGENTS.md",
+                                                 "exists":  false,
+                                                 "bytes":  0,
+                                                 "sha256":  ""
+                                             }
+                                         ],
+    "issued_utc":  "2026-11-25T22:20:02.4451446Z",
+    "one_shot":  true
+}

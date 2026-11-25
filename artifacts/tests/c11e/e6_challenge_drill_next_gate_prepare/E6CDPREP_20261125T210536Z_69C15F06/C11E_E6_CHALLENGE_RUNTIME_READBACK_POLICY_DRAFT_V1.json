@@ -1,0 +1,88 @@
+{
+  "approval_gate": "REQUIRES_SEPARATE_GOVERNANCE_SUCCESSOR_REVIEW_AND_EXACT_OPERATOR_APPROVAL_OF_POLICY_AND_MANIFEST_HASHES; THIS DRAFT DOES NOT OVERRIDE D4.8 V2",
+  "governance": {
+    "D4_8_V2": "BLOCKED_UNCHANGED",
+    "E1": "PREPARE_ONLY",
+    "dispatch": false,
+    "e6_accepted": 0,
+    "family_adapter": "NOT_CONNECTED_E1",
+    "media": false,
+    "release_authority": "NONE",
+    "renderer": "OFF",
+    "smoke18": false
+  },
+  "immutable_predecessor": {
+    "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+    "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "status": "UNCHANGED_BLOCKED"
+  },
+  "prohibited": [
+    "Godot MovieWriter",
+    "--write-movie",
+    "--audio-output",
+    "D3/D3.3 music pipeline",
+    "FFmpeg",
+    "FFprobe",
+    "audio generation",
+    "mux",
+    "media files",
+    "production dispatch",
+    "BatchId reservation",
+    "Smoke18 acceptance",
+    "release authority"
+  ],
+  "proposed_scope": {
+    "audio": false,
+    "batch_id": false,
+    "challenge_runtime_invocations": 18,
+    "editor_import_processes": 1,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "godot_processes_total": 19,
+    "max_concurrent_godot_processes": 1,
+    "max_processes_per_attempt": 19,
+    "media_output": false,
+    "mux": false,
+    "nested_probes_per_selector": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ],
+    "production_dispatch": false,
+    "renderer_release": false,
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "source_fps": 60,
+    "top_level_smoke18_rows_added": 0
+  },
+  "purpose": "Bounded Challenge D consumer runtime readback only; one isolated Godot editor import/cache pass plus 18 headless nested probes; no Smoke18 A/V output.",
+  "runtime_requirements": {
+    "editor_import_before_runtime": true,
+    "one_process_per_nested_probe": true,
+    "require_consumer_failed_false": true,
+    "require_envelope_hash_and_intent_hash_match": true,
+    "require_frames_seen_equal_canonical_total": true,
+    "require_global_script_class_cache": ".godot/global_script_class_cache.cfg",
+    "require_mount_count": 1,
+    "require_reserved_band_black_frames_equal_total": true,
+    "require_runtime_summary": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+    "required_global_classes": [
+      "VideoTimeline",
+      "FrameSnapshot",
+      "SimulationResult",
+      "ChallengeRuntimeContext",
+      "UnifiedSocialFrame",
+      "PresentationProfile",
+      "CoordinateMapper"
+    ],
+    "stop_on_first_nonzero_exit": true
+  },
+  "schema": "C11E-D4_8-CHALLENGE-RUNTIME-READBACK-SUCCESSOR-POLICY-DRAFT-V1",
+  "status": "DRAFT_NOT_APPROVED_NOT_EFFECTIVE"
+}

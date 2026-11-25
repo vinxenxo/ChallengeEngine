@@ -1,0 +1,334 @@
+{
+  "e6_accepted": 0,
+  "historical_nested_file_checks": {
+    "current_media_rehash": 0,
+    "passed": 1680,
+    "total": 1680
+  },
+  "matrix_frozen": false,
+  "release_authority": "NONE",
+  "rows": [
+    {
+      "A_B_music_seed": 840001,
+      "C_music_seed": 840002,
+      "E4C_receipt": {
+        "bytes": 83131,
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7"
+      },
+      "audio_A_C_difference": "PASS",
+      "d_composition": {
+        "frames_composed": 810,
+        "frames_expected": 810,
+        "phase_counts": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        },
+        "sampled_frame_hashes_present": true
+      },
+      "duration_seconds": 27,
+      "e6_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "family": "tracking",
+      "ffprobe": {
+        "audio": "AAC_LC_48KHZ_STEREO",
+        "av_start_delta_seconds": 0.0,
+        "video": "H264_HIGH_720x1280_YUV420P_TV_30FPS"
+      },
+      "fps": 30,
+      "media_rehash_current_run": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 630,
+        "PRE_ROLL": 90
+      },
+      "profile": "FLOWING_VECTOR",
+      "row_level_editorial_readback": {
+        "call_to_action": "Mantén la mirada en el objetivo",
+        "subtitle": "Sigue el objetivo con precisión",
+        "title": "SEGUIMIENTO VISUAL · NIVEL 2"
+      },
+      "scenario_id": "E6-DR-01",
+      "source_pins": {
+        "historical_nested_checks_passed": 280,
+        "pre_mid_post_equal": true,
+        "unique_files": 91
+      },
+      "tier": 2,
+      "total_frames": 810,
+      "video_A_C_identity": "PASS",
+      "visual_audio_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED"
+    },
+    {
+      "A_B_music_seed": 840001,
+      "C_music_seed": 840002,
+      "E4C_receipt": {
+        "bytes": 83156,
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7"
+      },
+      "audio_A_C_difference": "PASS",
+      "d_composition": {
+        "frames_composed": 690,
+        "frames_expected": 690,
+        "phase_counts": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "sampled_frame_hashes_present": true
+      },
+      "duration_seconds": 23,
+      "e6_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "family": "pursuit",
+      "ffprobe": {
+        "audio": "AAC_LC_48KHZ_STEREO",
+        "av_start_delta_seconds": 0.0,
+        "video": "H264_HIGH_720x1280_YUV420P_TV_30FPS"
+      },
+      "fps": 30,
+      "media_rehash_current_run": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "profile": "ORGANIC_BLOOM",
+      "row_level_editorial_readback": {
+        "call_to_action": "Mantén el objetivo a la vista",
+        "subtitle": "Sigue la trayectoria del objetivo en movimiento",
+        "title": "PERSECUCIÓN VISUAL · NIVEL 1"
+      },
+      "scenario_id": "E6-DR-02",
+      "source_pins": {
+        "historical_nested_checks_passed": 280,
+        "pre_mid_post_equal": true,
+        "unique_files": 91
+      },
+      "tier": 1,
+      "total_frames": 690,
+      "video_A_C_identity": "PASS",
+      "visual_audio_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED"
+    },
+    {
+      "A_B_music_seed": 840001,
+      "C_music_seed": 840002,
+      "E4C_receipt": {
+        "bytes": 83133,
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606"
+      },
+      "audio_A_C_difference": "PASS",
+      "d_composition": {
+        "frames_composed": 690,
+        "frames_expected": 690,
+        "phase_counts": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "sampled_frame_hashes_present": true
+      },
+      "duration_seconds": 23,
+      "e6_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "family": "saccade",
+      "ffprobe": {
+        "audio": "AAC_LC_48KHZ_STEREO",
+        "av_start_delta_seconds": 0.0,
+        "video": "H264_HIGH_720x1280_YUV420P_TV_30FPS"
+      },
+      "fps": 30,
+      "media_rehash_current_run": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "profile": "CIRCUIT_PULSE",
+      "row_level_editorial_readback": {
+        "call_to_action": "Localiza el objetivo en cada salto",
+        "subtitle": "Sigue los desplazamientos rápidos del objetivo",
+        "title": "MOVIMIENTOS SACÁDICOS · NIVEL 1"
+      },
+      "scenario_id": "E6-DR-03",
+      "source_pins": {
+        "historical_nested_checks_passed": 280,
+        "pre_mid_post_equal": true,
+        "unique_files": 91
+      },
+      "tier": 1,
+      "total_frames": 690,
+      "video_A_C_identity": "PASS",
+      "visual_audio_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED"
+    },
+    {
+      "A_B_music_seed": 840001,
+      "C_music_seed": 840002,
+      "E4C_receipt": {
+        "bytes": 83256,
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b"
+      },
+      "audio_A_C_difference": "PASS",
+      "d_composition": {
+        "frames_composed": 690,
+        "frames_expected": 690,
+        "phase_counts": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "sampled_frame_hashes_present": true
+      },
+      "duration_seconds": 23,
+      "e6_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "family": "peripheral_scan",
+      "ffprobe": {
+        "audio": "AAC_LC_48KHZ_STEREO",
+        "av_start_delta_seconds": 0.0,
+        "video": "H264_HIGH_720x1280_YUV420P_TV_30FPS"
+      },
+      "fps": 30,
+      "media_rehash_current_run": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "profile": "ORBITAL_RITUAL",
+      "row_level_editorial_readback": {
+        "call_to_action": "Detecta las señales sin confundir amenazas y distractores",
+        "subtitle": "Mantén la mirada en el ancla central",
+        "title": "ESCANEO PERIFÉRICO · NIVEL 1"
+      },
+      "scenario_id": "E6-DR-04",
+      "source_pins": {
+        "historical_nested_checks_passed": 280,
+        "pre_mid_post_equal": true,
+        "unique_files": 91
+      },
+      "tier": 1,
+      "total_frames": 690,
+      "video_A_C_identity": "PASS",
+      "visual_audio_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED"
+    },
+    {
+      "A_B_music_seed": 840001,
+      "C_music_seed": 840002,
+      "E4C_receipt": {
+        "bytes": 83132,
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61"
+      },
+      "audio_A_C_difference": "PASS",
+      "d_composition": {
+        "frames_composed": 810,
+        "frames_expected": 810,
+        "phase_counts": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        },
+        "sampled_frame_hashes_present": true
+      },
+      "duration_seconds": 27,
+      "e6_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "family": "tracking",
+      "ffprobe": {
+        "audio": "AAC_LC_48KHZ_STEREO",
+        "av_start_delta_seconds": 0.0,
+        "video": "H264_HIGH_720x1280_YUV420P_TV_30FPS"
+      },
+      "fps": 30,
+      "media_rehash_current_run": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 630,
+        "PRE_ROLL": 90
+      },
+      "profile": "FLOWING_VECTOR",
+      "row_level_editorial_readback": {
+        "call_to_action": "Mantén la mirada en el objetivo",
+        "subtitle": "Sigue el objetivo con precisión",
+        "title": "SEGUIMIENTO VISUAL · NIVEL 5"
+      },
+      "scenario_id": "E6-DR-05",
+      "source_pins": {
+        "historical_nested_checks_passed": 280,
+        "pre_mid_post_equal": true,
+        "unique_files": 91
+      },
+      "tier": 5,
+      "total_frames": 810,
+      "video_A_C_identity": "PASS",
+      "visual_audio_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED"
+    },
+    {
+      "A_B_music_seed": 840001,
+      "C_music_seed": 840002,
+      "E4C_receipt": {
+        "bytes": 83256,
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224"
+      },
+      "audio_A_C_difference": "PASS",
+      "d_composition": {
+        "frames_composed": 690,
+        "frames_expected": 690,
+        "phase_counts": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "sampled_frame_hashes_present": true
+      },
+      "duration_seconds": 23,
+      "e6_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "family": "peripheral_scan",
+      "ffprobe": {
+        "audio": "AAC_LC_48KHZ_STEREO",
+        "av_start_delta_seconds": 0.0,
+        "video": "H264_HIGH_720x1280_YUV420P_TV_30FPS"
+      },
+      "fps": 30,
+      "media_rehash_current_run": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "profile": "ORBITAL_RITUAL",
+      "row_level_editorial_readback": {
+        "call_to_action": "Detecta las señales sin confundir amenazas y distractores",
+        "subtitle": "Mantén la mirada en el ancla central",
+        "title": "ESCANEO PERIFÉRICO · NIVEL 5"
+      },
+      "scenario_id": "E6-DR-06",
+      "source_pins": {
+        "historical_nested_checks_passed": 280,
+        "pre_mid_post_equal": true,
+        "unique_files": 91
+      },
+      "tier": 5,
+      "total_frames": 690,
+      "video_A_C_identity": "PASS",
+      "visual_audio_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED"
+    }
+  ],
+  "schema": "C11E-E6-DRILL-REUSE-QUALIFICATION-MATRIX-DRAFT-V1",
+  "source_audit_report_sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b",
+  "source_hydration_report_sha256": "11f0eeba941f4740759132b3ba984eecf80c68a69aad27fe605a81a4ff8f5a77",
+  "source_pins": {
+    "pre_mid_post_consistent": true,
+    "unique_files": 91
+  },
+  "status": "PASS_SIX_E4C_REUSE_CANDIDATES_NOT_E6_ACCEPTED",
+  "timebase_decision": {
+    "path": "docs/current/e/C11E_E4C_DRILL_COMPOSITION_OPERATOR_DECISION_RECORD_20261112_V2.json",
+    "runtime_authority": false,
+    "sha256": "bceef9a22c27447ccbef5487339c25626e4cb4c5d32509809b832411655914e8",
+    "status": "APPROVED_DESIGN_TIMEBASE_ONLY_NOT_RUNTIME_AUTHORITY"
+  },
+  "timebase_disposition": "APPROVED_DESIGN_TIMEBASE_ONLY_NOT_RUNTIME_AUTHORITY",
+  "timebase_proposal_sha256": "44ab3b0fa09a6f7d42cd8cf2f1122cada6cbffe16a7a6b53c2af5e88d5daddc8"
+}

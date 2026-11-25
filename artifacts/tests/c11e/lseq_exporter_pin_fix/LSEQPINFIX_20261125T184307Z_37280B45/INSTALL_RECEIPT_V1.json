@@ -1,0 +1,150 @@
+{
+    "schema":  "C11E-LSEQ-EXPORTER-PIN-FIX-INSTALL-RECEIPT-V1",
+    "run_id":  "LSEQPINFIX_20261125T184307Z_37280B45",
+    "status":  "PASS_REPLACE_EXACT_WRAPPER_ADD_ONLY_DOCS_PROTECTED_BASELINE_VERIFIED",
+    "package_id":  "C11E_LSEQ_EXPORTER_PIN_FIX_V2_20261125",
+    "package_manifest_sha256":  "6337e99dc30bf64509259e20ebe1d715169a07fac8352b2f3dd8f46884f262c9",
+    "installer_sha256":  "8d4496cf32b1349bcb4cfdd989c64ff6ddfba06dbcc01cc3dc3cba8054fa5650",
+    "v2_install_receipt_sha256":  "b746ee991977ae0e21f10b5ae6ea38c774aa9e0fd92ef3ce274081f18ac1e8c2",
+    "old_wrapper_sha256":  "a0001a5642a0e37741256544107b45a10fd0e55543cc1623e83a44ed6794079b",
+    "new_wrapper_sha256":  "878d80838fb1702cf25e3e743e680c07f97c56d6b8fde7ce17811c63acb21737",
+    "external_python_exporter_sha256":  "bf3ec1c0eb9f4de445cc40fe5b75ebef302cba39894fb92600a57313d6467442",
+    "add_only_count":  12,
+    "replace_exact_count":  1,
+    "installed_files":  [
+                            {
+                                "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261125_V15.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1496,
+                                "sha256":  "ab8874462d608e9ec9177aad512730652a518ecdca107d3ab9bc79a61b91a565",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_E6_NEXT_GATES_20261125_V35.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1800,
+                                "sha256":  "8ad45b506125308a580c450f9dd40f3331c9dfce81338d9901953538019b0963",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261125_V45.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1294,
+                                "sha256":  "5128d7cd7da7c72ed8e0d3b02d4e6726c2d1dc76b36d413067efdcfa28b99b7c",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261125_V14.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1184,
+                                "sha256":  "6d4440de64af9488ca16a758489f4c860d9e095640d9edabe2e8c0a14ae99a78",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_INSTALLER_INCIDENT_REGISTER_20261125_V86.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1314,
+                                "sha256":  "cf97e7397a3ff93f6b1bbdefde8ee91e3c9cb3fc0f99ded14f97bafee236ef08",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/current/e/C11E_LSEQ_EXPORTER_PIN_REPAIR_20261125_V2.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1831,
+                                "sha256":  "07ab8fd63f1170819e8ecaee7546c3780d4c471dc9cd78b67b013c8f646ac057",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/master-prompts/C11E_CONTINUATION_MASTER_PROMPT_20261125_V12.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1280,
+                                "sha256":  "285180854a37d1b1907890dc18b881fb33b95d71c1c77785ccf833254a9933c9",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/master-prompts/C11E_CONTINUATION_RULES_20261125_V23.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1151,
+                                "sha256":  "8d7bd1f926a98296aa1b798c7055df710fad2dfafee436f2a168989df4c9ee27",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261125_V12.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1151,
+                                "sha256":  "703fedd4760d0b6fb44842b4a7a17a40deb2445e9b739e451a2ff0c6a3ae0052",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261125_V31.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  2623,
+                                "sha256":  "673d8af465531b1abf6c15e2d2db9766896d58939e7c4d8184f15166b1629db8",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261125_V12.md",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1016,
+                                "sha256":  "2a1f2dd6cc30d4d731a97e18f898b6d40a5b85968f69393041108f2f855dd386",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "tests/test_lseq_exporter_wrapper_pin_v2.py",
+                                "action":  "ADD_ONLY",
+                                "bytes":  1914,
+                                "sha256":  "06800ac21fd0d4f392692efea695fb0ce9f815405e4f8fc7e6f9cad01757fcb5",
+                                "status":  "PASS"
+                            },
+                            {
+                                "path":  "tools/c11d/d9/RUN_C11E_E6_LSEQ_EVIDENCE_EXPORT_V1.ps1",
+                                "action":  "REPLACE_EXACT",
+                                "bytes":  1625,
+                                "sha256":  "878d80838fb1702cf25e3e743e680c07f97c56d6b8fde7ce17811c63acb21737",
+                                "status":  "PASS"
+                            }
+                        ],
+    "protected_baseline_files":  [
+                                     {
+                                         "path":  "AGENTS.md",
+                                         "present":  true,
+                                         "pre_sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                         "post_sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\rules\\CONTINUE.md",
+                                         "present":  true,
+                                         "pre_sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                         "post_sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\rules\\AGENTS.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  ".continue\\AGENTS.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     },
+                                     {
+                                         "path":  "CONTINUE.md",
+                                         "present":  false,
+                                         "pre_sha256":  null,
+                                         "post_sha256":  null,
+                                         "status":  "UNCHANGED"
+                                     }
+                                 ],
+    "c11c_frozen_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "source_mutation":  "NONE",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}
