@@ -1,0 +1,49 @@
+{
+  "schema": "C11E-E6-L4-QIMAGE-RECOVERY-SELECTOR-RECEIPT-V1",
+  "status": "PASS_QIMAGE_COMPOSITION_PENDING_OPERATOR_VISUAL_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-04",
+    "family_id": "c11c_living_particles_v1",
+    "grammar_id": "swarm",
+    "gameplay_seed": 100016,
+    "music_seed": 500016,
+    "duration_seconds": 20,
+    "fps": 30,
+    "r1p_index": 16,
+    "origin": "R1V",
+    "r1p_receipt_sha256": "c6ad01b6cac403a8d08e1240dccdb664fb524caadab3ad208bf5f4d69008ae5a",
+    "scene_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd"
+  },
+  "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+  "source": {
+    "rgb24_sha256": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099",
+    "png_sha256": "12d12a1a5191942381ad50114890103a753d10668014351b7e7a1cac857831b5",
+    "metadata_sha256": "013b6098f6c110733fd13c41632cf1bd9e0f3722f2214028170a8ac8f0e48798",
+    "bytes": 2764800
+  },
+  "composite": {
+    "rgb24_sha256": "aa7f3cbb4542bb0d3b5d86d79e9edcacbaa0509b57bf3df64f776efaa09089e3",
+    "png_sha256": "6d5906f3c8daed44d5bb8a6fab8ab71712cd18f0f1b6382553e00a7b2a42dc07",
+    "bytes": 2764800,
+    "width": 720,
+    "height": 1280,
+    "stride": 2160
+  },
+  "geometry": {
+    "content_rect": [
+      108,
+      192,
+      504,
+      896
+    ],
+    "reserved_bands_black": true,
+    "side_gutters_black": true
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform": false,
+  "colorimetry": "UNDECLARED",
+  "source_immutable": true,
+  "godot_processes": 0,
+  "qimage_compositions_total": 4
+}

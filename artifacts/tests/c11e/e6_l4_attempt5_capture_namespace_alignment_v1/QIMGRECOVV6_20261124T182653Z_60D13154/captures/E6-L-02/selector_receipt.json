@@ -1,0 +1,49 @@
+{
+  "schema": "C11E-E6-L4-QIMAGE-RECOVERY-SELECTOR-RECEIPT-V1",
+  "status": "PASS_QIMAGE_COMPOSITION_PENDING_OPERATOR_VISUAL_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-02",
+    "family_id": "c11c_geometric_waves_v1",
+    "grammar_id": "harmonic_membrane",
+    "gameplay_seed": 100001,
+    "music_seed": 500001,
+    "duration_seconds": 23,
+    "fps": 30,
+    "r1p_index": 1,
+    "origin": "R1V",
+    "r1p_receipt_sha256": "aee4ce82d046ea20c1caf4a46029f02d9562b161fb4398c2e91c78998d7cd444",
+    "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd"
+  },
+  "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+  "source": {
+    "rgb24_sha256": "9f9464f78259426f726cecc59871428e8c2cebde621032cfa34f673f2e474700",
+    "png_sha256": "231549e07fd4f61607d9fbd4e70e921d70424e13a504dfe1ef10fa86dcda01dd",
+    "metadata_sha256": "8c413c1067bd7463825fc2ee61e8f629dcbedab7215d17d48c604424b98124f8",
+    "bytes": 2764800
+  },
+  "composite": {
+    "rgb24_sha256": "86022df7144fcb520ca156ff2b2f8fe06bf4571d9b57e80e80ee2ae46c8f2358",
+    "png_sha256": "4220807d2945bc3676fa085f8565b028cb7696b2897c508795b734f55ea68628",
+    "bytes": 2764800,
+    "width": 720,
+    "height": 1280,
+    "stride": 2160
+  },
+  "geometry": {
+    "content_rect": [
+      108,
+      192,
+      504,
+      896
+    ],
+    "reserved_bands_black": true,
+    "side_gutters_black": true
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform": false,
+  "colorimetry": "UNDECLARED",
+  "source_immutable": true,
+  "godot_processes": 0,
+  "qimage_compositions_total": 2
+}

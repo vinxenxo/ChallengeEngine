@@ -1,0 +1,56 @@
+{
+  "schema": "C11E-E6-L4-QIMAGE-RECOVERY-AUTHORIZATION-V1",
+  "record_id": "C11E_E6_L4_EXECUTION_AUTHORIZATION_RECORD_ATTEMPT5_QIMAGE_RECOVERY_V6",
+  "created_at_utc": "2026-11-24T18:26:53.389294Z",
+  "operator_identity": "Vicente",
+  "execution_authorized": true,
+  "scope": {
+    "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+    "qimage_output_namespace": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1",
+    "source_capture_authorization_sha256": "bd635c636de505771c64b069866766e1eebebc63f339bdba0a1cee749ccdb7f2",
+    "selector_ids": [
+      "E6-L-01",
+      "E6-L-02",
+      "E6-L-03",
+      "E6-L-04",
+      "E6-L-05",
+      "E6-L-06"
+    ],
+    "frame_index": 0,
+    "godot_processes": 0,
+    "qimage_compositions": 6,
+    "historical_mp4_decode": false,
+    "color_transform": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "audio": false,
+    "mux": false,
+    "dispatch": false,
+    "batch_id": false,
+    "smoke18": false,
+    "e6_acceptance": false,
+    "release_authority": "NONE"
+  },
+  "approvals": {
+    "successor_policy": {
+      "status": "APPROVED",
+      "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_SUCCESSOR_POLICY_DRAFT_V4.json",
+      "sha256": "1027b4482ddc2ba0824b00941ec2688f2b34b7e0670addfb23d2e7602fd27535"
+    },
+    "exact_execution_manifest": {
+      "status": "APPROVED",
+      "path": "definitions/c11e/test_only/C11E_E6_L4_LOOP_SIX_SELECTOR_EXECUTION_MANIFEST_DRAFT_V4.json",
+      "sha256": "9b0a5b071276e00c81d0cfa883185f2fd583ccd21b4eefeb379e9a064034fb7e"
+    }
+  },
+  "source_frame_sha256s": {
+    "E6-L-01": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03",
+    "E6-L-02": "9f9464f78259426f726cecc59871428e8c2cebde621032cfa34f673f2e474700",
+    "E6-L-03": "677f5c87206da9afed4583ffa776a806ef53ec0ecd8bf3edb3218d1b839ae991",
+    "E6-L-04": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099",
+    "E6-L-05": "8aa66ead04b1e279766b69331193729452d342992bab9a96f0b8ece1f7aac710",
+    "E6-L-06": "1750c82df141400468cacb3a5be7dadc9202d10393eba5993995387d0da6d16c"
+  },
+  "predecessor_v5_authorization_sha256": "bd635c636de505771c64b069866766e1eebebc63f339bdba0a1cee749ccdb7f2",
+  "purpose": "QIMAGE_ONLY_REUSE_OF_ALREADY_COMPLETED_SIX_SUBVIEWPORT_FRAME_ZERO_CAPTURES_NO_GODOT_RELAUNCH"
+}

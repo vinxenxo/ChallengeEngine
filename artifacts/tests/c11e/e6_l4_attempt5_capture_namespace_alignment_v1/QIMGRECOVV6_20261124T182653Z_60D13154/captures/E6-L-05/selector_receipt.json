@@ -1,0 +1,49 @@
+{
+  "schema": "C11E-E6-L4-QIMAGE-RECOVERY-SELECTOR-RECEIPT-V1",
+  "status": "PASS_QIMAGE_COMPOSITION_PENDING_OPERATOR_VISUAL_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-05",
+    "family_id": "c11c_sacred_symmetry_v1",
+    "grammar_id": "astrolabe",
+    "gameplay_seed": 100011,
+    "music_seed": 500011,
+    "duration_seconds": 23,
+    "fps": 30,
+    "r1p_index": 11,
+    "origin": "R1V",
+    "r1p_receipt_sha256": "44d15e63ca6bfc976e8aa9326eb6add7f0f18381da3ecd706bb66974959c18f3",
+    "scene_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd"
+  },
+  "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+  "source": {
+    "rgb24_sha256": "8aa66ead04b1e279766b69331193729452d342992bab9a96f0b8ece1f7aac710",
+    "png_sha256": "7aedea0e0094332710a80557f95d709b3eb4569ca0a9dde2b5589d07e67aa6c0",
+    "metadata_sha256": "6b5e13840fba51f6a1099f6237193091468b67ab7a329d5c039c78d74bd6afbd",
+    "bytes": 2764800
+  },
+  "composite": {
+    "rgb24_sha256": "58b0d9b6bf0c91b079e3eb66797569c0ede05944359ed43bed3be58840355daa",
+    "png_sha256": "c9a5d24a301a027f73ed29394dd31ec20acdcbce0960e10b8fb03b0ac0236789",
+    "bytes": 2764800,
+    "width": 720,
+    "height": 1280,
+    "stride": 2160
+  },
+  "geometry": {
+    "content_rect": [
+      108,
+      192,
+      504,
+      896
+    ],
+    "reserved_bands_black": true,
+    "side_gutters_black": true
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform": false,
+  "colorimetry": "UNDECLARED",
+  "source_immutable": true,
+  "godot_processes": 0,
+  "qimage_compositions_total": 5
+}

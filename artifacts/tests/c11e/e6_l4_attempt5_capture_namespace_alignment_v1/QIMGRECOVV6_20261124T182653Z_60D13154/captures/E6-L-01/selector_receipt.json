@@ -1,0 +1,49 @@
+{
+  "schema": "C11E-E6-L4-QIMAGE-RECOVERY-SELECTOR-RECEIPT-V1",
+  "status": "PASS_QIMAGE_COMPOSITION_PENDING_OPERATOR_VISUAL_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-01",
+    "family_id": "c11c_fractal_bloom_v1",
+    "grammar_id": "radial_bloom",
+    "gameplay_seed": 100006,
+    "music_seed": 500006,
+    "duration_seconds": 22,
+    "fps": 30,
+    "r1p_index": 6,
+    "origin": "R1V",
+    "r1p_receipt_sha256": "ae2c4e61c8cac93af28872fe46037d178f15d6fb96c7e30ed2d90be9144c303c",
+    "scene_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd"
+  },
+  "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+  "source": {
+    "rgb24_sha256": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03",
+    "png_sha256": "39ae0a4df012faf1b2fd087443ccadf963bb59610affc2756c1732fa42669908",
+    "metadata_sha256": "cc9f4ecc3410f5af3daed59cfd814c56765a8c115c8855d886d4942f9d38d875",
+    "bytes": 2764800
+  },
+  "composite": {
+    "rgb24_sha256": "d029c31de5d81335b3026ac7d85c902ddfd00d3b1b44a02d0991c5eab28a7b66",
+    "png_sha256": "6e2039590b086d0c93f66f848be833175618606368ecba14f7b1e200cb5e333c",
+    "bytes": 2764800,
+    "width": 720,
+    "height": 1280,
+    "stride": 2160
+  },
+  "geometry": {
+    "content_rect": [
+      108,
+      192,
+      504,
+      896
+    ],
+    "reserved_bands_black": true,
+    "side_gutters_black": true
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform": false,
+  "colorimetry": "UNDECLARED",
+  "source_immutable": true,
+  "godot_processes": 0,
+  "qimage_compositions_total": 1
+}

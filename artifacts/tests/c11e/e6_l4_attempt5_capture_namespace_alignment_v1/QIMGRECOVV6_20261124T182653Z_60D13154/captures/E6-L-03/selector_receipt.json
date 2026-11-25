@@ -1,0 +1,49 @@
+{
+  "schema": "C11E-E6-L4-QIMAGE-RECOVERY-SELECTOR-RECEIPT-V1",
+  "status": "PASS_QIMAGE_COMPOSITION_PENDING_OPERATOR_VISUAL_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-03",
+    "family_id": "c11c_invisible_forces_v1",
+    "grammar_id": "dipole_field",
+    "gameplay_seed": 100021,
+    "music_seed": 500021,
+    "duration_seconds": 22,
+    "fps": 30,
+    "r1p_index": 21,
+    "origin": "R1V",
+    "r1p_receipt_sha256": "54d69c33bcbfcd8bee62c4c80b053319252d63bfdfa7b1d139ded3d71920aec8",
+    "scene_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd"
+  },
+  "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+  "source": {
+    "rgb24_sha256": "677f5c87206da9afed4583ffa776a806ef53ec0ecd8bf3edb3218d1b839ae991",
+    "png_sha256": "344db6e3f04e4cfc06931f06d4bd7048b42d68986b84052ba3af568f74ab278d",
+    "metadata_sha256": "1cb78d5d8524569b37ae2fa47ef567563451def47a3a3f2848dc155e805b499a",
+    "bytes": 2764800
+  },
+  "composite": {
+    "rgb24_sha256": "cea0afcf0d4c9dfcaaa2c96c5d27f5bfd9ddb271c2408e2de60ab09905e716ff",
+    "png_sha256": "f333db37234b3d47ec60775d806265de58246b964ae66f365eca1a96d3dd4872",
+    "bytes": 2764800,
+    "width": 720,
+    "height": 1280,
+    "stride": 2160
+  },
+  "geometry": {
+    "content_rect": [
+      108,
+      192,
+      504,
+      896
+    ],
+    "reserved_bands_black": true,
+    "side_gutters_black": true
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform": false,
+  "colorimetry": "UNDECLARED",
+  "source_immutable": true,
+  "godot_processes": 0,
+  "qimage_compositions_total": 3
+}

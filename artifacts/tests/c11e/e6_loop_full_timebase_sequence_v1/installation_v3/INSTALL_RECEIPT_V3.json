@@ -1,0 +1,95 @@
+{
+    "schema":  "C11E-E6-LOOP-FULL-TIMEBASE-INSTALL-RECEIPT-V3",
+    "status":  "PASS_ADD_ONLY",
+    "package_id":  "C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_OVERLAY_V3",
+    "package_manifest_sha256":  "a7dda473744e4fabca6cca508b94d59bbf1d540aa8b4c4de9999b1de2033f5e7",
+    "payload_count":  16,
+    "payload":  [
+                    {
+                        "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_AUTHORIZATION_TEMPLATE_V1.json",
+                        "bytes":  1647,
+                        "sha256":  "2dd5500ba9803708d707999d2d35faecea202d63060a70ff539a2a9980b9258f"
+                    },
+                    {
+                        "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json",
+                        "bytes":  12539,
+                        "sha256":  "c25c2b46e189ead5dd96f8f851e3725b0270b108468fd5dbeee0395c4114a60f"
+                    },
+                    {
+                        "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_SUCCESSOR_POLICY_DRAFT_V1.json",
+                        "bytes":  8877,
+                        "sha256":  "4ad700c07ac6061b9ceff329cf30fb9ad88b843d98ee319bc2d3d33ccbb7d231"
+                    },
+                    {
+                        "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261124_V5.md",
+                        "bytes":  3744,
+                        "sha256":  "a46ceb0b851a55e8a57765c2ea6323258127f7fc508803578e131ed173ffddee"
+                    },
+                    {
+                        "path":  "docs/current/e/C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V3_RUNBOOK.md",
+                        "bytes":  3484,
+                        "sha256":  "162e58f28627f8cdfc600b4f8b6472c2b6f9b8fd09b27c540f8e964bcd1793fb"
+                    },
+                    {
+                        "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V5.md",
+                        "bytes":  2637,
+                        "sha256":  "962e4f7d55d606dc17d72fc33dfe751654b00f0cb3d8e71c4f6e271f24821384"
+                    },
+                    {
+                        "path":  "docs/current/e/C11E_LOOP_SEQUENCE_INCIDENT_REGISTER_20261124_V3.md",
+                        "bytes":  1943,
+                        "sha256":  "fb68bbe2340b37d9bb10b0740a0c56dae0a053f6bba3f8ae6ac97e80069beefa"
+                    },
+                    {
+                        "path":  "docs/current/e/C11E_MASTER_HANDOVER_20261124_V22.md",
+                        "bytes":  3959,
+                        "sha256":  "7b9c0e2adf052b25c638a7f14d6fa54a3cfe93587f31469c21f6c825c98c0b6f"
+                    },
+                    {
+                        "path":  "docs/master-prompts/C11E_CONTINUATION_MASTER_PROMPT_20261124_V3.md",
+                        "bytes":  2283,
+                        "sha256":  "6ce11e1e1b35eb2c064989ddf7523eec6bb12ddff4607830f7b426be3d190bc3"
+                    },
+                    {
+                        "path":  "docs/master-prompts/C11E_FIRST_PROMPT_20261124_V3.md",
+                        "bytes":  1643,
+                        "sha256":  "540fe519a016d0e171248c0d66ff4a8ccd846ddd80884ccaa22cf42ba0ed4fbb"
+                    },
+                    {
+                        "path":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261124_V3.md",
+                        "bytes":  1795,
+                        "sha256":  "27489ed1f0b08e723834a0e96b0aa0404b199616c42cbba6daae2df131068fb5"
+                    },
+                    {
+                        "path":  "tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py",
+                        "bytes":  11446,
+                        "sha256":  "de6bf59dc5ef22435de736c53b95478572a35d2cafaa19dbf155e08f4f01a317"
+                    },
+                    {
+                        "path":  "tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1",
+                        "bytes":  7851,
+                        "sha256":  "e4f771e695fddafbb850a37fdda9b8b2a8ac4e4b53ea6556edde175ccf14b411"
+                    },
+                    {
+                        "path":  "tools/c11d/d9/RUN_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1",
+                        "bytes":  2650,
+                        "sha256":  "6d7c2646dbfd4b906ceb99c4cba5b8243c0babfe753773042b42707df56dc747"
+                    },
+                    {
+                        "path":  "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1.py",
+                        "bytes":  61073,
+                        "sha256":  "4fc80f773a2aa3633e6ec62189d6761d7158901ef20f29042207b98106b4d9b3"
+                    },
+                    {
+                        "path":  "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+                        "bytes":  18523,
+                        "sha256":  "80d11fd3685cf374bac8edd84df9e48ad9b9345b852658165b32eec86e69be59"
+                    }
+                ],
+    "protected_anchors":  "PASS_6_OF_6",
+    "tests":  "PASS_39_OF_39",
+    "writes":  "ADD_ONLY_NO_REPLACEMENT",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}

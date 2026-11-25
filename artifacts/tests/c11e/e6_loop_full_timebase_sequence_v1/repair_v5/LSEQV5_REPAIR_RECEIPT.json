@@ -1,0 +1,43 @@
+{
+    "schema":  "C11E-E6-LOOP-SEQUENCE-REPAIR-RECEIPT-V1",
+    "status":  "PASS_CONTROLLED_REPAIR",
+    "package_manifest_sha256":  "98bba4d67c5a6f5e86bf6c551096bf75fa9c09cb97d086b0034a2ccbd4bc5873",
+    "targeted_regression_tests":  "PASS_3_OF_3",
+    "prior_39_tests":  "NOT_REPEATED_ACCEPTED",
+    "replacements":  [
+                         {
+                             "path":  "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1.py",
+                             "sha256":  "54a704c46819c7538f7e5b8af3055be052ed89f02cecfc60763c96452918c86f",
+                             "bytes":  61580
+                         },
+                         {
+                             "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json",
+                             "sha256":  "834cf1608d3709ae3492b26a7c43f7fde888804504a0a0c4bd5a9ec0a76ae9e0",
+                             "bytes":  12539
+                         },
+                         {
+                             "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_SUCCESSOR_POLICY_DRAFT_V1.json",
+                             "sha256":  "2ea0a255c1726d27e2b993b6f0d44fa97d372cbf4edeab329f44040a562ca501",
+                             "bytes":  8877
+                         },
+                         {
+                             "path":  "tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py",
+                             "sha256":  "f52997e65b555173d70cd75f62c6efe548a0901e2ebfde65e93223cdcc79e362",
+                             "bytes":  12939
+                         }
+                     ],
+    "documents_added":  8,
+    "archived_preimages_and_authorization":  6,
+    "archived_authorization_sha256":  "f9758af2554b5d7e2abe805e81004c2c7f5302cf49a44d68cd9180a797071656",
+    "archived_authorization_consumed":  false,
+    "new_policy_sha256":  "2ea0a255c1726d27e2b993b6f0d44fa97d372cbf4edeab329f44040a562ca501",
+    "new_execution_manifest_sha256":  "834cf1608d3709ae3492b26a7c43f7fde888804504a0a0c4bd5a9ec0a76ae9e0",
+    "godot_invocations":  0,
+    "qimage_compositions":  0,
+    "media_created":  false,
+    "C11C":  "UNCHANGED",
+    "D4_8":  "UNCHANGED_BLOCKED",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}
