@@ -1,0 +1,359 @@
+{
+  "schema": "C11E-E6-LOOP-FULL-TIMEBASE-EXECUTION-MANIFEST-V1",
+  "status": "DRAFT_UNARMED_EXACT_HASH_APPROVALS_PENDING",
+  "execution_authorized": false,
+  "manifest_id": "C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1",
+  "scope_id": "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
+  "purpose": "TEST_ONLY full-duration direct C11C scene sequence capture with a separate headless GDScript parse-only preflight before one-shot authorization consumption, followed by the existing D-owned pinned QImage frame compositor; PNG sequences only.",
+  "selectors": [
+    {
+      "selector_id": "E6-L-01",
+      "family_id": "c11c_fractal_bloom_v1",
+      "grammar_id": "radial_bloom",
+      "gameplay_seed": 100006,
+      "music_seed": 500006,
+      "duration_seconds": 22,
+      "fps": 30,
+      "frame_count": 660,
+      "pts_step": 512,
+      "time_base": "1/15360",
+      "r1p_index": 6,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd",
+      "renderer_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomRenderer.gd"
+    },
+    {
+      "selector_id": "E6-L-02",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "harmonic_membrane",
+      "gameplay_seed": 100001,
+      "music_seed": 500001,
+      "duration_seconds": 23,
+      "fps": 30,
+      "frame_count": 690,
+      "pts_step": 512,
+      "time_base": "1/15360",
+      "r1p_index": 1,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+      "renderer_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd"
+    },
+    {
+      "selector_id": "E6-L-03",
+      "family_id": "c11c_invisible_forces_v1",
+      "grammar_id": "dipole_field",
+      "gameplay_seed": 100021,
+      "music_seed": 500021,
+      "duration_seconds": 22,
+      "fps": 30,
+      "frame_count": 660,
+      "pts_step": 512,
+      "time_base": "1/15360",
+      "r1p_index": 21,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd",
+      "renderer_path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesRenderer.gd"
+    },
+    {
+      "selector_id": "E6-L-04",
+      "family_id": "c11c_living_particles_v1",
+      "grammar_id": "swarm",
+      "gameplay_seed": 100016,
+      "music_seed": 500016,
+      "duration_seconds": 20,
+      "fps": 30,
+      "frame_count": 600,
+      "pts_step": 512,
+      "time_base": "1/15360",
+      "r1p_index": 16,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd",
+      "renderer_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesRenderer.gd"
+    },
+    {
+      "selector_id": "E6-L-05",
+      "family_id": "c11c_sacred_symmetry_v1",
+      "grammar_id": "astrolabe",
+      "gameplay_seed": 100011,
+      "music_seed": 500011,
+      "duration_seconds": 23,
+      "fps": 30,
+      "frame_count": 690,
+      "pts_step": 512,
+      "time_base": "1/15360",
+      "r1p_index": 11,
+      "origin": "R1V",
+      "scene_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd",
+      "renderer_path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryRenderer.gd"
+    },
+    {
+      "selector_id": "E6-L-06",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "interference_plane",
+      "gameplay_seed": 100002,
+      "music_seed": 500002,
+      "duration_seconds": 23,
+      "fps": 30,
+      "frame_count": 690,
+      "pts_step": 512,
+      "time_base": "1/15360",
+      "r1p_index": 2,
+      "origin": "LOOP22",
+      "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+      "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+      "renderer_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd"
+    }
+  ],
+  "sequence_contract": {
+    "selector_count": 6,
+    "total_frames": 3990,
+    "fps": 30,
+    "pts_start": 0,
+    "pts_step": 512,
+    "time_base": "1/15360",
+    "pts_end_by_selector": {
+      "E6-L-01": 337408,
+      "E6-L-02": 352768,
+      "E6-L-03": 337408,
+      "E6-L-04": 306688,
+      "E6-L-05": 352768,
+      "E6-L-06": 352768
+    },
+    "frame_duration_ticks": 512,
+    "source_capture": "C11C scene direct SubViewport; manual per-frame driver",
+    "frame_order": "0..frame_count-1; strict ascending; no dropping or duplication"
+  },
+  "source_closure": {
+    "manifest_path": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3/project_closure_manifest.json",
+    "manifest_sha256": "2173bfa58e1cc9981ecebe49c46786e40c02533df53b384ca9c9ca16e8717188",
+    "manifest_bytes": 15380,
+    "member_count": 59,
+    "copy_mode": "verified copy to invocation-owned temporary Godot project; no source checkout edits",
+    "source_closure_receipt_path": "artifacts/tests/c11e/e6_loop_source_closure_v2/E6LOOPSRCV2_20261120T073829Z_F66E421D/C11E_E6_LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+    "source_closure_receipt_sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+    "source_closure_receipt_bytes": 61412
+  },
+  "protected_pins": {
+    "c11c_frozen_manifest": {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "bytes": 796318
+    },
+    "d4_8_v2": {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "bytes": 12996
+    },
+    "l4_visual_acceptance": {
+      "path": "artifacts/tests/c11e/e6_l4_visual_review_closeout/L4_VISUAL_ACCEPTANCE_V1.json",
+      "sha256": "140ff35c3aaa90c4995751700b93490a5f51bbd6cd5f2ae7bc5ebbea932c18e3",
+      "bytes": 12873
+    },
+    "qimage_module": {
+      "path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+      "sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+      "bytes": 6483
+    },
+    "godot_executable": {
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "bytes": 179589128,
+      "version_token": "4.7.1.stable.mono.official.a13da4feb"
+    }
+  },
+  "capture_script": {
+    "path": "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+    "sha256": "f7faa999f2136749b81c2e48501dd55a7160d9f083118d79b4add80d70671f89",
+    "bytes": 18766,
+    "manual_frame_driver": true,
+    "source_root_process_disabled": true,
+    "editorial_frame_index_driven": true
+  },
+  "python_runner": {
+    "path": "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1.py",
+    "sha256": "1a4fe1dd0f5de3c53e5b6eebedb3f1ad9c222aad79a912e4aba530891535c4d3",
+    "bytes": 63592,
+    "python_version": "3.13.14",
+    "pyside6_version": "6.11.2"
+  },
+  "authorization_template": {
+    "path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_AUTHORIZATION_TEMPLATE_V1.json",
+    "sha256": "e4eff4562afcfed2594684c9511b3bc66f0f6ba9acb5d7fc3be3aaf192bd3922",
+    "bytes": 1647
+  },
+  "execution_processes": {
+    "godot_invocation_limit": 3,
+    "subprocess_shell": false,
+    "invocations": [
+      {
+        "id": "godot_import",
+        "argv": [
+          "<GODOT_EXE>",
+          "--headless",
+          "--editor",
+          "--path",
+          "<TEMP_PROJECT>",
+          "--import",
+          "--quit"
+        ],
+        "timeout_seconds": 300
+      },
+      {
+        "id": "godot_script_check",
+        "argv": [
+          "<GODOT_EXE>",
+          "--headless",
+          "--path",
+          "<TEMP_PROJECT>",
+          "--script",
+          "res://tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+          "--check-only",
+          "--verbose"
+        ],
+        "timeout_seconds": 300
+      },
+      {
+        "id": "godot_capture",
+        "argv": [
+          "<GODOT_EXE>",
+          "--path",
+          "<TEMP_PROJECT>",
+          "--script",
+          "res://tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+          "--display-driver",
+          "windows",
+          "--rendering-method",
+          "gl_compatibility",
+          "--audio-driver",
+          "Dummy",
+          "--windowed",
+          "--resolution",
+          "320x240",
+          "--verbose",
+          "--log-file",
+          "<CAPTURE_LOG>"
+        ],
+        "timeout_seconds": 14400
+      }
+    ],
+    "python_qimage_composition_in_process": true
+  },
+  "capture_render_context": {
+    "headless_capture": false,
+    "display_driver": "windows",
+    "rendering_method": "gl_compatibility",
+    "audio_driver": "Dummy",
+    "windowed": true,
+    "resolution": "320x240",
+    "provenance": {
+      "evidence_archive": "e6_l4_attempt5_capture_namespace_alignment_v1.zip",
+      "evidence_archive_sha256": "fe3d1faa789cd4af6bfc41f5d5f67376cb7973a32502933355f19e667829b231",
+      "launch_record_member": "e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3/godot_capture_launch.json",
+      "launch_record_sha256": "80970fd0f1c98681db0a622f1d0fabf39d723251768af797c7e47020daa41a4e"
+    }
+  },
+  "qimage_contract": {
+    "module_path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+    "module_sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+    "api": "compose_rgb24_image(source_rgb24, source_width, source_height)",
+    "api_call_count": 3990,
+    "input": {
+      "width": 720,
+      "height": 1280,
+      "pixel_format": "RGB24",
+      "stride": 2160,
+      "bytes": 2764800
+    },
+    "output": {
+      "width": 720,
+      "height": 1280,
+      "pixel_format": "RGB24",
+      "stride": 2160,
+      "bytes": 2764800
+    },
+    "resampler": "QImage_SmoothTransformation",
+    "geometry": {
+      "content_rect": [
+        108,
+        192,
+        504,
+        896
+      ],
+      "header_band": [
+        0,
+        0,
+        720,
+        192
+      ],
+      "footer_band": [
+        0,
+        1088,
+        720,
+        192
+      ],
+      "side_gutters_black": true
+    },
+    "per_frame_controls": [
+      "QImage decoded RGB24 bytes exactly equal Godot Image.convert(FORMAT_RGB8) source hash",
+      "output PNG decode RGB24 bytes equal compositor buffer",
+      "reserved bands and gutters exactly black"
+    ]
+  },
+  "frame_zero_regression": {
+    "per_selector_source_rgb24_and_composite_rgb24_must_equal_L4_VISUAL_ACCEPTANCE_V1": true,
+    "selector_count": 6,
+    "mismatch_action": "fail closed; preserve partial evidence; no retry under consumed authorization"
+  },
+  "output": {
+    "root": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/<RUN_ID>",
+    "source_png_frames": 3990,
+    "composited_png_frames": 3990,
+    "format": "PNG image sequences; lossless still frames",
+    "contains_mp4": false,
+    "contains_audio": false,
+    "contains_raw_rgb24_sidecar_per_frame": false,
+    "contains_jsonl_frame_manifests": true,
+    "contains_selector_receipts": true
+  },
+  "storage_preflight": {
+    "minimum_free_bytes": 34359738368,
+    "minimum_free_gib": 32,
+    "measured_before_authorization_consumption": true
+  },
+  "timeouts": {
+    "capture_seconds": 14400,
+    "import_seconds": 300,
+    "script_check_seconds": 300
+  },
+  "one_shot_authorization": {
+    "record_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/authorization_record.json",
+    "template_path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_AUTHORIZATION_TEMPLATE_V1.json",
+    "scope_id": "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
+    "final_consent": "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_IMPORT_PARSE_CHECK_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY",
+    "consumed_marker": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/authorizations/<AUTHORIZATION_SHA256>.consumed.json",
+    "rerun_same_authorization": false,
+    "consumption_point": "AFTER_GODOT_IMPORT_AND_GDSCRIPT_PARSE_CHECK_BEFORE_CAPTURE",
+    "preconsumption_preflight_retry_allowed": true
+  },
+  "explicit_exclusions": {
+    "historical_mp4_decode": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "audio": false,
+    "mux": false,
+    "dispatch": false,
+    "batch_id": false,
+    "production_renderer": false,
+    "smoke18": false,
+    "e6_acceptance": false,
+    "release_authority": "NONE",
+    "c11c_mutation": false,
+    "d4_8_mutation": false,
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED"
+  }
+}

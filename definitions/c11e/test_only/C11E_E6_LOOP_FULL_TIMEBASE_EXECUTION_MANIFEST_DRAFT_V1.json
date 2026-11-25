@@ -4,7 +4,7 @@
   "execution_authorized": false,
   "manifest_id": "C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1",
   "scope_id": "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
-  "purpose": "TEST_ONLY full-duration direct C11C scene sequence capture followed by the existing D-owned pinned QImage frame compositor; PNG sequences only.",
+  "purpose": "TEST_ONLY full-duration direct C11C scene sequence capture with a separate headless GDScript parse-only preflight before one-shot authorization consumption, followed by the existing D-owned pinned QImage frame compositor; PNG sequences only.",
   "selectors": [
     {
       "selector_id": "E6-L-01",
@@ -167,26 +167,26 @@
   },
   "capture_script": {
     "path": "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
-    "sha256": "80d11fd3685cf374bac8edd84df9e48ad9b9345b852658165b32eec86e69be59",
-    "bytes": 18523,
+    "sha256": "f7faa999f2136749b81c2e48501dd55a7160d9f083118d79b4add80d70671f89",
+    "bytes": 18766,
     "manual_frame_driver": true,
     "source_root_process_disabled": true,
     "editorial_frame_index_driven": true
   },
   "python_runner": {
     "path": "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1.py",
-    "sha256": "54a704c46819c7538f7e5b8af3055be052ed89f02cecfc60763c96452918c86f",
-    "bytes": 61580,
+    "sha256": "1a4fe1dd0f5de3c53e5b6eebedb3f1ad9c222aad79a912e4aba530891535c4d3",
+    "bytes": 63592,
     "python_version": "3.13.14",
     "pyside6_version": "6.11.2"
   },
   "authorization_template": {
     "path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_AUTHORIZATION_TEMPLATE_V1.json",
-    "sha256": "2dd5500ba9803708d707999d2d35faecea202d63060a70ff539a2a9980b9258f",
+    "sha256": "e4eff4562afcfed2594684c9511b3bc66f0f6ba9acb5d7fc3be3aaf192bd3922",
     "bytes": 1647
   },
   "execution_processes": {
-    "godot_invocation_limit": 2,
+    "godot_invocation_limit": 3,
     "subprocess_shell": false,
     "invocations": [
       {
@@ -199,6 +199,20 @@
           "<TEMP_PROJECT>",
           "--import",
           "--quit"
+        ],
+        "timeout_seconds": 300
+      },
+      {
+        "id": "godot_script_check",
+        "argv": [
+          "<GODOT_EXE>",
+          "--headless",
+          "--path",
+          "<TEMP_PROJECT>",
+          "--script",
+          "res://tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+          "--check-only",
+          "--verbose"
         ],
         "timeout_seconds": 300
       },
@@ -312,15 +326,18 @@
   },
   "timeouts": {
     "capture_seconds": 14400,
-    "import_seconds": 300
+    "import_seconds": 300,
+    "script_check_seconds": 300
   },
   "one_shot_authorization": {
     "record_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/authorization_record.json",
     "template_path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_AUTHORIZATION_TEMPLATE_V1.json",
     "scope_id": "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
-    "final_consent": "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY",
+    "final_consent": "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_IMPORT_PARSE_CHECK_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY",
     "consumed_marker": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/authorizations/<AUTHORIZATION_SHA256>.consumed.json",
-    "rerun_same_authorization": false
+    "rerun_same_authorization": false,
+    "consumption_point": "AFTER_GODOT_IMPORT_AND_GDSCRIPT_PARSE_CHECK_BEFORE_CAPTURE",
+    "preconsumption_preflight_retry_allowed": true
   },
   "explicit_exclusions": {
     "historical_mp4_decode": false,

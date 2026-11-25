@@ -66,6 +66,10 @@ if ($Policy.scope_id -ne $Manifest.scope_id -or $Policy.scope_id -ne 'E6_LOOP_SI
 if ($Manifest.one_shot_authorization.record_path -ne $RecordRel.Replace('\', '/') -or $Manifest.one_shot_authorization.template_path -ne $TemplateRel.Replace('\', '/')) {
     throw 'APPROVAL_RECORD_PATH_NOT_BOUND_BY_MANIFEST'
 }
+if ([int]$Manifest.execution_processes.godot_invocation_limit -ne 3) { throw 'APPROVAL_GODOT_PROCESS_LIMIT_MISMATCH' }
+$InvocationIds = @($Manifest.execution_processes.invocations | ForEach-Object { [string]$_.id })
+if (($InvocationIds -join ',') -cne 'godot_import,godot_script_check,godot_capture') { throw 'APPROVAL_GODOT_INVOCATION_ORDER_MISMATCH' }
+if ($Manifest.one_shot_authorization.consumption_point -ne 'AFTER_GODOT_IMPORT_AND_GDSCRIPT_PARSE_CHECK_BEFORE_CAPTURE' -or $Manifest.one_shot_authorization.preconsumption_preflight_retry_allowed -ne $true) { throw 'APPROVAL_AUTHORIZATION_CONSUMPTION_POLICY_MISMATCH' }
 
 $PolicySha = (Get-FileHash -LiteralPath $PolicyPath -Algorithm SHA256).Hash.ToLowerInvariant()
 $ManifestSha = (Get-FileHash -LiteralPath $ManifestPath -Algorithm SHA256).Hash.ToLowerInvariant()
@@ -77,7 +81,7 @@ if ([string]$Policy.execution_manifest_sha256 -ne $ManifestSha) { throw 'POLICY_
 Write-Output ('SUCCESSOR_POLICY_SHA256=' + $PolicySha)
 Write-Output ('EXECUTION_MANIFEST_SHA256=' + $ManifestSha)
 Write-Output ('AUTHORIZATION_TEMPLATE_SHA256=' + $TemplateSha)
-Write-Output 'SCOPE=6_LOOP_SELECTORS; 3990_SOURCE_PNG + 3990_COMPOSITED_PNG; GODOT<=2; QIMAGE=3990; PNG_ONLY'
+Write-Output 'SCOPE=6_LOOP_SELECTORS; 3990_SOURCE_PNG + 3990_COMPOSITED_PNG; GODOT<=3_IMPORT+PARSE_CHECK+CAPTURE; QIMAGE=3990; PNG_ONLY'
 Write-Output 'EXCLUDED=MP4_DECODE; FFMPEG; FFPROBE; AUDIO; MUX; DISPATCH; BATCHID; SMOKE18; E6_ACCEPTANCE; RELEASE'
 
 $PolicyApproval = Read-Host ('Type APPROVE_SUCCESSOR_POLICY_SHA256:' + $PolicySha)

@@ -1,0 +1,389 @@
+{
+  "schema": "C11E-E6-L4-VISUAL-ACCEPTANCE-RECORD-V1",
+  "status": "PASS_FRAME_ZERO_QIMAGE_6_OF_6_VISUALLY_ACCEPTED",
+  "decision_date": "2026-11-24",
+  "operator_decision": "ACCEPT",
+  "operator_statement": "composiciones aceptadas estan correctas, puedes continuar",
+  "decision_scope": "THE SIX FRAME-ZERO QIMAGE COMPOSITIONS LISTED BELOW ONLY",
+  "source_evidence_archive": {
+    "filename": "e6_l4_attempt5_capture_namespace_alignment_v1.zip",
+    "bytes": 12914785,
+    "sha256": "fe3d1faa789cd4af6bfc41f5d5f67376cb7973a32502933355f19e667829b231"
+  },
+  "qimage_run": {
+    "run_id": "QIMGRECOVV6_20261124T182653Z_60D13154",
+    "receipt": {
+      "bytes": 1027,
+      "sha256": "0473e929ff802cb6847dfd63fc634aa54526f066db105fb704768a3cb1dddf50"
+    },
+    "report": {
+      "bytes": 6021,
+      "sha256": "7345091b3115fe32bf302108adcd0fda6d26977ba6fcf9dcd3a360f225c92fe0"
+    },
+    "receipt_sidecar_sha256": "33d47f3dc59219cfe17c92156cbded3750234a107c86549ed1dba6cea432321e",
+    "source_capture_run_root": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3",
+    "source_capture_authorization_sha256": "bd635c636de505771c64b069866766e1eebebc63f339bdba0a1cee749ccdb7f2",
+    "qimage_authorization_sha256": "96ab6b9377c8ff71b599046dc399162f573f3d39a612bae8151364a4a78953e8"
+  },
+  "selectors": [
+    {
+      "selector_id": "E6-L-01",
+      "family_id": "c11c_fractal_bloom_v1",
+      "grammar_id": "radial_bloom",
+      "gameplay_seed": 100006,
+      "music_seed": 500006,
+      "duration_seconds": 22,
+      "fps": 30,
+      "r1p_receipt_sha256": "ae2c4e61c8cac93af28872fe46037d178f15d6fb96c7e30ed2d90be9144c303c",
+      "selector_receipt": {
+        "sha256": "a7c6b5ae24ed4513adb00209d1dc7c1a0b0833b13627d007149a1d2e0032af45",
+        "bytes": 1784
+      },
+      "capture_metadata": {
+        "bytes": 1465,
+        "sha256": "cc9f4ecc3410f5af3daed59cfd814c56765a8c115c8855d886d4942f9d38d875"
+      },
+      "source": {
+        "png": {
+          "bytes": 590089,
+          "sha256": "39ae0a4df012faf1b2fd087443ccadf963bb59610affc2756c1732fa42669908"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03"
+        },
+        "matches_original_capture_metadata": true,
+        "matches_original_source_png": true,
+        "matches_original_source_rgb24": true
+      },
+      "composite": {
+        "png": {
+          "bytes": 326107,
+          "sha256": "6e2039590b086d0c93f66f848be833175618606368ecba14f7b1e200cb5e333c"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "d029c31de5d81335b3026ac7d85c902ddfd00d3b1b44a02d0991c5eab28a7b66"
+        },
+        "width": 720,
+        "height": 1280,
+        "stride": 2160,
+        "geometry": {
+          "content_rect": [
+            108,
+            192,
+            504,
+            896
+          ],
+          "reserved_bands_black": true,
+          "side_gutters_black": true
+        },
+        "resampler": "QImage_SmoothTransformation",
+        "color_transform": false,
+        "colorimetry": "UNDECLARED"
+      }
+    },
+    {
+      "selector_id": "E6-L-02",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "harmonic_membrane",
+      "gameplay_seed": 100001,
+      "music_seed": 500001,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_receipt_sha256": "aee4ce82d046ea20c1caf4a46029f02d9562b161fb4398c2e91c78998d7cd444",
+      "selector_receipt": {
+        "sha256": "097f343948b899ef30bc7428415d8ddd5b12fee21d4d5b9484269a4100bf2940",
+        "bytes": 1799
+      },
+      "capture_metadata": {
+        "bytes": 1480,
+        "sha256": "8c413c1067bd7463825fc2ee61e8f629dcbedab7215d17d48c604424b98124f8"
+      },
+      "source": {
+        "png": {
+          "bytes": 533924,
+          "sha256": "231549e07fd4f61607d9fbd4e70e921d70424e13a504dfe1ef10fa86dcda01dd"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "9f9464f78259426f726cecc59871428e8c2cebde621032cfa34f673f2e474700"
+        },
+        "matches_original_capture_metadata": true,
+        "matches_original_source_png": true,
+        "matches_original_source_rgb24": true
+      },
+      "composite": {
+        "png": {
+          "bytes": 320399,
+          "sha256": "4220807d2945bc3676fa085f8565b028cb7696b2897c508795b734f55ea68628"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "86022df7144fcb520ca156ff2b2f8fe06bf4571d9b57e80e80ee2ae46c8f2358"
+        },
+        "width": 720,
+        "height": 1280,
+        "stride": 2160,
+        "geometry": {
+          "content_rect": [
+            108,
+            192,
+            504,
+            896
+          ],
+          "reserved_bands_black": true,
+          "side_gutters_black": true
+        },
+        "resampler": "QImage_SmoothTransformation",
+        "color_transform": false,
+        "colorimetry": "UNDECLARED"
+      }
+    },
+    {
+      "selector_id": "E6-L-03",
+      "family_id": "c11c_invisible_forces_v1",
+      "grammar_id": "dipole_field",
+      "gameplay_seed": 100021,
+      "music_seed": 500021,
+      "duration_seconds": 22,
+      "fps": 30,
+      "r1p_receipt_sha256": "54d69c33bcbfcd8bee62c4c80b053319252d63bfdfa7b1d139ded3d71920aec8",
+      "selector_receipt": {
+        "sha256": "d1765100f4cc8a9b7cc6f3d92ba0e2be15b9db00ab28e1fb42b0ea79cafc9974",
+        "bytes": 1800
+      },
+      "capture_metadata": {
+        "bytes": 1481,
+        "sha256": "1cb78d5d8524569b37ae2fa47ef567563451def47a3a3f2848dc155e805b499a"
+      },
+      "source": {
+        "png": {
+          "bytes": 407035,
+          "sha256": "344db6e3f04e4cfc06931f06d4bd7048b42d68986b84052ba3af568f74ab278d"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "677f5c87206da9afed4583ffa776a806ef53ec0ecd8bf3edb3218d1b839ae991"
+        },
+        "matches_original_capture_metadata": true,
+        "matches_original_source_png": true,
+        "matches_original_source_rgb24": true
+      },
+      "composite": {
+        "png": {
+          "bytes": 260075,
+          "sha256": "f333db37234b3d47ec60775d806265de58246b964ae66f365eca1a96d3dd4872"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "cea0afcf0d4c9dfcaaa2c96c5d27f5bfd9ddb271c2408e2de60ab09905e716ff"
+        },
+        "width": 720,
+        "height": 1280,
+        "stride": 2160,
+        "geometry": {
+          "content_rect": [
+            108,
+            192,
+            504,
+            896
+          ],
+          "reserved_bands_black": true,
+          "side_gutters_black": true
+        },
+        "resampler": "QImage_SmoothTransformation",
+        "color_transform": false,
+        "colorimetry": "UNDECLARED"
+      }
+    },
+    {
+      "selector_id": "E6-L-04",
+      "family_id": "c11c_living_particles_v1",
+      "grammar_id": "swarm",
+      "gameplay_seed": 100016,
+      "music_seed": 500016,
+      "duration_seconds": 20,
+      "fps": 30,
+      "r1p_receipt_sha256": "c6ad01b6cac403a8d08e1240dccdb664fb524caadab3ad208bf5f4d69008ae5a",
+      "selector_receipt": {
+        "sha256": "4f6d44b4ddf5b2ec49be386741df9523b919d17777e19bc780cf2bef2b8634c5",
+        "bytes": 1793
+      },
+      "capture_metadata": {
+        "bytes": 1474,
+        "sha256": "013b6098f6c110733fd13c41632cf1bd9e0f3722f2214028170a8ac8f0e48798"
+      },
+      "source": {
+        "png": {
+          "bytes": 349866,
+          "sha256": "12d12a1a5191942381ad50114890103a753d10668014351b7e7a1cac857831b5"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099"
+        },
+        "matches_original_capture_metadata": true,
+        "matches_original_source_png": true,
+        "matches_original_source_rgb24": true
+      },
+      "composite": {
+        "png": {
+          "bytes": 201329,
+          "sha256": "6d5906f3c8daed44d5bb8a6fab8ab71712cd18f0f1b6382553e00a7b2a42dc07"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "aa7f3cbb4542bb0d3b5d86d79e9edcacbaa0509b57bf3df64f776efaa09089e3"
+        },
+        "width": 720,
+        "height": 1280,
+        "stride": 2160,
+        "geometry": {
+          "content_rect": [
+            108,
+            192,
+            504,
+            896
+          ],
+          "reserved_bands_black": true,
+          "side_gutters_black": true
+        },
+        "resampler": "QImage_SmoothTransformation",
+        "color_transform": false,
+        "colorimetry": "UNDECLARED"
+      }
+    },
+    {
+      "selector_id": "E6-L-05",
+      "family_id": "c11c_sacred_symmetry_v1",
+      "grammar_id": "astrolabe",
+      "gameplay_seed": 100011,
+      "music_seed": 500011,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_receipt_sha256": "44d15e63ca6bfc976e8aa9326eb6add7f0f18381da3ecd706bb66974959c18f3",
+      "selector_receipt": {
+        "sha256": "955997cf62fe1c5cf8ef4571c597517d9bab2da277e72a156d734d41193709f8",
+        "bytes": 1792
+      },
+      "capture_metadata": {
+        "bytes": 1473,
+        "sha256": "6b5e13840fba51f6a1099f6237193091468b67ab7a329d5c039c78d74bd6afbd"
+      },
+      "source": {
+        "png": {
+          "bytes": 282026,
+          "sha256": "7aedea0e0094332710a80557f95d709b3eb4569ca0a9dde2b5589d07e67aa6c0"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "8aa66ead04b1e279766b69331193729452d342992bab9a96f0b8ece1f7aac710"
+        },
+        "matches_original_capture_metadata": true,
+        "matches_original_source_png": true,
+        "matches_original_source_rgb24": true
+      },
+      "composite": {
+        "png": {
+          "bytes": 178261,
+          "sha256": "c9a5d24a301a027f73ed29394dd31ec20acdcbce0960e10b8fb03b0ac0236789"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "58b0d9b6bf0c91b079e3eb66797569c0ede05944359ed43bed3be58840355daa"
+        },
+        "width": 720,
+        "height": 1280,
+        "stride": 2160,
+        "geometry": {
+          "content_rect": [
+            108,
+            192,
+            504,
+            896
+          ],
+          "reserved_bands_black": true,
+          "side_gutters_black": true
+        },
+        "resampler": "QImage_SmoothTransformation",
+        "color_transform": false,
+        "colorimetry": "UNDECLARED"
+      }
+    },
+    {
+      "selector_id": "E6-L-06",
+      "family_id": "c11c_geometric_waves_v1",
+      "grammar_id": "interference_plane",
+      "gameplay_seed": 100002,
+      "music_seed": 500002,
+      "duration_seconds": 23,
+      "fps": 30,
+      "r1p_receipt_sha256": "b7f230e69e251798aa426a8c818dddcb5c278acdb5590f854e46f42b1caa0679",
+      "selector_receipt": {
+        "sha256": "44dc6a835550a203fec49b0465c196f63b50164d4c50b6aa0314c651cf65d957",
+        "bytes": 1803
+      },
+      "capture_metadata": {
+        "bytes": 1484,
+        "sha256": "ce107f09d14b699ea4f2bf34e8ab8e7a23b6f707e375c15840bc522b8597040e"
+      },
+      "source": {
+        "png": {
+          "bytes": 351170,
+          "sha256": "60f34ae9ad90a106c587fa4c0c801eeea844fd67120a2543b288fcbf56cb3521"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "1750c82df141400468cacb3a5be7dadc9202d10393eba5993995387d0da6d16c"
+        },
+        "matches_original_capture_metadata": true,
+        "matches_original_source_png": true,
+        "matches_original_source_rgb24": true
+      },
+      "composite": {
+        "png": {
+          "bytes": 221865,
+          "sha256": "9e57cc5bc9b86902fe777784e0165816d5cba4e6f167722258976cd4e81512f0"
+        },
+        "rgb24": {
+          "bytes": 2764800,
+          "sha256": "04a315d5ef344da544a6d233bb1767c333ef2c8b504f4201584116fb5da419e2"
+        },
+        "width": 720,
+        "height": 1280,
+        "stride": 2160,
+        "geometry": {
+          "content_rect": [
+            108,
+            192,
+            504,
+            896
+          ],
+          "reserved_bands_black": true,
+          "side_gutters_black": true
+        },
+        "resampler": "QImage_SmoothTransformation",
+        "color_transform": false,
+        "colorimetry": "UNDECLARED"
+      }
+    }
+  ],
+  "acceptance_semantics": {
+    "operator_visual_review": "ACCEPTED_FOR_ALL_SIX_COMPOSITED_FRAME_ZERO_IMAGES",
+    "resampler": "QImage_SmoothTransformation_ACCEPTED_FOR_THE_SIX_REVIEWED_OUTPUTS",
+    "geometry": "720x1280 canvas; content 504x896 at 108,192; black reserved bands and side gutters",
+    "color_transform": false,
+    "colorimetry": "UNDECLARED_NOT_ACCEPTED_AS_A_DEFINED_COLOR_PIPELINE",
+    "full_timebase_video_composition": "NOT_PROVEN_BY_THIS_FRAME_ZERO_RECORD",
+    "smoke18_rows_accepted": 0,
+    "godot_processes_during_qimage_recovery": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0,
+    "release_authority": "NONE"
+  }
+}

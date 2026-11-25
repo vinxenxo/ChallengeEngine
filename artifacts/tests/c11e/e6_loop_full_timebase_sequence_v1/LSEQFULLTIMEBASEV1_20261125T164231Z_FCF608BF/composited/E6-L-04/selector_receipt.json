@@ -1,0 +1,60 @@
+{
+  "schema": "C11E-E6-LOOP-FULL-TIMEBASE-SELECTOR-RECEIPT-V1",
+  "status": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-04",
+    "family_id": "c11c_living_particles_v1",
+    "grammar_id": "swarm",
+    "gameplay_seed": 100016,
+    "music_seed": 500016,
+    "duration_seconds": 20,
+    "fps": 30,
+    "frame_count": 600,
+    "pts_step": 512,
+    "time_base": "1/15360",
+    "r1p_index": 16,
+    "origin": "R1V",
+    "scene_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd",
+    "renderer_path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesRenderer.gd"
+  },
+  "source": {
+    "origin": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE",
+    "source_manifest_path": "source/E6-L-04/source_frames.jsonl",
+    "source_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+    "source_png_frames": 600,
+    "first_rgb24_sha256": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099",
+    "last_rgb24_sha256": "214639732ded3838ef46e1c1e10dfb0d0e2736cd494ace256c504fef76080ca1"
+  },
+  "composite": {
+    "frames": 600,
+    "frames_this_selector": 600,
+    "manifest_path": "composited/E6-L-04/composited_frames.jsonl",
+    "manifest_sha256": "6b4d76f4ffcbf0812d8c6cd039df1b0eab7dedcaedcf9e015165ad1be24f659e",
+    "first_rgb24_sha256": "aa7f3cbb4542bb0d3b5d86d79e9edcacbaa0509b57bf3df64f776efaa09089e3",
+    "last_rgb24_sha256": "5b2e0122b2ef790bae7c420f3a9ade4b3819fa3dc81df4ba3161fb9308493d08"
+  },
+  "timebase": {
+    "fps": 30,
+    "time_base": "1/15360",
+    "pts_step": 512,
+    "pts_start": 0,
+    "pts_end": 306688,
+    "frame_count": 600,
+    "duration_seconds": 20
+  },
+  "frame_zero_reconciliation": {
+    "status": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+    "accepted_source_rgb24_sha256": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099",
+    "actual_source_rgb24_sha256": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099",
+    "accepted_composite_rgb24_sha256": "aa7f3cbb4542bb0d3b5d86d79e9edcacbaa0509b57bf3df64f776efaa09089e3",
+    "actual_composite_rgb24_sha256": "aa7f3cbb4542bb0d3b5d86d79e9edcacbaa0509b57bf3df64f776efaa09089e3"
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform_applied": false,
+  "colorimetry": "UNDECLARED",
+  "audio": false,
+  "ffmpeg": false,
+  "ffprobe": false,
+  "mux": false
+}

@@ -1,0 +1,520 @@
+{
+  "schema": "C11E-E6-LOOP-FULL-TIMEBASE-SEQUENCE-REPORT-V1",
+  "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+  "created_utc": "2026-11-25T16:42:31.879186Z",
+  "status": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+  "scope_id": "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
+  "source_closure_manifest": {
+    "path": "artifacts/tests/c11e/e6_l4_attempt5_capture_namespace_alignment_v1/E6L4EXECV1_20261124T160455Z_2A2F7CE3/project_closure_manifest.json",
+    "sha256": "2173bfa58e1cc9981ecebe49c46786e40c02533df53b384ca9c9ca16e8717188",
+    "bytes": 15380,
+    "member_count": 59
+  },
+  "source_closure_receipt": {
+    "path": "artifacts/tests/c11e/e6_loop_source_closure_v2/E6LOOPSRCV2_20261120T073829Z_F66E421D/C11E_E6_LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+    "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+    "bytes": 61412,
+    "checks": "116_PASS_2_PENDING_0_FAIL",
+    "L2_ready": false,
+    "colorimetry_complete": false
+  },
+  "visual_acceptance": {
+    "path": "artifacts/tests/c11e/e6_l4_visual_review_closeout/L4_VISUAL_ACCEPTANCE_V1.json",
+    "sha256": "140ff35c3aaa90c4995751700b93490a5f51bbd6cd5f2ae7bc5ebbea932c18e3",
+    "scope": "SIX_FRAME_ZERO_COMPOSITIONS_ONLY"
+  },
+  "authorization": {
+    "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/authorization_record.json",
+    "sha256": "69ea855b0205aec33b0e3f6601ab31cf1b406d228846b473c080903608776650",
+    "bytes": 3226,
+    "operator_identity": "Vicente",
+    "approvals": {
+      "successor_policy": {
+        "status": "APPROVED",
+        "path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_SUCCESSOR_POLICY_DRAFT_V1.json",
+        "sha256": "cca01ed86870badca9b4ea5e7c5fd00953a5257f87e002bae3a07b9e67a948b9",
+        "approved_at_utc": "2026-11-25T16:42:08.958Z"
+      },
+      "exact_execution_manifest": {
+        "status": "APPROVED",
+        "path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json",
+        "sha256": "8e5fe1e36eb4ca7085885c8537d85282cb7353cb82fe09efae08401db3865cc4",
+        "approved_at_utc": "2026-11-25T16:42:08.958Z"
+      }
+    },
+    "authorization_id": "C11E_E6_LOOP_FULL_TIMEBASE_20261125T164208Z"
+  },
+  "tool_identity": {
+    "python_version": "3.13.14",
+    "python_executable": "C:\\Users\\vinxe\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "pyside6_version": "6.11.2",
+    "qimage_module": {
+      "path": "tools/c11d/d9/c11e_e6_option_c_native_qt_probe_v2/payload/tools/c11d/d9/c11e_e6_option_c_qimage_frame_compositor_v1.py",
+      "sha256": "850054e6212f7e6f59be5550ec194df3d1a1ca69acb343c53b76803b007721e1",
+      "bytes": 6483
+    },
+    "godot": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "bytes": 179589128,
+      "version_token": "4.7.1.stable.mono.official.a13da4feb"
+    }
+  },
+  "project_copy": {
+    "member_count": 59,
+    "members": [
+      {
+        "path": "assets/fonts/Inter-Bold.otf",
+        "bytes": 631880,
+        "sha256": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d"
+      },
+      {
+        "path": "assets/fonts/NotoSansMono-Regular.ttf",
+        "bytes": 510612,
+        "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+      },
+      {
+        "path": "c11c-suite/c11c-producer/producer_schema.json",
+        "bytes": 32714,
+        "sha256": "564f11fb4fee9221910dc373550650172eda4f106d6dc25532cc43cb8e6314a0"
+      },
+      {
+        "path": "core/presentation/C11CVisualEditorialLayer.gd",
+        "bytes": 19047,
+        "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+      },
+      {
+        "path": "core/presentation/C11CVisualTypography.gd",
+        "bytes": 2211,
+        "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+      },
+      {
+        "path": "core/presentation/PresentationProfile.gd",
+        "bytes": 8837,
+        "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+      },
+      {
+        "path": "core/presentation/UnifiedSocialFrame.gd",
+        "bytes": 2087,
+        "sha256": "d80c07103f56a2abfe34be60547285e61b0d03b50a5ed93c3c72d4241f6585ba"
+      },
+      {
+        "path": "core/presentation/UnifiedSocialFrame.tscn",
+        "bytes": 1471,
+        "sha256": "a89051019ab78bc35757acaa8b46a3b62526432bfa86582f07a66187e80e1b4b"
+      },
+      {
+        "path": "core/presentation/components/TypographyLabel.gd",
+        "bytes": 1240,
+        "sha256": "d7c6ec47b33baec983a239dfe6218037d4126dc1532130c92d4202d56e6e8866"
+      },
+      {
+        "path": "definitions/c11d/personalization/C11D_UNIVERSAL_EDITORIAL_MODEL_V1.json",
+        "bytes": 12932,
+        "sha256": "dabb458fc2215156ddb5ebea7e8ebec811098886ce2858733ba9fb13f6075ccb"
+      },
+      {
+        "path": "definitions/c11d/production/C11D_EDITORIAL_RENDER_BRIDGE_D9_10_V1.json",
+        "bytes": 4990,
+        "sha256": "5726310b48e9a85540d48b1e78784571ba04c3f900a5c09add35b49ce5575504"
+      },
+      {
+        "path": "definitions/c11d/production/C11E_E4B_LOOP_EDITORIAL_COMPOSITION_PROPOSAL_V1.json",
+        "bytes": 5528,
+        "sha256": "9e206704665ea85226ecc10854be9f679c32fe9ed7efb690a829f6e8456d43da"
+      },
+      {
+        "path": "definitions/c11d/production/D_RENDERER_LOOP_DRILL_EDITORIAL_FIELD_WINDOW_PROPOSAL_V1.json",
+        "bytes": 8376,
+        "sha256": "609a4d183aac07c2cbe1abaf41444160fdd137217faffbead3aef618320d57dc"
+      },
+      {
+        "path": "definitions/c11d/production/D_RENDERER_UNIFIED_AUDIO_MUSIC_DELIVERY_POLICY_PROPOSAL_V1.json",
+        "bytes": 7457,
+        "sha256": "3dd4874e1b6506de6d9ddbe6ad1b567a284b94cc00ef1bac0d35d1731af05e23"
+      },
+      {
+        "path": "definitions/c11d/production/D_RENDERER_UNIFIED_DELIVERY_TIMEBASE_POLICY_PROPOSAL_V1.json",
+        "bytes": 9507,
+        "sha256": "41a62b0766db47cd99772f28642ef67766314f20f0f7891789d6b7497bbfee85"
+      },
+      {
+        "path": "definitions/c11d/production/D_RENDERER_UNIFIED_PRESENTATION_REGION_POLICY_PROPOSAL_V1.json",
+        "bytes": 9440,
+        "sha256": "101092bb32127bb8854a501a9215c0b6cf69581594383903716907d49719c01a"
+      },
+      {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "bytes": 7038,
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      {
+        "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "bytes": 796318,
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+      },
+      {
+        "path": "tools/c11d/d9/c11e_e4b_loop_family_stage_contract.py",
+        "bytes": 19331,
+        "sha256": "bfbfa0cc108f00b78003e5480c86af1ee5ca63772d24a7792f8cdb6953b6af5d"
+      },
+      {
+        "path": "tools/c11d/d9/c11e_e6_l4_attempt5_capture_namespace_alignment_v1/CaptureLoopSelectorsAttempt5.gd",
+        "bytes": 16278,
+        "sha256": "80e03f99f98bb8a4f14a1800dcf05bcf7b523df4a87f01c0b62e1b076c787c1e"
+      },
+      {
+        "path": "tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_v2/CaptureLoopSelectors.gd",
+        "bytes": 15789,
+        "sha256": "a1e33d63da3a7e258bde90cf8184eb5dc4860b1126652e8c6c2392afb87fbaab"
+      },
+      {
+        "path": "tools/c11d/d9/d_render_adapter.py",
+        "bytes": 15051,
+        "sha256": "222742677cd498368429a3ec0dcdd922c44197bb5ada3638081138fb77c31bf1"
+      },
+      {
+        "path": "tools/c11d/d9/editorial_render_bridge.py",
+        "bytes": 10868,
+        "sha256": "fe9d40052b0f4ff6f1c862c010ae7b3b13070b6ce935be6d62f9dcaec63a644a"
+      },
+      {
+        "path": "tools/c11d/d9/test_c11e_e4b_r1p_family_grammar_static_audit.py",
+        "bytes": 12315,
+        "sha256": "600c22dafe2e377cb02b4a69f8823a44745d705b71cdb0d6bcec38da52df3e92"
+      },
+      {
+        "path": "tools/c11d/d9/universal_producer.py",
+        "bytes": 19692,
+        "sha256": "9ad2adbf54946f2225ae2ed36b88abfc5717387f2ff03bbed684aa8bd32d87d1"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CColorBoost.gd",
+        "bytes": 478,
+        "sha256": "ea585997b03aba00a13c3cb87640a7c626081316b43306093265757dd09c6607"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CEditorialColors.gd",
+        "bytes": 1827,
+        "sha256": "46326fbd732d514b5bfa2d964b99bdd14f2933dd01ec65689749bf40fda32632"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CHeaderAnimatorV2.gd",
+        "bytes": 9631,
+        "sha256": "44c4a9a11c334e6e84fcc1413667accac175781787866c3d6b894beeba3ea255"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CPaletteBank.gd",
+        "bytes": 16138,
+        "sha256": "6b64d99afb148b0dc5b0f8e27b50558e9b77df4d2fdff98d52495d81d53fdd14"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CTheme.gd",
+        "bytes": 255,
+        "sha256": "7e73c62221ca8149a174b4633900b732b67047e0eddd20ee73e9d8f2f83cab64"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CVariationProfile.gd",
+        "bytes": 13703,
+        "sha256": "f7df994d8842183275bc331decd75762a153f3100248c7cc8b590e34c1347e2d"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/C11CVisualLoopDuration.gd",
+        "bytes": 1048,
+        "sha256": "4ea0b0decbd3a22ade42023e819a74872f312b63facc1163dc73a7c656fdbaf8"
+      },
+      {
+        "path": "tools/prototypes/c11c_common/TechnobabbleGenerator.gd",
+        "bytes": 7054,
+        "sha256": "f2fbef4ee4b8b07d1b4ebe7781bc5d987e37c43a5f5eb317397a377288890c9f"
+      },
+      {
+        "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloom.gdshader",
+        "bytes": 10052,
+        "sha256": "38288d4342afa2196b0e40aad7eddbbc012fab7e7664499ce2b0c302f658ba7c"
+      },
+      {
+        "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd",
+        "bytes": 11196,
+        "sha256": "b596ecba5eeae80ba615d7cb8a741dffcab9db4c44296e660f4f9d6919cc5c55"
+      },
+      {
+        "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+        "bytes": 224,
+        "sha256": "806bed600f7550e7aa5c10175359c7ce545581ce206dc73e31c7c265cc398d5e"
+      },
+      {
+        "path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomRenderer.gd",
+        "bytes": 3478,
+        "sha256": "78102f64829bda24ae56d50b5ad16a69b8674569b22133509e335649f08861f7"
+      },
+      {
+        "path": "tools/prototypes/c11c_fractal_bloom_v1/run_prototype.ps1",
+        "bytes": 12922,
+        "sha256": "02e3721c92046f1f69119e5bbc6c69709dd0b97fad7191c08213ecc233930801"
+      },
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWaves.gdshader",
+        "bytes": 10073,
+        "sha256": "737149389a37d92f1f6947de93d89903aa5429eda23b1c8b261cc1ce3d6e7154"
+      },
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+        "bytes": 11359,
+        "sha256": "ab2560cbe7fa42c5cad3b143aa59d1f2a0dc047682f7667983c7c0a0f6dbb61c"
+      },
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+        "bytes": 230,
+        "sha256": "11e214c6d8bba6003d7ef734477fdfc22cbe8238cae49c98692bd9b7487745fc"
+      },
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd",
+        "bytes": 3918,
+        "sha256": "4cf42e5e464e9aec86d7dd38caca226c1c451543c17ea87197d9acf8e8659783"
+      },
+      {
+        "path": "tools/prototypes/c11c_geometric_waves_v1/run_prototype.ps1",
+        "bytes": 12946,
+        "sha256": "661bd61df61bc633e4b87cd4b9413c4317c8d4b6068194245aea7d40fcb5c7cd"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForces.gdshader",
+        "bytes": 7919,
+        "sha256": "7bd96b5dc504a7e64a4d1ba75505a71dd89e81accf175992a7299a8730d22f8d"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.gd",
+        "bytes": 11442,
+        "sha256": "a68661a5fdf792aa7fe701afa6fbf1631a2b8215c214032f58ecfe0c69d8374a"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesPrototype.tscn",
+        "bytes": 233,
+        "sha256": "85401c7c5a45283f90f090a28a1d0bb639d78dec4800e6eb730d60080972cb1c"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/InvisibleForcesRenderer.gd",
+        "bytes": 3069,
+        "sha256": "82c6a8d6913d462842258480010c44dceab439dc81a65d5517345bf948891c19"
+      },
+      {
+        "path": "tools/prototypes/c11c_invisible_forces_v1/run_prototype.ps1",
+        "bytes": 12972,
+        "sha256": "88924dd86ebdc9b51a51f354ec22f40beb75cf6daafbe869283fa187568b6f60"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticles.gdshader",
+        "bytes": 8871,
+        "sha256": "b1ec5c82d8905617cb78d9a905d1d2194c1a5d54e6b3ee049ad6a6cd6c54305f"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.gd",
+        "bytes": 11423,
+        "sha256": "835ba0df2c160a259be39bd1977bfac0e6a66f903ce1aa6b4247af7c508ad94a"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesPrototype.tscn",
+        "bytes": 233,
+        "sha256": "b574dd963ea6556eff08ef1d6924f54e0b027238f98b717dc02e07584f22dfa1"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesRenderer.gd",
+        "bytes": 4259,
+        "sha256": "99d6eada955e37b0273134117441dd4494e196d238277f18b4bbba7ad22b1b4c"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/LivingParticlesTronRoad.gd",
+        "bytes": 3849,
+        "sha256": "6e530a529f902a10bc3b9dacc580fd3c416da085c785c4aea2b2f3ddded91f54"
+      },
+      {
+        "path": "tools/prototypes/c11c_living_particles_v1/run_prototype.ps1",
+        "bytes": 12973,
+        "sha256": "3674fdf778927022d2ebc1d1a96865b441479c5e4e71802e90837d654278a638"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetry.gdshader",
+        "bytes": 11602,
+        "sha256": "4874060302443196a1c8646a4790670ff61c1b6b04d66d275989ab1bf9551d5d"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.gd",
+        "bytes": 11376,
+        "sha256": "12fdbc13e05df28b26cf95fe1907d150bd41f29196287700153521e9baee336b"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryPrototype.tscn",
+        "bytes": 230,
+        "sha256": "231e24928f0e4e8287b2fccc8fae4e6deec45eea4dbf4f7ac5cd9bec0676ffa5"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/SacredSymmetryRenderer.gd",
+        "bytes": 3205,
+        "sha256": "4cb914ccdab0f7a4ec2f85670691ea90ac24e045ac1e5a8e696344a702397a26"
+      },
+      {
+        "path": "tools/prototypes/c11c_sacred_symmetry_v1/run_prototype.ps1",
+        "bytes": 12961,
+        "sha256": "8eea21f7b72f679d8951410597f0ecf968ac0a6f1ee629a48de965ea62b60b6e"
+      }
+    ],
+    "generated_project_files": {
+      "project.godot": "96344476b110ffd522b499a82265cf795c6de79ab4e44fc93200fb3c7299e1c3",
+      "ProbeMain.tscn": "400e67f6e050a132e574c57360436721ed4a6142b1d61df3294c430369a97507"
+    },
+    "capture_gd_sha256": "f7faa999f2136749b81c2e48501dd55a7160d9f083118d79b4add80d70671f89",
+    "capture_spec_sha256": "6dee93b8fe70c1dbd751d8311ff3747d7f6cb80f4ca0d819f4fb26290379b45e",
+    "project_root": "C:\\Users\\vinxe\\AppData\\Local\\Temp\\C11E_LSEQ_C50E086BB5FB\\project"
+  },
+  "godot_processes": 3,
+  "source_png_frames": 3990,
+  "qimage_compositions": 3990,
+  "completed_selectors": [
+    {
+      "selector_id": "E6-L-01",
+      "frame_count": 660,
+      "receipt_path": "composited/E6-L-01/selector_receipt.json",
+      "receipt_sha256": "1924a8e3e50bc97c02293f15038fb9d6a9f9d510a8220f5473a92612f786be7d",
+      "source_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+      "composite_manifest_sha256": "0601197f9a73263a486d18f0770124a3d8eeb09599108abd1947332c070363dd",
+      "frame_zero_source_rgb24_sha256": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03",
+      "frame_zero_composite_rgb24_sha256": "d029c31de5d81335b3026ac7d85c902ddfd00d3b1b44a02d0991c5eab28a7b66"
+    },
+    {
+      "selector_id": "E6-L-02",
+      "frame_count": 690,
+      "receipt_path": "composited/E6-L-02/selector_receipt.json",
+      "receipt_sha256": "3899ef8b7dba5c14bafa34c35ed67a8585d47bd647300b1e91ad98d57fa4b329",
+      "source_manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f",
+      "composite_manifest_sha256": "6aeb805cb151eb3f3c09babee55ad8f66319751f7ef0f673b87204a161188d39",
+      "frame_zero_source_rgb24_sha256": "9f9464f78259426f726cecc59871428e8c2cebde621032cfa34f673f2e474700",
+      "frame_zero_composite_rgb24_sha256": "86022df7144fcb520ca156ff2b2f8fe06bf4571d9b57e80e80ee2ae46c8f2358"
+    },
+    {
+      "selector_id": "E6-L-03",
+      "frame_count": 660,
+      "receipt_path": "composited/E6-L-03/selector_receipt.json",
+      "receipt_sha256": "a731c40981c04dfec027dc693c61e4120fc748b186566b4230f44ab0dbfcd67d",
+      "source_manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb",
+      "composite_manifest_sha256": "0610a8ca87abab0731ee3c5977b80f9cd265c5bf272c28b6eea21c3b0845e20a",
+      "frame_zero_source_rgb24_sha256": "677f5c87206da9afed4583ffa776a806ef53ec0ecd8bf3edb3218d1b839ae991",
+      "frame_zero_composite_rgb24_sha256": "cea0afcf0d4c9dfcaaa2c96c5d27f5bfd9ddb271c2408e2de60ab09905e716ff"
+    },
+    {
+      "selector_id": "E6-L-04",
+      "frame_count": 600,
+      "receipt_path": "composited/E6-L-04/selector_receipt.json",
+      "receipt_sha256": "716d9f2686711b897985aeaebc1ab4aeb269da5dc09c209e2acc6d77684e69f0",
+      "source_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+      "composite_manifest_sha256": "6b4d76f4ffcbf0812d8c6cd039df1b0eab7dedcaedcf9e015165ad1be24f659e",
+      "frame_zero_source_rgb24_sha256": "bb329db6ca38373996da6a8ea6f256fc1d5bebdf96b5115d2c509d8207994099",
+      "frame_zero_composite_rgb24_sha256": "aa7f3cbb4542bb0d3b5d86d79e9edcacbaa0509b57bf3df64f776efaa09089e3"
+    },
+    {
+      "selector_id": "E6-L-05",
+      "frame_count": 690,
+      "receipt_path": "composited/E6-L-05/selector_receipt.json",
+      "receipt_sha256": "9389fe59cac3067fb8011ab64d9384789d70cf54c6182807c63201c58ff5fa00",
+      "source_manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+      "composite_manifest_sha256": "49d748ed8d3b032586dd7a354a3efdc2f51d1c024935109de684f69f3e20815f",
+      "frame_zero_source_rgb24_sha256": "8aa66ead04b1e279766b69331193729452d342992bab9a96f0b8ece1f7aac710",
+      "frame_zero_composite_rgb24_sha256": "58b0d9b6bf0c91b079e3eb66797569c0ede05944359ed43bed3be58840355daa"
+    },
+    {
+      "selector_id": "E6-L-06",
+      "frame_count": 690,
+      "receipt_path": "composited/E6-L-06/selector_receipt.json",
+      "receipt_sha256": "324bb175598b53cf7f851ec53e64f555b56b713191ce4f7cb83c2a65777ad0de",
+      "source_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+      "composite_manifest_sha256": "f2b2e0a84bac4b6d5867a1cb5a4edc02dab755348dd17ef06d80bed7e68be9e1",
+      "frame_zero_source_rgb24_sha256": "1750c82df141400468cacb3a5be7dadc9202d10393eba5993995387d0da6d16c",
+      "frame_zero_composite_rgb24_sha256": "04a315d5ef344da544a6d233bb1767c333ef2c8b504f4201584116fb5da419e2"
+    }
+  ],
+  "failure": null,
+  "godot_import": {
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 8.104,
+    "log_path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\godot_import.log",
+    "argv": [
+      "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "--headless",
+      "--editor",
+      "--path",
+      "C:\\Users\\vinxe\\AppData\\Local\\Temp\\C11E_LSEQ_C50E086BB5FB\\project",
+      "--import",
+      "--quit"
+    ]
+  },
+  "godot_script_check": {
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 1.062,
+    "log_path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\godot_script_check.log",
+    "argv": [
+      "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "--headless",
+      "--path",
+      "C:\\Users\\vinxe\\AppData\\Local\\Temp\\C11E_LSEQ_C50E086BB5FB\\project",
+      "--script",
+      "res://tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+      "--check-only",
+      "--verbose"
+    ]
+  },
+  "godot_capture": {
+    "exit_code": 0,
+    "timed_out": false,
+    "elapsed_seconds": 1085.754,
+    "log_path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\godot_capture.log",
+    "argv": [
+      "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "--path",
+      "C:\\Users\\vinxe\\AppData\\Local\\Temp\\C11E_LSEQ_C50E086BB5FB\\project",
+      "--script",
+      "res://tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+      "--display-driver",
+      "windows",
+      "--rendering-method",
+      "gl_compatibility",
+      "--audio-driver",
+      "Dummy",
+      "--windowed",
+      "--resolution",
+      "320x240",
+      "--verbose",
+      "--log-file",
+      "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\godot_capture.live.log"
+    ]
+  },
+  "godot_capture_summary_sha256": "79dd2c742a76f78b73f86389344a65bd14af4a073f8daab4702f7458b02cb141",
+  "governance": {
+    "C11C_modified": false,
+    "D4_8_modified": false,
+    "source_files_modified": false,
+    "source_copy_only": true,
+    "source_scene_direct_capture": true,
+    "historical_mp4_decode": false,
+    "color_transform_applied": false,
+    "colorimetry": "UNDECLARED",
+    "godot_processes": 3,
+    "qimage_compositions": 3990,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "dispatch": 0,
+    "batch_id": 0,
+    "production_renderer": false,
+    "smoke18": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED"
+  },
+  "finished_utc": "2026-11-25T17:28:53.205704Z",
+  "temporary_project_cleanup": "PASS_REMOVED_INVOCATION_OWNED_TEMP_PROJECT"
+}

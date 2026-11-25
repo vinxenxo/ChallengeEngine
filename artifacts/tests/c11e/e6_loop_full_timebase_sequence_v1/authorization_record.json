@@ -2,24 +2,24 @@
     "schema":  "C11E-E6-LOOP-FULL-TIMEBASE-EXECUTION-AUTHORIZATION-RECORD-V1",
     "status":  "APPROVED_ONE_SHOT_TEST_ONLY",
     "execution_authorized":  true,
-    "authorization_id":  "C11E_E6_LOOP_FULL_TIMEBASE_20261124T212604Z",
+    "authorization_id":  "C11E_E6_LOOP_FULL_TIMEBASE_20261125T164208Z",
     "scope_id":  "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
     "operator_identity":  "Vicente",
     "approvals":  {
                       "successor_policy":  {
                                                "status":  "APPROVED",
                                                "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_SUCCESSOR_POLICY_DRAFT_V1.json",
-                                               "sha256":  "2ea0a255c1726d27e2b993b6f0d44fa97d372cbf4edeab329f44040a562ca501",
-                                               "approved_at_utc":  "2026-11-24T21:26:04.712Z"
+                                               "sha256":  "cca01ed86870badca9b4ea5e7c5fd00953a5257f87e002bae3a07b9e67a948b9",
+                                               "approved_at_utc":  "2026-11-25T16:42:08.958Z"
                                            },
                       "exact_execution_manifest":  {
                                                        "status":  "APPROVED",
                                                        "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json",
-                                                       "sha256":  "834cf1608d3709ae3492b26a7c43f7fde888804504a0a0c4bd5a9ec0a76ae9e0",
-                                                       "approved_at_utc":  "2026-11-24T21:26:04.712Z"
+                                                       "sha256":  "8e5fe1e36eb4ca7085885c8537d85282cb7353cb82fe09efae08401db3865cc4",
+                                                       "approved_at_utc":  "2026-11-25T16:42:08.958Z"
                                                    }
                   },
-    "final_consent":  "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY",
+    "final_consent":  "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_IMPORT_PARSE_CHECK_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY",
     "scope":  {
                   "selector_ids":  [
                                        "E6-L-01",
@@ -41,7 +41,7 @@
                   "fps":  30,
                   "pts_step":  512,
                   "time_base":  "1/15360",
-                  "godot_processes_max":  2,
+                  "godot_processes_max":  3,
                   "qimage_compositions":  3990,
                   "source_png_frames":  3990,
                   "composited_png_frames":  3990,

@@ -1,0 +1,60 @@
+{
+  "schema": "C11E-E6-LOOP-FULL-TIMEBASE-SELECTOR-RECEIPT-V1",
+  "status": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-06",
+    "family_id": "c11c_geometric_waves_v1",
+    "grammar_id": "interference_plane",
+    "gameplay_seed": 100002,
+    "music_seed": 500002,
+    "duration_seconds": 23,
+    "fps": 30,
+    "frame_count": 690,
+    "pts_step": 512,
+    "time_base": "1/15360",
+    "r1p_index": 2,
+    "origin": "LOOP22",
+    "scene_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd",
+    "renderer_path": "tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd"
+  },
+  "source": {
+    "origin": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE",
+    "source_manifest_path": "source/E6-L-06/source_frames.jsonl",
+    "source_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+    "source_png_frames": 690,
+    "first_rgb24_sha256": "1750c82df141400468cacb3a5be7dadc9202d10393eba5993995387d0da6d16c",
+    "last_rgb24_sha256": "21e4725a51061c3be1904d324e6f205a1c77f9499b1cf06ced07d9f838310ca4"
+  },
+  "composite": {
+    "frames": 690,
+    "frames_this_selector": 690,
+    "manifest_path": "composited/E6-L-06/composited_frames.jsonl",
+    "manifest_sha256": "f2b2e0a84bac4b6d5867a1cb5a4edc02dab755348dd17ef06d80bed7e68be9e1",
+    "first_rgb24_sha256": "04a315d5ef344da544a6d233bb1767c333ef2c8b504f4201584116fb5da419e2",
+    "last_rgb24_sha256": "23c579c3fe8a2dbbc571ac6ed9a9adc79a6675a5b6d65e1fd6c14de0b856410b"
+  },
+  "timebase": {
+    "fps": 30,
+    "time_base": "1/15360",
+    "pts_step": 512,
+    "pts_start": 0,
+    "pts_end": 352768,
+    "frame_count": 690,
+    "duration_seconds": 23
+  },
+  "frame_zero_reconciliation": {
+    "status": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+    "accepted_source_rgb24_sha256": "1750c82df141400468cacb3a5be7dadc9202d10393eba5993995387d0da6d16c",
+    "actual_source_rgb24_sha256": "1750c82df141400468cacb3a5be7dadc9202d10393eba5993995387d0da6d16c",
+    "accepted_composite_rgb24_sha256": "04a315d5ef344da544a6d233bb1767c333ef2c8b504f4201584116fb5da419e2",
+    "actual_composite_rgb24_sha256": "04a315d5ef344da544a6d233bb1767c333ef2c8b504f4201584116fb5da419e2"
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform_applied": false,
+  "colorimetry": "UNDECLARED",
+  "audio": false,
+  "ffmpeg": false,
+  "ffprobe": false,
+  "mux": false
+}

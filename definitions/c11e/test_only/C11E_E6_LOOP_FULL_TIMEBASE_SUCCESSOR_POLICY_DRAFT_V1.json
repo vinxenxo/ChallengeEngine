@@ -4,7 +4,7 @@
   "execution_authorized": false,
   "policy_id": "C11E_E6_LOOP_FULL_TIMEBASE_SUCCESSOR_POLICY_V1",
   "scope_id": "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY",
-  "purpose": "Narrow TEST_ONLY qualification of the six E6 Smoke18 Loop selector image sequences using the existing immutable C11C scene family pipelines and the already-pinned D QImage compositor. This is not delivery media, Smoke18 row acceptance or renderer promotion.",
+  "purpose": "TEST_ONLY six-selector full-timebase source PNG + QImage PNG sequence capture with explicit headless GDScript parse-only preflight before one-shot execution authorization consumption.",
   "policy_principles": [
     "C11C scene/prototype/renderer/binder/grammar/variation source files remain immutable and pinned.",
     "Use the existing family scene, renderer, variation profile and shared editorial layer from the 59-member L4 source closure.",
@@ -16,8 +16,8 @@
     "Keep the historical MP4s read-only and do not decode them; direct C11C scene capture supplies the source frames.",
     "Colorimetry remains UNDECLARED; no color transform or BT.709 assumption is allowed.",
     "Write only temporary copies of the 59 source members and new TEST_ONLY PNG sequences, manifests, receipts and logs.",
-    "At most two Godot processes; one headless resource-import process and one non-headless Windows GL Compatibility capture process in Dummy-audio windowed 320x240 mode, matching the successful L4 Attempt-5 launch record; exact arguments and timeouts are bound in the execution manifest.",
-    "One-shot exact-hash authorization is consumed before the first Godot process; failure after consumption requires review and a new separately approved authorization."
+    "At most three Godot processes in the exact approved order: one headless resource-import process, one headless GDScript --check-only parse preflight, then one non-headless Windows GL Compatibility capture process in Dummy-audio windowed 320x240 mode matching the successful L4 Attempt-5 launch record.",
+    "The one-shot exact-hash authorization is consumed only after resource import and the explicit GDScript parse-only preflight both pass, immediately before the full-timebase capture; failures before consumption preserve the authorization record, and failures after consumption require review and a new separately approved authorization."
   ],
   "selectors": [
     {
@@ -124,7 +124,7 @@
     }
   ],
   "execution_manifest_path": "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json",
-  "execution_manifest_sha256": "834cf1608d3709ae3492b26a7c43f7fde888804504a0a0c4bd5a9ec0a76ae9e0",
+  "execution_manifest_sha256": "8e5fe1e36eb4ca7085885c8537d85282cb7353cb82fe09efae08401db3865cc4",
   "accepted_predecessors": {
     "L4_frame_zero_visual_review": {
       "path": "artifacts/tests/c11e/e6_l4_visual_review_closeout/L4_VISUAL_ACCEPTANCE_V1.json",
@@ -161,7 +161,9 @@
     "per_frame_identity": "source PNG RGB24 bytes match Godot frame hash; composite PNG RGB24 bytes match in-memory QImage output",
     "visual_review": "operator review of complete six sequences required after successful run",
     "colorimetry": "UNDECLARED; no color transform accepted or claimed",
-    "failure": "stop on first mismatch; preserve partial evidence; authorization may not be reused after consumption"
+    "failure": "stop on first mismatch; preserve partial evidence; authorization may not be reused after consumption",
+    "gdscript_parse_preflight": "PASS under the exact pinned Godot 4.7.1 mono executable using --headless --script --check-only before authorization consumption and before windowed capture.",
+    "godot_processes": "Exactly three maximum: import, parse-only check, capture; authorization consumed between parse-only check and capture."
   },
   "governance": {
     "renderer": "OFF",

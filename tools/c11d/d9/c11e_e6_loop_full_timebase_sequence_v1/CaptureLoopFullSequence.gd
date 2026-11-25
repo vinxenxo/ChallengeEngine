@@ -251,13 +251,17 @@ func _capture_selector(selector: Dictionary, output_root: String) -> Dictionary:
             _fail("SUBVIEWPORT_ALPHA_NOT_FULLY_OPAQUE:%s:%s:%s" % [selector_id, str(frame_index), str(image.detect_alpha())])
             frame_manifest.close()
             return {"ok":false}
-        var rgb_image := image.duplicate()
+        var rgb_image: Image = image.duplicate() as Image
+        if rgb_image == null or rgb_image.is_empty():
+            _fail("SOURCE_RGB24_DUPLICATE_FAILED:%s:%s" % [selector_id, str(frame_index)])
+            frame_manifest.close()
+            return {"ok":false}
         rgb_image.convert(Image.FORMAT_RGB8)
         if rgb_image.get_format() != Image.FORMAT_RGB8:
             _fail("SOURCE_RGB24_CONVERSION_FORMAT_MISMATCH:%s:%s" % [selector_id, str(frame_index)])
             frame_manifest.close()
             return {"ok":false}
-        var source_rgb24 := rgb_image.get_data()
+        var source_rgb24: PackedByteArray = rgb_image.get_data()
         if source_rgb24.size() != WIDTH * HEIGHT * 3:
             _fail("SOURCE_RGB24_BYTE_COUNT_MISMATCH:%s:%s" % [selector_id, str(frame_index)])
             frame_manifest.close()

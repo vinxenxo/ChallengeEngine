@@ -2,7 +2,8 @@
 """C11-E E6 Loop full-timebase direct-scene + QImage sequence consumer V1.
 
 This one-shot TEST_ONLY runner consumes the already-pinned 59-member L4 source
-closure, executes at most two Godot processes, and composes 3,990 frames with the
+closure, performs resource import and a headless GDScript parse check before consuming
+authorization, then launches the bounded capture and composes 3,990 frames with the
 existing pinned QImage compositor. It creates lossless PNG image sequences only:
 no MP4 decode/encode, audio, FFmpeg, FFprobe, mux, dispatch, BatchId or release.
 """
@@ -71,7 +72,7 @@ MAIN_SCENE_SHA = "400e67f6e050a132e574c57360436721ed4a6142b1d61df3294c430369a975
 RUN_OUTPUT_REL = "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1"
 AUTH_CONSUMED_REL = RUN_OUTPUT_REL + "/authorizations"
 SCOPE_ID = "E6_LOOP_SIX_SELECTORS_FULL_TIMEBASE_3990_DIRECT_SCENE_QIMAGE_PNG_TEST_ONLY"
-FINAL_CONSENT = "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY"
+FINAL_CONSENT = "AUTHORIZE_SIX_LOOP_FULL_TIMEBASE_IMPORT_PARSE_CHECK_DIRECT_SCENE_SEQUENCE_AND_QIMAGE_PNG_OUTPUTS_TEST_ONLY"
 EXPECTED_SELECTORS: list[dict[str, Any]] = [
     {"selector_id":"E6-L-01","family_id":"c11c_fractal_bloom_v1","grammar_id":"radial_bloom","gameplay_seed":100006,"music_seed":500006,"duration_seconds":22,"fps":30,"frame_count":660,"pts_step":512,"time_base":"1/15360","r1p_index":6,"origin":"R1V","scene_path":"tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn","prototype_path":"tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd","renderer_path":"tools/prototypes/c11c_fractal_bloom_v1/FractalBloomRenderer.gd"},
     {"selector_id":"E6-L-02","family_id":"c11c_geometric_waves_v1","grammar_id":"harmonic_membrane","gameplay_seed":100001,"music_seed":500001,"duration_seconds":23,"fps":30,"frame_count":690,"pts_step":512,"time_base":"1/15360","r1p_index":1,"origin":"R1V","scene_path":"tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.tscn","prototype_path":"tools/prototypes/c11c_geometric_waves_v1/GeometricWavesPrototype.gd","renderer_path":"tools/prototypes/c11c_geometric_waves_v1/GeometricWavesRenderer.gd"},
@@ -310,10 +311,11 @@ def verify_unarmed_documents(root: Path) -> tuple[dict[str, Any], dict[str, Any]
         "frame_order": "0..frame_count-1; strict ascending; no dropping or duplication"
     }:
         raise SequenceError("MANIFEST_SEQUENCE_CONTRACT_MISMATCH")
-    if manifest.get("execution_processes", {}).get("godot_invocation_limit") != 2:
+    if manifest.get("execution_processes", {}).get("godot_invocation_limit") != 3:
         raise SequenceError("MANIFEST_GODOT_PROCESS_LIMIT_MISMATCH")
     expected_invocations = [
         {"id":"godot_import","argv":["<GODOT_EXE>","--headless","--editor","--path","<TEMP_PROJECT>","--import","--quit"],"timeout_seconds":300},
+        {"id":"godot_script_check","argv":["<GODOT_EXE>","--headless","--path","<TEMP_PROJECT>","--script","res://" + CAPTURE_GD_REL.replace("\\", "/"),"--check-only","--verbose"],"timeout_seconds":300},
         {"id":"godot_capture","argv":["<GODOT_EXE>","--path","<TEMP_PROJECT>","--script","res://" + CAPTURE_GD_REL.replace("\\", "/"),"--display-driver","windows","--rendering-method","gl_compatibility","--audio-driver","Dummy","--windowed","--resolution","320x240","--verbose","--log-file","<CAPTURE_LOG>"],"timeout_seconds":14400}
     ]
     if manifest.get("execution_processes", {}).get("invocations") != expected_invocations:
@@ -334,7 +336,10 @@ def verify_unarmed_documents(root: Path) -> tuple[dict[str, Any], dict[str, Any]
         raise SequenceError("MANIFEST_QIMAGE_OR_OUTPUT_CARDINALITY_MISMATCH")
     expected_auth = {
         "record_path": AUTH_REL, "template_path": AUTH_TEMPLATE_REL, "scope_id": SCOPE_ID, "final_consent": FINAL_CONSENT,
-        "consumed_marker": AUTH_CONSUMED_REL + "/<AUTHORIZATION_SHA256>.consumed.json", "rerun_same_authorization": False
+        "consumed_marker": AUTH_CONSUMED_REL + "/<AUTHORIZATION_SHA256>.consumed.json",
+        "consumption_point": "AFTER_GODOT_IMPORT_AND_GDSCRIPT_PARSE_CHECK_BEFORE_CAPTURE",
+        "preconsumption_preflight_retry_allowed": True,
+        "rerun_same_authorization": False
     }
     if manifest.get("one_shot_authorization") != expected_auth:
         raise SequenceError("MANIFEST_ONE_SHOT_AUTHORIZATION_CONTRACT_MISMATCH")
@@ -380,7 +385,7 @@ def verify_authorization(root: Path, policy_sha: str, manifest_sha: str) -> dict
         "fps": 30,
         "pts_step": 512,
         "time_base": "1/15360",
-        "godot_processes_max": 2,
+        "godot_processes_max": 3,
         "qimage_compositions": FRAME_TOTAL,
         "source_png_frames": FRAME_TOTAL,
         "composited_png_frames": FRAME_TOTAL,
@@ -823,22 +828,42 @@ def run(root: Path, godot_exe: Path) -> int:
         if copy_summary["member_count"] != 59:
             raise SequenceError("TEMP_PROJECT_COPY_NOT_59_MEMBERS")
 
-        marker = consume_authorization_once(root, auth, run_id)
-        print("ONE_SHOT_AUTHORIZATION_CONSUMED=" + str(marker.relative_to(root)).replace("\\", "/"), flush=True)
+        # Read-only preflight happens before one-shot consumption. A syntax failure
+        # preserves the approval record; the capture is the first authorized action.
         godot = Path(tool_identity["godot"]["path"])
         env = os.environ.copy()
         import_argv = [str(godot), "--headless", "--editor", "--path", str(temp_project), "--import", "--quit"]
         report["godot_processes"] += 1
-        imp = run_streamed(import_argv, temp_project, env, run_root / "godot_import.log", "GODOT_IMPORT", 300)
+        imp = run_streamed(import_argv, temp_project, env, run_root / "godot_import.log", "GODOT_IMPORT", int(manifest["timeouts"]["import_seconds"]))
         report["godot_import"] = imp
         if imp["timed_out"]:
-            raise SequenceError("GODOT_IMPORT_TIMEOUT_300S")
+            raise SequenceError("GODOT_IMPORT_TIMEOUT")
         if imp["exit_code"] != 0:
             raise SequenceError("GODOT_IMPORT_EXIT_CODE:" + str(imp["exit_code"]))
         import_text = (run_root / "godot_import.log").read_text(encoding="utf-8", errors="replace")
         if GODOT_VERSION not in import_text:
             raise SequenceError("GODOT_IMPORT_VERSION_BANNER_MISSING_OR_MISMATCH")
         print("GODOT_IMPORT=PASS; VERSION=" + GODOT_VERSION, flush=True)
+
+        script_check_argv = [str(godot), "--headless", "--path", str(temp_project), "--script",
+                             "res://" + CAPTURE_GD_REL.replace("\\", "/"), "--check-only", "--verbose"]
+        report["godot_processes"] += 1
+        script_check = run_streamed(script_check_argv, temp_project, env, run_root / "godot_script_check.log",
+                                    "GODOT_GDSCRIPT_PARSE_CHECK", int(manifest["timeouts"]["script_check_seconds"]))
+        report["godot_script_check"] = script_check
+        if script_check["timed_out"]:
+            raise SequenceError("GODOT_GDSCRIPT_PARSE_CHECK_TIMEOUT")
+        if script_check["exit_code"] != 0:
+            raise SequenceError("GODOT_GDSCRIPT_PARSE_CHECK_EXIT_CODE:" + str(script_check["exit_code"]))
+        script_check_text = (run_root / "godot_script_check.log").read_text(encoding="utf-8", errors="replace")
+        if GODOT_VERSION not in script_check_text:
+            raise SequenceError("GODOT_GDSCRIPT_PARSE_CHECK_VERSION_BANNER_MISSING_OR_MISMATCH")
+        if any(token in script_check_text for token in ("SCRIPT ERROR:", "Parse Error:", "Failed to load script")):
+            raise SequenceError("GODOT_GDSCRIPT_PARSE_CHECK_ERROR_MARKER_PRESENT")
+        print("GODOT_GDSCRIPT_PARSE_CHECK=PASS; SCRIPT_SHA256=" + sha_file(capture_script), flush=True)
+
+        marker = consume_authorization_once(root, auth, run_id)
+        print("ONE_SHOT_AUTHORIZATION_CONSUMED=" + str(marker.relative_to(root)).replace("\\", "/"), flush=True)
 
         capture_env = os.environ.copy()
         capture_env["C11E_LOOP_SEQUENCE_CAPTURE_SPEC"] = str(temp_project / "capture_spec.json")
@@ -884,7 +909,7 @@ def run(root: Path, godot_exe: Path) -> int:
             "C11C_modified": False, "D4_8_modified": False, "source_files_modified": False,
             "source_copy_only": True, "source_scene_direct_capture": True, "historical_mp4_decode": False,
             "color_transform_applied": False, "colorimetry": "UNDECLARED",
-            "godot_processes": 2, "qimage_compositions": FRAME_TOTAL,
+            "godot_processes": 3, "qimage_compositions": FRAME_TOTAL,
             "ffmpeg": 0, "ffprobe": 0, "audio": 0, "mux": 0, "dispatch": 0, "batch_id": 0,
             "production_renderer": False, "smoke18": False, "e6_accepted": 0, "release_authority": "NONE",
             "git_checks": "SKIPPED", "commits": "OPERATOR_MANAGED", "source_file_pins": "ENFORCED"

@@ -1,0 +1,60 @@
+{
+  "schema": "C11E-E6-LOOP-FULL-TIMEBASE-SELECTOR-RECEIPT-V1",
+  "status": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+  "selector": {
+    "selector_id": "E6-L-01",
+    "family_id": "c11c_fractal_bloom_v1",
+    "grammar_id": "radial_bloom",
+    "gameplay_seed": 100006,
+    "music_seed": 500006,
+    "duration_seconds": 22,
+    "fps": 30,
+    "frame_count": 660,
+    "pts_step": 512,
+    "time_base": "1/15360",
+    "r1p_index": 6,
+    "origin": "R1V",
+    "scene_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.tscn",
+    "prototype_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomPrototype.gd",
+    "renderer_path": "tools/prototypes/c11c_fractal_bloom_v1/FractalBloomRenderer.gd"
+  },
+  "source": {
+    "origin": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE",
+    "source_manifest_path": "source/E6-L-01/source_frames.jsonl",
+    "source_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+    "source_png_frames": 660,
+    "first_rgb24_sha256": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03",
+    "last_rgb24_sha256": "a2976d0134339997402696109d0eef7eb3a8953bb7729bfbf8f549ead90f54c7"
+  },
+  "composite": {
+    "frames": 660,
+    "frames_this_selector": 660,
+    "manifest_path": "composited/E6-L-01/composited_frames.jsonl",
+    "manifest_sha256": "0601197f9a73263a486d18f0770124a3d8eeb09599108abd1947332c070363dd",
+    "first_rgb24_sha256": "d029c31de5d81335b3026ac7d85c902ddfd00d3b1b44a02d0991c5eab28a7b66",
+    "last_rgb24_sha256": "da9be2c16a6e1d71da22745beb19b09a253e2594aada554260da5d265ebedbaf"
+  },
+  "timebase": {
+    "fps": 30,
+    "time_base": "1/15360",
+    "pts_step": 512,
+    "pts_start": 0,
+    "pts_end": 337408,
+    "frame_count": 660,
+    "duration_seconds": 22
+  },
+  "frame_zero_reconciliation": {
+    "status": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+    "accepted_source_rgb24_sha256": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03",
+    "actual_source_rgb24_sha256": "a0803353be7dca53a75903a1c863bd814a4367b534e698018d8ab434f5506d03",
+    "accepted_composite_rgb24_sha256": "d029c31de5d81335b3026ac7d85c902ddfd00d3b1b44a02d0991c5eab28a7b66",
+    "actual_composite_rgb24_sha256": "d029c31de5d81335b3026ac7d85c902ddfd00d3b1b44a02d0991c5eab28a7b66"
+  },
+  "resampler": "QImage_SmoothTransformation",
+  "color_transform_applied": false,
+  "colorimetry": "UNDECLARED",
+  "audio": false,
+  "ffmpeg": false,
+  "ffprobe": false,
+  "mux": false
+}

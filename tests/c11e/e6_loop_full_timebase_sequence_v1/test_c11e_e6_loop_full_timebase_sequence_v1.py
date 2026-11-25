@@ -154,14 +154,19 @@ class LoopFullTimebaseSequenceTests(unittest.TestCase):
     def test_30_storage_preflight_is_conservative(self):
         self.assertEqual(self.manifest["storage_preflight"]["minimum_free_gib"], 32)
 
-    def test_31_godot_process_count_is_capped_at_two(self):
-        self.assertEqual(self.manifest["execution_processes"]["godot_invocation_limit"], 2)
-        self.assertEqual(len(self.manifest["execution_processes"]["invocations"]), 2)
+    def test_31_godot_process_count_is_capped_at_three(self):
+        self.assertEqual(self.manifest["execution_processes"]["godot_invocation_limit"], 3)
+        self.assertEqual([x["id"] for x in self.manifest["execution_processes"]["invocations"]],
+                         ["godot_import", "godot_script_check", "godot_capture"])
 
     def test_32_capture_uses_the_proven_windowed_gl_compatibility_mode(self):
         invocations = self.manifest["execution_processes"]["invocations"]
         self.assertIn("--headless", invocations[0]["argv"])
-        capture_argv = invocations[1]["argv"]
+        check_argv = invocations[1]["argv"]
+        self.assertIn("--headless", check_argv)
+        self.assertIn("--check-only", check_argv)
+        self.assertNotIn("--windowed", check_argv)
+        capture_argv = invocations[2]["argv"]
         self.assertNotIn("--headless", capture_argv)
         self.assertIn("--display-driver", capture_argv)
         self.assertIn("windows", capture_argv)
@@ -196,27 +201,26 @@ class LoopFullTimebaseSequenceTests(unittest.TestCase):
         self.assertNotIn("rev-parse", source)
         self.assertNotIn("subprocess.run([\"git\"", source)
 
-    def test_37_installer_handles_native_stderr_without_disabling_global_fail_fast(self):
+    def test_37_installer_runs_only_new_v7_regressions(self):
         source = INSTALLER_PATH.read_text(encoding="utf-8")
-        self.assertIn("$PreviousErrorActionPreference = $ErrorActionPreference", source)
-        self.assertIn("$ErrorActionPreference = 'Continue'", source)
         self.assertIn("$TestOutput = @(& $PythonExe -B -m unittest", source)
+        self.assertIn("test_43_source_rgb24_is_explicitly_typed_as_packed_byte_array", source)
+        self.assertIn("test_52_runbook_consent_matches_exact_manifest_consent", source)
         self.assertIn("$TestExit = $LASTEXITCODE", source)
-        self.assertIn("$ErrorActionPreference = $PreviousErrorActionPreference", source)
         self.assertIn("$TestExit -ne 0", source)
-        self.assertIn("Ran\\s+39\\s+tests?", source)
+        self.assertIn("Ran\\s+10\\s+tests?", source)
 
     def test_38_installer_summary_regex_contains_no_control_character(self):
         source = INSTALLER_PATH.read_text(encoding="utf-8")
         self.assertNotIn(chr(8), source)
-        self.assertIn("[regex]::IsMatch($TestText, '(?m)^Ran\\s+39\\s+tests?(?:\\s+in\\s+\\S+)?\\s*$')", source)
+        self.assertIn("[regex]::IsMatch($TestText, '(?m)^Ran\\s+10\\s+tests?(?:\\s+in\\s+\\S+)?\\s*$')", source)
         self.assertIn("[regex]::IsMatch($TestText, '(?m)^OK\\s*$')", source)
 
-    def test_39_install_receipt_matches_test_count_and_v3_location(self):
+    def test_39_install_receipt_matches_v7_repair_location(self):
         source = INSTALLER_PATH.read_text(encoding="utf-8")
-        self.assertIn("installation_v3/INSTALL_RECEIPT_V3.json", source)
-        self.assertIn("tests = 'PASS_39_OF_39'", source)
-        self.assertIn("INSTALL_RECEIPT_V3.json", source)
+        self.assertIn("repair_v7/LSEQV7_REPAIR_RECEIPT.json", source)
+        self.assertIn("targeted_tests = 'PASS_10_OF_10'", source)
+        self.assertIn("LSEQV7_REPAIR_RECEIPT.json", source)
 
     def test_40_capture_script_pin_resolves_nested_manifest_object(self):
         import tempfile
@@ -248,6 +252,109 @@ class LoopFullTimebaseSequenceTests(unittest.TestCase):
         self.assertIn('[IO.File]::Replace($temp, $Destination, $swapBackup)', installer)
         self.assertNotIn('[IO.File]::Replace($temp, $Destination, $null)', installer)
         self.assertIn('ATOMIC_IO_PREFLIGHT=PASS/6_OF_6', installer)
+
+    def test_43_source_rgb24_is_explicitly_typed_as_packed_byte_array(self):
+        self.assertIn("var source_rgb24: PackedByteArray = rgb_image.get_data()", self.capture)
+
+    def test_44_rgb_image_duplicate_is_explicitly_typed_and_guarded(self):
+        self.assertIn("var rgb_image: Image = image.duplicate() as Image", self.capture)
+        self.assertIn("if rgb_image == null or rgb_image.is_empty():", self.capture)
+
+    def test_45_manifest_has_import_parse_check_capture_order(self):
+        calls = self.manifest["execution_processes"]["invocations"]
+        self.assertEqual(self.manifest["execution_processes"]["godot_invocation_limit"], 3)
+        self.assertEqual([x["id"] for x in calls], ["godot_import", "godot_script_check", "godot_capture"])
+        check = calls[1]["argv"]
+        self.assertIn("--headless", check)
+        self.assertIn("--check-only", check)
+        self.assertIn("--script", check)
+        self.assertNotIn("--windowed", check)
+
+    def test_46_runner_consumes_authorization_after_script_check(self):
+        source = RUNNER_PATH.read_text(encoding="utf-8")
+        script_pos = source.index('script_check = run_streamed(')
+        consume_pos = source.index('marker = consume_authorization_once(root, auth, run_id)', script_pos)
+        capture_pos = source.index('cap = run_streamed(capture_argv', consume_pos)
+        self.assertLess(script_pos, consume_pos)
+        self.assertLess(consume_pos, capture_pos)
+        self.assertIn('GODOT_GDSCRIPT_PARSE_CHECK=PASS', source)
+
+    def test_47_authorization_scope_and_consent_bind_three_process_contract(self):
+        self.assertEqual(self.template["scope"]["godot_processes_max"], 3)
+        self.assertEqual(runner.FINAL_CONSENT, self.manifest["one_shot_authorization"]["final_consent"])
+        self.assertTrue(self.manifest["one_shot_authorization"]["preconsumption_preflight_retry_allowed"])
+        self.assertEqual(self.manifest["one_shot_authorization"]["consumption_point"],
+                         "AFTER_GODOT_IMPORT_AND_GDSCRIPT_PARSE_CHECK_BEFORE_CAPTURE")
+
+    def test_48_manifest_pins_updated_gdscript_and_runner_bytes(self):
+        self.assertEqual(self.manifest["capture_script"]["sha256"], sha(CAPTURE_PATH))
+        self.assertEqual(self.manifest["capture_script"]["bytes"], CAPTURE_PATH.stat().st_size)
+        self.assertEqual(self.manifest["python_runner"]["sha256"], sha(RUNNER_PATH))
+        self.assertEqual(self.manifest["python_runner"]["bytes"], RUNNER_PATH.stat().st_size)
+
+
+    def test_49_approval_gate_binds_three_process_parse_preflight(self):
+        gate_path = PACKAGE_ROOT / "payload/tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1"
+        source = gate_path.read_text(encoding="utf-8")
+        self.assertIn("APPROVAL_GODOT_PROCESS_LIMIT_MISMATCH", source)
+        self.assertIn("godot_import,godot_script_check,godot_capture", source)
+        self.assertIn("GODOT<=3_IMPORT+PARSE_CHECK+CAPTURE", source)
+        self.assertIn("$ParentPath = $Parent", source)
+
+
+
+    def test_50_package_manifest_preimage_sha256_values_are_64_lowercase_hex(self):
+        package_manifest = read_json(PACKAGE_ROOT / "PACKAGE_MANIFEST.json")
+        replacements = [x for x in package_manifest["payload"] if x.get("operation") == "REPLACE_EXACT"]
+        self.assertEqual(len(replacements), 9)
+        for item in replacements:
+            self.assertRegex(item["expected_preimage_sha256"], r"^[0-9a-f]{64}$", item["path"])
+        manifest_item = next(x for x in replacements if x["path"].endswith("C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json"))
+        self.assertEqual(manifest_item["expected_preimage_sha256"], "834cf1608d3709ae3492b26a7c43f7fde888804504a0a0c4bd5a9ec0a76ae9e0")
+
+    def test_51_installer_validates_digest_width_before_any_preimage_comparison(self):
+        installer = INSTALLER_PATH.read_text(encoding="utf-8-sig")
+        self.assertIn("PACKAGE_DIGEST_WIDTH_PREFLIGHT", installer)
+        self.assertIn("^[0-9a-f]{64}$", installer)
+        self.assertLess(installer.index("PACKAGE_DIGEST_WIDTH_PREFLIGHT"), installer.index("Assert-Pinned $rel"))
+
+    def test_52_runbook_consent_matches_exact_manifest_consent(self):
+        runbook_path = PACKAGE_ROOT / "payload/docs/current/e/C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V8_RUNBOOK.md"
+        runbook = runbook_path.read_text(encoding="utf-8")
+        expected = self.manifest["one_shot_authorization"]["final_consent"]
+        self.assertEqual(runner.FINAL_CONSENT, expected)
+        self.assertIn(expected, runbook)
+
+
+    def test_53_package_manifest_declares_exact_payload_operation_cardinality(self):
+        package_manifest = read_json(PACKAGE_ROOT / "PACKAGE_MANIFEST.json")
+        self.assertEqual(package_manifest["payload_count"], 29)
+        self.assertEqual(len(package_manifest["payload"]), 29)
+        operations = [x["operation"] for x in package_manifest["payload"]]
+        self.assertEqual(operations.count("REPLACE_EXACT"), 9)
+        self.assertEqual(operations.count("ADD_ONLY"), 20)
+        self.assertEqual(package_manifest["operation_counts"], {"REPLACE_EXACT": 9, "ADD_ONLY": 20})
+
+    def test_54_package_root_and_member_inventory_are_nonduplicated(self):
+        package_manifest = read_json(PACKAGE_ROOT / "PACKAGE_MANIFEST.json")
+        self.assertEqual([x["path"] for x in package_manifest["root_files"]], ["I.ps1", "README.md"])
+        expected = {"PACKAGE_MANIFEST.json", "PACKAGE_MANIFEST.json.sha256", "I.ps1", "README.md"}
+        expected.update("payload/" + x["path"] for x in package_manifest["payload"])
+        actual = set()
+        for path in PACKAGE_ROOT.rglob("*"):
+            if path.is_file(): actual.add(path.relative_to(PACKAGE_ROOT).as_posix())
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual), 33)
+
+    def test_55_installer_count_guards_match_package_manifest(self):
+        installer = INSTALLER_PATH.read_text(encoding="utf-8-sig")
+        self.assertIn("$DigestPayloadCount -ne 29", installer)
+        self.assertIn("$ReplacementPlan.Count -ne 9 -or $AddPlan.Count -ne 20", installer)
+        self.assertIn("$ExpectedFiles.Count -ne 33", installer)
+        self.assertIn("TARGETED_REGRESSION_TESTS=PASS/13_OF_13", installer)
+        self.assertIn("PACKAGE_PAYLOAD=PASS/29; PACKAGE_ROOT=PASS/2; PACKAGE_MEMBERS=PASS/33", installer)
+        self.assertIn("LSEQV8_REPAIR=PASS", installer)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

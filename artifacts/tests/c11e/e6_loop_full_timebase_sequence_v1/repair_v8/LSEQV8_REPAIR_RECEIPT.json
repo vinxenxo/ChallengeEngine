@@ -1,0 +1,86 @@
+{
+    "schema":  "C11E-E6-LOOP-SEQUENCE-REPAIR-RECEIPT-V1",
+    "status":  "PASS_GDSCRIPT_PARSE_PREFLIGHT_AND_PACKAGE_DIGEST_REPAIR_INSTALLED",
+    "package_manifest_sha256":  "714b0c218762731f2a366022fc3319ed981036c4ba5b59ce971f72768c3eddda",
+    "failed_run_id":  "LSEQFULLTIMEBASEV1_20261124T212607Z_F998EB70",
+    "failed_run_report_sha256":  "110f6a70d24730f4cd2a2462d31b56ef8f10aed56b522cc2016e1d3e34781084",
+    "failed_run_receipt_sha256":  "6a99ca02ba36f33d4d2eb7cec37fae5605362e5a0adcc647e15e78c1a26e32ab",
+    "failed_run_evidence_zip_sha256":  "75cdf411aee4bedef9e54ba409e7fd36ae64723958f38b899aeda98d569cd388",
+    "observed_failure":  "GDSCRIPT_PARSE_ERROR_SOURCE_RGB24_INFERENCE_LINE_260",
+    "source_png_frames_before_repair":  0,
+    "qimage_compositions_before_repair":  0,
+    "godot_import":  "PASS_EXIT_0",
+    "godot_capture":  "FAIL_EXIT_1_GDSCRIPT_PARSE_ERROR",
+    "old_authorization_sha256":  "ec795dc7241be0d250c21ece3a2b50d144ca58f97bac93875cbf5e87965dd8e1",
+    "old_authorization_consumed":  true,
+    "old_authorization_archived":  true,
+    "consumed_marker_archived":  true,
+    "consumed_marker_retained_at_original_path":  true,
+    "targeted_tests":  "PASS_13_OF_13",
+    "prior_tests":  "1_TO_42_NOT_REPEATED_ACCEPTED_OR_PRIOR_REGRESSIONS",
+    "replacements":  [
+                         {
+                             "path":  ".continue/rules/CONTINUE.md",
+                             "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                             "bytes":  2176
+                         },
+                         {
+                             "path":  "AGENTS.md",
+                             "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                             "bytes":  4181
+                         },
+                         {
+                             "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_AUTHORIZATION_TEMPLATE_V1.json",
+                             "sha256":  "e4eff4562afcfed2594684c9511b3bc66f0f6ba9acb5d7fc3be3aaf192bd3922",
+                             "bytes":  1647
+                         },
+                         {
+                             "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_EXECUTION_MANIFEST_DRAFT_V1.json",
+                             "sha256":  "8e5fe1e36eb4ca7085885c8537d85282cb7353cb82fe09efae08401db3865cc4",
+                             "bytes":  13207
+                         },
+                         {
+                             "path":  "definitions/c11e/test_only/C11E_E6_LOOP_FULL_TIMEBASE_SUCCESSOR_POLICY_DRAFT_V1.json",
+                             "sha256":  "cca01ed86870badca9b4ea5e7c5fd00953a5257f87e002bae3a07b9e67a948b9",
+                             "bytes":  9327
+                         },
+                         {
+                             "path":  "tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py",
+                             "sha256":  "56d9bde87df72bc083ea99756ccc3de03b192c104b36ac3a083831d320329437",
+                             "bytes":  19532
+                         },
+                         {
+                             "path":  "tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1",
+                             "sha256":  "05cf1af34cc1d34029458798b7699a6ac4f89802feb2d9fe55f0cf99ae822cee",
+                             "bytes":  8479
+                         },
+                         {
+                             "path":  "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1.py",
+                             "sha256":  "1a4fe1dd0f5de3c53e5b6eebedb3f1ad9c222aad79a912e4aba530891535c4d3",
+                             "bytes":  63592
+                         },
+                         {
+                             "path":  "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+                             "sha256":  "f7faa999f2136749b81c2e48501dd55a7160d9f083118d79b4add80d70671f89",
+                             "bytes":  18766
+                         }
+                     ],
+    "docs_added":  16,
+    "evidence_archived":  true,
+    "evidence_archives_added":  3,
+    "baseline_markdown_count":  3760,
+    "baseline_sha256":  "0575704d199e3fe4a1ce917e8521fc649c504565b62bf2c72cf4662196757cbc",
+    "preimages_and_consumed_auth_files_archived":  12,
+    "new_successor_policy_sha256":  "cca01ed86870badca9b4ea5e7c5fd00953a5257f87e002bae3a07b9e67a948b9",
+    "new_execution_manifest_sha256":  "8e5fe1e36eb4ca7085885c8537d85282cb7353cb82fe09efae08401db3865cc4",
+    "new_runner_sha256":  "1a4fe1dd0f5de3c53e5b6eebedb3f1ad9c222aad79a912e4aba530891535c4d3",
+    "new_capture_script_sha256":  "f7faa999f2136749b81c2e48501dd55a7160d9f083118d79b4add80d70671f89",
+    "godot_invocations":  0,
+    "qimage_compositions":  0,
+    "media_created":  false,
+    "C11C":  "UNCHANGED",
+    "D4_8":  "UNCHANGED_BLOCKED",
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED"
+}
