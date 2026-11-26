@@ -1,0 +1,318 @@
+{
+    "schema":  "C11E-E6-CHALLENGE-ARTIFACT-SCAN-EXCLUSION-INSTALL-RECEIPT-V1",
+    "run_id":  "E6SCANFIXINSTALL_20261126T095650Z_112F7382",
+    "status":  "PASS_EXACT_REPLACE_AND_ADD_ONLY",
+    "project_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "package_manifest_sha256":  "9e1e4a6d1b0f0201c957f203f1c68cde3dd06cfcc86d93c8262f1f3b8a92492a",
+    "installer_sha256":  "2d8d362eb9f0e80ec742f7c55e978e2cea0858dd6309e10b9d38a6415e817271",
+    "powershell":  "5.1",
+    "python":  "3.13.14",
+    "py_compile":  "IN_MEMORY_5_FILES_PASS",
+    "tests":  "43/43_PASS",
+    "payload_count":  21,
+    "replace_exact_count":  3,
+    "add_only_count":  14,
+    "verify_only_count":  4,
+    "godot_processes":  0,
+    "media_created":  false,
+    "artifact_scan_exclusion":  {
+                                    "path":  "artifacts/.gdignore",
+                                    "bytes":  0,
+                                    "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                },
+    "payloads":  [
+                     {
+                         "path":  "artifacts/.gdignore",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  0,
+                         "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                     },
+                     {
+                         "path":  "docs/current/e/C11D_TO_C11E_FULL_FAMILY_ROADMAP_20261126_V150.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  3152,
+                         "sha256":  "1c52581f7ac3cb455c29be1d7817684fd2cfe34e8e10737243bb962286e6a18e"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261126_V231.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  6125,
+                         "sha256":  "b1cd262d3d74450785c4f122286d25cc8e61832e82de760d8a5718d81ebec064"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_E6_CHALLENGE_ARTIFACT_SCAN_EXCLUSION_V1_RUNBOOK.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  3725,
+                         "sha256":  "97155d5e504fbd78bd1bce58024736dbe91cbabe66ccfac018fd510851c642bb"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_E6_NEXT_GATES_20261126_V31.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  2933,
+                         "sha256":  "23927ec1287610bd265f6b436a16cb6fdb28b1e9f625f746eb2943d311d6a27b"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_E6_PHASE_LEDGER_20261126_V41.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  2983,
+                         "sha256":  "0e0702499c9df7d13aab5e2c1d1b1aa1f5ebf63eb62a3e9346f0e7afb3b182b3"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261126_V136.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  4068,
+                         "sha256":  "ce951673eb60ec0e2d5d20501f9622c6c7f8fba81480caf9d12cb7253b51fb67"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_INSTALLER_INCIDENT_REGISTER_20261126_V82.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  3342,
+                         "sha256":  "6ad0a0f7d00809786f8eea05005169f862b0641be23d4b80f7f97a579584f8ce"
+                     },
+                     {
+                         "path":  "docs/current/e/C11E_POWERSHELL_RUNNER_STYLE_GUIDE_20261126_V45.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  2095,
+                         "sha256":  "ebbd0ad799dd2f361e5b5a22684b7a88803b983cfebb803f8e5c1667fc8bb362"
+                     },
+                     {
+                         "path":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261126_V36.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  3440,
+                         "sha256":  "9f2ad5c99badee693022b7bdca6ade3e1bafe1e564e769f8171219dd62886b8e"
+                     },
+                     {
+                         "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261126_V231.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  2855,
+                         "sha256":  "e06757066a4845bfe41bf340cf03d83feb1a6f5263e002ea5a19285235a3febe"
+                     },
+                     {
+                         "path":  "prompts/C11E_FIRST_PROMPT_20261126_V231.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  1827,
+                         "sha256":  "9d09eec01685dc23749fb59a2bb7d8a42d2d568d1691a000025272aaeba20c1d"
+                     },
+                     {
+                         "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261126_V236.md",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  2279,
+                         "sha256":  "86f9929d1edcebae12f4d23138d5de83b0531482a9bff9a4289037b031aa2062"
+                     },
+                     {
+                         "path":  "tests/c11e/test_c11e_challenge_argv_gate_comparator_v2.py",
+                         "operation":  "VERIFY_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  2361,
+                         "sha256":  "c575a1fecaeab36b7d50892e79d4a4459b8144adc692cf9a70b96651768e4a40"
+                     },
+                     {
+                         "path":  "tests/c11e/test_c11e_e6_artifacts_scan_exclusion_v1.py",
+                         "operation":  "ADD_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  5511,
+                         "sha256":  "e8619d9cb15aa480abbf4edb5b131cd8166fbe4a712111b366ca8a7b8026cbc1"
+                     },
+                     {
+                         "path":  "tests/c11e/test_c11e_e6_challenge_drill_next_gate_prepare_v1.py",
+                         "operation":  "VERIFY_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  12022,
+                         "sha256":  "2ce9f37574a957f74414a0dcc8197c67f368afa9ca3c94c39fe7b0370205bd27"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/APPROVE_C11E_E6_CHALLENGE_RUNTIME_READBACK_V1.ps1",
+                         "operation":  "REPLACE_EXACT",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  28143,
+                         "sha256":  "66fda235e44cb1a89b695628307ac0ceb71e39b4b149012dc95b7ae4ed4c4dca"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/RUN_C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_V1.ps1",
+                         "operation":  "VERIFY_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  4094,
+                         "sha256":  "2de641dc801e3073c8cb27f1005c551bd929fa9c96b2a5f1a8b0cfc207f40ab5"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/RUN_C11E_E6_CHALLENGE_RUNTIME_READBACK_V1.ps1",
+                         "operation":  "VERIFY_ONLY",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  6548,
+                         "sha256":  "8aa910af245ebb055789e3f0cace5506e735d52e1299f275c0b616f616dfa48f"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/c11e_e6_challenge_drill_next_gate_prepare_v1.py",
+                         "operation":  "REPLACE_EXACT",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  48642,
+                         "sha256":  "07be42abba7387019ff4b69a64a28dbd10534444f8287931ead11befeca2b53f"
+                     },
+                     {
+                         "path":  "tools/c11d/d9/c11e_e6_challenge_runtime_readback_execute_v1.py",
+                         "operation":  "REPLACE_EXACT",
+                         "status":  "POSTIMAGE_VERIFIED",
+                         "bytes":  34249,
+                         "sha256":  "517491fe32020041b66e60422705c89abe099ba2463dca50dae31abf13acf4dc"
+                     }
+                 ],
+    "protected_authorities_before":  [
+                                         {
+                                             "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                             "bytes":  796318,
+                                             "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                                         },
+                                         {
+                                             "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                                             "bytes":  12996,
+                                             "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                                         }
+                                     ],
+    "protected_authorities_after":  [
+                                        {
+                                            "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                            "bytes":  796318,
+                                            "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                                        },
+                                        {
+                                            "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                                            "bytes":  12996,
+                                            "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                                        }
+                                    ],
+    "protected_paths_before":  [
+                                   {
+                                       "path":  "AGENTS.md",
+                                       "kind":  "FILE",
+                                       "exists":  true,
+                                       "bytes":  4181,
+                                       "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5"
+                                   },
+                                   {
+                                       "path":  "CONTINUE.md",
+                                       "kind":  "FILE",
+                                       "exists":  false,
+                                       "bytes":  0,
+                                       "sha256":  ""
+                                   },
+                                   {
+                                       "path":  ".continue",
+                                       "kind":  "DIRECTORY",
+                                       "exists":  true,
+                                       "bytes":  0,
+                                       "sha256":  ""
+                                   },
+                                   {
+                                       "path":  ".continue/README.md",
+                                       "kind":  "FILE",
+                                       "exists":  true,
+                                       "bytes":  658,
+                                       "sha256":  "d82e74710e7521228439dee99e70841b253e502d16b36b770c88fdb0f34b0933"
+                                   },
+                                   {
+                                       "path":  ".continue/rules",
+                                       "kind":  "DIRECTORY",
+                                       "exists":  true,
+                                       "bytes":  0,
+                                       "sha256":  ""
+                                   },
+                                   {
+                                       "path":  ".continue/rules/CONTINUE.md",
+                                       "kind":  "FILE",
+                                       "exists":  true,
+                                       "bytes":  2176,
+                                       "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+                                   },
+                                   {
+                                       "path":  ".continue/rules/GUIDE.md",
+                                       "kind":  "FILE",
+                                       "exists":  true,
+                                       "bytes":  7611,
+                                       "sha256":  "f68ccbc2c03cf07f3aa16aeb57e3db4237f2afdf2121692ddca30823f5fb7a30"
+                                   },
+                                   {
+                                       "path":  ".continue/rules/README.md",
+                                       "kind":  "FILE",
+                                       "exists":  true,
+                                       "bytes":  654,
+                                       "sha256":  "5ff7153d0656ac83e6f3b62a2a8bba88bf852a84022e41c0d4e5543d0ea6b426"
+                                   }
+                               ],
+    "protected_paths_after":  [
+                                  {
+                                      "path":  "AGENTS.md",
+                                      "kind":  "FILE",
+                                      "exists":  true,
+                                      "bytes":  4181,
+                                      "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5"
+                                  },
+                                  {
+                                      "path":  "CONTINUE.md",
+                                      "kind":  "FILE",
+                                      "exists":  false,
+                                      "bytes":  0,
+                                      "sha256":  ""
+                                  },
+                                  {
+                                      "path":  ".continue",
+                                      "kind":  "DIRECTORY",
+                                      "exists":  true,
+                                      "bytes":  0,
+                                      "sha256":  ""
+                                  },
+                                  {
+                                      "path":  ".continue/README.md",
+                                      "kind":  "FILE",
+                                      "exists":  true,
+                                      "bytes":  658,
+                                      "sha256":  "d82e74710e7521228439dee99e70841b253e502d16b36b770c88fdb0f34b0933"
+                                  },
+                                  {
+                                      "path":  ".continue/rules",
+                                      "kind":  "DIRECTORY",
+                                      "exists":  true,
+                                      "bytes":  0,
+                                      "sha256":  ""
+                                  },
+                                  {
+                                      "path":  ".continue/rules/CONTINUE.md",
+                                      "kind":  "FILE",
+                                      "exists":  true,
+                                      "bytes":  2176,
+                                      "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+                                  },
+                                  {
+                                      "path":  ".continue/rules/GUIDE.md",
+                                      "kind":  "FILE",
+                                      "exists":  true,
+                                      "bytes":  7611,
+                                      "sha256":  "f68ccbc2c03cf07f3aa16aeb57e3db4237f2afdf2121692ddca30823f5fb7a30"
+                                  },
+                                  {
+                                      "path":  ".continue/rules/README.md",
+                                      "kind":  "FILE",
+                                      "exists":  true,
+                                      "bytes":  654,
+                                      "sha256":  "5ff7153d0656ac83e6f3b62a2a8bba88bf852a84022e41c0d4e5543d0ea6b426"
+                                  }
+                              ],
+    "git_checks":  "SKIPPED",
+    "commits":  "OPERATOR_MANAGED",
+    "source_file_pins":  "ENFORCED",
+    "c11c_source_mutation":  "NONE",
+    "d4_8_v2":  "UNCHANGED_BLOCKED",
+    "release_authority":  "NONE"
+}

@@ -16,6 +16,7 @@ from c11e_e6_challenge_drill_next_gate_prepare_v1 import (
     AuditError, collect, sha256, read_json, assert_hash, safe_project_file,
     PROJECT_WIN, GODOT_PATH, GODOT_SHA, GODOT_BYTES, GODOT_VERSION,
     C11C_SHA, D48_SHA, CHALLENGE_IDS, VARIANTS, windows_project_path,
+    ARTIFACTS_SCAN_EXCLUSION, validate_artifact_scan_exclusion,
 )
 
 CONSENT = "AUTHORIZE_E6_CHALLENGE_ONE_EDITOR_IMPORT_PLUS_18_NESTED_HEADLESS_D_CONSUMER_READBACK_NO_MEDIA_TEST_ONLY"
@@ -39,12 +40,29 @@ def sidecar_check(path: Path, digest: str) -> None:
         raise ExecuteError(f"SIDECAR_MISMATCH:{path.name}")
 
 def protected_path_state(project: Path) -> list[dict[str, Any]]:
-    rel_paths = ["AGENTS.md", "CONTINUE.md", ".continue/AGENTS.md", ".continue/rules/CONTINUE.md", ".continue/rules/AGENTS.md"]
-    rows = []
-    for rel in rel_paths:
-        path = project / Path(rel)
+    """Snapshot root protected documents and the complete .continue tree."""
+    rows: list[dict[str, Any]] = []
+    for rel in ("AGENTS.md", "CONTINUE.md"):
+        path = project / rel
+        if path.is_symlink():
+            raise ExecuteError(f"PROTECTED_ROOT_FILE_IS_SYMLINK:{rel}")
         exists = path.is_file()
-        rows.append({"path": rel, "exists": exists, "bytes": path.stat().st_size if exists else 0, "sha256": sha256(path) if exists else ""})
+        rows.append({"path": rel, "kind": "FILE", "exists": exists, "bytes": path.stat().st_size if exists else 0, "sha256": sha256(path) if exists else ""})
+    continue_root = project / ".continue"
+    if continue_root.is_symlink():
+        raise ExecuteError("PROTECTED_CONTINUE_ROOT_IS_SYMLINK")
+    continue_exists = continue_root.is_dir()
+    rows.append({"path": ".continue", "kind": "DIRECTORY", "exists": continue_exists, "bytes": 0, "sha256": ""})
+    if continue_exists:
+        items = sorted(continue_root.rglob("*"), key=lambda p: p.relative_to(project).as_posix().casefold())
+        for path in items:
+            if path.is_symlink():
+                raise ExecuteError(f"PROTECTED_CONTINUE_TREE_CONTAINS_SYMLINK:{path.relative_to(project).as_posix()}")
+            rel = path.relative_to(project).as_posix()
+            if path.is_dir():
+                rows.append({"path": rel, "kind": "DIRECTORY", "exists": True, "bytes": 0, "sha256": ""})
+            elif path.is_file():
+                rows.append({"path": rel, "kind": "FILE", "exists": True, "bytes": path.stat().st_size, "sha256": sha256(path)})
     return rows
 
 def union_interval_frames(env: dict[str, Any], allowed_fields: set[str]) -> int:
@@ -81,6 +99,17 @@ def validate_auth(project: Path, policy_path: Path, manifest_path: Path, auth_pa
     policy_sha, manifest_sha, auth_sha = sha256(policy_path), sha256(manifest_path), sha256(auth_path)
     sidecar_check(policy_path, policy_sha); sidecar_check(manifest_path, manifest_sha); sidecar_check(auth_path, auth_sha)
     policy, manifest, auth = read_json(policy_path), read_json(manifest_path), read_json(auth_path)
+    try:
+        active_artifact_exclusion = validate_artifact_scan_exclusion(project)
+    except AuditError as exc:
+        raise ExecuteError(f"ARTIFACT_SCAN_EXCLUSION_INVALID:{exc}") from exc
+    if policy.get("artifact_scan_exclusion") != ARTIFACTS_SCAN_EXCLUSION or manifest.get("artifact_scan_exclusion") != ARTIFACTS_SCAN_EXCLUSION or active_artifact_exclusion != ARTIFACTS_SCAN_EXCLUSION:
+        raise ExecuteError("ARTIFACT_SCAN_EXCLUSION_POLICY_MANIFEST_OR_SOURCE_MISMATCH")
+    runtime_requirements = policy.get("runtime_requirements", {})
+    if runtime_requirements.get("require_artifacts_scan_exclusion") is not True or runtime_requirements.get("artifact_scan_exclusion_path") != ARTIFACTS_SCAN_EXCLUSION["path"] or runtime_requirements.get("artifact_envelopes_read_by_absolute_fileaccess") is not True:
+        raise ExecuteError("ARTIFACT_SCAN_EXCLUSION_RUNTIME_REQUIREMENT_MISMATCH")
+    if auth.get("scope", {}).get("artifact_scan_exclusion") != ARTIFACTS_SCAN_EXCLUSION:
+        raise ExecuteError("AUTHORIZATION_ARTIFACT_SCAN_EXCLUSION_MISMATCH")
     if policy.get("status") != "DRAFT_NOT_APPROVED_NOT_EFFECTIVE":
         raise ExecuteError("POLICY_STATUS_MISMATCH")
     if manifest.get("status") != "DRAFT_NOT_AUTHORIZED_NOT_EXECUTED":
@@ -263,6 +292,7 @@ def run(project: Path, policy_path: Path, manifest_path: Path, auth_path: Path, 
         "run_id": run_id, "authorization_sha256": sha256(auth_path),
         "policy_sha256": policy_sha, "manifest_sha256": manifest_sha,
         "one_shot": True, "consumed_before_first_godot_process": True,
+        "artifact_scan_exclusion": manifest["artifact_scan_exclusion"],
     }
     json_write_new(consumed_marker, marker)
     # Separate one-shot marker beside the authorization prevents reusing the same record in a later run.
@@ -320,6 +350,7 @@ def run(project: Path, policy_path: Path, manifest_path: Path, auth_path: Path, 
             "class_cache_sha256": sha256(class_cache),
             "required_global_classes": required_classes,
             "missing_global_classes": missing_classes,
+            "artifact_scan_exclusion": manifest["artifact_scan_exclusion"],
         }
         print("GODOT_EDITOR_IMPORT=PASS; GLOBAL_SCRIPT_CLASS_CACHE=PASS/7_CLASSES")
 
@@ -418,6 +449,7 @@ def run(project: Path, policy_path: Path, manifest_path: Path, auth_path: Path, 
         "authorization_sha256": sha256(auth_path), "authorization_copy_sha256": auth_copy_sha,
         "policy_sha256": policy_sha, "manifest_sha256": manifest_sha,
         "godot": {"path": str(godot), "bytes": godot.stat().st_size, "sha256": GODOT_SHA, "version": GODOT_VERSION},
+        "artifact_scan_exclusion": manifest.get("artifact_scan_exclusion"),
         "godot_processes_planned_total": 19, "godot_processes_completed_total": (1 if import_receipt.get("status") == "PASS_TEST_ONLY" else 0) + len(summary_rows),
         "editor_import_processes_planned": 1, "editor_import_receipt": import_receipt,
         "runtime_processes_planned": 18, "runtime_processes_completed": len(summary_rows), "max_concurrent_processes": 1,

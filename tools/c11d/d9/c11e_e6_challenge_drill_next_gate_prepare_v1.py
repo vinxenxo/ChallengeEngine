@@ -28,6 +28,24 @@ REPORT_SHA = "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b"
 RECEIPT_SHA = "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867"
 C11C_SHA = "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
 D48_SHA = "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+ARTIFACTS_GDIGNORE_PATH = "artifacts/.gdignore"
+ARTIFACTS_GDIGNORE_BYTES = 0
+ARTIFACTS_GDIGNORE_SHA256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ARTIFACTS_SCAN_EXCLUSION = {
+    "path": ARTIFACTS_GDIGNORE_PATH,
+    "bytes": ARTIFACTS_GDIGNORE_BYTES,
+    "sha256": ARTIFACTS_GDIGNORE_SHA256,
+    "mechanism": "EMPTY_GODOT_GDIGNORE",
+    "scope": "ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT",
+    "runtime_access": "ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES",
+}
+# Exact, read-only exception for one historical C10C fixture output-directory literal.
+# This is NOT a ResourceLoader dependency: it is a pinned OUTPUT_DIR assignment in a
+# test-only script outside the Challenge runtime dependency closure. The file's full
+# SHA-256 and the sole matching line must both remain exact; any drift fails closed.
+C10C_FIXTURE_OUTPUT_LITERAL_PATH = "tests/C10CPreparePhysicalFixtures.gd"
+C10C_FIXTURE_OUTPUT_LITERAL_SHA256 = "a91daa362d03108b21d9f7c6c1c3a127253b1e86e61f998f3a563ddffaba57f7"
+C10C_FIXTURE_OUTPUT_LITERAL_LINE = 'const OUTPUT_DIR: String = "res://artifacts/qa/physical_smoke/c10c_e2e/definitions"'
 CHALLENGE_PLAN_SHA = "e6ee9c9ac850df2a5579c26743c116392ade1ae349fb905a36b55f907dd43e82"
 CHALLENGE_PLAN_RECEIPT_SHA = "b12e3e45e48917b6f4af7aa6b0e54f113473e17825641482f6c39763feab1eb0"
 DRILL_DECISION_SHA = "bceef9a22c27447ccbef5487339c25626e4cb4c5d32509809b832411655914e8"
@@ -110,6 +128,56 @@ def safe_project_file(root: Path, rel: str) -> Path:
     except ValueError as exc:
         raise AuditError(f"PATH_ESCAPE:{rel}") from exc
     return p
+
+
+def is_exact_pinned_c10c_fixture_output_literal(relative_path: str, raw: bytes, source_text: str, resource_reference: re.Pattern[str]) -> bool:
+    """Accept only the exact pinned legacy C10C OUTPUT_DIR literal, never a resource load."""
+    if relative_path != C10C_FIXTURE_OUTPUT_LITERAL_PATH:
+        return False
+    if hashlib.sha256(raw).hexdigest() != C10C_FIXTURE_OUTPUT_LITERAL_SHA256:
+        return False
+    matching_lines = [line.strip() for line in source_text.splitlines() if resource_reference.search(line)]
+    return matching_lines == [C10C_FIXTURE_OUTPUT_LITERAL_LINE]
+
+
+def validate_artifact_scan_exclusion(root: Path) -> dict[str, Any]:
+    """Require the empty artifacts/.gdignore and direct FileAccess envelope contract."""
+    ignore_path = safe_project_file(root, ARTIFACTS_GDIGNORE_PATH)
+    assert_hash(ignore_path, ARTIFACTS_GDIGNORE_SHA256, ARTIFACTS_GDIGNORE_BYTES, "Godot artifacts scan exclusion")
+    consumer_path = safe_project_file(root, "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd")
+    consumer = consumer_path.read_text(encoding="utf-8-sig")
+    required_access = (
+        "FileAccess.file_exists(envelope_path)",
+        "FileAccess.open(envelope_path, FileAccess.READ)",
+    )
+    if any(token not in consumer for token in required_access):
+        raise AuditError("CHALLENGE_ENVELOPE_FILEACCESS_CONTRACT_MISSING")
+    if re.search(r"ResourceLoader\.load\s*\(\s*envelope_path|\bload\s*\(\s*envelope_path", consumer):
+        raise AuditError("CHALLENGE_ENVELOPE_RESOURCELOADER_CONTRACT_FORBIDDEN")
+
+    # Fail closed if any active Godot source/resource statically addresses artifacts through res://.
+    # Generated artifacts themselves are excluded from this source scan.
+    source_extensions = {".gd", ".tscn", ".tres", ".godot", ".gdshader", ".cs"}
+    skipped_directories = {"artifacts", ".godot", ".git", ".venv", "venv", "__pycache__"}
+    resource_reference = re.compile(r"(?i)(?<![A-Za-z0-9_])res://(?:\./)?artifacts(?:[\\/]|(?![A-Za-z0-9_.-]))")
+    for current, directories, filenames in os.walk(root):
+        directories[:] = sorted(name for name in directories if name.lower() not in skipped_directories)
+        for filename in filenames:
+            candidate = Path(current) / filename
+            if candidate.suffix.lower() not in source_extensions:
+                continue
+            try:
+                raw = candidate.read_bytes()
+                if len(raw) > 4 * 1024 * 1024:
+                    raise AuditError(f"GODOT_SOURCE_FILE_EXCEEDS_SCAN_LIMIT:{candidate.relative_to(root)}")
+                text = raw.decode("utf-8-sig")
+            except UnicodeDecodeError as exc:
+                raise AuditError(f"GODOT_SOURCE_FILE_NOT_UTF8:{candidate.relative_to(root)}") from exc
+            if resource_reference.search(text):
+                relative_path = candidate.relative_to(root).as_posix()
+                if not is_exact_pinned_c10c_fixture_output_literal(relative_path, raw, text, resource_reference):
+                    raise AuditError(f"GODOT_SOURCE_REFERENCES_IGNORED_ARTIFACTS:{relative_path}")
+    return dict(ARTIFACTS_SCAN_EXCLUSION)
 
 def union_interval_frames(env: dict[str, Any], allowed_fields: set[str]) -> int:
     intervals: list[tuple[int, int]] = []
@@ -222,6 +290,8 @@ def validate_drill_receipt(receipt: dict[str, Any], row: dict[str, Any], scenari
     return editorial_values
 
 def collect(root: Path) -> dict[str, Any]:
+    # Godot must not ingest generated evidence/media under artifacts; the runtime reads bound envelopes by absolute FileAccess path.
+    artifact_scan_exclusion = validate_artifact_scan_exclusion(root)
     # Main audit evidence and immutable authority anchors.
     report_path = safe_project_file(root, str(REPORT_REL))
     receipt_path = safe_project_file(root, str(RECEIPT_REL))
@@ -446,8 +516,9 @@ def collect(root: Path) -> dict[str, Any]:
         "status": "DRAFT_NOT_APPROVED_NOT_EFFECTIVE",
         "purpose": "Bounded Challenge D consumer runtime readback only; one isolated Godot editor import/cache pass plus 18 headless nested probes; no Smoke18 A/V output.",
         "immutable_predecessor": {"path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json", "sha256": D48_SHA, "status": "UNCHANGED_BLOCKED"},
+        "artifact_scan_exclusion": dict(artifact_scan_exclusion),
         "proposed_scope": {"selectors": CHALLENGE_IDS, "nested_probes_per_selector": VARIANTS, "top_level_smoke18_rows_added": 0, "editor_import_processes": 1, "challenge_runtime_invocations": 18, "godot_processes_total": 19, "max_concurrent_godot_processes": 1, "max_processes_per_attempt": 19, "source_fps": 60, "audio": False, "ffmpeg": False, "ffprobe": False, "mux": False, "media_output": False, "production_dispatch": False, "renderer_release": False, "batch_id": False},
-        "runtime_requirements": {"editor_import_before_runtime": True, "require_global_script_class_cache": ".godot/global_script_class_cache.cfg", "required_global_classes": ["VideoTimeline", "FrameSnapshot", "SimulationResult", "ChallengeRuntimeContext", "UnifiedSocialFrame", "PresentationProfile", "CoordinateMapper"], "one_process_per_nested_probe": True, "stop_on_first_nonzero_exit": True, "require_runtime_summary": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=", "require_frames_seen_equal_canonical_total": True, "require_mount_count": 1, "require_reserved_band_black_frames_equal_total": True, "require_consumer_failed_false": True, "require_envelope_hash_and_intent_hash_match": True},
+        "runtime_requirements": {"editor_import_before_runtime": True, "require_artifacts_scan_exclusion": True, "artifact_scan_exclusion_path": ARTIFACTS_GDIGNORE_PATH, "artifact_envelopes_read_by_absolute_fileaccess": True, "require_global_script_class_cache": ".godot/global_script_class_cache.cfg", "required_global_classes": ["VideoTimeline", "FrameSnapshot", "SimulationResult", "ChallengeRuntimeContext", "UnifiedSocialFrame", "PresentationProfile", "CoordinateMapper"], "one_process_per_nested_probe": True, "stop_on_first_nonzero_exit": True, "require_runtime_summary": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=", "require_frames_seen_equal_canonical_total": True, "require_mount_count": 1, "require_reserved_band_black_frames_equal_total": True, "require_consumer_failed_false": True, "require_envelope_hash_and_intent_hash_match": True},
         "prohibited": ["Godot MovieWriter", "--write-movie", "--audio-output", "D3/D3.3 music pipeline", "FFmpeg", "FFprobe", "audio generation", "mux", "media files", "production dispatch", "BatchId reservation", "Smoke18 acceptance", "release authority"],
         "approval_gate": "REQUIRES_SEPARATE_GOVERNANCE_SUCCESSOR_REVIEW_AND_EXACT_OPERATOR_APPROVAL_OF_POLICY_AND_MANIFEST_HASHES; THIS DRAFT DOES NOT OVERRIDE D4.8 V2",
         "governance": {"E1": "PREPARE_ONLY", "family_adapter": "NOT_CONNECTED_E1", "D4_8_V2": "BLOCKED_UNCHANGED", "renderer": "OFF", "dispatch": False, "media": False, "smoke18": False, "e6_accepted": 0, "release_authority": "NONE"},
@@ -460,6 +531,7 @@ def collect(root: Path) -> dict[str, Any]:
         "project_root": PROJECT_WIN,
         "scene": "res://Main.tscn",
         "import_preflight": {"process_count": 1, "argv": ["--headless", "--editor", "--path", PROJECT_WIN, "--import"], "timeout_seconds": 300, "required_exit_code": 0, "required_stderr_bytes": 0, "global_script_class_cache": ".godot/global_script_class_cache.cfg", "required_global_classes": ["VideoTimeline", "FrameSnapshot", "SimulationResult", "ChallengeRuntimeContext", "UnifiedSocialFrame", "PresentationProfile", "CoordinateMapper"]},
+        "artifact_scan_exclusion": dict(artifact_scan_exclusion),
         "process_model": {"sequential": True, "max_concurrent": 1, "total_godot_processes": 19, "editor_import_processes": 1, "runtime_invocations": 18, "stop_on_first_failure": True, "timeout_seconds_per_process": 300},
         "invocations": invocation_rows,
         "outputs": {"allowed": ["one editor-import stdout log", "one editor-import stderr log", "one stdout log per runtime invocation", "one stderr log per runtime invocation", "one JSON process receipt per invocation", "one summary receipt", "sidecars", "compact evidence ZIP", "Godot .godot import/class cache only"], "forbidden": ["PNG", "JPG", "MP4", "WAV", "PCM", "AAC", "MP3", "AVI", "muxed files", "MovieWriter", "BatchId", "any canonical source mutation", "any C11-C/D4.8 write"]},
@@ -484,6 +556,7 @@ def collect(root: Path) -> dict[str, Any]:
         "drill_rows": drill_rows,
         "policy": policy,
         "manifest": manifest,
+        "artifact_scan_exclusion": artifact_scan_exclusion,
         "challenge_frames_total": frames_total,
         "report_path": str(REPORT_REL).replace("\\", "/"),
         "receipt_path": str(RECEIPT_REL).replace("\\", "/"),
@@ -548,6 +621,7 @@ def run(root: Path) -> Path:
         "source_frame_total_across_18_probes": source["challenge_frames_total"],
         "godot_processes": {"planned_total": 19, "editor_import": 1, "runtime_invocations": 18, "max_concurrent": 1, "executed": 0},
         "import_preflight": source["manifest"]["import_preflight"],
+        "artifact_scan_exclusion": source["artifact_scan_exclusion"],
         "godot": {"path": GODOT_PATH, "version": GODOT_VERSION, "bytes": GODOT_BYTES, "sha256": GODOT_SHA},
         "invocations": source["challenge_invocations"],
         "forbidden_side_effects": ["image/video/audio outputs", "D3", "FFmpeg", "FFprobe", "mux", "production dispatch", "BatchId", "Smoke18 acceptance"],
@@ -587,6 +661,7 @@ def run(root: Path) -> Path:
         "artifacts": {"challenge_plan": "E6_CHALLENGE_RUNTIME_READBACK_PLAN_DRAFT_V1.json", "challenge_plan_sha256": challenge_plan_sha, "drill_matrix": "E6_DRILL_REUSE_QUALIFICATION_MATRIX_DRAFT_V1.json", "drill_matrix_sha256": drill_sha, "policy": policy_path.name, "policy_sha256": policy_sha, "execution_manifest": manifest_path.name, "execution_manifest_sha256": manifest_sha},
         "governance": {"godot_invoked": False, "ffmpeg_invoked": False, "ffprobe_invoked": False, "audio_generated": False, "mux_invoked": False, "media_created": False, "production_dispatch": False, "new_batch_id_consumed": False, "renderer": "OFF", "d4_8_v2": "BLOCKED_UNCHANGED", "smoke18": False, "e6_accepted": 0, "matrix_frozen": False, "release_authority": "NONE", "source_mutation": False, "git_checks": "SKIPPED", "commits": "OPERATOR_MANAGED", "source_file_pins": "ENFORCED"},
         "protected_authorities": {"c11c_manifest_sha256": C11C_SHA, "d4_8_v2_sha256": D48_SHA},
+        "artifact_scan_exclusion": source["artifact_scan_exclusion"],
     }
     report_sha = write_json_exclusive(run_dir / "C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_REPORT_V1.json", summary)
     write_exclusive(run_dir / "C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_REPORT_V1.json.sha256", f"{report_sha}  C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_REPORT_V1.json\n".encode("ascii"))
@@ -616,6 +691,7 @@ def run(root: Path) -> Path:
     zip_sha = sha256(zip_path)
     zip_side = zip_path.with_suffix(zip_path.suffix + ".sha256")
     write_exclusive(zip_side, f"{zip_sha}  {zip_path.name}\n".encode("ascii"))
+    print("ARTIFACT_SCAN_EXCLUSION=PASS/EMPTY_GDIGNORE; SCOPE=ARTIFACTS_SUBTREE; ENVELOPE_ACCESS=ABSOLUTE_FILEACCESS")
     print(f"CHALLENGE_STATIC=PASS/18_ENVELOPES_117_VECTORS")
     print(f"DRILL_REUSE=PASS/6_ROWS_1680_HISTORICAL_CHECKS_91_SOURCE_PINS")
     print(f"CHALLENGE_RUNTIME_PLAN=PREPARED/1_EDITOR_IMPORT_PLUS_18_NESTED_PROBES; GODOT=NOT_RUN")

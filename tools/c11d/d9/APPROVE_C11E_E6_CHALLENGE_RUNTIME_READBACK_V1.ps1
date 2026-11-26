@@ -26,16 +26,36 @@ function Assert-Sidecar([string]$Path, [string]$Digest) {
 }
 
 function Get-ProtectedPathState([string]$Root) {
-    $RelPaths = @('AGENTS.md','CONTINUE.md','.continue/AGENTS.md','.continue/rules/CONTINUE.md','.continue/rules/AGENTS.md')
-    $Rows = @()
-    foreach ($Rel in $RelPaths) {
-        $Full = Join-Path $Root ($Rel -replace '/', '\')
+    $Rows = New-Object System.Collections.ArrayList
+    foreach ($Rel in @('AGENTS.md','CONTINUE.md')) {
+        $Full = Join-Path $Root $Rel
         $Exists = Test-Path -LiteralPath $Full -PathType Leaf
         $Bytes = 0; $Digest = ''
-        if ($Exists) { $Bytes = (Get-Item -LiteralPath $Full).Length; $Digest = Get-Sha $Full }
-        $Rows += [ordered]@{ path = $Rel; exists = $Exists; bytes = $Bytes; sha256 = $Digest }
+        if ($Exists) {
+            $Item = Get-Item -LiteralPath $Full -Force
+            if (($Item.Attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0) { throw ('PROTECTED_ROOT_FILE_IS_REPARSE_POINT:' + $Rel) }
+            $Bytes = $Item.Length; $Digest = Get-Sha $Full
+        }
+        [void]$Rows.Add([ordered]@{ path = $Rel; kind = 'FILE'; exists = $Exists; bytes = $Bytes; sha256 = $Digest })
     }
-    return ,$Rows
+    $ContinueRoot = Join-Path $Root '.continue'
+    $ContinueExists = Test-Path -LiteralPath $ContinueRoot -PathType Container
+    [void]$Rows.Add([ordered]@{ path = '.continue'; kind = 'DIRECTORY'; exists = $ContinueExists; bytes = 0; sha256 = '' })
+    if ($ContinueExists) {
+        $RootItem = Get-Item -LiteralPath $ContinueRoot -Force
+        if (($RootItem.Attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0) { throw 'PROTECTED_CONTINUE_ROOT_IS_REPARSE_POINT' }
+        $Items = @(Get-ChildItem -LiteralPath $ContinueRoot -Force -Recurse | Sort-Object { $_.FullName.ToLowerInvariant() })
+        foreach ($Item in $Items) {
+            if (($Item.Attributes -band [IO.FileAttributes]::ReparsePoint) -ne 0) { throw ('PROTECTED_CONTINUE_TREE_CONTAINS_REPARSE_POINT:' + $Item.FullName) }
+            $RelPath = $Item.FullName.Substring($Root.TrimEnd('\').Length + 1).Replace('\','/')
+            if ($Item.PSIsContainer) {
+                [void]$Rows.Add([ordered]@{ path = $RelPath; kind = 'DIRECTORY'; exists = $true; bytes = 0; sha256 = '' })
+            } else {
+                [void]$Rows.Add([ordered]@{ path = $RelPath; kind = 'FILE'; exists = $true; bytes = $Item.Length; sha256 = (Get-Sha $Item.FullName) })
+            }
+        }
+    }
+    return ,@($Rows.ToArray())
 }
 $PolicySha = Get-Sha $PolicyPath
 $ManifestSha = Get-Sha $ManifestPath
@@ -52,6 +72,18 @@ if ($Manifest.policy_ref -cne $ExpectedPolicyRef) { throw 'POLICY_REFERENCE_PATH
 if ($Manifest.manifest_sha256_binding -cne 'EXTERNAL_ONE_SHOT_AUTHORIZATION_RECORD' -or $Manifest.authorization.manifest_sha256_binding -cne 'EXTERNAL_ONE_SHOT_AUTHORIZATION_RECORD') { throw 'MANIFEST_HASH_BINDING_DECLARATION_MISMATCH' }
 if ($Manifest.authorization.one_shot -ne $true -or $Manifest.authorization.operator_identity -cne 'Vicente' -or $Manifest.authorization.status -cne 'NOT_AUTHORIZED' -or $Manifest.authorization.governance_approval_required -cne 'APPROVE_D4_8_SUCCESSOR_FOR_CHALLENGE_ONE_IMPORT_PLUS_18_RUNTIME_READBACK_ONLY_NO_MEDIA_TEST_ONLY' -or $Manifest.authorization.final_consent_required -cne 'AUTHORIZE_E6_CHALLENGE_ONE_EDITOR_IMPORT_PLUS_18_NESTED_HEADLESS_D_CONSUMER_READBACK_NO_MEDIA_TEST_ONLY') { throw 'MANIFEST_AUTHORIZATION_REQUIREMENTS_MISMATCH' }
 if ($Policy.immutable_predecessor.sha256 -cne '0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07' -or $Policy.immutable_predecessor.status -cne 'UNCHANGED_BLOCKED') { throw 'D4_8_V2_PREDECESSOR_MISMATCH' }
+$ExpectedArtifactsIgnorePath = 'artifacts/.gdignore'
+$ExpectedArtifactsIgnoreSha = 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+function Assert-ArtifactsScanExclusion {
+    $IgnorePath = Join-Path $ProjectRoot 'artifacts\.gdignore'
+    if (-not (Test-Path -LiteralPath $IgnorePath -PathType Leaf)) { throw 'GODOT_ARTIFACTS_GDIGNORE_MISSING' }
+    if ((Get-Item -LiteralPath $IgnorePath).Length -ne 0 -or (Get-Sha $IgnorePath) -cne $ExpectedArtifactsIgnoreSha) { throw 'GODOT_ARTIFACTS_GDIGNORE_HASH_OR_SIZE_MISMATCH' }
+    foreach ($Object in @($Policy.artifact_scan_exclusion, $Manifest.artifact_scan_exclusion)) {
+        if ($null -eq $Object -or $Object.path -cne $ExpectedArtifactsIgnorePath -or $Object.bytes -ne 0 -or $Object.sha256 -cne $ExpectedArtifactsIgnoreSha -or $Object.mechanism -cne 'EMPTY_GODOT_GDIGNORE' -or $Object.scope -cne 'ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT' -or $Object.runtime_access -cne 'ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES') { throw 'ARTIFACTS_SCAN_EXCLUSION_POLICY_OR_MANIFEST_MISMATCH' }
+    }
+    if ($Policy.runtime_requirements.require_artifacts_scan_exclusion -ne $true -or $Policy.runtime_requirements.artifact_scan_exclusion_path -cne $ExpectedArtifactsIgnorePath -or $Policy.runtime_requirements.artifact_envelopes_read_by_absolute_fileaccess -ne $true) { throw 'ARTIFACTS_SCAN_EXCLUSION_RUNTIME_REQUIREMENT_MISMATCH' }
+}
+Assert-ArtifactsScanExclusion
 $C11C = Join-Path $ProjectRoot 'release\C11C_FREEZE_PACKAGE_MANIFEST.json'
 $D48 = Join-Path $ProjectRoot 'definitions\c11d\production\C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json'
 $C11CSha = Get-Sha $C11C; $D48Sha = Get-Sha $D48
@@ -185,6 +217,7 @@ Get-ChildItem -LiteralPath $AuthRoot -Filter 'authorization_record.json' -File -
 }
 if ($script:AlreadyIssued) { throw 'AUTHORIZATION_ALREADY_ISSUED_FOR_EXACT_HASH_PAIR' }
 # Recheck immutable authorities, source dependency closure, all 18 input pins, runtime support and draft bytes immediately before issuing the record.
+Assert-ArtifactsScanExclusion
 if ((Get-Sha $C11C) -cne $C11CSha -or (Get-Sha $D48) -cne $D48Sha -or (Get-Sha $PolicyPath) -cne $PolicySha -or (Get-Sha $ManifestPath) -cne $ManifestSha) { throw 'PRE_AUTHORIZATION_HASH_DRIFT' }
 Assert-Sidecar -Path $PolicyPath -Digest $PolicySha
 Assert-Sidecar -Path $ManifestPath -Digest $ManifestSha
@@ -228,6 +261,7 @@ $Record = [ordered]@{
         challenge_runtime_invocations = 18
         max_processes_per_attempt = 19
         max_concurrent_godot_processes = 1
+        artifact_scan_exclusion = $Manifest.artifact_scan_exclusion
         media_output = $false; audio = $false; ffmpeg = $false; ffprobe = $false; mux = $false
         production_dispatch = $false; smoke18 = $false; batch_id = $false; release_authority = 'NONE'
     }
