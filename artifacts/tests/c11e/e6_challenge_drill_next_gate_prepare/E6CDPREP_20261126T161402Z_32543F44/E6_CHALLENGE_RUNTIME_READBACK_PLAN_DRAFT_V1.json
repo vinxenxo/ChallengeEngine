@@ -1,0 +1,1274 @@
+{
+  "artifact_scan_exclusion": {
+    "bytes": 0,
+    "mechanism": "EMPTY_GODOT_GDIGNORE",
+    "path": "artifacts/.gdignore",
+    "runtime_access": "ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES",
+    "scope": "ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "forbidden_side_effects": [
+    "image/video/audio outputs",
+    "D3",
+    "FFmpeg",
+    "FFprobe",
+    "mux",
+    "production dispatch",
+    "BatchId",
+    "Smoke18 acceptance"
+  ],
+  "godot": {
+    "bytes": 179589128,
+    "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\Winget\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+    "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "version": "4.7.1.stable.mono.official.a13da4feb"
+  },
+  "godot_processes": {
+    "editor_import": 1,
+    "executed": 0,
+    "max_concurrent": 1,
+    "planned_total": 19,
+    "runtime_invocations": 18
+  },
+  "import_preflight": {
+    "argv": [
+      "--headless",
+      "--editor",
+      "--path",
+      "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+      "--import"
+    ],
+    "global_script_class_cache": ".godot/global_script_class_cache.cfg",
+    "process_count": 1,
+    "required_exit_code": 0,
+    "required_global_classes": [
+      "VideoTimeline",
+      "FrameSnapshot",
+      "SimulationResult",
+      "ChallengeRuntimeContext",
+      "UnifiedSocialFrame",
+      "PresentationProfile",
+      "CoordinateMapper"
+    ],
+    "required_stderr_bytes": 0,
+    "timeout_seconds": 300
+  },
+  "invocations": [
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_001.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1085,
+        "path": "challenges/CHALLENGE_001.json",
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea"
+      },
+      "envelope": {
+        "bytes": 14629,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 540,
+      "frame_sample_count": 6,
+      "gameplay_seed": 193847,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 1,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 540,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "A",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_001",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 540
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_001.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1085,
+        "path": "challenges/CHALLENGE_001.json",
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea"
+      },
+      "envelope": {
+        "bytes": 14650,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "a0945682a3610a4c48827babf942d489a5adea87bb9580490a259738c2b18d8e"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 540,
+      "frame_sample_count": 6,
+      "gameplay_seed": 193847,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 2,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 540,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "B_REPEAT",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_001",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 540
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_001.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1085,
+        "path": "challenges/CHALLENGE_001.json",
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea"
+      },
+      "envelope": {
+        "bytes": 14686,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "7c403082681099be1b63d01973511ea7f79f7e8d15d89115a3b0c555a56028e3"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 540,
+      "frame_sample_count": 6,
+      "gameplay_seed": 193847,
+      "music_seed_metadata_only_not_invoked": 840002,
+      "ordinal": 3,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 540,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "C_CHANGED_MUSIC_SEED",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_001",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 540
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_002.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1218,
+        "path": "challenges/CHALLENGE_002.json",
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160"
+      },
+      "envelope": {
+        "bytes": 14707,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2c477978f7edaf77cded373aedf4cf3f7ad74eb93740dd894d61287bfc69602b"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 600,
+      "frame_sample_count": 6,
+      "gameplay_seed": 987654,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 4,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "A",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_002",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 600
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_002.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1218,
+        "path": "challenges/CHALLENGE_002.json",
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160"
+      },
+      "envelope": {
+        "bytes": 14728,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "80195369e9de754eb4cfe916ea3f1af138af743ba67f63d33197c3f9d66f3d0b"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 600,
+      "frame_sample_count": 6,
+      "gameplay_seed": 987654,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 5,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "B_REPEAT",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_002",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 600
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_002.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1218,
+        "path": "challenges/CHALLENGE_002.json",
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160"
+      },
+      "envelope": {
+        "bytes": 14764,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 600,
+      "frame_sample_count": 6,
+      "gameplay_seed": 987654,
+      "music_seed_metadata_only_not_invoked": 840002,
+      "ordinal": 6,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "C_CHANGED_MUSIC_SEED",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_002",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 600
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_004.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1543,
+        "path": "challenges/CHALLENGE_004.json",
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71"
+      },
+      "envelope": {
+        "bytes": 14746,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "67cd1de1a554afb47144560e6f347233a10717a04533e7ce51f793c29209a0d9"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 900,
+      "frame_sample_count": 12,
+      "gameplay_seed": 314159,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 7,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 900,
+          "start": 780
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 180,
+          "end": 780,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "A",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_004",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 900
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_004.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1543,
+        "path": "challenges/CHALLENGE_004.json",
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71"
+      },
+      "envelope": {
+        "bytes": 14767,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "cdc186e59a7e7c559b38aa52896abf0ccfca9003348c56a623a1c6d3a04bf31e"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 900,
+      "frame_sample_count": 12,
+      "gameplay_seed": 314159,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 8,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 900,
+          "start": 780
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 180,
+          "end": 780,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "B_REPEAT",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_004",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 900
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_004.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1543,
+        "path": "challenges/CHALLENGE_004.json",
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71"
+      },
+      "envelope": {
+        "bytes": 14803,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2fbbdd83a9f5f7ba9f47422cd82313a5cca39aacba7f7dc63148c35e3daa3e28"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 900,
+      "frame_sample_count": 12,
+      "gameplay_seed": 314159,
+      "music_seed_metadata_only_not_invoked": 840002,
+      "ordinal": 9,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 900,
+          "start": 780
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 180,
+          "end": 780,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "C_CHANGED_MUSIC_SEED",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_004",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 900
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_005.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 917,
+        "path": "challenges/CHALLENGE_005.json",
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30"
+      },
+      "envelope": {
+        "bytes": 14595,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 420,
+      "frame_sample_count": 3,
+      "gameplay_seed": 998877,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 10,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "A",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_005",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 420
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_005.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 917,
+        "path": "challenges/CHALLENGE_005.json",
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30"
+      },
+      "envelope": {
+        "bytes": 14616,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 420,
+      "frame_sample_count": 3,
+      "gameplay_seed": 998877,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 11,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "B_REPEAT",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_005",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 420
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_005.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 917,
+        "path": "challenges/CHALLENGE_005.json",
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30"
+      },
+      "envelope": {
+        "bytes": 14652,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 420,
+      "frame_sample_count": 3,
+      "gameplay_seed": 998877,
+      "music_seed_metadata_only_not_invoked": 840002,
+      "ordinal": 12,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "C_CHANGED_MUSIC_SEED",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_005",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 420
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_006.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1097,
+        "path": "challenges/CHALLENGE_006.json",
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694"
+      },
+      "envelope": {
+        "bytes": 14634,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "9486eb8e47298260fe8bc15d20567162dc8cb73a9331173e394a8ce0007445da"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 540,
+      "frame_sample_count": 6,
+      "gameplay_seed": 884422,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 13,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 540,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "A",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_006",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 540
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_006.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1097,
+        "path": "challenges/CHALLENGE_006.json",
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694"
+      },
+      "envelope": {
+        "bytes": 14655,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "658bd88069974dd1b5c86a381df9996f3d570622986f637eac7ff9a0b8f6db0b"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 540,
+      "frame_sample_count": 6,
+      "gameplay_seed": 884422,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 14,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 540,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "B_REPEAT",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_006",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 540
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_006.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1097,
+        "path": "challenges/CHALLENGE_006.json",
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694"
+      },
+      "envelope": {
+        "bytes": 14691,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "b26b7329d4a94f2a365e0d65984da4371068b58d194ccd0f84388fefb7dba366"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 120,
+      "expected_header_d_owner_frames": 0,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 540,
+      "frame_sample_count": 6,
+      "gameplay_seed": 884422,
+      "music_seed_metadata_only_not_invoked": 840002,
+      "ordinal": 15,
+      "phase_frames": {
+        "CTA": {
+          "duration": 120,
+          "end": 540,
+          "start": 420
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 420,
+          "start": 0
+        },
+        "HOOK": {
+          "duration": 0,
+          "end": 0,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 420,
+          "start": 420
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "C_CHANGED_MUSIC_SEED",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_006",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 540
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_007.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1388,
+        "path": "challenges/CHALLENGE_007.json",
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61"
+      },
+      "envelope": {
+        "bytes": 14708,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "f5b11c166a0af8f8171fe4a81c17a4cbb699dba699d7f382b8b786c89ff9e82e"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 600,
+      "frame_sample_count": 6,
+      "gameplay_seed": 7770001,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 16,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "A",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_007",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 600
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_007.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1388,
+        "path": "challenges/CHALLENGE_007.json",
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61"
+      },
+      "envelope": {
+        "bytes": 14729,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "a275462646d4a326ed1774a650affe9dc6e21fc0fd9a184060aaf31580ee9ea8"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 600,
+      "frame_sample_count": 6,
+      "gameplay_seed": 7770001,
+      "music_seed_metadata_only_not_invoked": 840001,
+      "ordinal": 17,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "B_REPEAT",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_007",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 600
+    },
+    {
+      "argv": [
+        "--headless",
+        "--path",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+        "--scene",
+        "res://Main.tscn",
+        "--",
+        "--config=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_007.json",
+        "--c11e-editorial-envelope=C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_editorial_binding_prepare_only\\E6CHEDITORIALBIND_20261119T074340Z_361029B4\\envelopes\\CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+      ],
+      "canonical_config": {
+        "bytes": 1388,
+        "path": "challenges/CHALLENGE_007.json",
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61"
+      },
+      "envelope": {
+        "bytes": 14765,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "b7db5bd742479bf11ae5c8d55254ea29e47928ec653945c3120ec114412d4de4"
+      },
+      "expected_completion_marker": "C11E_E4A6_LIVE_CONSUMER_SUMMARY=",
+      "expected_footer_d_owner_frames": 0,
+      "expected_header_d_owner_frames": 180,
+      "expected_mount_count": 1,
+      "expected_native_cta_owner_frames": 0,
+      "expected_reserved_band_black_frames": 600,
+      "frame_sample_count": 6,
+      "gameplay_seed": 7770001,
+      "music_seed_metadata_only_not_invoked": 840002,
+      "ordinal": 18,
+      "phase_frames": {
+        "CTA": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        },
+        "GAME": {
+          "duration": 420,
+          "end": 600,
+          "start": 180
+        },
+        "HOOK": {
+          "duration": 180,
+          "end": 180,
+          "start": 0
+        },
+        "REVEAL": {
+          "duration": 0,
+          "end": 600,
+          "start": 600
+        }
+      },
+      "probe_is_nested_not_top_level_row": true,
+      "probe_variant": "C_CHANGED_MUSIC_SEED",
+      "prohibited_argv_tokens": [
+        "--write-movie",
+        "--audio-output",
+        "--path-to-movie",
+        "--movie",
+        "--render"
+      ],
+      "smoke18_parent_row": "CHALLENGE_007",
+      "source_fps": 60,
+      "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+      "total_frames": 600
+    }
+  ],
+  "manifest_sha256": "c503f938461b13007b41db40851b67ee6f264dc31b358bcede538a6eb7bb5025",
+  "nested_probe_count": 18,
+  "nested_probe_count_is_not_top_level_smoke18_count": true,
+  "policy_sha256": "118a009b709b13b7da2395ee7959fd247401ba6f489e2164be60bd9a89e8f9e9",
+  "schema": "C11E-E6-CHALLENGE-RUNTIME-READBACK-PLAN-DRAFT-V1",
+  "selector_count": 6,
+  "source_audit_report_sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b",
+  "source_frame_total_across_18_probes": 10800,
+  "source_readback_plan_sha256": "e6ee9c9ac850df2a5579c26743c116392ade1ae349fb905a36b55f907dd43e82",
+  "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED"
+}

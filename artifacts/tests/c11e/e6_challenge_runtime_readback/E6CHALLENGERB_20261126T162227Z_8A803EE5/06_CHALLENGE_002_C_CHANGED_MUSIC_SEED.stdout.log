@@ -1,0 +1,19 @@
+Godot Engine v4.7.1.stable.mono.official.a13da4feb - https://godotengine.org
+
+=== GENERADOR MAESTRO INICIADO ===
+[PARKING_DEBUG] seed=987654 dodge=-95.047810 save=23.968780 overshoot=67.423654
+best_frame=395 min_dist=3.38832068443298 tolerance=15.0
+[VALIDATION] relative_winning_frame=395 absolute_winning_frame=575 valid_window=180-600 close_calls=1 valid=true
+[PARKING_DEBUG] seed=987654 dodge=-95.047810 save=23.968780 overshoot=67.423654
+best_frame=395 min_dist=3.38832068443298 tolerance=15.0
+[VALIDATION] relative_winning_frame=395 absolute_winning_frame=575 valid_window=180-600 close_calls=1 valid=true
+[C6-F4.3] Effective Runtime + independent legacy oracle: PASS
+[C6E_PROFILE] id=social_default_v1 source=(540.0, 960.0) master=(1080.0, 1920.0) safe=[P: (24.0, 24.0), S: (492.0, 912.0)]
+C11E_E4A6_LIVE_CONSUMER_CONFIGURED={"enabled":true,"envelope_sha256":"c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab","intent_hash":"e7059fcd8d2e654574deb9d4fdf0e44cfa6f0a3827f68b98ba4acf36a953ce2e","source_fps":60,"source_frames":600,"success":true}
+[C6_UI] root=UnifiedSocialFrame:<Control#54072968660> size=(540.0, 960.0) position=(0.0, 0.0)
+[C6_REFERENCE_FRAME] index=395 mode=WINNING_FRAME reason=Certified winning_frame
+[C6_SWEEP_AUDIT] id=CHALLENGE_002 mechanic=parking mode=WINNING_FRAME frame_idx=395 reason=Certified winning_frame
+[TELEMETRY_JSON]{"attempts":1,"close_calls":1,"cta_frames":0,"final_seed":987654,"game_frames":420,"godot_version":"4.7.1-stable (official)","hook_frames":180,"initial_seed":987654,"minimum_distance":3.38832068443298,"reveal_frames":0,"rng_version":"1.0","score":0.246091849120501,"seed_used":987654,"total_frames":600,"validate_only":false,"winning_frame":575,"winning_frame_game":395,"winning_frame_in_valid_window":true,"winning_time":9.58333333333333,"winning_time_game":6.58333333333333}
+[AUDIO_EXPORT_JSON] {"audio_enabled":false}
+[C6_TARGET] space=0 presentation_pos=(378.5, 480.0)
+C11E_E4A6_LIVE_CONSUMER_SUMMARY={"enabled":true,"envelope_sha256":"c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab","error":"","failed":false,"footer_d_owner_frames":0,"frames_seen":600,"header_d_owner_frames":180,"intent_hash":"e7059fcd8d2e654574deb9d4fdf0e44cfa6f0a3827f68b98ba4acf36a953ce2e","media_created":false,"mount_count":1,"native_cta_owner_frames":0,"production_dispatch":false,"release_authority":"NONE","renderer_input_emitted":false,"reserved_band_black_frames":600,"reserved_band_policy":"OPAQUE_BLACK_ALWAYS_WHILE_D_ENVELOPE_ENABLED","schema":"C11E-E4A6-LIVE-CONSUMER-RUNTIME-SUMMARY-V1","status":"PASS_TEST_ONLY"}

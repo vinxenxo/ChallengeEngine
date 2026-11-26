@@ -123,6 +123,36 @@ def safe_project_file(root: Path, rel: str) -> Path:
     return p
 
 
+# The hash-pinned 2026-11-25 audit report records the original consumer preimage.
+# The E6 empty-value SHA repair is a separately verified, intentional postimage.
+# Preserve the historical report pin, but bind the execution manifest to the exact
+# installed postimage for this one runtime dependency only.
+CHALLENGE_CONSUMER_REL = "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd"
+CHALLENGE_CONSUMER_AUDIT_BYTES = 26367
+CHALLENGE_CONSUMER_AUDIT_SHA256 = "eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203"
+CHALLENGE_CONSUMER_RUNTIME_BYTES = 26627
+CHALLENGE_CONSUMER_RUNTIME_SHA256 = "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc"
+
+def bind_runtime_dependency_pin(root: Path, dep: dict[str, Any]) -> dict[str, Any]:
+    """Validate historical provenance and return the current runtime pin."""
+    rel = str(dep["path"])
+    path = safe_project_file(root, rel)
+    if rel == CHALLENGE_CONSUMER_REL:
+        if (dep.get("bytes") != CHALLENGE_CONSUMER_AUDIT_BYTES or
+                dep.get("sha256") != CHALLENGE_CONSUMER_AUDIT_SHA256):
+            raise AuditError("CHALLENGE_CONSUMER_HISTORICAL_AUDIT_PIN_MISMATCH")
+        current = dict(dep)
+        current["bytes"] = CHALLENGE_CONSUMER_RUNTIME_BYTES
+        current["sha256"] = CHALLENGE_CONSUMER_RUNTIME_SHA256
+        assert_hash(path, CHALLENGE_CONSUMER_RUNTIME_SHA256,
+                    CHALLENGE_CONSUMER_RUNTIME_BYTES,
+                    "Challenge runtime dependency " + rel)
+        return current
+    assert_hash(path, dep["sha256"], dep["bytes"],
+                f"Challenge runtime dependency {rel}")
+    return dict(dep)
+
+
 def validate_artifact_scan_exclusion(root: Path, challenge_runtime_dependencies: list[dict[str, Any]]) -> dict[str, Any]:
     """Require .gdignore/FileAccess and scan only the pinned Challenge runtime closure."""
     ignore_path = safe_project_file(root, ARTIFACTS_GDIGNORE_PATH)
@@ -434,9 +464,7 @@ def collect(root: Path) -> dict[str, Any]:
         rel = dep["path"]
         if rel in dependency_map:
             continue
-        p = safe_project_file(root, rel)
-        assert_hash(p, dep["sha256"], dep["bytes"], f"Challenge runtime dependency {rel}")
-        dependency_map[rel] = dep
+        dependency_map[rel] = bind_runtime_dependency_pin(root, dep)
     generator_path = safe_project_file(root, "GeneradorMaestro.gd")
     assert_hash(generator_path, "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82", 39767, "GeneradorMaestro.gd known D postimage")
     if len(ch.get("additional_runtime_route_dependencies", [])) != 9 or ch.get("verified_additional_route_dependencies") != 9:
