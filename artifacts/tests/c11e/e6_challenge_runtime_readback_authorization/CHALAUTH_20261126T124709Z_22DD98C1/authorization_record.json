@@ -1,0 +1,113 @@
+{
+    "schema":  "C11E-E6-CHALLENGE-RUNTIME-READBACK-AUTHORIZATION-V1",
+    "authorization_id":  "CHALAUTH_20261126T124709Z_22DD98C1",
+    "status":  "APPROVED_ONE_SHOT_TEST_ONLY",
+    "execution_authorized":  true,
+    "operator_identity":  "Vicente",
+    "approvals":  {
+                      "policy_sha256":  "118a009b709b13b7da2395ee7959fd247401ba6f489e2164be60bd9a89e8f9e9",
+                      "manifest_sha256":  "0f43227f2243db8f405ddeeafbc10061c9e79a33abb7db5770b11a829709be4c",
+                      "d4_8_successor_governance":  "APPROVE_D4_8_SUCCESSOR_FOR_CHALLENGE_ONE_IMPORT_PLUS_18_RUNTIME_READBACK_ONLY_NO_MEDIA_TEST_ONLY"
+                  },
+    "governance_approval":  "APPROVE_D4_8_SUCCESSOR_FOR_CHALLENGE_ONE_IMPORT_PLUS_18_RUNTIME_READBACK_ONLY_NO_MEDIA_TEST_ONLY",
+    "final_consent":  "AUTHORIZE_E6_CHALLENGE_ONE_EDITOR_IMPORT_PLUS_18_NESTED_HEADLESS_D_CONSUMER_READBACK_NO_MEDIA_TEST_ONLY",
+    "scope":  {
+                  "selectors":  [
+                                    "CHALLENGE_001",
+                                    "CHALLENGE_002",
+                                    "CHALLENGE_004",
+                                    "CHALLENGE_005",
+                                    "CHALLENGE_006",
+                                    "CHALLENGE_007"
+                                ],
+                  "variants":  [
+                                   "A",
+                                   "B_REPEAT",
+                                   "C_CHANGED_MUSIC_SEED"
+                               ],
+                  "godot_processes_total":  19,
+                  "editor_import_processes":  1,
+                  "challenge_runtime_invocations":  18,
+                  "max_processes_per_attempt":  19,
+                  "max_concurrent_godot_processes":  1,
+                  "artifact_scan_exclusion":  {
+                                                  "bytes":  0,
+                                                  "mechanism":  "EMPTY_GODOT_GDIGNORE",
+                                                  "path":  "artifacts/.gdignore",
+                                                  "runtime_access":  "ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES",
+                                                  "scope":  "ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT",
+                                                  "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                                              },
+                  "media_output":  false,
+                  "audio":  false,
+                  "ffmpeg":  false,
+                  "ffprobe":  false,
+                  "mux":  false,
+                  "production_dispatch":  false,
+                  "smoke18":  false,
+                  "batch_id":  false,
+                  "release_authority":  "NONE"
+              },
+    "policy_sha256":  "118a009b709b13b7da2395ee7959fd247401ba6f489e2164be60bd9a89e8f9e9",
+    "manifest_sha256":  "0f43227f2243db8f405ddeeafbc10061c9e79a33abb7db5770b11a829709be4c",
+    "protected_baseline_path_snapshot":  [
+                                             {
+                                                 "path":  "AGENTS.md",
+                                                 "kind":  "FILE",
+                                                 "exists":  true,
+                                                 "bytes":  4181,
+                                                 "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5"
+                                             },
+                                             {
+                                                 "path":  "CONTINUE.md",
+                                                 "kind":  "FILE",
+                                                 "exists":  false,
+                                                 "bytes":  0,
+                                                 "sha256":  ""
+                                             },
+                                             {
+                                                 "path":  ".continue",
+                                                 "kind":  "DIRECTORY",
+                                                 "exists":  true,
+                                                 "bytes":  0,
+                                                 "sha256":  ""
+                                             },
+                                             {
+                                                 "path":  ".continue/README.md",
+                                                 "kind":  "FILE",
+                                                 "exists":  true,
+                                                 "bytes":  658,
+                                                 "sha256":  "d82e74710e7521228439dee99e70841b253e502d16b36b770c88fdb0f34b0933"
+                                             },
+                                             {
+                                                 "path":  ".continue/rules",
+                                                 "kind":  "DIRECTORY",
+                                                 "exists":  true,
+                                                 "bytes":  0,
+                                                 "sha256":  ""
+                                             },
+                                             {
+                                                 "path":  ".continue/rules/CONTINUE.md",
+                                                 "kind":  "FILE",
+                                                 "exists":  true,
+                                                 "bytes":  2176,
+                                                 "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+                                             },
+                                             {
+                                                 "path":  ".continue/rules/GUIDE.md",
+                                                 "kind":  "FILE",
+                                                 "exists":  true,
+                                                 "bytes":  7611,
+                                                 "sha256":  "f68ccbc2c03cf07f3aa16aeb57e3db4237f2afdf2121692ddca30823f5fb7a30"
+                                             },
+                                             {
+                                                 "path":  ".continue/rules/README.md",
+                                                 "kind":  "FILE",
+                                                 "exists":  true,
+                                                 "bytes":  654,
+                                                 "sha256":  "5ff7153d0656ac83e6f3b62a2a8bba88bf852a84022e41c0d4e5543d0ea6b426"
+                                             }
+                                         ],
+    "issued_utc":  "2026-11-26T12:47:09.0948593Z",
+    "one_shot":  true
+}

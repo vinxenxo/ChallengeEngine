@@ -39,13 +39,6 @@ ARTIFACTS_SCAN_EXCLUSION = {
     "scope": "ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT",
     "runtime_access": "ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES",
 }
-# Exact, read-only exception for one historical C10C fixture output-directory literal.
-# This is NOT a ResourceLoader dependency: it is a pinned OUTPUT_DIR assignment in a
-# test-only script outside the Challenge runtime dependency closure. The file's full
-# SHA-256 and the sole matching line must both remain exact; any drift fails closed.
-C10C_FIXTURE_OUTPUT_LITERAL_PATH = "tests/C10CPreparePhysicalFixtures.gd"
-C10C_FIXTURE_OUTPUT_LITERAL_SHA256 = "a91daa362d03108b21d9f7c6c1c3a127253b1e86e61f998f3a563ddffaba57f7"
-C10C_FIXTURE_OUTPUT_LITERAL_LINE = 'const OUTPUT_DIR: String = "res://artifacts/qa/physical_smoke/c10c_e2e/definitions"'
 CHALLENGE_PLAN_SHA = "e6ee9c9ac850df2a5579c26743c116392ade1ae349fb905a36b55f907dd43e82"
 CHALLENGE_PLAN_RECEIPT_SHA = "b12e3e45e48917b6f4af7aa6b0e54f113473e17825641482f6c39763feab1eb0"
 DRILL_DECISION_SHA = "bceef9a22c27447ccbef5487339c25626e4cb4c5d32509809b832411655914e8"
@@ -130,18 +123,8 @@ def safe_project_file(root: Path, rel: str) -> Path:
     return p
 
 
-def is_exact_pinned_c10c_fixture_output_literal(relative_path: str, raw: bytes, source_text: str, resource_reference: re.Pattern[str]) -> bool:
-    """Accept only the exact pinned legacy C10C OUTPUT_DIR literal, never a resource load."""
-    if relative_path != C10C_FIXTURE_OUTPUT_LITERAL_PATH:
-        return False
-    if hashlib.sha256(raw).hexdigest() != C10C_FIXTURE_OUTPUT_LITERAL_SHA256:
-        return False
-    matching_lines = [line.strip() for line in source_text.splitlines() if resource_reference.search(line)]
-    return matching_lines == [C10C_FIXTURE_OUTPUT_LITERAL_LINE]
-
-
-def validate_artifact_scan_exclusion(root: Path) -> dict[str, Any]:
-    """Require the empty artifacts/.gdignore and direct FileAccess envelope contract."""
+def validate_artifact_scan_exclusion(root: Path, challenge_runtime_dependencies: list[dict[str, Any]]) -> dict[str, Any]:
+    """Require .gdignore/FileAccess and scan only the pinned Challenge runtime closure."""
     ignore_path = safe_project_file(root, ARTIFACTS_GDIGNORE_PATH)
     assert_hash(ignore_path, ARTIFACTS_GDIGNORE_SHA256, ARTIFACTS_GDIGNORE_BYTES, "Godot artifacts scan exclusion")
     consumer_path = safe_project_file(root, "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd")
@@ -155,28 +138,45 @@ def validate_artifact_scan_exclusion(root: Path) -> dict[str, Any]:
     if re.search(r"ResourceLoader\.load\s*\(\s*envelope_path|\bload\s*\(\s*envelope_path", consumer):
         raise AuditError("CHALLENGE_ENVELOPE_RESOURCELOADER_CONTRACT_FORBIDDEN")
 
-    # Fail closed if any active Godot source/resource statically addresses artifacts through res://.
-    # Generated artifacts themselves are excluded from this source scan.
+    # The source report is hash-pinned before collect() reaches this function. Its
+    # eleven Challenge dependencies plus GeneradorMaestro.gd define the exact active
+    # project/scene/script closure for this bounded runtime. Do not sweep unrelated
+    # historical tests, tools, or prototypes: their strings are not runtime deps.
+    expected_paths = {
+        "project.godot",
+        "Main.tscn",
+        "core/authoring/ChallengeMigrationAdapter.gd",
+        "core/execution/ChallengeTimelineBuilder.gd",
+        "core/authoring/ChallengeTimeLiine.gd",
+        "core/authoring/TemporalCore.gd",
+        "core/validation/ChallengeDefinitionValidator.gd",
+        "core/presentation/PresentationProfile.gd",
+        "core/validation/PresentationProfileValidator.gd",
+        "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+        "GeneradorMaestro.gd",
+    }
+    supplied_paths = [str(row.get("path", "")) for row in challenge_runtime_dependencies]
+    if len(supplied_paths) != 12 or len(set(supplied_paths)) != 12 or set(supplied_paths) != expected_paths:
+        raise AuditError("CHALLENGE_RUNTIME_SCAN_CLOSURE_MISMATCH")
+
     source_extensions = {".gd", ".tscn", ".tres", ".godot", ".gdshader", ".cs"}
-    skipped_directories = {"artifacts", ".godot", ".git", ".venv", "venv", "__pycache__"}
     resource_reference = re.compile(r"(?i)(?<![A-Za-z0-9_])res://(?:\./)?artifacts(?:[\\/]|(?![A-Za-z0-9_.-]))")
-    for current, directories, filenames in os.walk(root):
-        directories[:] = sorted(name for name in directories if name.lower() not in skipped_directories)
-        for filename in filenames:
-            candidate = Path(current) / filename
-            if candidate.suffix.lower() not in source_extensions:
-                continue
-            try:
-                raw = candidate.read_bytes()
-                if len(raw) > 4 * 1024 * 1024:
-                    raise AuditError(f"GODOT_SOURCE_FILE_EXCEEDS_SCAN_LIMIT:{candidate.relative_to(root)}")
-                text = raw.decode("utf-8-sig")
-            except UnicodeDecodeError as exc:
-                raise AuditError(f"GODOT_SOURCE_FILE_NOT_UTF8:{candidate.relative_to(root)}") from exc
-            if resource_reference.search(text):
-                relative_path = candidate.relative_to(root).as_posix()
-                if not is_exact_pinned_c10c_fixture_output_literal(relative_path, raw, text, resource_reference):
-                    raise AuditError(f"GODOT_SOURCE_REFERENCES_IGNORED_ARTIFACTS:{relative_path}")
+    for row in challenge_runtime_dependencies:
+        relative_path = str(row["path"])
+        candidate = safe_project_file(root, relative_path)
+        assert_hash(candidate, str(row["sha256"]), int(row["bytes"]), f"Challenge runtime dependency {relative_path}")
+        if candidate.suffix.lower() not in source_extensions:
+            continue
+        raw = candidate.read_bytes()
+        if len(raw) > 4 * 1024 * 1024:
+            raise AuditError(f"GODOT_SOURCE_FILE_EXCEEDS_SCAN_LIMIT:{relative_path}")
+        try:
+            text = raw.decode("utf-8-sig")
+        except UnicodeDecodeError as exc:
+            raise AuditError(f"GODOT_SOURCE_FILE_NOT_UTF8:{relative_path}") from exc
+        if resource_reference.search(text):
+            raise AuditError(f"GODOT_SOURCE_REFERENCES_IGNORED_ARTIFACTS:{relative_path}")
     return dict(ARTIFACTS_SCAN_EXCLUSION)
 
 def union_interval_frames(env: dict[str, Any], allowed_fields: set[str]) -> int:
@@ -290,8 +290,6 @@ def validate_drill_receipt(receipt: dict[str, Any], row: dict[str, Any], scenari
     return editorial_values
 
 def collect(root: Path) -> dict[str, Any]:
-    # Godot must not ingest generated evidence/media under artifacts; the runtime reads bound envelopes by absolute FileAccess path.
-    artifact_scan_exclusion = validate_artifact_scan_exclusion(root)
     # Main audit evidence and immutable authority anchors.
     report_path = safe_project_file(root, str(REPORT_REL))
     receipt_path = safe_project_file(root, str(RECEIPT_REL))
@@ -443,6 +441,20 @@ def collect(root: Path) -> dict[str, Any]:
     assert_hash(generator_path, "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82", 39767, "GeneradorMaestro.gd known D postimage")
     if len(ch.get("additional_runtime_route_dependencies", [])) != 9 or ch.get("verified_additional_route_dependencies") != 9:
         raise AuditError("CHALLENGE_ROUTE_DEPENDENCY_COUNT_MISMATCH")
+    if len(ch.get("consumer_and_adapter", [])) != 2 or len(dependency_map) != 11:
+        raise AuditError("CHALLENGE_CONSUMER_ADAPTER_DEPENDENCY_COUNT_MISMATCH")
+
+    # Reject ignored-artifact references only in the hash-pinned active Challenge
+    # runtime closure, not in unrelated historical tests/prototypes elsewhere in repo.
+    artifact_scan_exclusion = validate_artifact_scan_exclusion(
+        root,
+        list(dependency_map.values()) + [{
+            "path": "GeneradorMaestro.gd",
+            "bytes": 39767,
+            "sha256": "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82",
+            "status": "PASS",
+        }],
+    )
 
     # Drill: rehash only the six accepted receipts, 91 source files and approved timebase records.
     dr = report["drill"]

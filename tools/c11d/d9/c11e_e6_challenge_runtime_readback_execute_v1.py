@@ -100,7 +100,9 @@ def validate_auth(project: Path, policy_path: Path, manifest_path: Path, auth_pa
     sidecar_check(policy_path, policy_sha); sidecar_check(manifest_path, manifest_sha); sidecar_check(auth_path, auth_sha)
     policy, manifest, auth = read_json(policy_path), read_json(manifest_path), read_json(auth_path)
     try:
-        active_artifact_exclusion = validate_artifact_scan_exclusion(project)
+        active_artifact_exclusion = validate_artifact_scan_exclusion(
+            project, manifest.get("source_dependency_pins", [])
+        )
     except AuditError as exc:
         raise ExecuteError(f"ARTIFACT_SCAN_EXCLUSION_INVALID:{exc}") from exc
     if policy.get("artifact_scan_exclusion") != ARTIFACTS_SCAN_EXCLUSION or manifest.get("artifact_scan_exclusion") != ARTIFACTS_SCAN_EXCLUSION or active_artifact_exclusion != ARTIFACTS_SCAN_EXCLUSION:

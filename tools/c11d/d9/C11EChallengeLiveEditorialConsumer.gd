@@ -446,6 +446,10 @@ func _sha256_text(value: String) -> String:
     return _sha256_bytes(value.to_utf8_buffer())
 
 func _sha256_bytes(value: PackedByteArray) -> String:
+    # Godot 4.7 HashingContext.update() rejects an empty chunk (len == 0).
+    # Preserve the normal SHA-256 contract for intentionally omitted values.
+    if value.size() == 0:
+        return "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     var hashing := HashingContext.new()
     if hashing.start(HashingContext.HASH_SHA256) != OK:
         return ""

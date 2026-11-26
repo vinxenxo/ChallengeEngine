@@ -1,0 +1,86 @@
+{
+  "artifact_scan_exclusion": {
+    "bytes": 0,
+    "mechanism": "EMPTY_GODOT_GDIGNORE",
+    "path": "artifacts/.gdignore",
+    "runtime_access": "ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES",
+    "scope": "ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audio_generated": false,
+  "authorization_copy_sha256": "55321d7722225ae0b1b666cc1f807d483f7c82d89976b686c95adda9a501f352",
+  "authorization_sha256": "61a80eb70682e4c66965d0b181f0fad3c8c333136b2eb6166a421021ac75b9de",
+  "d4_8_v2": "BLOCKED_UNCHANGED",
+  "e6_accepted": 0,
+  "editor_import_processes_planned": 1,
+  "editor_import_receipt": {
+    "argv": [
+      "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "--headless",
+      "--editor",
+      "--path",
+      "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+      "--import"
+    ],
+    "artifact_scan_exclusion": {
+      "bytes": 0,
+      "mechanism": "EMPTY_GODOT_GDIGNORE",
+      "path": "artifacts/.gdignore",
+      "runtime_access": "ABSOLUTE_OS_PATH_WITH_FILEACCESS_FOR_BOUND_D_ENVELOPES",
+      "scope": "ENTIRE_ARTIFACTS_SUBTREE_EXCLUDED_FROM_GODOT_FILESYSTEM_SCAN_AND_IMPORT",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "class_cache_bytes": 33069,
+    "class_cache_path": ".godot/global_script_class_cache.cfg",
+    "class_cache_sha256": "3d93c6d4198c71a4d395f44e3012d6a6c0f46db0a981041f9e175de63f941cfa",
+    "elapsed_seconds": 50.758,
+    "exit_code": 0,
+    "missing_global_classes": [],
+    "required_global_classes": [
+      "VideoTimeline",
+      "FrameSnapshot",
+      "SimulationResult",
+      "ChallengeRuntimeContext",
+      "UnifiedSocialFrame",
+      "PresentationProfile",
+      "CoordinateMapper"
+    ],
+    "status": "PASS_TEST_ONLY",
+    "stderr_bytes": 0,
+    "stderr_path": "00_GODOT_EDITOR_IMPORT.stderr.log",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_path": "00_GODOT_EDITOR_IMPORT.stdout.log",
+    "stdout_sha256": "1a96eb3cbb07153ee440a9a1978fcc35213de4ae97ff68d6bf766a68ad19ded2"
+  },
+  "errors": [
+    "GODOT_ERROR_MARKER:01_CHALLENGE_001_A"
+  ],
+  "ffmpeg_invoked": false,
+  "ffprobe_invoked": false,
+  "godot": {
+    "bytes": 179589128,
+    "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+    "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "version": "4.7.1.stable.mono.official.a13da4feb"
+  },
+  "godot_processes_completed_total": 1,
+  "godot_processes_planned_total": 19,
+  "godot_project_cache_may_be_written": ".godot only; no canonical source files",
+  "manifest_sha256": "0f43227f2243db8f405ddeeafbc10061c9e79a33abb7db5770b11a829709be4c",
+  "max_concurrent_processes": 1,
+  "media_outputs_created": 0,
+  "mux_invoked": false,
+  "nested_probe_rows": [],
+  "new_batch_id_consumed": false,
+  "policy_sha256": "118a009b709b13b7da2395ee7959fd247401ba6f489e2164be60bd9a89e8f9e9",
+  "production_dispatch": false,
+  "release_authority": "NONE",
+  "renderer_input_emitted": false,
+  "run_id": "E6CHALLENGERB_20261126T124713Z_DC4CA2DC",
+  "runtime_processes_completed": 0,
+  "runtime_processes_planned": 18,
+  "schema": "C11E-E6-CHALLENGE-RUNTIME-READBACK-REPORT-V1",
+  "smoke18": false,
+  "source_mutation": "NONE",
+  "status": "FAIL_CHALLENGE_RUNTIME_READBACK_TEST_ONLY"
+}
