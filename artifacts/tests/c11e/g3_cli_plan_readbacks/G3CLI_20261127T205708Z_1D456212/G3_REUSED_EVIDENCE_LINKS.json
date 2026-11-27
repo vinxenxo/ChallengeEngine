@@ -1,0 +1,178 @@
+{
+  "drill_prepare": {
+    "matrix": {
+      "bytes": 11462,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_next_gate_prepare\\E6CDPREP_20261126T161402Z_32543F44\\E6_DRILL_REUSE_QUALIFICATION_MATRIX_DRAFT_V1.json",
+      "sha256": "dc3401a341f468c6ebf5929a71bff884437212ee7bc0cde0d162408c4ffe3810",
+      "status": "PASS"
+    },
+    "receipt": {
+      "bytes": 830,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_next_gate_prepare\\E6CDPREP_20261126T161402Z_32543F44\\C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_RECEIPT_V1.json",
+      "sha256": "dd018de3ba314f273ea53aa5b69a5665769852acafa5770d4c10d13b65c771ad",
+      "status": "PASS"
+    },
+    "report": {
+      "bytes": 3578,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_next_gate_prepare\\E6CDPREP_20261126T161402Z_32543F44\\C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_REPORT_V1.json",
+      "sha256": "bbb00f8b5d40450d8d6bd0a6f180b94c3723552de8cff71b0d913d34a79c5ef3",
+      "status": "PASS"
+    },
+    "run_id": "E6CDPREP_20261126T161402Z_32543F44"
+  },
+  "drill_readback": {
+    "historical_nested_checks": 1680,
+    "receipt": {
+      "bytes": 946,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_readback_audit\\E6CDREADBACK_20261125T191800Z_FCEBD2BB\\result\\C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_RECEIPT_V1.json",
+      "sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867",
+      "status": "PASS"
+    },
+    "report": {
+      "bytes": 61760,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_readback_audit\\E6CDREADBACK_20261125T191800Z_FCEBD2BB\\result\\C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_REPORT_V1.json",
+      "sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b",
+      "status": "PASS"
+    },
+    "rows": 6,
+    "run_id": "E6CDREADBACK_20261125T191801Z_55EEE4A1",
+    "unique_source_pin_files": 91
+  },
+  "drill_reuse_rows": [
+    {
+      "e4c_receipt_bytes": 83131,
+      "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+      "family": "tracking",
+      "historical_nested_checks": 280,
+      "historical_source_pin_files": 91,
+      "media_rehash_this_run": false,
+      "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+      "profile": "FLOWING_VECTOR",
+      "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "scenario_id": "E6-DR-01",
+      "tier": 2
+    },
+    {
+      "e4c_receipt_bytes": 83156,
+      "e4c_receipt_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "e4c_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+      "family": "pursuit",
+      "historical_nested_checks": 280,
+      "historical_source_pin_files": 91,
+      "media_rehash_this_run": false,
+      "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+      "profile": "ORGANIC_BLOOM",
+      "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "scenario_id": "E6-DR-02",
+      "tier": 1
+    },
+    {
+      "e4c_receipt_bytes": 83133,
+      "e4c_receipt_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "e4c_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+      "family": "saccade",
+      "historical_nested_checks": 280,
+      "historical_source_pin_files": 91,
+      "media_rehash_this_run": false,
+      "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+      "profile": "CIRCUIT_PULSE",
+      "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "scenario_id": "E6-DR-03",
+      "tier": 1
+    },
+    {
+      "e4c_receipt_bytes": 83256,
+      "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "e4c_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+      "family": "peripheral_scan",
+      "historical_nested_checks": 280,
+      "historical_source_pin_files": 91,
+      "media_rehash_this_run": false,
+      "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+      "profile": "ORBITAL_RITUAL",
+      "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "scenario_id": "E6-DR-04",
+      "tier": 1
+    },
+    {
+      "e4c_receipt_bytes": 83132,
+      "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "e4c_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+      "family": "tracking",
+      "historical_nested_checks": 280,
+      "historical_source_pin_files": 91,
+      "media_rehash_this_run": false,
+      "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+      "profile": "FLOWING_VECTOR",
+      "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "scenario_id": "E6-DR-05",
+      "tier": 5
+    },
+    {
+      "e4c_receipt_bytes": 83256,
+      "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "e4c_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+      "family": "peripheral_scan",
+      "historical_nested_checks": 280,
+      "historical_source_pin_files": 91,
+      "media_rehash_this_run": false,
+      "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+      "profile": "ORBITAL_RITUAL",
+      "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+      "scenario_id": "E6-DR-06",
+      "tier": 5
+    }
+  ],
+  "g1_lseq": {
+    "operator_visual_review": "PASS_6_OF_6_RECORDED_IN_CURRENT_AUTHORITY",
+    "qimage_compositions": 3990,
+    "receipt": {
+      "bytes": 1185,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\receipt.json",
+      "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "status": "PASS"
+    },
+    "report": {
+      "bytes": 23874,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\report.json",
+      "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "status": "PASS"
+    },
+    "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+    "selector_count": 6,
+    "source_png_frames": 3990
+  },
+  "g2_challenge": {
+    "authorization_consumed": true,
+    "nested_probes": 18,
+    "receipt": {
+      "bytes": 517,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_runtime_readback\\E6CHALLENGERB_20261126T162227Z_8A803EE5\\C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+      "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94",
+      "status": "PASS"
+    },
+    "report": {
+      "bytes": 27437,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_runtime_readback\\E6CHALLENGERB_20261126T162227Z_8A803EE5\\C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+      "sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+      "status": "PASS"
+    },
+    "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+    "status": "PASS_CHALLENGE_18_NESTED_RUNTIME_READBACK_TEST_ONLY"
+  },
+  "hydration_v2": {
+    "historical_divergences": 2,
+    "no_auto_waiver": true,
+    "overall_hydration_status": "BLOCKED_E6_REUSE_EVIDENCE_INCOMPLETE",
+    "passed": 1801,
+    "report": {
+      "bytes": 880211,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_reuse_evidence_hydration_v2\\E6HYDRATE_20261118T073344Z_1A9D7C52\\E6HYDRATE_20261118T073344Z_1A9D7C52_REPORT_V2.json",
+      "sha256": "11f0eeba941f4740759132b3ba984eecf80c68a69aad27fe605a81a4ff8f5a77",
+      "status": "PASS"
+    },
+    "total": 1803
+  },
+  "scope_note": "Only historical receipt JSON files were rehashed; no E4C media or its 91-file source tree was rehashed."
+}

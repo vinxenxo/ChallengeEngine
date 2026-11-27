@@ -1,0 +1,457 @@
+{
+  "status": "PLANNED",
+  "canonical_request": {
+    "schema": "C11-D-D9.9-UNIVERSAL-PRODUCER-REQUEST-V1",
+    "schema_version": "1.0",
+    "request_id": "G3CLI_SNAPSHOT_CH001_20261127",
+    "mode": "REVIEW",
+    "selection": {
+      "content_type": "challenges",
+      "family_id": "key",
+      "subtype_id": null,
+      "variant_id": "CHALLENGE_001",
+      "variant_scope_id": "challenge:CHALLENGE_001",
+      "difficulty_tier": null
+    },
+    "seed": 193847,
+    "music_seed": 840001,
+    "delivery_profile_id": "REVIEW_720",
+    "resolved_delivery_profile_id": "REVIEW_720",
+    "presentation_profile_id": "social_default_v1",
+    "variation_index": 0,
+    "audio_enabled": true,
+    "personalization_enabled": false,
+    "editorial": {
+      "title": "UNKNOWN",
+      "subtitle": "UNKNOWN",
+      "call_to_action": "UNKNOWN",
+      "language": "UNKNOWN",
+      "player_name": "UNKNOWN",
+      "challenge_label": "UNKNOWN"
+    },
+    "editorial_layers_applied": [],
+    "source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+    "request_origin": "UNKNOWN"
+  },
+  "request_hash": "4d568fbddf8bb0a9e8602826c5c89024ccbb81581e87261679bdb234da55802f",
+  "editorial_resolution": {
+    "schema": "C11-D-D9-UNIVERSAL-EDITORIAL-RESOLUTION-V1",
+    "model_id": "C11D_UNIVERSAL_EDITORIAL_MODEL",
+    "selection": {
+      "content_type": "challenges",
+      "family_id": "key",
+      "subtype_id": null,
+      "variant_id": "CHALLENGE_001",
+      "variant_scope_id": "challenge:CHALLENGE_001",
+      "scope_keys": {
+        "content_type": "challenges",
+        "family": "challenge-family:key",
+        "subtype": null,
+        "variant": "challenge:CHALLENGE_001"
+      },
+      "request_plan_compatible": true,
+      "d9_9_plan_compatible": true,
+      "d4_executable_compatible": true,
+      "editable_fields": [
+        "title",
+        "subtitle",
+        "call_to_action",
+        "language",
+        "player_name",
+        "challenge_label"
+      ],
+      "request_plan_compatibility": "CURRENT_D4_CHALLENGE_REQUEST_ONLY"
+    },
+    "values": {
+      "title": "UNKNOWN",
+      "subtitle": "UNKNOWN",
+      "call_to_action": "UNKNOWN",
+      "language": "UNKNOWN",
+      "player_name": "UNKNOWN",
+      "challenge_label": "UNKNOWN"
+    },
+    "applied_layers": [],
+    "request_plan_compatible": true,
+    "d9_9_plan_compatible": true,
+    "d4_executable_compatible": true,
+    "request_plan_state": "CURRENT_D4_CHALLENGE_PATH",
+    "runtime_authority": "NONE",
+    "renderer_activation": false,
+    "production_execution": false,
+    "release_authority": "NONE"
+  },
+  "editorial_hash": "0e48fda783c76d162b56378535bcc63ca0ef9e8ef932b1e36a69c641d4975174",
+  "plan": {
+    "schema": "C11-D-D9.9-UNIVERSAL-PRODUCER-PLAN-V1",
+    "plan_version": "1.0",
+    "request_id": "G3CLI_SNAPSHOT_CH001_20261127",
+    "mode": "REVIEW",
+    "plan_kind": "UNIVERSAL_PLAN_WITH_CANONICAL_D4_CHALLENGE_SUBPLAN",
+    "request_hash": "4d568fbddf8bb0a9e8602826c5c89024ccbb81581e87261679bdb234da55802f",
+    "editorial_hash": "0e48fda783c76d162b56378535bcc63ca0ef9e8ef932b1e36a69c641d4975174",
+    "selection": {
+      "content_type": "challenges",
+      "family_id": "key",
+      "subtype_id": null,
+      "variant_id": "CHALLENGE_001",
+      "variant_scope_id": "challenge:CHALLENGE_001",
+      "difficulty_tier": null
+    },
+    "editorial": {
+      "title": "UNKNOWN",
+      "subtitle": "UNKNOWN",
+      "call_to_action": "UNKNOWN",
+      "language": "UNKNOWN",
+      "player_name": "UNKNOWN",
+      "challenge_label": "UNKNOWN"
+    },
+    "seed": 193847,
+    "music_seed": 840001,
+    "delivery_profile_id": "REVIEW_720",
+    "resolved_delivery_profile_id": "REVIEW_720",
+    "presentation_profile_id": "social_default_v1",
+    "variation_index": 0,
+    "audio_enabled": true,
+    "d4_subplan_status": "PASS",
+    "d4_request_hash": "07be44f1ab6c78ab235ee8fa8bc52ce4ca6a96de021d4bc23f56888d33696728",
+    "d4_plan_hash": "415a6e68f922497db1ff42449f19b18d584d310da2d215489aea7de29202def3",
+    "steps": [
+      {
+        "step_id": "validate_universal_request",
+        "type": "VALIDATION",
+        "authority": "C11D_D9.9_CANONICAL_ADAPTER"
+      },
+      {
+        "step_id": "resolve_content_identity",
+        "type": "CONTENT_SELECTION",
+        "content_type": "challenges",
+        "variant_scope_id": "challenge:CHALLENGE_001",
+        "authority": "D9.8_UNIVERSAL_EDITORIAL_MODEL"
+      },
+      {
+        "step_id": "resolve_editorial",
+        "type": "EDITORIAL_RESOLUTION",
+        "editorial_hash": "0e48fda783c76d162b56378535bcc63ca0ef9e8ef932b1e36a69c641d4975174",
+        "authority": "D9.8_UNIVERSAL_EDITORIAL_MODEL"
+      },
+      {
+        "step_id": "preserve_seed_contract",
+        "type": "SEED_GOVERNANCE",
+        "gameplay_seed_field": "seed",
+        "music_seed_field": "music_seed",
+        "cross_domain_sharing": "FORBIDDEN",
+        "automatic_generation": false,
+        "runtime_derivation": false
+      },
+      {
+        "step_id": "resolve_delivery_profile",
+        "type": "DELIVERY_PROFILE",
+        "requested_id": "REVIEW_720",
+        "resolved_id": "REVIEW_720"
+      },
+      {
+        "step_id": "production_intent_plan",
+        "type": "PLAN_ONLY",
+        "renderer": false,
+        "production_execution": false,
+        "release_authority": "NONE"
+      }
+    ],
+    "runtime_authority": "NONE",
+    "simulation_truth_mutation": false,
+    "winning_frame_mutation": false,
+    "close_calls_mutation": false,
+    "gameplay_rng_consumption": false,
+    "structural_rng_consumption": false,
+    "automatic_seed_generation": false,
+    "runtime_seed_derivation": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "release_authority": "NONE",
+    "d4_8": "BLOCKED"
+  },
+  "plan_hash": "beac850533cc4a5c1af74d329fcede4b5e9b0b33398df3e134673f609669fe39",
+  "d4_evidence": {
+    "status": "PASS",
+    "request_hash": "07be44f1ab6c78ab235ee8fa8bc52ce4ca6a96de021d4bc23f56888d33696728",
+    "plan_hash": "415a6e68f922497db1ff42449f19b18d584d310da2d215489aea7de29202def3",
+    "parity": {
+      "schema": "C11-D-D9.5.1-GUI-CLI-PARITY-V1",
+      "status": "PASS",
+      "gui_request_hash": "07be44f1ab6c78ab235ee8fa8bc52ce4ca6a96de021d4bc23f56888d33696728",
+      "cli_request_hash": "07be44f1ab6c78ab235ee8fa8bc52ce4ca6a96de021d4bc23f56888d33696728",
+      "request_hash_equal": true,
+      "canonical_request_equal": true,
+      "gui_plan_hash": "415a6e68f922497db1ff42449f19b18d584d310da2d215489aea7de29202def3",
+      "cli_plan_hash": "415a6e68f922497db1ff42449f19b18d584d310da2d215489aea7de29202def3",
+      "plan_equal": true,
+      "plan_hash_equal": true,
+      "guard_checks": {
+        "runtime_authority_none": true,
+        "renderer_activation_false": true,
+        "gui_activation_false": true,
+        "orchestrator_execution_false": true,
+        "simulation_truth_mutation_false": true,
+        "winning_frame_mutation_false": true,
+        "close_calls_mutation_false": true,
+        "gameplay_rng_consumption_false": true,
+        "structural_rng_consumption_false": true
+      },
+      "execution": false,
+      "renderer": false,
+      "release_authority": "NONE"
+    },
+    "runtime_authority": "NONE",
+    "renderer_activation": false,
+    "orchestrator_execution": false
+  },
+  "renderer": false,
+  "execution": false,
+  "release_authority": "NONE",
+  "bridge_planning_record": {
+    "schema": "C11-D-D9.10-EDITORIAL-RENDER-BRIDGE-PLAN-V1",
+    "schema_version": "1.0",
+    "status": "PLANNING_ONLY_NOT_RENDERABLE",
+    "contract_schema": "C11-D-D9.10-EDITORIAL-RENDER-BRIDGE-CONTRACT-V1",
+    "contract_identity": {
+      "schema": "C11-D-D9.10-EDITORIAL-RENDER-BRIDGE-CONTRACT-V1",
+      "schema_version": "1.0",
+      "sha256": "55eedb88a76b491bae3fb1093f8dd03717b3c2a2464e130dc460da80d88cb3ed"
+    },
+    "editorial_model_identity": {
+      "schema": "C11-D-D9-UNIVERSAL-EDITORIAL-MODEL-V1",
+      "schema_version": "1.0",
+      "checkpoint": "D9.8",
+      "sha256": "b1756152f8080f4794d11041531d66d15769393fe8f76fc67466f2cda201c271"
+    },
+    "request_id": "G3CLI_SNAPSHOT_CH001_20261127",
+    "content_type": "challenges",
+    "route": {
+      "route_id": "REUSE_CANONICAL_D4_CHALLENGE_SUBPLAN",
+      "required_plan_kind": "UNIVERSAL_PLAN_WITH_CANONICAL_D4_CHALLENGE_SUBPLAN",
+      "required_d4_subplan_status": "PASS",
+      "render_adapter_state": "DEFERRED_TO_FUTURE_D_FROZEN_BASELINE"
+    },
+    "identity": {
+      "request_hash": "4d568fbddf8bb0a9e8602826c5c89024ccbb81581e87261679bdb234da55802f",
+      "editorial_hash": "0e48fda783c76d162b56378535bcc63ca0ef9e8ef932b1e36a69c641d4975174",
+      "plan_hash": "beac850533cc4a5c1af74d329fcede4b5e9b0b33398df3e134673f609669fe39",
+      "d4_request_hash": "07be44f1ab6c78ab235ee8fa8bc52ce4ca6a96de021d4bc23f56888d33696728",
+      "d4_plan_hash": "415a6e68f922497db1ff42449f19b18d584d310da2d215489aea7de29202def3"
+    },
+    "selection": {
+      "content_type": "challenges",
+      "family_id": "key",
+      "subtype_id": null,
+      "variant_id": "CHALLENGE_001",
+      "variant_scope_id": "challenge:CHALLENGE_001",
+      "difficulty_tier": null
+    },
+    "editorial": {
+      "fields": [
+        "call_to_action",
+        "challenge_label",
+        "language",
+        "player_name",
+        "subtitle",
+        "title"
+      ],
+      "allowlist_source": "definitions/c11d/personalization/C11D_UNIVERSAL_EDITORIAL_MODEL_V1.json",
+      "destination_contract": "FUTURE_D_RENDERER_BINDER_NOT_DEFINED",
+      "values_hash": "b282a676d64c65975404cd5ff500aa3041c26f2789cf115fcf04a5c7cc1160fc"
+    },
+    "field_mappings": {
+      "content_identity": {
+        "source": "plan.selection",
+        "destination": "future_d_renderer_contract.content_identity",
+        "classification": "IDENTITY_ONLY",
+        "editable": false
+      },
+      "editorial": {
+        "source": "plan.editorial",
+        "destination": "future_d_renderer_contract.editorial_bindings",
+        "classification": "EDITORIAL_ALLOWLIST_ONLY",
+        "allowlist_source": "definitions/c11d/personalization/C11D_UNIVERSAL_EDITORIAL_MODEL_V1.json",
+        "must_not_override_simulation_or_telemetry": true
+      },
+      "gameplay_seed": {
+        "source": "plan.seed",
+        "domain": "GAMEPLAY",
+        "owner": "request.seed",
+        "derivation": false,
+        "cross_domain_sharing": "FORBIDDEN"
+      },
+      "music_seed": {
+        "source": "plan.music_seed",
+        "domain": "MUSIC",
+        "owner": "request.music_seed",
+        "derivation": false,
+        "cross_domain_sharing": "FORBIDDEN"
+      },
+      "delivery_profile": {
+        "source": "plan.resolved_delivery_profile_id",
+        "destination": "future_d_renderer_contract.delivery_profile_id",
+        "classification": "REGISTERED_PROFILE_REFERENCE_ONLY"
+      },
+      "presentation_profile": {
+        "source": "plan.presentation_profile_id",
+        "destination": "future_d_renderer_contract.presentation_profile_id",
+        "classification": "REGISTERED_PROFILE_REFERENCE_ONLY"
+      },
+      "variation": {
+        "source": "plan.variation_index",
+        "classification": "TECHNICAL_REQUEST_VALUE_NOT_EDITORIAL",
+        "runtime_derivation": false
+      },
+      "audio": {
+        "source": "plan.audio_enabled",
+        "classification": "EXPLICIT_REQUEST_FLAG_ONLY",
+        "music_seed_domain": "MUSIC"
+      },
+      "provenance": {
+        "sources": [
+          "result.request_hash",
+          "result.editorial_hash",
+          "result.plan_hash"
+        ],
+        "classification": "IMMUTABLE_LINEAGE",
+        "sha256_required_for_future_media": true
+      }
+    },
+    "seed_contract": {
+      "gameplay_seed_source": "canonical_plan.seed",
+      "gameplay_seed": 193847,
+      "gameplay_seed_domain": "GAMEPLAY",
+      "music_seed_source": "canonical_plan.music_seed",
+      "music_seed": 840001,
+      "music_seed_domain": "MUSIC",
+      "cross_domain_seed_sharing": "FORBIDDEN",
+      "automatic_seed_generation": false,
+      "runtime_seed_derivation": false
+    },
+    "delivery_profile_id": "REVIEW_720",
+    "presentation_profile_id": "social_default_v1",
+    "variation_index": 0,
+    "audio_enabled": true,
+    "future_d_frozen_baseline_gates": [
+      "FUTURE_D_RENDERER_BASELINE_FROZEN_AND_IDENTIFIED",
+      "RENDER_ADAPTER_CONTRACT_VERSIONED_AND_HASHED",
+      "CONTENT_BINDER_COMPATIBILITY_MATRIX_PASS",
+      "D4_8_EXPLICIT_GOVERNANCE_AUTHORIZATION",
+      "GAMEPLAY_AND_MUSIC_SEED_ISOLATION_TESTS_PASS",
+      "EDITORIAL_ONLY_MUTATION_DETERMINISM_TESTS_PASS",
+      "RENDERER_AND_MEDIA_PROVENANCE_CHAIN_PASS",
+      "VISUAL_AND_AUDIO_QA_GATES_PASS",
+      "CATALOG_REPRODUCTION_AND_NEGATIVE_ACCEPTANCE_PASS"
+    ],
+    "governance": {
+      "master_seed": "NOT_ADOPTED",
+      "automatic_seed_generation": false,
+      "runtime_seed_derivation": false,
+      "cross_domain_seed_sharing": "FORBIDDEN",
+      "renderer_activation": false,
+      "production_execution": false,
+      "d4_8": "BLOCKED",
+      "release_authority": "NONE"
+    },
+    "renderer_input_emitted": false,
+    "renderer_adapter_invoked": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "media_output_created": false,
+    "output_artifact_path": null,
+    "d4_8": "BLOCKED",
+    "release_authority": "NONE",
+    "record_hash": "a88f226a1254ceaaeb4bc7fe5459f4f85112630efffb3c47b07aa57a93f60a99"
+  },
+  "d_only_adapter_envelope": {
+    "schema": "C11-D-D9.10-D-ONLY-RENDER-ADAPTER-ENVELOPE-V1",
+    "schema_version": "1.0",
+    "status": "PREPARED_NOT_DISPATCHED_RENDERER_DISABLED",
+    "adapter_contract_identity": {
+      "schema": "C11-D-D9.10-RENDER-ADAPTER-BOUNDARY-CONTRACT-V1",
+      "schema_version": "1.0",
+      "sha256": "af3494d7fa100a75b95994f824bfe256c76fe7d9095e3905fa4d28647e3863df"
+    },
+    "bridge_contract_identity": {
+      "schema": "C11-D-D9.10-EDITORIAL-RENDER-BRIDGE-CONTRACT-V1",
+      "schema_version": "1.0",
+      "sha256": "55eedb88a76b491bae3fb1093f8dd03717b3c2a2464e130dc460da80d88cb3ed"
+    },
+    "editorial_model_identity": {
+      "schema": "C11-D-D9-UNIVERSAL-EDITORIAL-MODEL-V1",
+      "schema_version": "1.0",
+      "checkpoint": "D9.8",
+      "sha256": "b1756152f8080f4794d11041531d66d15769393fe8f76fc67466f2cda201c271"
+    },
+    "source_identity": {
+      "request_id": "G3CLI_SNAPSHOT_CH001_20261127",
+      "request_hash": "4d568fbddf8bb0a9e8602826c5c89024ccbb81581e87261679bdb234da55802f",
+      "editorial_hash": "0e48fda783c76d162b56378535bcc63ca0ef9e8ef932b1e36a69c641d4975174",
+      "plan_hash": "beac850533cc4a5c1af74d329fcede4b5e9b0b33398df3e134673f609669fe39",
+      "bridge_record_hash": "a88f226a1254ceaaeb4bc7fe5459f4f85112630efffb3c47b07aa57a93f60a99"
+    },
+    "content_identity": {
+      "content_type": "challenges",
+      "family_id": "key",
+      "subtype_id": null,
+      "variant_id": "CHALLENGE_001",
+      "variant_scope_id": "challenge:CHALLENGE_001",
+      "difficulty_tier": null
+    },
+    "binding_preview": {
+      "editorial_bindings": {
+        "title": "UNKNOWN",
+        "subtitle": "UNKNOWN",
+        "call_to_action": "UNKNOWN",
+        "language": "UNKNOWN",
+        "player_name": "UNKNOWN",
+        "challenge_label": "UNKNOWN"
+      },
+      "editorial_allowlist_fields": [
+        "call_to_action",
+        "challenge_label",
+        "language",
+        "player_name",
+        "subtitle",
+        "title"
+      ],
+      "delivery_profile_id": "REVIEW_720",
+      "presentation_profile_id": "social_default_v1",
+      "variation_index": 0,
+      "audio_enabled": true,
+      "seed_contract": {
+        "gameplay_seed": 193847,
+        "gameplay_seed_source": "canonical_request.seed",
+        "gameplay_seed_domain": "GAMEPLAY",
+        "music_seed": 840001,
+        "music_seed_source": "canonical_request.music_seed",
+        "music_seed_domain": "MUSIC",
+        "cross_domain_seed_sharing": "FORBIDDEN",
+        "automatic_seed_generation": false,
+        "runtime_seed_derivation": false
+      },
+      "simulation_truth": "NOT_BOUND",
+      "derived_telemetry": "NOT_BOUND"
+    },
+    "adapter_execution": {
+      "mode": "PREPARE_ONLY",
+      "scope": "C11-D_ONLY",
+      "adapter_prepare_enabled": true,
+      "renderer_dispatch_invoked": false,
+      "reason_not_dispatched": "D4.8_BLOCKED_AND_D_BASELINE_NOT_APPROVED"
+    },
+    "d_only_adapter_prepare_invoked": true,
+    "renderer_dispatch_invoked": false,
+    "renderer_input_emitted": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "media_output_created": false,
+    "output_artifact_path": null,
+    "d4_8": "BLOCKED",
+    "release_authority": "NONE",
+    "c11c_source_mutation": false,
+    "policy_identity": null,
+    "envelope_hash": "96fa419b56c04a16614849d55dbada8cbec9938b931ecc7ef1a08701aa5135a1"
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "created_utc": "2026-11-27T20:57:08.406132+00:00",
+  "delivery_provenance": {
+    "launcher_sha256": "93a08bd1b5d7539462970b87ccf7571441da1bee1245b00aa14ffae1de759d1f",
+    "package_zip_sha256": "211b4ee7c9782c0fcc5608d72611ddd624e7649089cc296595bfbdc5c17304f0"
+  },
+  "errors": [],
+  "family_readbacks": [
+    {
+      "d9_adapter_envelope_hash": "8e332a0567944577c806aa70508be62d80d743fa249e366b94610543137d6ea2",
+      "d9_bridge_record_hash": "2e3d6b0f099eb69d258be42cc0feff5e843235fe00006bb9488cbeda9254a8f9",
+      "d9_status": "PLANNED",
+      "e1_status": "PASS_E1_PREPARATION_ONLY",
+      "editorial_hash": "0e48fda783c76d162b56378535bcc63ca0ef9e8ef932b1e36a69c641d4975174",
+      "family": "challenge",
+      "family_contract": {
+        "family_route": "D3_V5_CHALLENGE_8BIT_PLANNING_BINDING_ONLY",
+        "fields": "UNKNOWN; E2 target; personalization disabled",
+        "music_profile": "challenge_8bit_v1"
+      },
+      "gameplay_seed": 193847,
+      "intent_hash": "bc08b9cc5a5942813225e1502b97852593f9df360ae873781d2c0207fe660f7a",
+      "music_seed": 840001,
+      "plan_hash": "486c8a4e01e75cd2167f899649929484500bd91f6f62310551b2c1795d02a09a",
+      "planned_production_root_created": false,
+      "request_hash": "f34c4f0e942ed4bbe2939fa0fee8de57b7999852a6df1986123bd9a5083c9c43",
+      "request_id": "G3CLI_20261127T205708Z_1D456212_CHALLENGE",
+      "request_origin": "CLI"
+    },
+    {
+      "d9_adapter_envelope_hash": "b0c88ea3f6709445bbc1e2285a845b20dcad912efbd431208b4702250529f874",
+      "d9_bridge_record_hash": "e083be35788fb3974faa07f81c2610276b79ac0987feaefa0eecaa96a62e8621",
+      "d9_status": "PLANNED",
+      "e1_status": "PASS_E1_PREPARATION_ONLY",
+      "editorial_hash": "c720175a4263eb3f43e3112e2e5a46e5417e707f50fdba31bd15dcd833c5ea88",
+      "family": "loop",
+      "family_contract": {
+        "audio": "not selected/generated/materialized",
+        "editorial": "UNKNOWN suppressed; no visibility window",
+        "family_id": "c11c_fractal_bloom_v1",
+        "grammar_id": "radial_bloom",
+        "layout": "720x1280@30; identity/no resampling",
+        "native_music_profile": "ORGANIC_BLOOM"
+      },
+      "gameplay_seed": 100006,
+      "intent_hash": "eba6a59ad6720acb79f0daa24bff5be5f4caf6e1a4a3b733317e3838441adf86",
+      "music_seed": 500006,
+      "plan_hash": "a8dcf98b23606d9fafd7ef77d98da59b3935672b9a4f0d2a81b1dc6ed2512254",
+      "planned_production_root_created": false,
+      "request_hash": "07cd8d89186001d3ef215359fefa0e4c1944c1f2ca9ceb4d78526fe3b43feb3e",
+      "request_id": "G3CLI_20261127T205708Z_1D456212_LOOP",
+      "request_origin": "CLI"
+    },
+    {
+      "d9_adapter_envelope_hash": "d069bd39d07b0afc35c6024a5cb09b104c67bd151dfe5a8e883e24ffbb91be92",
+      "d9_bridge_record_hash": "96612fe23ebf76809a4b58224807bef5965d9eafaeb7fbd93a25021302bb7375",
+      "d9_status": "PLANNED",
+      "e1_status": "PASS_E1_PREPARATION_ONLY",
+      "editorial_hash": "4ae024dc6f819b1cd4c4368e5a07f84158bfa659c7c8df9618bc5a430248785e",
+      "family": "drill",
+      "family_contract": {
+        "family_id": "tracking",
+        "launcher": "not invoked",
+        "music_profile": "FLOWING_VECTOR",
+        "native_end_cta_authoritative": true,
+        "native_music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "phase_contract": "SOURCE_BOUND_NATIVE_PHASES_PRESERVED_NO_VISUAL_CONSUMPTION",
+        "variant": "tier-2"
+      },
+      "gameplay_seed": 12345,
+      "intent_hash": "7a94e9a9ef0b1ffb345f4352915b3a805f23506efcc54f673b2a818bd77cb640",
+      "music_seed": 840001,
+      "plan_hash": "2b01f83ba4dea81a697d48bfd6a703b7b8ade795cda52a10ffd116b1d87800c5",
+      "planned_production_root_created": false,
+      "request_hash": "66387c524f54073c8f5a921553cd759f58bb0805fdfe77b45bd4d4047adb43f4",
+      "request_id": "G3CLI_20261127T205708Z_1D456212_DRILL",
+      "request_origin": "CLI"
+    }
+  ],
+  "g0_g1_g2_and_drill_evidence": {
+    "g0": {
+      "checks": {
+        "blocked": 0,
+        "passed": 94,
+        "total": 94
+      },
+      "receipt": {
+        "bytes": 91425,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g0_a3_active_lineage_reconciliation\\G0A3_20261127T164951Z_CE264929\\C11E_E6_G0_A3_ACTIVE_LINEAGE_RECONCILIATION_RECEIPT_V4_1_2.json",
+        "sha256": "a5fe6f52ae25e0df94ddc745ff3b5e1a76e74f2c48c3d61da62c7f716c39b1f4",
+        "status": "PASS"
+      },
+      "run_id": "G0A3_20261127T164951Z_CE264929",
+      "status": "PASS_CURRENT_ACTIVE_LINEAGE_REHASHED"
+    },
+    "reuse": {
+      "drill_prepare": {
+        "matrix": {
+          "bytes": 11462,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_next_gate_prepare\\E6CDPREP_20261126T161402Z_32543F44\\E6_DRILL_REUSE_QUALIFICATION_MATRIX_DRAFT_V1.json",
+          "sha256": "dc3401a341f468c6ebf5929a71bff884437212ee7bc0cde0d162408c4ffe3810",
+          "status": "PASS"
+        },
+        "receipt": {
+          "bytes": 830,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_next_gate_prepare\\E6CDPREP_20261126T161402Z_32543F44\\C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_RECEIPT_V1.json",
+          "sha256": "dd018de3ba314f273ea53aa5b69a5665769852acafa5770d4c10d13b65c771ad",
+          "status": "PASS"
+        },
+        "report": {
+          "bytes": 3578,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_next_gate_prepare\\E6CDPREP_20261126T161402Z_32543F44\\C11E_E6_CHALLENGE_DRILL_NEXT_GATE_PREPARE_REPORT_V1.json",
+          "sha256": "bbb00f8b5d40450d8d6bd0a6f180b94c3723552de8cff71b0d913d34a79c5ef3",
+          "status": "PASS"
+        },
+        "run_id": "E6CDPREP_20261126T161402Z_32543F44"
+      },
+      "drill_readback": {
+        "historical_nested_checks": 1680,
+        "receipt": {
+          "bytes": 946,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_readback_audit\\E6CDREADBACK_20261125T191800Z_FCEBD2BB\\result\\C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_RECEIPT_V1.json",
+          "sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867",
+          "status": "PASS"
+        },
+        "report": {
+          "bytes": 61760,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_drill_readback_audit\\E6CDREADBACK_20261125T191800Z_FCEBD2BB\\result\\C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_REPORT_V1.json",
+          "sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b",
+          "status": "PASS"
+        },
+        "rows": 6,
+        "run_id": "E6CDREADBACK_20261125T191801Z_55EEE4A1",
+        "unique_source_pin_files": 91
+      },
+      "drill_reuse_rows": [
+        {
+          "e4c_receipt_bytes": 83131,
+          "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+          "family": "tracking",
+          "historical_nested_checks": 280,
+          "historical_source_pin_files": 91,
+          "media_rehash_this_run": false,
+          "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+          "profile": "FLOWING_VECTOR",
+          "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+          "scenario_id": "E6-DR-01",
+          "tier": 2
+        },
+        {
+          "e4c_receipt_bytes": 83156,
+          "e4c_receipt_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "e4c_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+          "family": "pursuit",
+          "historical_nested_checks": 280,
+          "historical_source_pin_files": 91,
+          "media_rehash_this_run": false,
+          "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+          "profile": "ORGANIC_BLOOM",
+          "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+          "scenario_id": "E6-DR-02",
+          "tier": 1
+        },
+        {
+          "e4c_receipt_bytes": 83133,
+          "e4c_receipt_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "e4c_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+          "family": "saccade",
+          "historical_nested_checks": 280,
+          "historical_source_pin_files": 91,
+          "media_rehash_this_run": false,
+          "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+          "profile": "CIRCUIT_PULSE",
+          "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+          "scenario_id": "E6-DR-03",
+          "tier": 1
+        },
+        {
+          "e4c_receipt_bytes": 83256,
+          "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "e4c_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+          "family": "peripheral_scan",
+          "historical_nested_checks": 280,
+          "historical_source_pin_files": 91,
+          "media_rehash_this_run": false,
+          "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+          "profile": "ORBITAL_RITUAL",
+          "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+          "scenario_id": "E6-DR-04",
+          "tier": 1
+        },
+        {
+          "e4c_receipt_bytes": 83132,
+          "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "e4c_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+          "family": "tracking",
+          "historical_nested_checks": 280,
+          "historical_source_pin_files": 91,
+          "media_rehash_this_run": false,
+          "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+          "profile": "FLOWING_VECTOR",
+          "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+          "scenario_id": "E6-DR-05",
+          "tier": 5
+        },
+        {
+          "e4c_receipt_bytes": 83256,
+          "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "e4c_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+          "family": "peripheral_scan",
+          "historical_nested_checks": 280,
+          "historical_source_pin_files": 91,
+          "media_rehash_this_run": false,
+          "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+          "profile": "ORBITAL_RITUAL",
+          "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+          "scenario_id": "E6-DR-06",
+          "tier": 5
+        }
+      ],
+      "g1_lseq": {
+        "operator_visual_review": "PASS_6_OF_6_RECORDED_IN_CURRENT_AUTHORITY",
+        "qimage_compositions": 3990,
+        "receipt": {
+          "bytes": 1185,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\receipt.json",
+          "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+          "status": "PASS"
+        },
+        "report": {
+          "bytes": 23874,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_loop_full_timebase_sequence_v1\\LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF\\report.json",
+          "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+          "status": "PASS"
+        },
+        "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+        "selector_count": 6,
+        "source_png_frames": 3990
+      },
+      "g2_challenge": {
+        "authorization_consumed": true,
+        "nested_probes": 18,
+        "receipt": {
+          "bytes": 517,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_runtime_readback\\E6CHALLENGERB_20261126T162227Z_8A803EE5\\C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+          "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94",
+          "status": "PASS"
+        },
+        "report": {
+          "bytes": 27437,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_runtime_readback\\E6CHALLENGERB_20261126T162227Z_8A803EE5\\C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+          "sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+          "status": "PASS"
+        },
+        "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "status": "PASS_CHALLENGE_18_NESTED_RUNTIME_READBACK_TEST_ONLY"
+      },
+      "hydration_v2": {
+        "historical_divergences": 2,
+        "no_auto_waiver": true,
+        "overall_hydration_status": "BLOCKED_E6_REUSE_EVIDENCE_INCOMPLETE",
+        "passed": 1801,
+        "report": {
+          "bytes": 880211,
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_reuse_evidence_hydration_v2\\E6HYDRATE_20261118T073344Z_1A9D7C52\\E6HYDRATE_20261118T073344Z_1A9D7C52_REPORT_V2.json",
+          "sha256": "11f0eeba941f4740759132b3ba984eecf80c68a69aad27fe605a81a4ff8f5a77",
+          "status": "PASS"
+        },
+        "total": 1803
+      },
+      "scope_note": "Only historical receipt JSON files were rehashed; no E4C media or its 91-file source tree was rehashed."
+    }
+  },
+  "governance": {
+    "commits": "OPERATOR_MANAGED",
+    "d4_8": "BLOCKED",
+    "d9_10": "PREPARE_ONLY",
+    "dispatch": false,
+    "e1": "PREPARE_ONLY",
+    "e6_accepted": 0,
+    "git_checks": "SKIPPED",
+    "matrix_frozen": false,
+    "media_created": false,
+    "release_authority": "NONE",
+    "renderer": "OFF"
+  },
+  "interpretation": "All three CLI routes passed plan/readback only. This is not Smoke18 execution or E6 row acceptance. Drill E4C outputs remain reuse candidates, not E6 accepted rows.",
+  "next_gate": "G3_MATRIX_FREEZE_REVIEW_THEN_G4_SMOKE18_AUTHORITY_PREPARATION",
+  "one_shot_lock": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\g3_cli_plan_readbacks\\G3_CLI_PLAN_READBACK.ONE_SHOT.lock",
+  "package_id": "C11E_E6_G3_CLI_PLAN_READBACK_V1_2_20261127",
+  "planned_production_roots_created": [],
+  "python": {
+    "executable": "C:\\Users\\vinxe\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "version": "3.13.14"
+  },
+  "run_id": "G3CLI_20261127T205708Z_1D456212",
+  "run_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\g3_cli_plan_readbacks\\G3CLI_20261127T205708Z_1D456212",
+  "schema": "C11E-E6-G3-CLI-PLAN-READBACK-RECEIPT-V1",
+  "schema_version": "1.0",
+  "scope": "READ_ONLY_DRILL_REUSE_LINKAGE_AND_THREE_FAMILY_CLI_PLAN_READBACK_NO_MEDIA",
+  "self_tests": {
+    "direct": {
+      "exit_code": 0,
+      "status": "PASS",
+      "summary": "Ran 34 tests in 0.093s"
+    },
+    "discover": {
+      "exit_code": 0,
+      "status": "PASS",
+      "summary": "Ran 34 tests in 0.097s"
+    }
+  },
+  "side_effects": {
+    "audio_generated": false,
+    "dispatch_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "godot_invoked": false,
+    "media_created": false,
+    "mux_invoked": false,
+    "renderer_invoked": false
+  },
+  "source_pins_after": {
+    "count": 11,
+    "pins": [
+      {
+        "bytes": 4867,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\c11c-suite\\c11c-producer\\c11e_production_cli.py",
+        "sha256": "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3480,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\universal_producer_cli.py",
+        "sha256": "c648a3722299b4700a9b74d1cabc6cac1fa48ad6275497ae8073bc07f442bb54",
+        "status": "PASS"
+      },
+      {
+        "bytes": 86687,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\c11c-suite\\c11c-producer\\c11e_production_service.py",
+        "sha256": "e5dbf9baa72d4c066ff8ba24006df954700d72a5b0f11f9f88aec653e84dce87",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19692,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\universal_producer.py",
+        "sha256": "9ad2adbf54946f2225ae2ed36b88abfc5717387f2ff03bbed684aa8bd32d87d1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 27585,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\universal_editorial_model.py",
+        "sha256": "dac95fb698b52f96432a517d8ec3196a397e5e6bd3c025300350dd55ddce3afd",
+        "status": "PASS"
+      },
+      {
+        "bytes": 10868,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\editorial_render_bridge.py",
+        "sha256": "fe9d40052b0f4ff6f1c862c010ae7b3b13070b6ce935be6d62f9dcaec63a644a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 15051,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\d_render_adapter.py",
+        "sha256": "222742677cd498368429a3ec0dcdd922c44197bb5ada3638081138fb77c31bf1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19331,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\c11e_e4b_loop_family_stage_contract.py",
+        "sha256": "bfbfa0cc108f00b78003e5480c86af1ee5ca63772d24a7792f8cdb6953b6af5d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 32714,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\c11c-suite\\c11c-producer\\producer_schema.json",
+        "sha256": "564f11fb4fee9221910dc373550650172eda4f106d6dc25532cc43cb8e6314a0",
+        "status": "PASS"
+      },
+      {
+        "bytes": 796318,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\release\\C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+        "status": "PASS"
+      },
+      {
+        "bytes": 12996,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\definitions\\c11d\\production\\C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+        "status": "PASS"
+      }
+    ],
+    "status": "PASS"
+  },
+  "source_pins_before": {
+    "count": 11,
+    "pins": [
+      {
+        "bytes": 4867,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\c11c-suite\\c11c-producer\\c11e_production_cli.py",
+        "sha256": "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3480,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\universal_producer_cli.py",
+        "sha256": "c648a3722299b4700a9b74d1cabc6cac1fa48ad6275497ae8073bc07f442bb54",
+        "status": "PASS"
+      },
+      {
+        "bytes": 86687,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\c11c-suite\\c11c-producer\\c11e_production_service.py",
+        "sha256": "e5dbf9baa72d4c066ff8ba24006df954700d72a5b0f11f9f88aec653e84dce87",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19692,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\universal_producer.py",
+        "sha256": "9ad2adbf54946f2225ae2ed36b88abfc5717387f2ff03bbed684aa8bd32d87d1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 27585,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\universal_editorial_model.py",
+        "sha256": "dac95fb698b52f96432a517d8ec3196a397e5e6bd3c025300350dd55ddce3afd",
+        "status": "PASS"
+      },
+      {
+        "bytes": 10868,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\editorial_render_bridge.py",
+        "sha256": "fe9d40052b0f4ff6f1c862c010ae7b3b13070b6ce935be6d62f9dcaec63a644a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 15051,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\d_render_adapter.py",
+        "sha256": "222742677cd498368429a3ec0dcdd922c44197bb5ada3638081138fb77c31bf1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19331,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\c11e_e4b_loop_family_stage_contract.py",
+        "sha256": "bfbfa0cc108f00b78003e5480c86af1ee5ca63772d24a7792f8cdb6953b6af5d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 32714,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\c11c-suite\\c11c-producer\\producer_schema.json",
+        "sha256": "564f11fb4fee9221910dc373550650172eda4f106d6dc25532cc43cb8e6314a0",
+        "status": "PASS"
+      },
+      {
+        "bytes": 796318,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\release\\C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+        "status": "PASS"
+      },
+      {
+        "bytes": 12996,
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\definitions\\c11d\\production\\C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+        "status": "PASS"
+      }
+    ],
+    "status": "PASS"
+  },
+  "status": "PASS_G3_DRILL_REUSE_LINKED_AND_THREE_FAMILY_CLI_PLAN_READBACKS",
+  "tool_identity": {
+    "package_id": "C11E_E6_G3_CLI_PLAN_READBACK_V1_2_20261127",
+    "runner_path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11e\\g3_cli_plan_readback_v1.py",
+    "runner_sha256": "3f8fc273b19946c2ba595f6bcbc758bf9b6d8dba09867fc17304e87f906f600e",
+    "test_path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tests\\c11e\\test_g3_cli_plan_readback_v1.py",
+    "test_sha256": "69f9cc3d3ddfa5fd2202ff0413acd5cf7c91cc80743c919a7fcc0270b0daa2df"
+  }
+}
