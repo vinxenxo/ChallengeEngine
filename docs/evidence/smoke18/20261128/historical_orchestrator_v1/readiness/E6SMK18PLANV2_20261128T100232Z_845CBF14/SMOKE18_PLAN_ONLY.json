@@ -1,0 +1,319 @@
+{
+  "schema": "C11E-E6-SMOKE18-PLAN-ONLY-V2",
+  "mode": "PLAN_ONLY",
+  "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+  "matrix_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+  "source_snapshot_sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+  "top_level_rows": 18,
+  "family_counts": {
+    "challenge": 6,
+    "visual_loop": 6,
+    "visual_drill": 6
+  },
+  "verified_source_pins": 22,
+  "verified_terminal_receipts": 5,
+  "family_evidence": {
+    "challenge": {
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+        "bytes": 517,
+        "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94"
+      },
+      "report": {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+        "bytes": 27437,
+        "sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5"
+      },
+      "nested_probes": 18,
+      "processes_total": 19,
+      "log_files_rehashed": 38,
+      "godot_processes": 19,
+      "legacy_auditor": {
+        "path": "tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py",
+        "sha256": "bab22a8d9876ad4cf68c909b7a549f5899984788cfa158483abe73659f665579",
+        "historical_consumer_sha256": "eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203",
+        "current_consumer_sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+        "state": "HISTORICAL_AUDITOR_PRESERVED; TERMINAL_G2_VALIDATED_SEPARATELY"
+      },
+      "status": "PASS_TEST_ONLY_NO_MEDIA"
+    },
+    "visual_loop": {
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+        "bytes": 1185,
+        "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+      },
+      "report": {
+        "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+        "bytes": 23874,
+        "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+      },
+      "selectors": 6,
+      "source_frames_manifest_records": 3990,
+      "composite_manifest_records": 3990,
+      "manifests_rehashed": 12,
+      "rgb24_payloads_rehashed": 18,
+      "frame_zero_visual_acceptance": "PASS_6_OF_6_ONLY",
+      "full_png_payloads_present": false,
+      "status": "PASS_LSEQ_AND_FRAME_ZERO_EVIDENCE_RECONCILED; FULL_SEQUENCE_REVIEW_AND_AV_OPEN"
+    },
+    "visual_drill": {
+      "audit_receipt": {
+        "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_RECEIPT_V1.json",
+        "bytes": 946,
+        "sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867"
+      },
+      "audit_report": {
+        "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_REPORT_V1.json",
+        "bytes": 61760,
+        "sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b"
+      },
+      "hydration_report": {
+        "path": "artifacts/tests/c11e/e6_reuse_evidence_hydration_v2/E6HYDRATE_20261118T073344Z_1A9D7C52/E6HYDRATE_20261118T073344Z_1A9D7C52_REPORT_V2.json",
+        "bytes": 880211,
+        "sha256": "11f0eeba941f4740759132b3ba984eecf80c68a69aad27fe605a81a4ff8f5a77"
+      },
+      "e4c_receipts": 6,
+      "unique_source_pins": 91,
+      "historical_nested_checks": 1680,
+      "historical_drill_checks_pass": 1680,
+      "historical_unrelated_ch004_divergences": 2,
+      "media_binary_rehashed": false,
+      "status": "PASS_E4C_RECEIPTS_AND_SOURCE_PINS_RECONCILED; E6_FINAL_MEDIA_OPEN"
+    },
+    "g3": {
+      "receipt": {
+        "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/C11E_E6_G3_CLI_PLAN_READBACK_RECEIPT_V1.json",
+        "bytes": 22698,
+        "sha256": "f34b9b7fbd9fc822e686e82f0567b4a2d0e30bd1dd3ad76a8a1b55e08b488e9e"
+      },
+      "source_pins_before_after": 11,
+      "source_pin_sets_equal": true,
+      "status": "PASS_G3_DRILL_REUSE_LINKED_AND_THREE_FAMILY_CLI_PLAN_READBACKS"
+    }
+  },
+  "family_route_status": {
+    "challenge": {
+      "historical": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false
+    },
+    "visual_loop": {
+      "historical": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false
+    },
+    "visual_drill": {
+      "historical": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false
+    }
+  },
+  "rows": [
+    {
+      "scenario_id": "E6-CH-01",
+      "family": "challenge",
+      "selector": "CHALLENGE_001",
+      "row_identity_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+      "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-CH-02",
+      "family": "challenge",
+      "selector": "CHALLENGE_002",
+      "row_identity_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+      "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-CH-04",
+      "family": "challenge",
+      "selector": "CHALLENGE_004",
+      "row_identity_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+      "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-CH-05",
+      "family": "challenge",
+      "selector": "CHALLENGE_005",
+      "row_identity_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+      "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-CH-06",
+      "family": "challenge",
+      "selector": "CHALLENGE_006",
+      "row_identity_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+      "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-CH-07",
+      "family": "challenge",
+      "selector": "CHALLENGE_007",
+      "row_identity_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+      "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+      "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-L-01",
+      "family": "visual_loop",
+      "selector": "radial_bloom",
+      "row_identity_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+      "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-L-02",
+      "family": "visual_loop",
+      "selector": "harmonic_membrane",
+      "row_identity_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+      "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-L-03",
+      "family": "visual_loop",
+      "selector": "dipole_field",
+      "row_identity_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+      "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-L-04",
+      "family": "visual_loop",
+      "selector": "swarm",
+      "row_identity_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+      "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-L-05",
+      "family": "visual_loop",
+      "selector": "astrolabe",
+      "row_identity_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+      "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-L-06",
+      "family": "visual_loop",
+      "selector": "interference_plane",
+      "row_identity_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+      "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+      "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-DR-01",
+      "family": "visual_drill",
+      "selector": "tracking/tier-2",
+      "row_identity_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+      "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-DR-02",
+      "family": "visual_drill",
+      "selector": "pursuit/tier-1",
+      "row_identity_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+      "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-DR-03",
+      "family": "visual_drill",
+      "selector": "saccade/tier-1",
+      "row_identity_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+      "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-DR-04",
+      "family": "visual_drill",
+      "selector": "peripheral_scan/tier-1",
+      "row_identity_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+      "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-DR-05",
+      "family": "visual_drill",
+      "selector": "tracking/tier-5",
+      "row_identity_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+      "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false,
+      "e6_accepted": false
+    },
+    {
+      "scenario_id": "E6-DR-06",
+      "family": "visual_drill",
+      "selector": "peripheral_scan/tier-5",
+      "row_identity_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+      "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+      "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+      "execution_ready": false,
+      "e6_accepted": false
+    }
+  ],
+  "global_blockers": [
+    "MATRIX_NOT_FROZEN",
+    "E6_ACCEPTED_0_OF_18",
+    "CHALLENGE_AV_BATCH_NOT_IMPLEMENTED",
+    "LOOP_COLORIMETRY_AND_FINAL_AV_ROUTE_NOT_CLOSED",
+    "DRILL_E6_EDITORIAL_AND_FINAL_AV_ROUTE_NOT_IMPLEMENTED",
+    "G4_POLICY_AND_EXECUTION_MANIFEST_NOT_APPROVED",
+    "G5_ONE_SHOT_AUTHORIZATION_NOT_GRANTED"
+  ],
+  "execution": {
+    "external_processes_invoked": 0,
+    "godot_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "renderer_invoked": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "dispatch": false,
+    "media_created": 0,
+    "batch_id_reserved": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE"
+  },
+  "runner_sha256": "661592da82bf1c0cb3615b491c1510de87d8a40ecda48de6c6ec56113f5b946e",
+  "disposition": "HISTORICAL_EVIDENCE_RECONCILED; NEW FAMILY EXECUTORS AND GOVERNANCE GATES REMAIN OPEN"
+}

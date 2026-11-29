@@ -1,0 +1,225 @@
+....................................F.......FFFFF                        [100%]
+=================================== FAILURES ===================================
+_ LoopFullTimebaseSequenceTests.test_39_install_receipt_matches_v7_repair_location _
+
+self = <test_c11e_e6_loop_full_timebase_sequence_v1.LoopFullTimebaseSequenceTests testMethod=test_39_install_receipt_matches_v7_repair_location>
+
+    def test_39_install_receipt_matches_v7_repair_location(self):
+>       source = INSTALLER_PATH.read_text(encoding="utf-8")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:220: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/I.ps1'), mode = 'r', buffering = -1
+encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/I.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ LoopFullTimebaseSequenceTests.test_49_approval_gate_binds_three_process_parse_preflight _
+
+self = <test_c11e_e6_loop_full_timebase_sequence_v1.LoopFullTimebaseSequenceTests testMethod=test_49_approval_gate_binds_three_process_parse_preflight>
+
+    def test_49_approval_gate_binds_three_process_parse_preflight(self):
+        gate_path = PACKAGE_ROOT / "payload/tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1"
+>       source = gate_path.read_text(encoding="utf-8")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:298: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/payload/tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ LoopFullTimebaseSequenceTests.test_50_package_manifest_preimage_sha256_values_are_64_lowercase_hex _
+
+self = <test_c11e_e6_loop_full_timebase_sequence_v1.LoopFullTimebaseSequenceTests testMethod=test_50_package_manifest_preimage_sha256_values_are_64_lowercase_hex>
+
+    def test_50_package_manifest_preimage_sha256_values_are_64_lowercase_hex(self):
+>       package_manifest = read_json(PACKAGE_ROOT / "PACKAGE_MANIFEST.json")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:307: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:31: in read_json
+    return json.loads(path.read_text(encoding="utf-8"))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/PACKAGE_MANIFEST.json'), mode = 'r', buffering = -1
+encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST.json'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ LoopFullTimebaseSequenceTests.test_52_runbook_consent_matches_exact_manifest_consent _
+
+self = <test_c11e_e6_loop_full_timebase_sequence_v1.LoopFullTimebaseSequenceTests testMethod=test_52_runbook_consent_matches_exact_manifest_consent>
+
+    def test_52_runbook_consent_matches_exact_manifest_consent(self):
+        runbook_path = PACKAGE_ROOT / "payload/docs/current/e/C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V8_RUNBOOK.md"
+>       runbook = runbook_path.read_text(encoding="utf-8")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:323: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/payload/docs/current/e/C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V8_RUNBOOK.md')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/docs/current/e/C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V8_RUNBOOK.md'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ LoopFullTimebaseSequenceTests.test_53_package_manifest_declares_exact_payload_operation_cardinality _
+
+self = <test_c11e_e6_loop_full_timebase_sequence_v1.LoopFullTimebaseSequenceTests testMethod=test_53_package_manifest_declares_exact_payload_operation_cardinality>
+
+    def test_53_package_manifest_declares_exact_payload_operation_cardinality(self):
+>       package_manifest = read_json(PACKAGE_ROOT / "PACKAGE_MANIFEST.json")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:330: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:31: in read_json
+    return json.loads(path.read_text(encoding="utf-8"))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/PACKAGE_MANIFEST.json'), mode = 'r', buffering = -1
+encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST.json'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ LoopFullTimebaseSequenceTests.test_54_package_root_and_member_inventory_are_nonduplicated _
+
+self = <test_c11e_e6_loop_full_timebase_sequence_v1.LoopFullTimebaseSequenceTests testMethod=test_54_package_root_and_member_inventory_are_nonduplicated>
+
+    def test_54_package_root_and_member_inventory_are_nonduplicated(self):
+>       package_manifest = read_json(PACKAGE_ROOT / "PACKAGE_MANIFEST.json")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py:31: in read_json
+    return json.loads(path.read_text(encoding="utf-8"))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/PACKAGE_MANIFEST.json'), mode = 'r', buffering = -1
+encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST.json'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py::LoopFullTimebaseSequenceTests::test_39_install_receipt_matches_v7_repair_location - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/I.ps1'
+FAILED tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py::LoopFullTimebaseSequenceTests::test_49_approval_gate_binds_three_process_parse_preflight - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/tools/c11d/d9/APPROVE_C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V1.ps1'
+FAILED tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py::LoopFullTimebaseSequenceTests::test_50_package_manifest_preimage_sha256_values_are_64_lowercase_hex - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST.json'
+FAILED tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py::LoopFullTimebaseSequenceTests::test_52_runbook_consent_matches_exact_manifest_consent - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/docs/current/e/C11E_E6_LOOP_FULL_TIMEBASE_SEQUENCE_V8_RUNBOOK.md'
+FAILED tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py::LoopFullTimebaseSequenceTests::test_53_package_manifest_declares_exact_payload_operation_cardinality - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST.json'
+FAILED tests/c11e/e6_loop_full_timebase_sequence_v1/test_c11e_e6_loop_full_timebase_sequence_v1.py::LoopFullTimebaseSequenceTests::test_54_package_root_and_member_inventory_are_nonduplicated - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST.json'
+6 failed, 43 passed, 6 deselected in 0.32s

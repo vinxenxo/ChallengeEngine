@@ -1,0 +1,265 @@
+{
+  "schema": "C11E-SMOKE18-MAKE-ZIP-V3-MEDIA-SELECTION-ANALYSIS-V1",
+  "created_date": "2026-11-29",
+  "source_listing": {
+    "filename": "listado_recursivo.txt",
+    "preserved_repository_path": "docs/evidence/smoke18/20261129/maintenance/REPOSITORY_FILE_LISTING_20261129.txt",
+    "sha256": "57fdb1b196be971f71557a6304470356326cc7891edd90aca64f8eb2a259d4a1",
+    "bytes": 18682542,
+    "generated_local": "2026-11-29 10:37:29",
+    "root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "file_count": 56287,
+    "aggregate_file_bytes": 35371875814,
+    "note": "The listing is metadata (paths, file sizes, timestamps and attributes), not a copy of file contents."
+  },
+  "oversized_v2_receipt": {
+    "filename": "ChallengeEngineV01_STATELESS_AI_WORK_20261129_093148_761_0eed0351.zip",
+    "receipt_schema": "CHALLENGEENGINE-AI-WORK-SNAPSHOT-RECEIPT-V2",
+    "receipt_status": "PASS_AI_WORK_SNAPSHOT_CREATED_AND_ARCHIVE_REHASHED",
+    "archive_sha256": "45b027d405319fdd369234973fbc3fdf214cc0e3441a043c30c501d0edb2b085",
+    "archive_bytes": 2517434971,
+    "included_file_count": 29826,
+    "included_payload_bytes": 2654280138,
+    "smoke18_mp4_wav_payload_count": 450,
+    "c11e_visual_reference_count": 13,
+    "project_runtime_asset_count": 4,
+    "media_inventory_only_count": 8229,
+    "source_files_scanned": 43931,
+    "path_limit_skip_count": 214,
+    "receipt_sha256": "af674523ebc7aa0c3f89c00c1f671f00e5490a2c7f8d48dba9c30f5ce0c4ea43"
+  },
+  "repository_inventory": {
+    "total_file_count": 56287,
+    "total_file_bytes": 35371875814,
+    "artifacts_file_count": 37118,
+    "artifacts_file_bytes": 33845788249,
+    "top_extension_totals": [
+      {
+        "extension": ".mp4",
+        "count": 1824,
+        "bytes": 20993836114
+      },
+      {
+        "extension": ".wav",
+        "count": 951,
+        "bytes": 3838945556
+      },
+      {
+        "extension": ".avi",
+        "count": 296,
+        "bytes": 3462060354
+      },
+      {
+        "extension": ".png",
+        "count": 10301,
+        "bytes": 2987574209
+      },
+      {
+        "extension": ".zip",
+        "count": 70,
+        "bytes": 2272547607
+      }
+    ],
+    "largest_relevant_artifact_subtrees": [
+      {
+        "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1",
+        "file_count": 8145,
+        "bytes": 2699311159,
+        "interpretation": "Includes 7,980 PNG source/composite sequence frames; frame payloads are hash-inventory-only under V3."
+      },
+      {
+        "path": "artifacts/tests/c11e/e4b_loop22_av",
+        "file_count": 1328,
+        "bytes": 2864014504,
+        "interpretation": "Historical Loop22 A/V evidence; all eligible scoped media hashes retained, only one MP4/WAV pair embedded."
+      },
+      {
+        "path": "artifacts/tests/c11e/r1v_av_five_family_qualification",
+        "file_count": 544,
+        "bytes": 985336650,
+        "interpretation": "Historical R1V qualification media; hash inventory only except chosen sample elsewhere."
+      },
+      {
+        "path": "artifacts/tests/c11e/e4a_d_composited_av_review",
+        "file_count": 270,
+        "bytes": 140681501,
+        "interpretation": "Challenge E4A evidence; one historical MP4/WAV pair embedded."
+      },
+      {
+        "path": "artifacts/production/c11e",
+        "file_count": 1140,
+        "bytes": 432442404,
+        "interpretation": "Drill and other C11-E production evidence; one representative E4C pair embedded."
+      },
+      {
+        "path": "artifacts/production/audiovisual/c11c_fractal_bloom_v1",
+        "file_count": 604,
+        "bytes": 2288752744,
+        "interpretation": "C11-C production media outside the bounded C11-E inventory scope; not copied as bulk."
+      }
+    ]
+  },
+  "scoped_c11e_media": {
+    "path_prefixes": [
+      "artifacts/production/c11e/",
+      "artifacts/tests/c11e/",
+      "artifacts/evidence/smoke18/"
+    ],
+    "media_extensions": [
+      ".mp4",
+      ".wav",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".webp",
+      ".gif",
+      ".avi",
+      ".mov",
+      ".mp3",
+      ".m4a",
+      ".aac",
+      ".flac",
+      ".ogg",
+      ".pcm"
+    ],
+    "count_in_listing": 8686,
+    "aggregate_bytes_in_listing": 5385549879,
+    "mp4_wav_count": 457,
+    "mp4_wav_bytes": 2479827065,
+    "mp4_wav_path_eligible_count": 450,
+    "mp4_wav_path_eligible_bytes": 2460606810,
+    "mp4_wav_over_240_path_count": 7,
+    "mp4_wav_over_240_path_bytes": 19220255,
+    "other_media_count": 8229,
+    "other_media_bytes": 2905722814,
+    "expected_v3_inventory_count_within_path_limit": 8679,
+    "expected_v3_inventory_only_count": 8673,
+    "path_limit_exceptions": [
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-CLI-SMOKE-20261112T091253Z-5a2e96b8\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T1_constant_S075\\VisualDrill_tracking_seed_12345_T1_constant_S075.mp4",
+        "bytes": 1112459,
+        "path_characters": 243,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      },
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "bytes": 597310,
+        "path_characters": 244,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      },
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T2-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T2_constant_S100\\VisualDrill_peripheral_scan_seed_12345_T2_constant_S100.mp4",
+        "bytes": 597187,
+        "path_characters": 244,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      },
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T3-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T3_constant_S115\\VisualDrill_peripheral_scan_seed_12345_T3_constant_S115.mp4",
+        "bytes": 599418,
+        "path_characters": 244,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      },
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T4-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T4_constant_S130\\VisualDrill_peripheral_scan_seed_12345_T4_constant_S130.mp4",
+        "bytes": 597895,
+        "path_characters": 244,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      },
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "bytes": 602821,
+        "path_characters": 244,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      },
+      {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\r1v_av_five_family_qualification\\R1V_AV_Q5_20261108_013550_ABC674AD\\source\\fractal_bloom\\A\\FractalBloom_v1_seed_100006_R1V_Q5_20261107_235828_6DE382A1_FRACTAL_BLOOM_A.mp4",
+        "bytes": 15113165,
+        "path_characters": 244,
+        "sha256": "NOT_CALCULATED_BY_POLICY"
+      }
+    ]
+  },
+  "representative_samples": [
+    {
+      "family": "Challenge",
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e4a_d_composited_av_review\\RUN_20261106T070808Z-62F31F9C\\CHALLENGE_004_D_COMPOSITED_CHALLENGE_004_WITH_AUDIO_A.mp4",
+      "relative_path": "artifacts/tests/c11e/e4a_d_composited_av_review/run_20261106t070808z-62f31f9c/challenge_004_d_composited_challenge_004_with_audio_a.mp4",
+      "bytes": 1045687,
+      "full_path_characters": 188,
+      "extension": ".mp4"
+    },
+    {
+      "family": "Challenge",
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e4a_d_composited_av_review\\RUN_20261106T070808Z-62F31F9C\\A_raw.wav",
+      "relative_path": "artifacts/tests/c11e/e4a_d_composited_av_review/run_20261106t070808z-62f31f9c/a_raw.wav",
+      "bytes": 1323044,
+      "full_path_characters": 140,
+      "extension": ".wav"
+    },
+    {
+      "family": "Loop",
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e4b_loop22_av\\L22_191801_27ABF3\\delivery_av\\invisible_forces\\A\\L22_191801_27ABF3_R25_A_AV_720.mp4",
+      "relative_path": "artifacts/tests/c11e/e4b_loop22_av/l22_191801_27abf3/delivery_av/invisible_forces/a/l22_191801_27abf3_r25_a_av_720.mp4",
+      "bytes": 3147015,
+      "full_path_characters": 171,
+      "extension": ".mp4"
+    },
+    {
+      "family": "Loop",
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e4b_loop22_av\\L22_191801_27ABF3\\native_audio\\invisible_forces\\A\\L22_191801_27ABF3_R25_A_native_44100.wav",
+      "relative_path": "artifacts/tests/c11e/e4b_loop22_av/l22_191801_27abf3/native_audio/invisible_forces/a/l22_191801_27abf3_r25_a_native_44100.wav",
+      "bytes": 3528044,
+      "full_path_characters": 178,
+      "extension": ".wav"
+    },
+    {
+      "family": "Drill",
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+      "relative_path": "artifacts/production/c11e/e4c-sac-t1-57fdf44b/native_source/saccade/visualdrill_saccade_seed_12345_t1_constant_s075/visualdrill_saccade_seed_12345_t1_constant_s075.mp4",
+      "bytes": 567777,
+      "full_path_characters": 220,
+      "extension": ".mp4"
+    },
+    {
+      "family": "Drill",
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_A_seed_840001.wav",
+      "relative_path": "artifacts/production/c11e/e4c-sac-t1-57fdf44b/qualification/family_music_a_seed_840001.wav",
+      "bytes": 4057244,
+      "full_path_characters": 143,
+      "extension": ".wav"
+    }
+  ],
+  "payload_estimate": {
+    "v2_payload_bytes": 2654280138,
+    "v2_eligible_mp4_wav_bytes_removed": 2460606810,
+    "v2_non_mp4_wav_payload_bytes": 193673328,
+    "six_sample_bytes": 13668811,
+    "repository_listing_bytes_added": 18682542,
+    "make_zip_script_old_bytes": 30595,
+    "make_zip_script_new_bytes": 37379,
+    "make_zip_script_growth_bytes": 6784,
+    "base_estimated_payload_bytes_before_new_docs": 226031465,
+    "limit_bytes": 268435456,
+    "estimated_headroom_before_new_docs_bytes": 42403695,
+    "note": "Estimate derived from V2 receipt and supplied file listing. New version recomputes every source size and enforces payload and final ZIP byte budgets at runtime. Actual V3 archive size is not yet known.",
+    "new_docs_and_evidence_bytes": 18720165,
+    "estimated_v3_payload_bytes_after_overlay_additions": 226069088,
+    "estimated_headroom_bytes_after_overlay_additions": 42366368,
+    "new_docs_and_evidence_bytes_including_analysis_json_and_sidecars": 18720165
+  },
+  "decisions": [
+    "Do not embed the 450 historical MP4/WAV payloads from V2; embed exactly six pinned historical reference samples (one MP4 and one WAV per Smoke18 family).",
+    "Keep full SHA-256/byte inventory for scoped C11-E media paths under 240 characters; the seven listed MP4/WAV path exceptions remain visible in path_limit_skips but lack a file SHA in the current design.",
+    "Keep all source, configuration, definitions, tests, documentation, prompts, manifests, receipts and text logs selected by the pre-existing V2 extension policy.",
+    "Do not bulk-copy C11-C production, quarantine, prototype, or QA media; their paths remain visible in the full repository listing, while the repository text and protected source pins stay in the snapshot.",
+    "Cap uncompressed included payload and final ZIP separately at 256 MiB; fail closed before publishing if either budget is exceeded.",
+    "No re-encoding, downsampling, media generation, renderer invocation, or changes to accepted evidence."
+  ],
+  "make_zip_script": {
+    "version": "AI_WORK_SNAPSHOT_V3",
+    "replaces_sha256": "1bdc5fb18adefedd3c8fe18a44624eed9581ea99d363d6b72a8bbb41e7d7ca7c",
+    "new_sha256": "9c81ec41b9b0faa1b0d635a902a625088e45d1cea1c353ba2a68e58bc00bd964",
+    "new_bytes": 37379,
+    "previous_bytes": 30595
+  }
+}

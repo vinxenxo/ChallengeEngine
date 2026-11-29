@@ -1,0 +1,1008 @@
+{
+  "schema": "C11E-SMOKE18-DOCUMENTATION-AND-MAKEZIP-OVERLAY-MANIFEST-V1",
+  "schema_version": "1.0",
+  "created_utc": "2026-11-29T09:19:25.447914+00:00",
+  "reference_checkout": {
+    "name": "ChallengeEngineV01_STATELESS.zip",
+    "sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+    "bytes": 87295974,
+    "members": 25973,
+    "note": "Reference snapshot from 2026-11-27; not a claim about the live checkout version on 2026-11-29."
+  },
+  "payload_count": 162,
+  "payload_bytes": 2768995,
+  "expected_existing_destination_count": 1,
+  "expected_existing_destinations": [
+    {
+      "path": "tools/maintenance/Make_zip.ps1",
+      "operation": "REPLACE_EXPECTED_PREIMAGE",
+      "preimage_bytes": 3576,
+      "preimage_sha256": "2f4f94eebf0c8de72021e05fa909271e68798b31d2a84e85c769246c0dfd9414",
+      "postimage_bytes": 30595,
+      "postimage_sha256": "1bdc5fb18adefedd3c8fe18a44624eed9581ea99d363d6b72a8bbb41e7d7ca7c"
+    }
+  ],
+  "all_other_destinations": "ADD_ONLY_RELATIVE_TO_REFERENCE_CHECKOUT_SNAPSHOT",
+  "direct_extract": true,
+  "installer_included": false,
+  "smoke18_runner_included": false,
+  "protected_anchors": {
+    "release/C11C_FREEZE_PACKAGE_MANIFEST.json": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28cdcd59301c8f3208239c07"
+  },
+  "payload_files": [
+    {
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "bytes": 151984,
+      "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/C11E_E6_ROADMAP_SMOKE18_CLOSEOUT_20261128.md",
+      "bytes": 1708,
+      "sha256": "23a33f3ac5949384b6664611ea9c937864f244dcb6be351fd3fa35ffb2bdc895",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/CONTINUATION_MASTER_PROMPT_20261128.md",
+      "bytes": 1214,
+      "sha256": "40f356930793cd8d7c63c2994fd99020637aca10f20fd3d54cea2fe25ab6a8e0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/FIRST_PROMPT_20261128.md",
+      "bytes": 344,
+      "sha256": "72d1106e25c00ffdd7fc465c6a45a2f575d9a4e166f1401ce2ac0dadd20b2efb",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/INDEX.md",
+      "bytes": 3509,
+      "sha256": "b40e41400eb47fb0922a614aec404e5c8748cf5d76cba35f03053fa59433a09d",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/INSTALLER_AND_TEST_REVIEW_20261128.md",
+      "bytes": 3772,
+      "sha256": "77ee9df508cb277d1ceca5d37546986ea451009f1081977208ea4d91a6a41ca4",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/INSTALL_RECEIPTS_AND_HISTORY_20261128.md",
+      "bytes": 3063,
+      "sha256": "4eb0aa73ff0862ef74690a9efede3bfc69419a34dab37015d4518920d896741b",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/INSTALL_RUNBOOK_20261128.md",
+      "bytes": 3543,
+      "sha256": "2ab09055bf82b5cfe5124d22e1ec2f990819b94a3d61f8468db1dfb4e4558757",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/MASTER_HANDOVER_20261128.md",
+      "bytes": 2388,
+      "sha256": "11f0d5538af0f05459fb7678a7bdd1deaaf67b42e9cf816b07dd046f08a39f10",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/NEXT_WINDOW_START_PROMPT_20261128.md",
+      "bytes": 540,
+      "sha256": "f8516b3969575c1b6827577d4d954555d425a98aa6c0f431f16b3987b6f3f6f2",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/NOTICE_SUPERSEDED_INSTALL_GUIDANCE_20261129.md",
+      "bytes": 1069,
+      "sha256": "f40c81b882cfce656441cd4d27a0e7f1df65085eedaeb2951f26f6dd7131878b",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_AUDIT_HISTORY_AND_DECISIONS_20261128.md",
+      "bytes": 9127,
+      "sha256": "9326d8641e7b527448a7284be7463b12b579af94c446c81a76b9b2f31c7ab7a2",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_CHALLENGE_SEED_BINDING_20261128.md",
+      "bytes": 1534,
+      "sha256": "fafd3462b3a2e77663fec0a1dec668e30e47aca5a47d6a880c7862c4a48c5281",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_DRILL_RECEIPT_SCHEMA_RECONCILIATION_20261128.md",
+      "bytes": 1663,
+      "sha256": "081e31d0deb69ce3b1d6779d8966b8f83cea132f8d7f389c474c1b3619998121",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_EVIDENCE_LEDGER_20261128.md",
+      "bytes": 3162,
+      "sha256": "3a0ab5062172fff6eea62bf8f37cd093a7714519c53687e747f25b62f36aec33",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_FAMILY_EXECUTOR_GAP_MATRIX_V2_20261128.md",
+      "bytes": 2448,
+      "sha256": "0da05aaf917cea567b727675811f0f13fe2932b4af66c89c8a723dd6720d7659",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_MEDIA_REVALIDATION_20261128.md",
+      "bytes": 3027,
+      "sha256": "be2e11bdb6b4e97da3d1203fc5b6c3fb88545802ccd8b08d36780d9ce227cb3d",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/SMOKE18_RUNNER_AND_NEXT_GATES_20261128.md",
+      "bytes": 2612,
+      "sha256": "0a591c7b54628cdb0cc840d9c35b5deed7420dc3568c6cc3c2a3232a64eb9b5f",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/CHALLENGE_AUDITOR_PIN_REPAIR_EXPERIMENT_20261128.md",
+      "bytes": 1918,
+      "sha256": "9a5a8f8e89bcef07817c21ebd3dea6afdc5eaf5fcdd42ae486753e6936e16b36",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/ORCH_V1_README.md",
+      "bytes": 5548,
+      "sha256": "6eaa348a936e3df39e0173a73cac2ab1b3bf9ba884474f190c639a7367b31129",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/ORCH_V1_SMOKE18_FAMILY_EXECUTOR_GAP_MATRIX.md",
+      "bytes": 2434,
+      "sha256": "fd5889831a31ede92d2b0bd40aa2ad1946ed8cf15d2b5eadb20e30307e68812e",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/ORCH_V1_SMOKE18_STATUS_AND_NEXT_GATES.md",
+      "bytes": 2417,
+      "sha256": "0a27d2f27e58e9a3624789ced926e5ee1f265b9bf6a8fd03c09db460a8d2812d",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/ORCH_V1_VALIDATION_RESULTS.md",
+      "bytes": 1481,
+      "sha256": "b196d0dd22bf55fe8443c2b4f285ea87fdf98ca81ea501edc661c53fe38ff492",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/ORCH_V1_WINDOWS_PROCESS_TREE_VALIDATION.md",
+      "bytes": 1249,
+      "sha256": "75b39a5a78eca621a779726e934a14683e3a9429701b0bb482c76c89342e2a4e",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/README_HISTORICAL_ONLY.md",
+      "bytes": 1465,
+      "sha256": "3a64e6209fc243cb1dc981fe93a2b63b605af58ed8d949094f3b492af32ae1de",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SHA256SUMS.txt",
+      "bytes": 1694,
+      "sha256": "c337b4f81525f900fbe7eaf0733ed1b8d3a05e67b856e76d8f3b0c65b2aba691",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_EVIDENCE_RECONCILIATION_20261128.json",
+      "bytes": 12880,
+      "sha256": "e6cee01493fdbcb9507e433e512bc2187d63773cba73c157056746c03ecbd972",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_EVIDENCE_RECONCILIATION_20261128.md",
+      "bytes": 17596,
+      "sha256": "09fd0653c053e6fc8db1ea5e3aa19bfbad01736cfe12e23833f9dc8aae858e57",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_FAMILY_EXECUTOR_GAP_MATRIX_20261128.md",
+      "bytes": 7793,
+      "sha256": "b220659ba14d474dcdd3c752344c6cc7f7e3e2a9f2732bd3a00214b9fd567aa9",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_FORENSIC_RECONCILIATION_PASS1.json",
+      "bytes": 21183,
+      "sha256": "283301dc053978d3200b5d4a4050a6111694bf3a7e13a5fb15b190426e4591c5",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_FORENSIC_RECONCILIATION_PASS1.log",
+      "bytes": 2240,
+      "sha256": "839325fc134c93d05cc006acea1a3cece9754271b1114502cb21ff9d432adf46",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_FORENSIC_RECONCILIATION_PASS2.json",
+      "bytes": 21183,
+      "sha256": "283301dc053978d3200b5d4a4050a6111694bf3a7e13a5fb15b190426e4591c5",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_FORENSIC_RECONCILIATION_PASS2.log",
+      "bytes": 2240,
+      "sha256": "e9ec3cc88b64d3fa9abc54b9010c411990c704974e2bc7abd7a554cf780279d7",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_FORENSIC_VERIFY_V1.py",
+      "bytes": 27713,
+      "sha256": "7ac60b90bc7869694da406feda74843a4af18196ce4cd0e29a886803d63bbdfa",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/SMOKE18_RUNNER_V2_STATUS_AND_NEXT_WORK_20261128.md",
+      "bytes": 9325,
+      "sha256": "fe4e3dc0e2f3cecd5e904bd48d6a746fe6b257b812c1772b513f255e069b7e19",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/challenge_prepare_fresh.log",
+      "bytes": 1184,
+      "sha256": "99a2a7fdbe840593b329e62a97d088b4256f25de5204de118ca1201153bbb980",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/challenge_readback_auditor_pinfix_test.log",
+      "bytes": 5398,
+      "sha256": "b87baa582f222213cfb0cb19c81058874482703eb99cacf62f8b4fdbf8d62afa",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/challenge_readback_fresh.log",
+      "bytes": 2865,
+      "sha256": "ceb6b0768a6e060d67d4fdd3e8f587cc1088f89c3364779ad4350ae1d582339b",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/g3_cli_fresh.log",
+      "bytes": 115,
+      "sha256": "67933303dd5dfafe8788cb300be124d42fd6345b98d605dd70b6334aaa5159df",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/loop_timebase_fresh.log",
+      "bytes": 14416,
+      "sha256": "87ad528880cf18fc625b47de84efd929fd1bfd8a98265ebe2827161a3cc2b818",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261128/history/reuse_requalification_fresh.log",
+      "bytes": 14206,
+      "sha256": "01f9211cc602fe87f330c40389d191a0d90990433869df28276b6afcd1fd5596",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/INDEX.md",
+      "bytes": 2135,
+      "sha256": "4ed93057a1fa66481be463a8d7e467f05e6d6fd5b6838b3c2f6fabec8a811721",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/MAKE_ZIP_AI_WORK_SNAPSHOT_SPEC_20261129_V1.md",
+      "bytes": 4828,
+      "sha256": "0b503d5b173cd05e71bf3c3a1e338a3ac8fc469519250ddbfaf92f764ca08fc0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/MASTER_HANDOVER_20261129_V1.md",
+      "bytes": 8390,
+      "sha256": "8d5d03fcf5686b38c8ff3334c54d7dced48ba3669c5038ee6f21df6bd530ca9f",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/NEXT_SESSION_PROMPT_20261129_V1.md",
+      "bytes": 2853,
+      "sha256": "b015a7bce785b93697bb6a69174edfb4b97b89c326f04c61c9d0592b8b804c35",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/README_OVERLAY_SMOKE18_DOCUMENTATION_20261129_V1.md",
+      "bytes": 2302,
+      "sha256": "d5f16d3251e46450ea8cc2cd6c57581e9a298e91349c657dca45ab4d213dd005",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/SMOKE18_AUDIT_REGISTER_AND_RECONCILIATION_20261129_V1.md",
+      "bytes": 10569,
+      "sha256": "47a7bed71c72b748d1893f6a74ae8345d3a6cbc3a8f6474d7f5775be2a61d3d0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/SMOKE18_EXECUTOR_DESIGN_INPUTS_20261129_V1.md",
+      "bytes": 5581,
+      "sha256": "ad833f2306808818c5c6a62fd5f931779d8e094aa7708b65def98d4de52c1661",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/DRILL_E4C_RECEIPT_MATRIX_SCHEMA_RECONCILIATION_20261128.json",
+      "bytes": 7813,
+      "sha256": "2774bc378a3fd0c5788ced6b6aa1f172d680b491959bbc363847981767471a11",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/challenge_seed_binding/CHALLENGE_SEED_BINDING_PLAN_FINAL.json",
+      "bytes": 16207,
+      "sha256": "1581c5c8c00f6e6d08af72715c435a3b76257b176f4d9708e4b846d96c3eba6c",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/challenge_seed_binding/CHALLENGE_SEED_BINDING_PLAN_FINAL.log",
+      "bytes": 86,
+      "sha256": "cd1e9c7c3898d08ab35692b0efc28fdc4f70e01569838408ffbbbae20bb91dfd",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/LOG_SHA256SUMS.txt",
+      "bytes": 874,
+      "sha256": "07f99f8accb75ef223aff4b9570f4c18dfe539920a11b95c3985b0b4da541c25",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/identity/CHECKOUT_MATRIX_ANCHOR_REHASH.json",
+      "bytes": 6747,
+      "sha256": "706219a8c210d39008a64e7812209a72d1332dc5a9fcba9dd2943b76e36fde21",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_EXECUTION_MANIFEST_DRAFT_V1.json",
+      "bytes": 259503,
+      "sha256": "2412bc11f11dc018408c14ae42a074e6bf79f4be1dce3b9d99c36dc3851d7401",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_EXECUTION_MANIFEST_DRAFT_V1.json.sha256",
+      "bytes": 107,
+      "sha256": "abf457dafa84e854a1a860e871f399d428c19179d88e608026bb723673a3068e",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_EXECUTION_READINESS_RECEIPT_V1.json",
+      "bytes": 1124,
+      "sha256": "920182b741377891df5303b041119a55279bea6d5789c00ee036663efed43adc",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_EXECUTION_READINESS_RECEIPT_V1.json.sha256",
+      "bytes": 110,
+      "sha256": "b6001f28e7ead794c870e0e8ee72ede09edb2ae326dee53ffa6731b90cbbdecd",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_EXECUTION_READINESS_V1.json",
+      "bytes": 265281,
+      "sha256": "f057249b53e743579df79546fa04c3bf661c9f0f9ecdb2a93d18e5d30e4e9517",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_EXECUTION_READINESS_V1.json.sha256",
+      "bytes": 102,
+      "sha256": "ec82f485972e396da407fb87b7b86a51a64a508133a9cf3988ab64119713e86e",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_SUCCESSOR_POLICY_DRAFT_V1.json",
+      "bytes": 1633,
+      "sha256": "231b8d216a4c7ddad03e178cb047e6c1bf7fdc770c210f1b072680de047554df",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100235Z_2815C656/SMOKE18_SUCCESSOR_POLICY_DRAFT_V1.json.sha256",
+      "bytes": 105,
+      "sha256": "d1dc41d3c6f75503a804915709f9c3f5c53e954e5fe4d6c5dc88d587fb9e01f4",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_EXECUTION_MANIFEST_DRAFT_V1.json",
+      "bytes": 259503,
+      "sha256": "bca76f21a5b8c4102486852cb5bf700adb41f593326082d036546855f7deb0fa",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_EXECUTION_MANIFEST_DRAFT_V1.json.sha256",
+      "bytes": 107,
+      "sha256": "2b26fa49efe2eb3ae9e8caeb6a4870517cb11483f6e7c39a98aad516195f80a1",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_EXECUTION_READINESS_RECEIPT_V1.json",
+      "bytes": 1124,
+      "sha256": "196de06e2b5030fe7e29d08fcaefb1bd060b2666fcbfa21a27d19a0beb593ebd",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_EXECUTION_READINESS_RECEIPT_V1.json.sha256",
+      "bytes": 110,
+      "sha256": "58fd76acce92367f412c79fcabb478b6de17d84a70c4f594dc3363661b75b30c",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_EXECUTION_READINESS_V1.json",
+      "bytes": 265281,
+      "sha256": "a12d0eea39a7d5c44f3f9087ed62a0b05263e6a13f8bf990d75a4fffbb0bfc4a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_EXECUTION_READINESS_V1.json.sha256",
+      "bytes": 102,
+      "sha256": "664e961a8092951334b05174cd6e35852c12c85f1c287227c6896e57bde5693c",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_SUCCESSOR_POLICY_DRAFT_V1.json",
+      "bytes": 1633,
+      "sha256": "231b8d216a4c7ddad03e178cb047e6c1bf7fdc770c210f1b072680de047554df",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18ORCHV1_20261128T100243Z_5A637D62/SMOKE18_SUCCESSOR_POLICY_DRAFT_V1.json.sha256",
+      "bytes": 105,
+      "sha256": "d1dc41d3c6f75503a804915709f9c3f5c53e954e5fe4d6c5dc88d587fb9e01f4",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18PLANV2_20261128T100232Z_845CBF14/SMOKE18_PLAN_ONLY.json",
+      "bytes": 15146,
+      "sha256": "7eec48e8d8c9d58b10a5f648cf4a4004c7b6f0b9f1a36e1e0a0fa0fa9ffd04e0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18PLANV2_20261128T100232Z_845CBF14/SMOKE18_PLAN_ONLY_RECEIPT.json",
+      "bytes": 119600,
+      "sha256": "4981d900740f883ca750545bd0b8bd1b01411ae30a4ffbff8570ea4695127142",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18PLANV2_20261128T100232Z_845CBF14/SMOKE18_PLAN_ONLY_RECEIPT.json.sha256",
+      "bytes": 97,
+      "sha256": "06b54220cdfe310772f5fca839652b42fb22d601e8dd9428079db72d0df6adac",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18PLANV2_20261128T100240Z_2988FA47/SMOKE18_PLAN_ONLY.json",
+      "bytes": 15146,
+      "sha256": "7eec48e8d8c9d58b10a5f648cf4a4004c7b6f0b9f1a36e1e0a0fa0fa9ffd04e0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18PLANV2_20261128T100240Z_2988FA47/SMOKE18_PLAN_ONLY_RECEIPT.json",
+      "bytes": 119600,
+      "sha256": "06152eb185f13626a03d43b216abfdaac34e2cca105f76d9496c6a1716176686",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/E6SMK18PLANV2_20261128T100240Z_2988FA47/SMOKE18_PLAN_ONLY_RECEIPT.json.sha256",
+      "bytes": 97,
+      "sha256": "4d152a4cefd3fc492cf31a85b48d228eb75f6b2e447ebca69c09bc917202b445",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/READINESS_PASS1.log",
+      "bytes": 798,
+      "sha256": "3b16ad245d9773dc81e0ea7187fccd1827f0f262097d7e46bd7594ecaac9ba37",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/readiness/READINESS_PASS2.log",
+      "bytes": 798,
+      "sha256": "a726db127a589d3927231e8aea640e370aff16d2c5d6d7cb8b20c13dad9c2b9d",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/tests/ORCHESTRATOR_TEST_PASS1.log",
+      "bytes": 100,
+      "sha256": "c852f4eaecf2f2d12e44ecfb8e96e6b26482d3639ff949fd18ca02db19cf96b1",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/tests/ORCHESTRATOR_TEST_PASS2.log",
+      "bytes": 100,
+      "sha256": "247caaf6bab1ae7004fddd42287fec345073da6d24020182fe53a91d1b9ff152",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_orchestrator_v1/tests/PY_COMPILE.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/cli/SMOKE18_PLAN_RUNNER_V2_PLAN_ONLY_PASS1.log",
+      "bytes": 790,
+      "sha256": "6b952ba30f157ada2076f1458b138f4cb518a6aed37f3d7192feb2c24e0a0ec4",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/cli/SMOKE18_PLAN_RUNNER_V2_PLAN_ONLY_PASS2.log",
+      "bytes": 790,
+      "sha256": "c8b35cecf1bc57195592086016ebeb4b1e0adfc4abb1161bf048f89e692c23fd",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/plan_only_pass1/SMOKE18_PLAN_ONLY.json",
+      "bytes": 15146,
+      "sha256": "7eec48e8d8c9d58b10a5f648cf4a4004c7b6f0b9f1a36e1e0a0fa0fa9ffd04e0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/plan_only_pass1/SMOKE18_PLAN_ONLY_RECEIPT.json",
+      "bytes": 119600,
+      "sha256": "bace4d46c4a76bb80eb8451533a058420aa8c03a9de39ff93852709f24809c89",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/plan_only_pass1/SMOKE18_PLAN_ONLY_RECEIPT.json.sha256",
+      "bytes": 97,
+      "sha256": "586e802280a9ef111bb36f2ba70faa1dedfa5e31b839ca4de101b8b3c276c15a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/plan_only_pass2/SMOKE18_PLAN_ONLY.json",
+      "bytes": 15146,
+      "sha256": "7eec48e8d8c9d58b10a5f648cf4a4004c7b6f0b9f1a36e1e0a0fa0fa9ffd04e0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/plan_only_pass2/SMOKE18_PLAN_ONLY_RECEIPT.json",
+      "bytes": 119600,
+      "sha256": "533db1cb3f95f1d670ab83cee3ccb3803e1744422663796216d039906770895c",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/plan_only_pass2/SMOKE18_PLAN_ONLY_RECEIPT.json.sha256",
+      "bytes": 97,
+      "sha256": "654b86fd77c4b65cc46f4efb60be61feeaf3feb5d5391cb551f262a0874b3f9a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/tests/SMOKE18_PLAN_RUNNER_V2_TEST_PASS1.log",
+      "bytes": 1588,
+      "sha256": "9b616143931e81cb1a6a70110c36b106740c6dcf2c8cb713b4fa661f521f3ae3",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_plan_runner_v2/tests/SMOKE18_PLAN_RUNNER_V2_TEST_PASS2.log",
+      "bytes": 1588,
+      "sha256": "312ef9d9da0ac8ca77eda34875f51631d78332af2f05e28de033fb6555d7a65f",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V3_CANDIDATE_20261128.json",
+      "bytes": 151067,
+      "sha256": "1ed6b28fb3d2a0dda87f4823f8627f7a72b3fae99bedb94ee41308c1889cf2e6",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/CHALLENGE_AUDITOR_PIN_REPAIR_EXPERIMENT_20261128.md",
+      "bytes": 1918,
+      "sha256": "9a5a8f8e89bcef07817c21ebd3dea6afdc5eaf5fcdd42ae486753e6936e16b36",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/MEDIA_V1_SMOKE18_MEDIA_INPUT_REVALIDATION_REPORT.md",
+      "bytes": 2887,
+      "sha256": "9233c899f62242e61e45044f6726bce522b5c52c18d68ca64785678deb6f953a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/ORCHESTRATOR_V1_README_SUPERSEDED.md",
+      "bytes": 5718,
+      "sha256": "1bd72bf283dbfe041622838f907302ab4ece7a66e65d4de1c87beecfb064477a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/PLAN_RUNNER_V2_README_HISTORICAL.md",
+      "bytes": 1839,
+      "sha256": "f83a5b58d7d8bbe212696f1712ed756466681ab2dfa1280dca282cbaeb6c8b4e",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/README_HISTORICAL_RECONCILIATION_V1.md",
+      "bytes": 1127,
+      "sha256": "5a18ae6d8e4f9d95eaecda7b2f32281f5638a208823870936e2d28878954969b",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SHA256SUMS.txt",
+      "bytes": 1694,
+      "sha256": "c337b4f81525f900fbe7eaf0733ed1b8d3a05e67b856e76d8f3b0c65b2aba691",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_EVIDENCE_RECONCILIATION_20261128.json",
+      "bytes": 12880,
+      "sha256": "e6cee01493fdbcb9507e433e512bc2187d63773cba73c157056746c03ecbd972",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_EVIDENCE_RECONCILIATION_20261128.md",
+      "bytes": 17596,
+      "sha256": "09fd0653c053e6fc8db1ea5e3aa19bfbad01736cfe12e23833f9dc8aae858e57",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_FORENSIC_RECONCILIATION_PASS1.json",
+      "bytes": 21183,
+      "sha256": "283301dc053978d3200b5d4a4050a6111694bf3a7e13a5fb15b190426e4591c5",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_FORENSIC_RECONCILIATION_PASS1.log",
+      "bytes": 2240,
+      "sha256": "839325fc134c93d05cc006acea1a3cece9754271b1114502cb21ff9d432adf46",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_FORENSIC_RECONCILIATION_PASS2.json",
+      "bytes": 21183,
+      "sha256": "283301dc053978d3200b5d4a4050a6111694bf3a7e13a5fb15b190426e4591c5",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_FORENSIC_RECONCILIATION_PASS2.log",
+      "bytes": 2240,
+      "sha256": "e9ec3cc88b64d3fa9abc54b9010c411990c704974e2bc7abd7a554cf780279d7",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/SMOKE18_FORENSIC_VERIFY_V1.py",
+      "bytes": 27713,
+      "sha256": "7ac60b90bc7869694da406feda74843a4af18196ce4cd0e29a886803d63bbdfa",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/challenge_prepare_fresh.log",
+      "bytes": 1184,
+      "sha256": "99a2a7fdbe840593b329e62a97d088b4256f25de5204de118ca1201153bbb980",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/challenge_readback_auditor_pinfix_test.log",
+      "bytes": 5398,
+      "sha256": "b87baa582f222213cfb0cb19c81058874482703eb99cacf62f8b4fdbf8d62afa",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/challenge_readback_fresh.log",
+      "bytes": 2865,
+      "sha256": "ceb6b0768a6e060d67d4fdd3e8f587cc1088f89c3364779ad4350ae1d582339b",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/g3_cli_fresh.log",
+      "bytes": 115,
+      "sha256": "67933303dd5dfafe8788cb300be124d42fd6345b98d605dd70b6334aaa5159df",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/loop_timebase_fresh.log",
+      "bytes": 14416,
+      "sha256": "87ad528880cf18fc625b47de84efd929fd1bfd8a98265ebe2827161a3cc2b818",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_evidence__SMOKE18_MEDIA_INPUT_REVALIDATION_REPORT.md",
+      "bytes": 2887,
+      "sha256": "9233c899f62242e61e45044f6726bce522b5c52c18d68ca64785678deb6f953a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_evidence__SNAPSHOT_AUDIT_EXIT.log",
+      "bytes": 77,
+      "sha256": "e631397e79487c319a1c94e8190cfe3d274179cf77b67d45cd9a5e68cfd947be",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_evidence__SNAPSHOT_MEDIA_AUDIT.json",
+      "bytes": 45061,
+      "sha256": "a7d4cf1f038833957c18f3ff1705dcfbae728670323ebe22540316c3c8662e39",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_evidence__TEST_PASS1.log",
+      "bytes": 98,
+      "sha256": "3247c50c34e782db19f552455bce1f096e033aae5010deec64401bb0f5ec19c7",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_evidence__TEST_PASS2.log",
+      "bytes": 98,
+      "sha256": "118be220783ac4f7678bdd4b18613c6e5bae02e13467b430d2038e1bca386655",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_smoke18_media_input_audit_v1.py",
+      "bytes": 18924,
+      "sha256": "fd72928774a1d2e4afbc30e1e6570577db0a0adcd9cea111fd44aaea10c2102d",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_test_smoke18_media_input_audit_v1.py",
+      "bytes": 9417,
+      "sha256": "1d6ce47a3009257a0d3154ba8437f2fc5bd0852b7fe88ceea76f25d5e12309b6",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_verification__VERIFY_DROP.py",
+      "bytes": 1815,
+      "sha256": "0b6ea4f42ccb73ddc354c837ac159bceb648f9e06dc2f847190c6dba9c936a0a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_verification__VERIFY_DROP_PASS1.log",
+      "bytes": 201,
+      "sha256": "6975f92980a0e1b890d04ee0a4b65f726b9e8327d32396ede02d11a924f74bfe",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/media_v1_verification__VERIFY_DROP_PASS2.log",
+      "bytes": 201,
+      "sha256": "6975f92980a0e1b890d04ee0a4b65f726b9e8327d32396ede02d11a924f74bfe",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/historical_reconciliation_v1/reuse_requalification_fresh.log",
+      "bytes": 14206,
+      "sha256": "01f9211cc602fe87f330c40389d191a0d90990433869df28276b6afcd1fd5596",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/identity/MATRIX_V4_CANDIDATE_IDENTITY_RECEIPT_20261128.json",
+      "bytes": 588,
+      "sha256": "f6667c1c62e96e79704ede43637987af77198ed6af797b49c5711ef7661b6b08",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/CHALLENGE_AUDITOR_PIN_REPAIR_EXPERIMENT_20261128.md",
+      "bytes": 1918,
+      "sha256": "9a5a8f8e89bcef07817c21ebd3dea6afdc5eaf5fcdd42ae486753e6936e16b36",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/DRILL_E4C_RECEIPT_MATRIX_SCHEMA_RECONCILIATION_20261128.json",
+      "bytes": 7813,
+      "sha256": "2774bc378a3fd0c5788ced6b6aa1f172d680b491959bbc363847981767471a11",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/MATRIX_V4_CANDIDATE_IDENTITY_RECEIPT_20261128.json",
+      "bytes": 588,
+      "sha256": "f6667c1c62e96e79704ede43637987af77198ed6af797b49c5711ef7661b6b08",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/OPERATOR_TRANSCRIPT_20261128_105349.txt",
+      "bytes": 47394,
+      "sha256": "7e3259f7d53d6ac2cbfaa69d5e9b5c935755fdbd22832377a25b62c075d7995a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/OVERLAY_APPLY_FINAL_SANDBOX.log",
+      "bytes": 766,
+      "sha256": "b08d51dfd015ecb316d9be4fa5d2edd600c24bbd0814efde41aa244c4290cd28",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/OVERLAY_ROLLBACK_FINAL_SANDBOX.log",
+      "bytes": 472,
+      "sha256": "30e4179b6325392817f46118efe5522520db994f227a1b17362a9655233cdc86",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/OVERLAY_VERIFY_FINAL_PASS1.log",
+      "bytes": 748,
+      "sha256": "8aff2d5274f2a28236687887bb65cb79dec485ffc77ada6bf6ea780853d114a6",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/OVERLAY_VERIFY_FINAL_PASS2.log",
+      "bytes": 748,
+      "sha256": "c94a2e5259ebb223a70724e8afd0261740db699d2b4aa9852574d041510e21c1",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/README_ORIGINAL_AUDIT_SOURCES.md",
+      "bytes": 1145,
+      "sha256": "45c65ca23c9bdee6dd24d29b1c242fde14a7817905fb9b8acafaa24c69ad38f2",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_DAY28_FINAL_DELIVERY_VERIFICATION_20261128.md",
+      "bytes": 3384,
+      "sha256": "b5dd4be67990046f803934e69caf952375aaf610d426bb85ac556ca1692d1510",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_DAY28_TESTS_INSTALLED_FINAL_PASS1.log",
+      "bytes": 99,
+      "sha256": "198c24282bd1bbadd42e2a28350003f21d69ca4b51fadbf5466ee1be0e370ce4",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_DAY28_TESTS_INSTALLED_FINAL_PASS2.log",
+      "bytes": 99,
+      "sha256": "7dec25935d32946b71accd751b1e006d7323bd91290caeb56bd59d2ab748c616",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_EVIDENCE_RECONCILIATION_20261128.json",
+      "bytes": 12880,
+      "sha256": "e6cee01493fdbcb9507e433e512bc2187d63773cba73c157056746c03ecbd972",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_EVIDENCE_RECONCILIATION_20261128.md",
+      "bytes": 17596,
+      "sha256": "09fd0653c053e6fc8db1ea5e3aa19bfbad01736cfe12e23833f9dc8aae858e57",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_FAMILY_EXECUTOR_GAP_MATRIX_20261128_V1.md",
+      "bytes": 7793,
+      "sha256": "b220659ba14d474dcdd3c752344c6cc7f7e3e2a9f2732bd3a00214b9fd567aa9",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_FORENSIC_VERIFY_V1.py",
+      "bytes": 27713,
+      "sha256": "7ac60b90bc7869694da406feda74843a4af18196ce4cd0e29a886803d63bbdfa",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_LAUNCH_GATE_AUDIT_20261128.json",
+      "bytes": 6441,
+      "sha256": "09458720b2b73555d0b4d742c07519d37c70b6bfb1f896634324791c3fba863a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_LAUNCH_GATE_AUDIT_20261128.md",
+      "bytes": 3181,
+      "sha256": "cf49ebdcae5aa3458759f4740918716e59d0b980975d05cdd2d71b5ef3637e17",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_MEDIA_INPUT_REVALIDATION_OPERATOR_TRANSCRIPT_20261128.json",
+      "bytes": 44861,
+      "sha256": "4baffefbacbd777182fd6d81caaf6052cceafd77198cb47b814d5693ab4517f0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_MEDIA_INPUT_REVALIDATION_REPORT_V1.md",
+      "bytes": 2887,
+      "sha256": "9233c899f62242e61e45044f6726bce522b5c52c18d68ca64785678deb6f953a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/independent_audits/SMOKE18_RUNNER_V2_STATUS_AND_NEXT_WORK_20261128_ORIGINAL_LIBRARY_SOURCE.md",
+      "bytes": 9326,
+      "sha256": "75c77fc397f6ee81a43e82eadbc0cbbc0c388cbce090160d1e02ce302527c554",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/operator/SMOKE18_MEDIA_INPUT_REVALIDATION_OPERATOR_TRANSCRIPT_20261128.json",
+      "bytes": 44861,
+      "sha256": "4baffefbacbd777182fd6d81caaf6052cceafd77198cb47b814d5693ab4517f0",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/operator/Texto pegado(20261128-105349).txt",
+      "bytes": 47394,
+      "sha256": "7e3259f7d53d6ac2cbfaa69d5e9b5c935755fdbd22832377a25b62c075d7995a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/OVERLAY_APPLY_FINAL_SANDBOX.log",
+      "bytes": 766,
+      "sha256": "b08d51dfd015ecb316d9be4fa5d2edd600c24bbd0814efde41aa244c4290cd28",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/OVERLAY_ROLLBACK_FINAL_SANDBOX.log",
+      "bytes": 472,
+      "sha256": "30e4179b6325392817f46118efe5522520db994f227a1b17362a9655233cdc86",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/OVERLAY_VERIFY_FINAL_PASS1.log",
+      "bytes": 748,
+      "sha256": "8aff2d5274f2a28236687887bb65cb79dec485ffc77ada6bf6ea780853d114a6",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/OVERLAY_VERIFY_FINAL_PASS2.log",
+      "bytes": 748,
+      "sha256": "c94a2e5259ebb223a70724e8afd0261740db699d2b4aa9852574d041510e21c1",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/README_HISTORICAL_ONLY.md",
+      "bytes": 378,
+      "sha256": "01bbce6b78d53a3c781f63024076987a5e97ff6dd613f5692148d99dd675ac78",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/SMOKE18_DAY28_TESTS_INSTALLED_FINAL_PASS1.log",
+      "bytes": 99,
+      "sha256": "198c24282bd1bbadd42e2a28350003f21d69ca4b51fadbf5466ee1be0e370ce4",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/overlay_package_validation/SMOKE18_DAY28_TESTS_INSTALLED_FINAL_PASS2.log",
+      "bytes": 99,
+      "sha256": "7dec25935d32946b71accd751b1e006d7323bd91290caeb56bd59d2ab748c616",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/tests/PY_COMPILE_FINAL.log",
+      "bytes": 25,
+      "sha256": "7a9322fa6bbbae58fb2a846777e44f82c2220f56db758707fdef81d11112c5bc",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/tests/SMOKE18_DAY28_TESTS_FINAL_PASS1.log",
+      "bytes": 99,
+      "sha256": "1649864a1612e14b281cca977495efb4eb13b875de98df7a2226dae4d9702b83",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/tests/SMOKE18_DAY28_TESTS_FINAL_PASS2.log",
+      "bytes": 99,
+      "sha256": "9c534106ac789d9757e8de18e82625237102f990dc9f4b1e6fac15cf03c8bd21",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/tests/SMOKE18_DAY28_TESTS_PASS1.log",
+      "bytes": 99,
+      "sha256": "e8342ddb064fd2619631daa68bb4bf0a5b5dd252ce7fbf76d24658b47344c59f",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261128/tests/SMOKE18_DAY28_TESTS_PASS2.log",
+      "bytes": 99,
+      "sha256": "a6134c2e16365e3fc6b4f918a91309927ed1d1f5a9485ee44a97c769760ed9e5",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/README_OVERLAY_SMOKE18_DOCUMENTATION_20261129_V1.md",
+      "bytes": 2302,
+      "sha256": "d5f16d3251e46450ea8cc2cd6c57581e9a298e91349c657dca45ab4d213dd005",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/MAKE_ZIP_MAINTENANCE_BASELINE_20261129.json",
+      "bytes": 1302,
+      "sha256": "6511b91812487ea89b7e582af4f3929a10ce31bcdd76b36bc7cc7a00357d44ee",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/Make_zip_preimage_20261127.ps1.txt",
+      "bytes": 3576,
+      "sha256": "2f4f94eebf0c8de72021e05fa909271e68798b31d2a84e85c769246c0dfd9414",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/SHA256SUMS_INDEPENDENT_AUDITS_20261129.txt",
+      "bytes": 1632,
+      "sha256": "87892f85431532c0548c7f56846d903cbf3160e5becdee3382d5b4f56a49fd4e",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/previous_overlay_installer_windows_attempt_20261129.md",
+      "bytes": 1425,
+      "sha256": "2ab30f0fe8c37cdeb629d7242abb0c002da056104a07a482aee2de73ef9bc544",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "tools/maintenance/Make_zip.ps1",
+      "bytes": 30595,
+      "sha256": "1bdc5fb18adefedd3c8fe18a44624eed9581ea99d363d6b72a8bbb41e7d7ca7c",
+      "operation": "REPLACE_EXPECTED_PREIMAGE"
+    }
+  ],
+  "manifest_note": "This manifest intentionally does not include its own hash/size. Verify this manifest as a ZIP member, and verify every payload record independently."
+}

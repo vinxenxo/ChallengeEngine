@@ -1,0 +1,124 @@
+{
+  "schema": "C11E_E6_SMOKE18_LAUNCH_GATE_AUDIT_V1",
+  "created_date": "2026-11-28",
+  "assessment": "BLOCKED_FOR_FULL_SMOKE18_MEDIA_EXECUTION",
+  "working_copy_only": true,
+  "active_checkout_modified": false,
+  "matrix": {
+    "path": "/mnt/data/SMOKE18_PLAN_RUNNER_V2_DEVELOPMENT_DROP_20261128/payload/definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+    "file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+    "root_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "row_count": 18,
+    "frozen": false,
+    "e6_accepted": 0,
+    "note": "Candidate V4; row identity validation succeeded in PLAN_ONLY; not frozen or operator-approved."
+  },
+  "runner": {
+    "path": "/mnt/data/SMOKE18_PLAN_RUNNER_V2_DEVELOPMENT_DROP_20261128/payload/tools/c11d/d9/c11e_e6_smoke18_plan_runner_v2.py",
+    "sha256": "661592da82bf1c0cb3615b491c1510de87d8a40ecda48de6c6ec56113f5b946e",
+    "supported_modes": [
+      "PLAN_ONLY"
+    ],
+    "production_execute_mode": false,
+    "cli_help_verified": true,
+    "last_plan_only_runs": [
+      {
+        "run_id": "E6SMK18PLANV2_20261128T091114Z_AF988A87",
+        "checks": "268/268",
+        "receipt_sha256": "bace4d46c4a76bb80eb8451533a058420aa8c03a9de39ff93852709f24809c89"
+      },
+      {
+        "run_id": "E6SMK18PLANV2_20261128T091115Z_A66AB383",
+        "checks": "268/268",
+        "receipt_sha256": "533db1cb3f95f1d670ab83cee3ccb3803e1744422663796216d039906770895c"
+      }
+    ]
+  },
+  "policy": {
+    "path": "/mnt/data/smoke18_forensic_worktree/definitions/c11e/test_only/C11E_E6_SMOKE18_SUCCESSOR_POLICY_DRAFT_V3.json",
+    "sha256": "a4ea958cffc3c15a08ac5ed6cf501123ab8b030bf34c8a9d9f825a85dddbd0c0",
+    "status": "DRAFT_PREPARED_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+    "draft_only": true
+  },
+  "execution_manifest": {
+    "path": "/mnt/data/smoke18_forensic_worktree/definitions/c11e/test_only/C11E_E6_SMOKE18_EXECUTION_MANIFEST_DRAFT_V2.json",
+    "sha256": "77ddc114255f1a7aeeb0ba66454ba1075938c6c22aa217397d50a504863a8e16",
+    "status": "DRAFT_UNARMED_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+    "execution_authorized": false,
+    "argv_allowlist_status": "NOT_PINNED",
+    "process_counts_status": "NOT_PINNED",
+    "missing_before_arming": [
+      "operator visual resampler decision",
+      "Loop exact source closure",
+      "one-frame L2/L3 D-consumer qualification",
+      "six-selector Loop D consumer acceptance",
+      "Challenge runtime editorial readback",
+      "Drill runtime editorial readback",
+      "row-level reuse decisions for all 13 candidates",
+      "frozen Smoke18 matrix",
+      "live executable hashes and exact versions",
+      "exact argv/process counts/timeouts",
+      "fresh output roots",
+      "final D4.8 successor review/approval",
+      "final exact E6 TEST_ONLY process authorization"
+    ]
+  },
+  "family_status": {
+    "challenge": {
+      "g2_terminal": "PASS_TEST_ONLY_18_OF_18",
+      "g2_rerun_required": false,
+      "six_selector_av_executor": "MISSING",
+      "fresh_av_rows_required": 5,
+      "ch004": "REUSE_CANDIDATE_NOT_ACCEPTED"
+    },
+    "loop": {
+      "lseq": "PASS_TEST_ONLY_6_SELECTORS_3990_SOURCE_AND_3990_COMPOSITES",
+      "frame_zero_payloads_rehashed": "18/18",
+      "full_png_payload_files_in_snapshot": 0,
+      "color_closure": "116_PASS_2_PENDING",
+      "d_pixel_consumer": "NOT_ACCEPTED",
+      "final_av_executor": "MISSING",
+      "note": "The 3,990+3,990 JSONL sequence manifests and 18 frame-zero RGB24 payloads are present; the full sequence PNG byte payloads are absent."
+    },
+    "drill": {
+      "e4c_receipts": "6/6_VERIFIED",
+      "historical_checks": "1680_PASS",
+      "source_pins_per_row": 91,
+      "media_payload_files_in_snapshot": 1,
+      "e6_editorial_consumer": "MISSING_FOR_FINAL_E6_RECOMPOSITION",
+      "e4c_final_mp4_reusable_as_e6": "NO_EDITORIAL_FIXTURE_MISMATCH",
+      "gameplay_and_wav_payload_files_present_in_snapshot": 0,
+      "note": "The only media file in the supplied snapshot is a CHALLENGE_001 R4 pilot MP4; no Drill gameplay MP4 or WAV source payload is present."
+    }
+  },
+  "toolchain": {
+    "godot_sha_status": "HISTORICAL_OBSERVATION_NOT_LIVE_REVALIDATED",
+    "ffmpeg_sha_status": "HISTORICAL_OBSERVATION_NOT_LIVE_REVALIDATED",
+    "ffprobe_sha_status": "HISTORICAL_OBSERVATION_NOT_LIVE_REVALIDATED",
+    "python_sha_status": "OBSERVED_NOT_FINALIZED",
+    "live_windows_rehash": "NOT_AVAILABLE_IN_LINUX_AUDIT_ENVIRONMENT"
+  },
+  "governance": {
+    "d4_8": "BLOCKED_IMMUTABLE",
+    "renderer": "OFF",
+    "production_dispatch": false,
+    "production_media": false,
+    "release_authority": "NONE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED"
+  },
+  "decision": {
+    "launch_full_smoke18_now": false,
+    "reason": "No production execution route is implemented for all three families; G4 execution manifest remains unarmed with empty argv allowlists and unspecified process counts; exact row inputs and output roots are not pinned; Loop/Drill live binaries are absent from supplied checkout snapshot; successor policy is draft-only and no separate exact one-shot test authorization is bound to an immutable manifest.",
+    "safe_action_already_completed": "PLAN_ONLY_V2_twice_268_of_268_each; do not repeat solely to simulate phase closure.",
+    "next_engineering_order": [
+      "Resolve operator visual resampler decision and Loop 2 pending color metadata items without normalizing pixel range by assumption.",
+      "Implement and qualify six-selector Loop D-owned pixel consumer from existing LSEQ source frames, then final encode/native music/mux/FFprobe/QA contract.",
+      "Implement six-row Drill E6 editorial recomposition using source MP4/WAV after live path/hash scan in Windows checkout; do not rerender/regenerate source components.",
+      "Implement Challenge six-selector A/V runner using existing terminal G2 readback; produce five fresh A/V rows and requalify CH004 under explicit row predicates.",
+      "Resolve 13 reuse candidates row-by-row; freeze exact 18-row matrix after inputs and outputs are pinned.",
+      "Pin toolchain executable hashes/versions, exact argv, cwd/env, concurrency, timeouts, outputs, stop conditions, receipts and QA.",
+      "Submit successor policy and execution manifest as separate immutable review/approval items; only then launch one-shot Smoke18 test-only batch."
+    ]
+  }
+}

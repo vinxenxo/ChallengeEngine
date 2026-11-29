@@ -1,0 +1,482 @@
+{
+  "schema": "C11E-E6-SMOKE18-CHALLENGE-SEED-BINDING-PLAN-V1",
+  "status": "PASS_CHALLENGE_6_SELECTORS_18_SEED_BINDINGS_PLAN_ONLY",
+  "matrix_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+  "selectors_expected": [
+    "CHALLENGE_001",
+    "CHALLENGE_002",
+    "CHALLENGE_004",
+    "CHALLENGE_005",
+    "CHALLENGE_006",
+    "CHALLENGE_007"
+  ],
+  "selectors_audited": 6,
+  "variant_bindings": 18,
+  "rows": [
+    {
+      "scenario_id": "E6-CH-01",
+      "selector": "CHALLENGE_001",
+      "canonical_gameplay_seed": 193847,
+      "matrix_gameplay_seed": 193847,
+      "variants": [
+        {
+          "variant": "A",
+          "gameplay_seed": 193847,
+          "music_seed": 840001
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 193847,
+          "music_seed": 840001
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 193847,
+          "music_seed": 840002
+        }
+      ],
+      "status": "PASS_SEED_BINDING_PLAN_ONLY"
+    },
+    {
+      "scenario_id": "E6-CH-02",
+      "selector": "CHALLENGE_002",
+      "canonical_gameplay_seed": 987654,
+      "matrix_gameplay_seed": 987654,
+      "variants": [
+        {
+          "variant": "A",
+          "gameplay_seed": 987654,
+          "music_seed": 840001
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 987654,
+          "music_seed": 840001
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 987654,
+          "music_seed": 840002
+        }
+      ],
+      "status": "PASS_SEED_BINDING_PLAN_ONLY"
+    },
+    {
+      "scenario_id": "E6-CH-04",
+      "selector": "CHALLENGE_004",
+      "canonical_gameplay_seed": 314159,
+      "matrix_gameplay_seed": 314159,
+      "variants": [
+        {
+          "variant": "A",
+          "gameplay_seed": 314159,
+          "music_seed": 840001
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 314159,
+          "music_seed": 840001
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 314159,
+          "music_seed": 840002
+        }
+      ],
+      "status": "PASS_SEED_BINDING_PLAN_ONLY"
+    },
+    {
+      "scenario_id": "E6-CH-05",
+      "selector": "CHALLENGE_005",
+      "canonical_gameplay_seed": 998877,
+      "matrix_gameplay_seed": 998877,
+      "variants": [
+        {
+          "variant": "A",
+          "gameplay_seed": 998877,
+          "music_seed": 840001
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 998877,
+          "music_seed": 840001
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 998877,
+          "music_seed": 840002
+        }
+      ],
+      "status": "PASS_SEED_BINDING_PLAN_ONLY"
+    },
+    {
+      "scenario_id": "E6-CH-06",
+      "selector": "CHALLENGE_006",
+      "canonical_gameplay_seed": 884422,
+      "matrix_gameplay_seed": 884422,
+      "variants": [
+        {
+          "variant": "A",
+          "gameplay_seed": 884422,
+          "music_seed": 840001
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 884422,
+          "music_seed": 840001
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 884422,
+          "music_seed": 840002
+        }
+      ],
+      "status": "PASS_SEED_BINDING_PLAN_ONLY"
+    },
+    {
+      "scenario_id": "E6-CH-07",
+      "selector": "CHALLENGE_007",
+      "canonical_gameplay_seed": 7770001,
+      "matrix_gameplay_seed": 7770001,
+      "variants": [
+        {
+          "variant": "A",
+          "gameplay_seed": 7770001,
+          "music_seed": 840001
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 7770001,
+          "music_seed": 840001
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 7770001,
+          "music_seed": 840002
+        }
+      ],
+      "status": "PASS_SEED_BINDING_PLAN_ONLY"
+    }
+  ],
+  "bindings": [
+    {
+      "scenario_id": "E6-CH-01",
+      "selector": "CHALLENGE_001",
+      "variant": "A",
+      "canonical_definition_path": "challenges/CHALLENGE_001.json",
+      "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+      "gameplay_seed": 193847,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-01",
+      "selector": "CHALLENGE_001",
+      "variant": "B_REPEAT",
+      "canonical_definition_path": "challenges/CHALLENGE_001.json",
+      "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+      "gameplay_seed": 193847,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-01",
+      "selector": "CHALLENGE_001",
+      "variant": "C_CHANGED_MUSIC_SEED",
+      "canonical_definition_path": "challenges/CHALLENGE_001.json",
+      "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+      "gameplay_seed": 193847,
+      "music_seed": 840002,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-02",
+      "selector": "CHALLENGE_002",
+      "variant": "A",
+      "canonical_definition_path": "challenges/CHALLENGE_002.json",
+      "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+      "gameplay_seed": 987654,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-02",
+      "selector": "CHALLENGE_002",
+      "variant": "B_REPEAT",
+      "canonical_definition_path": "challenges/CHALLENGE_002.json",
+      "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+      "gameplay_seed": 987654,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-02",
+      "selector": "CHALLENGE_002",
+      "variant": "C_CHANGED_MUSIC_SEED",
+      "canonical_definition_path": "challenges/CHALLENGE_002.json",
+      "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+      "gameplay_seed": 987654,
+      "music_seed": 840002,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-04",
+      "selector": "CHALLENGE_004",
+      "variant": "A",
+      "canonical_definition_path": "challenges/CHALLENGE_004.json",
+      "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+      "gameplay_seed": 314159,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-04",
+      "selector": "CHALLENGE_004",
+      "variant": "B_REPEAT",
+      "canonical_definition_path": "challenges/CHALLENGE_004.json",
+      "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+      "gameplay_seed": 314159,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-04",
+      "selector": "CHALLENGE_004",
+      "variant": "C_CHANGED_MUSIC_SEED",
+      "canonical_definition_path": "challenges/CHALLENGE_004.json",
+      "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+      "gameplay_seed": 314159,
+      "music_seed": 840002,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-05",
+      "selector": "CHALLENGE_005",
+      "variant": "A",
+      "canonical_definition_path": "challenges/CHALLENGE_005.json",
+      "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+      "gameplay_seed": 998877,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-05",
+      "selector": "CHALLENGE_005",
+      "variant": "B_REPEAT",
+      "canonical_definition_path": "challenges/CHALLENGE_005.json",
+      "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+      "gameplay_seed": 998877,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-05",
+      "selector": "CHALLENGE_005",
+      "variant": "C_CHANGED_MUSIC_SEED",
+      "canonical_definition_path": "challenges/CHALLENGE_005.json",
+      "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+      "gameplay_seed": 998877,
+      "music_seed": 840002,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-06",
+      "selector": "CHALLENGE_006",
+      "variant": "A",
+      "canonical_definition_path": "challenges/CHALLENGE_006.json",
+      "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+      "gameplay_seed": 884422,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-06",
+      "selector": "CHALLENGE_006",
+      "variant": "B_REPEAT",
+      "canonical_definition_path": "challenges/CHALLENGE_006.json",
+      "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+      "gameplay_seed": 884422,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-06",
+      "selector": "CHALLENGE_006",
+      "variant": "C_CHANGED_MUSIC_SEED",
+      "canonical_definition_path": "challenges/CHALLENGE_006.json",
+      "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+      "gameplay_seed": 884422,
+      "music_seed": 840002,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-07",
+      "selector": "CHALLENGE_007",
+      "variant": "A",
+      "canonical_definition_path": "challenges/CHALLENGE_007.json",
+      "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+      "gameplay_seed": 7770001,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-07",
+      "selector": "CHALLENGE_007",
+      "variant": "B_REPEAT",
+      "canonical_definition_path": "challenges/CHALLENGE_007.json",
+      "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+      "gameplay_seed": 7770001,
+      "music_seed": 840001,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    },
+    {
+      "scenario_id": "E6-CH-07",
+      "selector": "CHALLENGE_007",
+      "variant": "C_CHANGED_MUSIC_SEED",
+      "canonical_definition_path": "challenges/CHALLENGE_007.json",
+      "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+      "gameplay_seed": 7770001,
+      "music_seed": 840002,
+      "gameplay_seed_matches_canonical_and_matrix": true,
+      "historical_g2_probe_status": "PASS_TEST_ONLY",
+      "e1_tempo_bpm": null,
+      "e1_duration_seconds": null,
+      "intent_creation": "NOT_EXECUTED",
+      "godot_processes": 0,
+      "renderer_input_emitted": false,
+      "media_created": false
+    }
+  ],
+  "boundary": {
+    "e1_intents_created": 0,
+    "godot_processes": 0,
+    "renderer_input_emitted": false,
+    "media_created": 0,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "dispatch": false,
+    "e6_accepted": 0,
+    "release_authority": "NONE"
+  }
+}

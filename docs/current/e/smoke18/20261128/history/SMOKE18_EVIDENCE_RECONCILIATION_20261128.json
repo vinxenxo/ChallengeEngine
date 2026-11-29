@@ -1,0 +1,224 @@
+{
+  "schema": "C11E-SMOKE18-EVIDENCE-RECONCILIATION-V1",
+  "created_utc": "2026-11-28",
+  "status": "EVIDENCE_RECONCILED_NOT_SMOKE18_CLOSED",
+  "independent_audit": {
+    "checks_per_process": 68,
+    "pass1": 68,
+    "pass2": 68,
+    "failures": 0,
+    "result_json_sha256": "283301dc053978d3200b5d4a4050a6111694bf3a7e13a5fb15b190426e4591c5",
+    "identical_outputs": true
+  },
+  "matrix": {
+    "row_count": 18,
+    "family_split": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "row_identity_hashes": "18/18 PASS",
+    "v1_issue": "D4.8 pin has 65 chars (extra c); matrix root internally matches V1 but authority pin malformed",
+    "v2_issue": "D4.8 pin corrected to valid 64-char SHA, but matrix root was not recalculated; recomputed root for V2 content 53681ded24e2a2b24096cd2415cded9e4c952d87102e306aa867ae6d6eed5c5a",
+    "v3_candidate": {
+      "path": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V3_CANDIDATE_20261128.json",
+      "file_sha256": "1ed6b28fb3d2a0dda87f4823f8627f7a72b3fae99bedb94ee41308c1889cf2e6",
+      "root_sha256": "3f099c782743cc3bbf22df7bf96fb3b2b1204d24cc55f956e07105c7d3cdd9de",
+      "d4_8_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "status": "ROW_IDENTITIES_RECONCILED_MATRIX_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED_SOURCE_SNAPSHOT_REVALIDATION_PENDING"
+    },
+    "reference_snapshot_sha256": "dd050012d500d735f1a3f9be4b9055a3d39d454ef2c7cf0b8a71673b3ee4b079",
+    "uploaded_checkout_zip_sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+    "snapshot_identity_equal": false,
+    "frozen": false,
+    "e6_accepted": "0/18"
+  },
+  "families": {
+    "challenge": {
+      "terminal_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+      "status": "PASS_CHALLENGE_18_NESTED_RUNTIME_READBACK_TEST_ONLY",
+      "receipt_sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94",
+      "report_sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+      "runtime_probes": "18/18 PASS_TEST_ONLY; six selectors x A/B_REPEAT/C_CHANGED_MUSIC_SEED",
+      "godot_processes": "19/19 (one editor import + 18 nested probes)",
+      "runtime_logs": "36/36 stdout/stderr hashes match; stderr logs empty",
+      "source_dependencies": "12/12 manifest dependencies rehashed against uploaded checkout",
+      "media": "none; FFmpeg/FFprobe/audio/mux/renderer/dispatch not invoked",
+      "one_shot_authorization": "consumed; do not rerun",
+      "prior_failed_attempts": [
+        {
+          "run_id": "E6CHALLENGERB_20261125T222517Z_C84328B3",
+          "cause": "GODOT_EDITOR_IMPORT_TIMEOUT / editor import exit -9"
+        },
+        {
+          "run_id": "E6CHALLENGERB_20261126T124713Z_DC4CA2DC",
+          "cause": "GODOT_ERROR_MARKER:01_CHALLENGE_001_A"
+        }
+      ],
+      "qualification": "G2 readback only; not audiovisual Smoke18 acceptance"
+    },
+    "loop": {
+      "terminal_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "status": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+      "receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "selectors": 6,
+      "source_frames": 3990,
+      "qimage_compositions": 3990,
+      "manifest_records": "7,980 records; 12 JSONL manifests hash-verified, contiguous indices and PTS index*512 at time_base 1/15360",
+      "godot_processes": 3,
+      "media": "no full duration MP4, audio, FFmpeg, FFprobe, mux or dispatch",
+      "source_closure": "116 PASS / 2 PENDING / 0 FAIL",
+      "pending": [
+        "colorimetry incomplete",
+        "visual resampler/operator review pending",
+        "L2_READY=false"
+      ],
+      "visual_acceptance_scope": "six frame-zero QImage composites only; not whole sequences",
+      "missing_payloads": "PNG byte payloads absent from supplied checkout ZIP; visual source archive e6_l4_attempt5_capture_namespace_alignment_v1.zip is referenced but not supplied (12,914,785 bytes; SHA256 fe3d1faa789cd4af6bfc41f5d5f67376cb7973a32502933355f19e667829b231)",
+      "qualification": "historical full-timebase source/QImage sequence test only; no final E6 audiovisual output"
+    },
+    "drill": {
+      "static_readback_run_id": "E6CDREADBACK_20261125T191800Z_FCEBD2BB",
+      "static_readback_status": "PASS_STATIC_CHALLENGE_AND_DRILL_RECONCILIATION_RUNTIME_HELD",
+      "static_receipt_sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867",
+      "static_report_sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b",
+      "rows": 6,
+      "e4c_receipts": [
+        {
+          "row": "E6-DR-01",
+          "sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+          "bytes": 83131
+        },
+        {
+          "row": "E6-DR-02",
+          "sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+          "bytes": 83156
+        },
+        {
+          "row": "E6-DR-03",
+          "sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+          "bytes": 83133
+        },
+        {
+          "row": "E6-DR-04",
+          "sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+          "bytes": 83256
+        },
+        {
+          "row": "E6-DR-05",
+          "sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+          "bytes": 83132
+        },
+        {
+          "row": "E6-DR-06",
+          "sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28bd84197dbb8ad3a224",
+          "bytes": 83256
+        }
+      ],
+      "receipt_files": "6/6 exact hashes and byte lengths match current uploaded checkout",
+      "historical_checks": "1,680 total (280 per row); 91 source pins per row linked in G3",
+      "g3_disposition": "reuse candidates; not media rehashed during G3; no media rerun",
+      "media_limitation": "WAVs, original Drill MP4s and 91-source trees are absent from supplied checkout snapshot; receipt JSONs are verifiable but those media bytes are not independently rehashed",
+      "e6_final_reuse": "E4C final videos use different copy from required E6 fixture; cannot reuse as final E6 deliverables",
+      "qualification": "historical E4C single-row A/V qualification receipts; not E6 acceptance"
+    }
+  },
+  "gates": {
+    "G0": {
+      "status": "PASS_CLOSED",
+      "run_id": "G0A3_20261127T164951Z_CE264929",
+      "receipt_sha256": "a5fe6f52ae25e0df94ddc745ff3b5e1a76e74f2c48c3d61da62c7f716c39b1f4"
+    },
+    "G3": {
+      "status": "PASS_C3_FAMILY_CLI_PLAN_READBACKS",
+      "run_id": "G3CLI_20261127T205708Z_1D456212",
+      "receipt_sha256": "f34b9b7fbd9fc822e686e82f0567b4a2d0e30bd1dd3ad76a8a1b55e08b488e9e",
+      "scope": "D9 PLANNED + E1 PREPARATION_ONLY for Challenge, Loop, Drill; no media/renderer/dispatch"
+    },
+    "G4": "BLOCKED_DRAFT_UNARMED",
+    "G5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "prior_runner": {
+    "file_sha256": "32cde4e11fc26448bf3e4bfbb88a78f4ea34c690304789db6203241d158e6bd2",
+    "source_pins": "22/22",
+    "history_pins": "5/5",
+    "challenge_definitions": "6/6",
+    "default_matrix_present": false,
+    "installed_in_checkout": false,
+    "issue": "available V1/V2 matrices bind different reference ZIP SHA; overlay was applied and rolled back only in TEMP"
+  },
+  "test_reruns": {
+    "runtime": "Linux Python 3.13.5; read-only snapshot; no Godot/FFmpeg/FFprobe/media/dispatch",
+    "challenge_readback": "9 passed, 1 failed; sole failure is stale expected consumer pin eba81fff... while checkout/current G2 manifest pin is c0fb83b9...; not a failure of the terminal G2 run",
+    "challenge_prepare": "26 passed, 1 failed; test scans raw checkout root and treats root AGENTS.md as an installer destination; packaging-context mismatch",
+    "g3_cli": "31 passed, 3 skipped, 15 subtests passed; rerun against correct test path",
+    "reuse_requalification": "28 passed, 6 failed; failures require installer/runner/PACKAGE_MANIFEST files under staged /mnt/data package root; raw checkout root was used",
+    "loop_timebase": "43 passed, 6 failed, 6 deselected; failures require I.ps1, approval launcher, PACKAGE_MANIFEST and runbook under staged /mnt/data package root; package-root context not staged",
+    "interpretation": "Do not collapse context/pin failures into product runtime failure. Also do not report those suites as fully passing.",
+    "challenge_readback_pin_repair_experiment": {
+      "procedure": "temporarily changed the auditor constant only in isolated extracted snapshot, ran the exact legacy test module, then restored original file byte-for-byte",
+      "result": "8 passed, 2 failed",
+      "failure": "both failures CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH because historical E6CHEDITORIALBIND_20261119T074340Z_361029B4 plan embeds old consumer pin eba81fff...",
+      "restored_auditor_sha256": "bab22a8d9876ad4cf68c909b7a549f5899984788cfa158483abe73659f665579",
+      "interpretation": "single constant update is not a valid fix; preserve historical plan/receipt and implement versioned audit of historical binding and terminal G2 manifest separately",
+      "user_checkout_writes": 0
+    }
+  },
+  "limitations": [
+    {
+      "name": "Snapshot_archive_identity_differs_from_matrix_reference",
+      "status": "LIMITATION",
+      "detail": "Matrix references archive SHA dd050012d500d735f1a3f9be4b9055a3d39d454ef2c7cf0b8a71673b3ee4b079; the newly supplied ChallengeEngineV01_STATELESS.zip hashes to 0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675. Critical source pins are independently checked below, but these are not the same ZIP identity."
+    },
+    {
+      "name": "MatrixV3_not_freezable_until_reference_snapshot_is_revalidated",
+      "status": "LIMITATION",
+      "detail": "V3 recalculates internal matrix identity and corrects the D4.8 pin, but authority.reference_snapshot remains dd050... while the uploaded checkout export is 0e8e...; full equivalence and missing media payloads are not proven. It remains a candidate only."
+    },
+    {
+      "name": "Prior_PLAN_ONLY_runner_not_integrated",
+      "status": "LIMITATION",
+      "detail": "The generated PLAN_ONLY runner has 22/22 source pins, 5/5 historical receipt pins, and 6/6 Challenge definition pins against the uploaded checkout, but its configured default matrix V3 is absent; the only supplied row identity matrix refers to a different source snapshot hash. The preceding documentation overlay harness was applied and rolled back only in TEMP (LIVE_CHECKOUT_WRITES=0), so this runner is not installed in the active checkout."
+    },
+    {
+      "name": "Loop_pixel_payloads_unavailable",
+      "status": "LIMITATION",
+      "detail": "The checkout snapshot contains no PNG payloads. The 3,990+3,990 JSONL records and frame hashes are present and validated, but the original PNG byte streams cannot be independently rehashed from the supplied inputs."
+    },
+    {
+      "name": "Drill_media_payloads_unavailable",
+      "status": "LIMITATION",
+      "detail": "The supplied checkout snapshot contains no WAV payloads and only one unrelated challenge pilot MP4. The six E4C receipt JSON files are independently hash/size verified; source MP4/WAV media bytes and their 91-file source trees were not rehashed in this audit."
+    },
+    {
+      "name": "Missing_Loop_visual_source_archive",
+      "status": "LIMITATION",
+      "detail": "L4_VISUAL_ACCEPTANCE_V1 cites e6_l4_attempt5_capture_namespace_alignment_v1.zip (12,914,785 bytes, SHA-256 fe3d1faa789cd4af6bfc41f5d5f67376cb7973a32502933355f19e667829b231), but it was not present in the supplied materials."
+    }
+  ],
+  "no_replay": {
+    "G2_challenge": true,
+    "LSEQ": true,
+    "Drill_E4C": true,
+    "G0": true,
+    "G3": true,
+    "active_checkout_writes": 0,
+    "media_created": 0
+  },
+  "overlay_recovery_harness": {
+    "overlay_version": "V1.1.3 R1",
+    "windows_powershell_51_preflight": "PASS_PREFLIGHT_ONLY_NOT_INSTALLED",
+    "preflight_receipt": "C11ESMOKE18DOCS_20261128T081852Z_217ECC21.json",
+    "harness": "PASS_APPLY_POSTIMAGE_ROLLBACK_VERIFIED",
+    "harness_receipt": "C11ESMOKE18HARNESS_20261128T081855Z_7849EACB_RECEIPT.json",
+    "sandbox_apply_created": 31,
+    "sandbox_rollback_removed": 31,
+    "postimage": "PASS",
+    "negative_control": "PASS",
+    "live_checkout_writes": 0,
+    "standalone_rollback_followups": "FAILED_CLOSED because placeholder path, harness receipt schema, and preflight receipt were passed; no actual installed ADD_ONLY receipt existed; assistant should not have instructed those invocations after harness already performed rollback",
+    "final_state": "overlay not installed in active checkout; sandbox fully rolled back"
+  }
+}

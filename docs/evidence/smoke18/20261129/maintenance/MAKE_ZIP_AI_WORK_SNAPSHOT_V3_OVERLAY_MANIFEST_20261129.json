@@ -1,0 +1,112 @@
+{
+  "schema": "C11E-SMOKE18-DOCUMENTATION-AND-MAKEZIP-OVERLAY-MANIFEST-V1",
+  "schema_version": "1.0",
+  "package_id": "C11E_SMOKE18_MAKEZIP_V3_MEDIA_SAMPLE_OVERLAY_20261129_V1",
+  "created_date": "2026-11-29",
+  "package_kind": "DOCUMENTATION_PLUS_ONE_EXACT_MAINTENANCE_TOOL_REPLACEMENT",
+  "installation_method": "DIRECT_EXTRACTION_AT_CHECKOUT_ROOT_BY_OPERATOR",
+  "installer_included": false,
+  "patcher_included": false,
+  "execution_or_media_authority": false,
+  "payload_count": 13,
+  "replacement_count": 1,
+  "add_only_count": 12,
+  "payload_files": [
+    {
+      "path": "docs/current/e/smoke18/20261129/MAKE_ZIP_AI_WORK_SNAPSHOT_V3_HANDOVER_20261129_V1.md",
+      "bytes": 3991,
+      "sha256": "0ebcb62b3b74c009eb02dc9d94fd1679a6f8d0987c4f270b46d10c1f32c76d85",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/MAKE_ZIP_AI_WORK_SNAPSHOT_V3_MEDIA_POLICY_20261129_V1.md",
+      "bytes": 7562,
+      "sha256": "8aa1bbe1f20b5c34bd85b4f753e518c493cb92347b74e5304db735a7a4e22546",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/MAKE_ZIP_AI_WORK_SNAPSHOT_V3_REPOSITORY_INVENTORY_ANALYSIS_20261129_V1.md",
+      "bytes": 5587,
+      "sha256": "fbbc26f25affcfb06f51eb380dc40a288538e6ff89f96a2b8d67c1b2945f0bca",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/MAKE_ZIP_AI_WORK_SNAPSHOT_V3_RUNBOOK_20261129_V1.md",
+      "bytes": 3226,
+      "sha256": "a6e9191c5c447a3845c872add561c94675ffebaee82eb45327791355b81cfb9a",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261129/MAKE_ZIP_AI_WORK_SNAPSHOT_V3_VALIDATION_20261129_V1.md",
+      "bytes": 3956,
+      "sha256": "a147ddce6aac1c692e7a980ba54300d1d5347a04addbfea6262a6bf91245bf33",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/AI_WORK_SNAPSHOT_V2_OVERSIZED_RECEIPT_20261129.json",
+      "bytes": 948,
+      "sha256": "af674523ebc7aa0c3f89c00c1f671f00e5490a2c7f8d48dba9c30f5ce0c4ea43",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/AI_WORK_SNAPSHOT_V2_OVERSIZED_RECEIPT_20261129.json.sha256",
+      "bytes": 118,
+      "sha256": "f4995c59171cab2cdd13491eabe25041d5729d54ec019d664fc28638c575cdd3",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/AI_WORK_SNAPSHOT_V3_MEDIA_SELECTION_ANALYSIS_20261129.json",
+      "bytes": 12615,
+      "sha256": "14067ac3d7c0146e925c7aca88775583b5707279bd9281b5a9d8cedf8177f8c7",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/AI_WORK_SNAPSHOT_V3_MEDIA_SELECTION_ANALYSIS_20261129.json.sha256",
+      "bytes": 125,
+      "sha256": "69b5c2d82673f94b376586b36b0fafb0df37adb067ad7e53a5d9d20f5a360859",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/MAKE_ZIP_AI_WORK_SNAPSHOT_V3_OVERLAY_README_20261129.md",
+      "bytes": 2685,
+      "sha256": "c63ab12f5ab555a8661ee4112345f7f721fd3cca243374b7d95c56a5b18ccd1f",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/REPOSITORY_FILE_LISTING_20261129.txt",
+      "bytes": 18682542,
+      "sha256": "57fdb1b196be971f71557a6304470356326cc7891edd90aca64f8eb2a259d4a1",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "docs/evidence/smoke18/20261129/maintenance/REPOSITORY_FILE_LISTING_20261129.txt.sha256",
+      "bytes": 103,
+      "sha256": "06db9731daf319059f8379805c2eccdfece95ccd19f74659286efe150a1bf233",
+      "operation": "ADD_ONLY",
+      "expected_preimage": "ABSENT"
+    },
+    {
+      "path": "tools/maintenance/Make_zip.ps1",
+      "bytes": 37379,
+      "sha256": "9c81ec41b9b0faa1b0d635a902a625088e45d1cea1c353ba2a68e58bc00bd964",
+      "operation": "REPLACE_EXACT",
+      "expected_preimage_sha256": "1bdc5fb18adefedd3c8fe18a44624eed9581ea99d363d6b72a8bbb41e7d7ca7c"
+    }
+  ],
+  "protected_anchors": {
+    "release/C11C_FREEZE_PACKAGE_MANIFEST.json": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28cdcd59301c8f3208239c07"
+  },
+  "operator_rule": "The only expected overwrite prompt is tools/maintenance/Make_zip.ps1. Cancel extraction if any other existing target is offered for replacement."
+}

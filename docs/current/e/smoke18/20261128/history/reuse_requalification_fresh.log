@@ -1,0 +1,220 @@
+............................FFFFFF                                       [100%]
+=================================== FAILURES ===================================
+_ RequalificationLedgerTests.test_29_installer_uses_process_based_python_version_probe _
+
+self = <test_c11e_e6_smoke18_reuse_requalification_v2.RequalificationLedgerTests testMethod=test_29_installer_uses_process_based_python_version_probe>
+
+    def test_29_installer_uses_process_based_python_version_probe(self):
+        package_root=pathlib.Path(__file__).resolve().parents[4]
+>       source=(package_root/'INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1').read_text(encoding='utf-8')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_____ RequalificationLedgerTests.test_30_installer_sets_explicit_exit_code _____
+
+self = <test_c11e_e6_smoke18_reuse_requalification_v2.RequalificationLedgerTests testMethod=test_30_installer_sets_explicit_exit_code>
+
+    def test_30_installer_sets_explicit_exit_code(self):
+        package_root=pathlib.Path(__file__).resolve().parents[4]
+>       source=(package_root/'INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1').read_text(encoding='utf-8')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py:74: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ RequalificationLedgerTests.test_31_runner_uses_process_based_python_version_probe _
+
+self = <test_c11e_e6_smoke18_reuse_requalification_v2.RequalificationLedgerTests testMethod=test_31_runner_uses_process_based_python_version_probe>
+
+    def test_31_runner_uses_process_based_python_version_probe(self):
+        package_root=pathlib.Path(__file__).resolve().parents[4]
+>       source=(package_root/'payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1').read_text(encoding='utf-8')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+______ RequalificationLedgerTests.test_32_runner_sets_explicit_exit_code _______
+
+self = <test_c11e_e6_smoke18_reuse_requalification_v2.RequalificationLedgerTests testMethod=test_32_runner_sets_explicit_exit_code>
+
+    def test_32_runner_sets_explicit_exit_code(self):
+        package_root=pathlib.Path(__file__).resolve().parents[4]
+>       source=(package_root/'payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1').read_text(encoding='utf-8')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py:85: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ RequalificationLedgerTests.test_33_package_manifest_payload_hashes_and_sizes _
+
+self = <test_c11e_e6_smoke18_reuse_requalification_v2.RequalificationLedgerTests testMethod=test_33_package_manifest_payload_hashes_and_sizes>
+
+    def test_33_package_manifest_payload_hashes_and_sizes(self):
+        package_root=pathlib.Path(__file__).resolve().parents[4]
+>       manifest=json.loads((package_root/'PACKAGE_MANIFEST_V2.json').read_text(encoding='utf-8'))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py:91: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/PACKAGE_MANIFEST_V2.json'), mode = 'r'
+buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST_V2.json'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+_ RequalificationLedgerTests.test_34_installer_fails_closed_on_nonidentical_destination _
+
+self = <test_c11e_e6_smoke18_reuse_requalification_v2.RequalificationLedgerTests testMethod=test_34_installer_fails_closed_on_nonidentical_destination>
+
+    def test_34_installer_fails_closed_on_nonidentical_destination(self):
+        package_root=pathlib.Path(__file__).resolve().parents[4]
+>       source=(package_root/'INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1').read_text(encoding='utf-8')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py:101: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/pathlib/_local.py:548: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/pathlib/_abc.py:632: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+
+/usr/lib/python3.13/pathlib/_local.py:539: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py::RequalificationLedgerTests::test_29_installer_uses_process_based_python_version_probe - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+FAILED tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py::RequalificationLedgerTests::test_30_installer_sets_explicit_exit_code - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+FAILED tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py::RequalificationLedgerTests::test_31_runner_uses_process_based_python_version_probe - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+FAILED tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py::RequalificationLedgerTests::test_32_runner_sets_explicit_exit_code - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/payload/tools/c11d/d9/RUN_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+FAILED tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py::RequalificationLedgerTests::test_33_package_manifest_payload_hashes_and_sizes - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/PACKAGE_MANIFEST_V2.json'
+FAILED tests/c11d/d9/test_c11e_e6_smoke18_reuse_requalification_v2.py::RequalificationLedgerTests::test_34_installer_fails_closed_on_nonidentical_destination - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/INSTALL_C11E_E6_SMOKE18_REUSE_REQUALIFICATION_V2.ps1'
+6 failed, 28 passed in 0.34s

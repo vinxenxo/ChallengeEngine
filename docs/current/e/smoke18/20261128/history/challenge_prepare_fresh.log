@@ -1,0 +1,18 @@
+........................F..                                              [100%]
+=================================== FAILURES ===================================
+_ NextGatePreparationTests.test_protected_paths_are_not_installer_destinations _
+
+self = <test_c11e_e6_challenge_drill_next_gate_prepare_v1.NextGatePreparationTests testMethod=test_protected_paths_are_not_installer_destinations>
+
+    def test_protected_paths_are_not_installer_destinations(self):
+        for f in PACKAGE_ROOT.rglob("*"):
+            if not f.is_file(): continue
+            rel = f.relative_to(PACKAGE_ROOT).as_posix().lower()
+            self.assertNotIn(".continue/", rel)
+>           self.assertNotIn("agents.md", rel)
+E           AssertionError: 'agents.md' unexpectedly found in 'agents.md'
+
+tests/c11e/test_c11e_e6_challenge_drill_next_gate_prepare_v1.py:185: AssertionError
+=========================== short test summary info ============================
+FAILED tests/c11e/test_c11e_e6_challenge_drill_next_gate_prepare_v1.py::NextGatePreparationTests::test_protected_paths_are_not_installer_destinations - AssertionError: 'agents.md' unexpectedly found in 'agents.md'
+1 failed, 26 passed in 0.18s

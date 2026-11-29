@@ -1,0 +1,77 @@
+.F.F......                                                               [100%]
+=================================== FAILURES ===================================
+_ ChallengeDrillReadbackAuditTests.test_challenge_plan_exact_18_envelopes_117_vectors _
+
+self = <test_c11e_e6_challenge_drill_readback_audit_v1.ChallengeDrillReadbackAuditTests testMethod=test_challenge_plan_exact_18_envelopes_117_vectors>
+
+    def test_challenge_plan_exact_18_envelopes_117_vectors(self) -> None:
+        plan, _ = audit.read_json(self.root, audit.CHALLENGE_PLAN, audit.CHALLENGE_PLAN_SHA)
+>       result = audit.validate_challenge_plan(plan)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py:26: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan = {'binding_install_receipt_sha256': '0fb637e97dcdd18f32e769d22f15a540481034641b7116fb1693eaf2c1e139aa', 'binding_manife...a715730b783da79c0c13f5ca9df34e00e2ce6cbfcbc6b83', 'binding_run_id': 'E6CHEDITORIALBIND_20261119T074340Z_361029B4', ...}
+
+    def validate_challenge_plan(plan: dict[str, Any]) -> dict[str, Any]:
+        if plan.get("schema") != "C11E-E6-CHALLENGE-LIVE-CONSUMER-READBACK-PLAN-V1":
+            raise ValueError("CHALLENGE_PLAN_SCHEMA_MISMATCH")
+        counts = plan.get("counts", {})
+        if counts.get("selectors") != 6 or counts.get("probes") != 18:
+            raise ValueError("CHALLENGE_PLAN_SELECTOR_PROBE_CARDINALITY")
+        if counts.get("envelopes_static_compatible") != 18 or counts.get("frame_sample_vectors") != 117:
+            raise ValueError("CHALLENGE_PLAN_ENVELOPE_VECTOR_CARDINALITY")
+        if counts.get("visible_field_slots") != 27 or counts.get("omitted_zero_window_field_slots") != 27:
+            raise ValueError("CHALLENGE_PLAN_FIELD_SLOT_CARDINALITY")
+        if plan.get("run_id") != CHALLENGE_RUN_ID:
+            raise ValueError("CHALLENGE_PLAN_RUN_ID_MISMATCH")
+        if plan.get("engine_invocation") != "NOT_AUTHORIZED":
+            raise ValueError("CHALLENGE_PLAN_ENGINE_AUTHORITY_DRIFT")
+        expected_pins = plan.get("consumer_source_pins", {})
+        if expected_pins.get("consumer_sha256") != CHALLENGE_CONSUMER_SHA:
+>           raise ValueError("CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH")
+E           ValueError: CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH
+
+tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py:230: ValueError
+_ ChallengeDrillReadbackAuditTests.test_challenge_readback_is_static_and_runtime_held _
+
+self = <test_c11e_e6_challenge_drill_readback_audit_v1.ChallengeDrillReadbackAuditTests testMethod=test_challenge_readback_is_static_and_runtime_held>
+
+    def test_challenge_readback_is_static_and_runtime_held(self) -> None:
+>       result = audit.verify_challenge(self.root)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py:535: in verify_challenge
+    plan_check = validate_challenge_plan(plan)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan = {'binding_install_receipt_sha256': '0fb637e97dcdd18f32e769d22f15a540481034641b7116fb1693eaf2c1e139aa', 'binding_manife...a715730b783da79c0c13f5ca9df34e00e2ce6cbfcbc6b83', 'binding_run_id': 'E6CHEDITORIALBIND_20261119T074340Z_361029B4', ...}
+
+    def validate_challenge_plan(plan: dict[str, Any]) -> dict[str, Any]:
+        if plan.get("schema") != "C11E-E6-CHALLENGE-LIVE-CONSUMER-READBACK-PLAN-V1":
+            raise ValueError("CHALLENGE_PLAN_SCHEMA_MISMATCH")
+        counts = plan.get("counts", {})
+        if counts.get("selectors") != 6 or counts.get("probes") != 18:
+            raise ValueError("CHALLENGE_PLAN_SELECTOR_PROBE_CARDINALITY")
+        if counts.get("envelopes_static_compatible") != 18 or counts.get("frame_sample_vectors") != 117:
+            raise ValueError("CHALLENGE_PLAN_ENVELOPE_VECTOR_CARDINALITY")
+        if counts.get("visible_field_slots") != 27 or counts.get("omitted_zero_window_field_slots") != 27:
+            raise ValueError("CHALLENGE_PLAN_FIELD_SLOT_CARDINALITY")
+        if plan.get("run_id") != CHALLENGE_RUN_ID:
+            raise ValueError("CHALLENGE_PLAN_RUN_ID_MISMATCH")
+        if plan.get("engine_invocation") != "NOT_AUTHORIZED":
+            raise ValueError("CHALLENGE_PLAN_ENGINE_AUTHORITY_DRIFT")
+        expected_pins = plan.get("consumer_source_pins", {})
+        if expected_pins.get("consumer_sha256") != CHALLENGE_CONSUMER_SHA:
+>           raise ValueError("CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH")
+E           ValueError: CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH
+
+tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py:230: ValueError
+=========================== short test summary info ============================
+FAILED tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py::ChallengeDrillReadbackAuditTests::test_challenge_plan_exact_18_envelopes_117_vectors - ValueError: CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH
+FAILED tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py::ChallengeDrillReadbackAuditTests::test_challenge_readback_is_static_and_runtime_held - ValueError: CHALLENGE_CONSUMER_PIN_IN_PLAN_MISMATCH
+2 failed, 8 passed in 0.26s

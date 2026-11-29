@@ -1,0 +1,156 @@
+{
+  "schema": "C11E-SMOKE18-CURRENT-CHECKOUT-IDENTITY-REHASH-V1",
+  "supplied_checkout_archive": {
+    "name": "ChallengeEngineV01_STATELESS.zip",
+    "bytes": 87295974,
+    "sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675"
+  },
+  "c11c_anchor": {
+    "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+    "bytes": 796318,
+    "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "expected_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "status": "PASS"
+  },
+  "d4_8_anchor": {
+    "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+    "bytes": 12996,
+    "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "expected_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "status": "PASS"
+  },
+  "matrix": {
+    "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+    "bytes": 151984,
+    "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+    "row_count": 18,
+    "family_counts": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "matrix_identity_expected": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "matrix_identity_actual": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "matrix_identity_status": "PASS",
+    "row_checks": [
+      {
+        "scenario_id": "E6-CH-01",
+        "expected_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+        "actual_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-CH-02",
+        "expected_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+        "actual_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-CH-04",
+        "expected_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+        "actual_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-CH-05",
+        "expected_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+        "actual_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-CH-06",
+        "expected_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+        "actual_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-CH-07",
+        "expected_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+        "actual_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-L-01",
+        "expected_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+        "actual_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-L-02",
+        "expected_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+        "actual_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-L-03",
+        "expected_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+        "actual_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-L-04",
+        "expected_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+        "actual_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-L-05",
+        "expected_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+        "actual_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-L-06",
+        "expected_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+        "actual_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-DR-01",
+        "expected_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+        "actual_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-DR-02",
+        "expected_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+        "actual_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-DR-03",
+        "expected_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+        "actual_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-DR-04",
+        "expected_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+        "actual_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-DR-05",
+        "expected_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+        "actual_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+        "status": "PASS"
+      },
+      {
+        "scenario_id": "E6-DR-06",
+        "expected_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+        "actual_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+        "status": "PASS"
+      }
+    ],
+    "row_hashes_status": "PASS",
+    "matrix_frozen": false,
+    "e6_accepted": 0
+  },
+  "historical_transcription_note": {
+    "field": "authority_pin_correction.superseded_transcription",
+    "meaning": "historical superseded bad transcription retained as provenance only; not active anchor",
+    "active_authority_field": "authority.d4_8_v2_sha256",
+    "active_authority_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "active_sha256_length": 64
+  }
+}

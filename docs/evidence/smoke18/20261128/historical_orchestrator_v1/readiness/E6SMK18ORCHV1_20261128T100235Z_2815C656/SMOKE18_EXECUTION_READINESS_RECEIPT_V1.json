@@ -1,0 +1,37 @@
+{
+  "schema": "C11E-E6-SMOKE18-ORCHESTRATOR-RECEIPT-V1",
+  "run_id": "E6SMK18ORCHV1_20261128T100235Z_2815C656",
+  "status": "PASS_READINESS_DRAFT_BLOCKED_FOR_MEDIA_EXECUTION",
+  "matrix_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+  "v2_plan_run_id": "E6SMK18PLANV2_20261128T100232Z_845CBF14",
+  "v2_checks_passed": 268,
+  "rows": 18,
+  "rows_blocked": 18,
+  "rows_ready": 0,
+  "family_rows": {
+    "challenge": 6,
+    "visual_loop": 6,
+    "visual_drill": 6
+  },
+  "policy_draft_sha256": "231b8d216a4c7ddad03e178cb047e6c1bf7fdc770c210f1b072680de047554df",
+  "manifest_draft_sha256": "2412bc11f11dc018408c14ae42a074e6bf79f4be1dce3b9d99c36dc3851d7401",
+  "report_sha256": "f057249b53e743579df79546fa04c3bf661c9f0f9ecdb2a93d18e5d30e4e9517",
+  "execution": {
+    "external_processes": 0,
+    "godot": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "audio": 0,
+    "mux": 0,
+    "renderer": 0,
+    "media": 0,
+    "dispatch": false
+  },
+  "governance": {
+    "e6_accepted": 0,
+    "matrix_frozen": false,
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  }
+}

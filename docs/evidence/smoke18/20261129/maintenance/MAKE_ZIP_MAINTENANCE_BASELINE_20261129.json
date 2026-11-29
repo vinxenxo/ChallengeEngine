@@ -1,0 +1,32 @@
+{
+  "schema": "C11E-SMOKE18-DOCUMENTATION-OVERLAY-MAINTENANCE-RECORD-V1",
+  "created_date": "2026-11-29",
+  "reference_checkout_zip": {
+    "name": "ChallengeEngineV01_STATELESS.zip",
+    "sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+    "bytes": 87295974,
+    "members": 25973
+  },
+  "make_zip": {
+    "target": "tools/maintenance/Make_zip.ps1",
+    "preimage_bytes": 3576,
+    "preimage_sha256": "2f4f94eebf0c8de72021e05fa909271e68798b31d2a84e85c769246c0dfd9414",
+    "postimage_bytes": 30595,
+    "postimage_sha256": "1bdc5fb18adefedd3c8fe18a44624eed9581ea99d363d6b72a8bbb41e7d7ca7c",
+    "version": "AI_WORK_SNAPSHOT_V2"
+  },
+  "protected_anchors": {
+    "release/C11C_FREEZE_PACKAGE_MANIFEST.json": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+  },
+  "overlay_contract": {
+    "project_files_replaced": [
+      "tools/maintenance/Make_zip.ps1"
+    ],
+    "other_entries": "ADD_ONLY_RELATIVE_TO_REFERENCE_CHECKOUT_SNAPSHOT",
+    "installer_included": false,
+    "smoke18_runner_included": false,
+    "renderer_or_media_execution": false,
+    "direct_extract_requested_by_operator": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "C11E-E6-SMOKE18-TEST-ONLY-SUCCESSOR-POLICY-DRAFT-V1",
+  "policy_id": "C11E_E6_SMOKE18_ORCHESTRATOR_POLICY_DRAFT_V1",
+  "status": "DRAFT_BLOCKED_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+  "execution_authorized": false,
+  "scope": {
+    "top_level_rows": 18,
+    "challenge": 6,
+    "visual_loop": 6,
+    "visual_drill": 6,
+    "test_only": true
+  },
+  "immutable_anchors": {
+    "c11c_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "d4_8_mutation": false
+  },
+  "execution_safety": {
+    "stop_on_first_failure": true,
+    "retry_after_one_shot_consumption": false,
+    "max_concurrent_processes": 1,
+    "max_total_processes": 256,
+    "max_active_processes_per_step": 8,
+    "process_tree_control": "WINDOWS_JOB_OBJECT_KILL_ON_JOB_CLOSE_OR_POSIX_PROCESS_GROUP_V1",
+    "process_timeout_seconds_max": 7200,
+    "dispatch": false,
+    "release_authority": "NONE"
+  },
+  "environment_allowlist": [
+    "PATH",
+    "SYSTEMROOT",
+    "WINDIR",
+    "TEMP",
+    "TMP",
+    "USERPROFILE"
+  ],
+  "approval_protocol": {
+    "g4_policy_approval": "SEPARATE_EXACT_SHA256_OPERATOR_APPROVAL_REQUIRED",
+    "g4_manifest_approval": "SEPARATE_EXACT_SHA256_OPERATOR_APPROVAL_REQUIRED",
+    "g5_authorization": "SEPARATE_ONE_SHOT_AUTHORIZATION_RECORD_REQUIRED",
+    "operator_approval_present": false
+  },
+  "non_authorizations": {
+    "godot": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "renderer": false,
+    "audio": false,
+    "mux": false,
+    "media": false,
+    "dispatch": false
+  }
+}

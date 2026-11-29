@@ -1,0 +1,39 @@
+...F......                                                               [100%]
+=================================== FAILURES ===================================
+_ ChallengeDrillReadbackAuditTests.test_challenge_readback_is_static_and_runtime_held _
+
+self = <test_c11e_e6_challenge_drill_readback_audit_v1.ChallengeDrillReadbackAuditTests testMethod=test_challenge_readback_is_static_and_runtime_held>
+
+    def test_challenge_readback_is_static_and_runtime_held(self) -> None:
+>       result = audit.verify_challenge(self.root)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py:537: in verify_challenge
+    source_checks = [require_file(root, CHALLENGE_CONSUMER, CHALLENGE_CONSUMER_SHA, label="CHALLENGE_CONSUMER"),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+root = PosixPath('/mnt/data/smoke18_forensic_worktree')
+rel = 'tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd'
+expected_sha = 'eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203'
+expected_bytes = None, label = 'CHALLENGE_CONSUMER'
+
+    def require_file(root: Path, rel: str, expected_sha: str | None = None,
+                     expected_bytes: int | None = None, label: str = "FILE") -> dict[str, Any]:
+        path = safe_relative_path(root, rel)
+        if not path.is_file():
+            raise FileNotFoundError(f"{label}_MISSING:{rel}")
+        size = path.stat().st_size
+        digest = sha256_file(path)
+        if expected_bytes is not None and size != int(expected_bytes):
+            raise ValueError(f"{label}_BYTES_MISMATCH:{rel}:{size}!={expected_bytes}")
+        if expected_sha and digest != expected_sha:
+>           raise ValueError(f"{label}_SHA256_MISMATCH:{rel}:{digest}!={expected_sha}")
+E           ValueError: CHALLENGE_CONSUMER_SHA256_MISMATCH:tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd:c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc!=eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203
+
+tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py:194: ValueError
+=========================== short test summary info ============================
+FAILED tests/c11d/d9/test_c11e_e6_challenge_drill_readback_audit_v1.py::ChallengeDrillReadbackAuditTests::test_challenge_readback_is_static_and_runtime_held - ValueError: CHALLENGE_CONSUMER_SHA256_MISMATCH:tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd:c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc!=eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203
+1 failed, 9 passed in 0.27s

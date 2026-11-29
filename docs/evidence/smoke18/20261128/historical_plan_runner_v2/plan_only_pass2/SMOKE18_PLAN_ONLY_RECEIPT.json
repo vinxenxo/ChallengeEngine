@@ -1,0 +1,3341 @@
+{
+  "schema": "C11E-E6-SMOKE18-PLAN-ONLY-RECEIPT-V2",
+  "run_id": "E6SMK18PLANV2_20261128T091115Z_A66AB383",
+  "created_utc": "2026-11-28T09:11:15.864246+00:00",
+  "status": "PASS_READ_ONLY_EVIDENCE_RECONCILED_PLAN_ONLY_GOVERNANCE_HELD",
+  "project_root": "/mnt/data/smoke18_forensic_worktree",
+  "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+  "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+  "matrix_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+  "runner_sha256": "661592da82bf1c0cb3615b491c1510de87d8a40ecda48de6c6ec56113f5b946e",
+  "checks": {
+    "passed": 268,
+    "failed": 0,
+    "rows": [
+      {
+        "name": "matrix.schema",
+        "status": "PASS",
+        "detail": "C11E-E6-SMOKE18-ROW-IDENTITY-RECONCILIATION-V1"
+      },
+      {
+        "name": "matrix.rows.count",
+        "status": "PASS",
+        "detail": 18
+      },
+      {
+        "name": "matrix.row.1.object",
+        "status": "PASS",
+        "detail": "E6-CH-01"
+      },
+      {
+        "name": "matrix.row.1.unique_id",
+        "status": "PASS",
+        "detail": "E6-CH-01"
+      },
+      {
+        "name": "matrix.row.E6-CH-01.family",
+        "status": "PASS",
+        "detail": "challenge"
+      },
+      {
+        "name": "matrix.row.E6-CH-01.identity",
+        "status": "PASS",
+        "detail": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c"
+      },
+      {
+        "name": "matrix.row.2.object",
+        "status": "PASS",
+        "detail": "E6-CH-02"
+      },
+      {
+        "name": "matrix.row.2.unique_id",
+        "status": "PASS",
+        "detail": "E6-CH-02"
+      },
+      {
+        "name": "matrix.row.E6-CH-02.family",
+        "status": "PASS",
+        "detail": "challenge"
+      },
+      {
+        "name": "matrix.row.E6-CH-02.identity",
+        "status": "PASS",
+        "detail": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf"
+      },
+      {
+        "name": "matrix.row.3.object",
+        "status": "PASS",
+        "detail": "E6-CH-04"
+      },
+      {
+        "name": "matrix.row.3.unique_id",
+        "status": "PASS",
+        "detail": "E6-CH-04"
+      },
+      {
+        "name": "matrix.row.E6-CH-04.family",
+        "status": "PASS",
+        "detail": "challenge"
+      },
+      {
+        "name": "matrix.row.E6-CH-04.identity",
+        "status": "PASS",
+        "detail": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677"
+      },
+      {
+        "name": "matrix.row.4.object",
+        "status": "PASS",
+        "detail": "E6-CH-05"
+      },
+      {
+        "name": "matrix.row.4.unique_id",
+        "status": "PASS",
+        "detail": "E6-CH-05"
+      },
+      {
+        "name": "matrix.row.E6-CH-05.family",
+        "status": "PASS",
+        "detail": "challenge"
+      },
+      {
+        "name": "matrix.row.E6-CH-05.identity",
+        "status": "PASS",
+        "detail": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee"
+      },
+      {
+        "name": "matrix.row.5.object",
+        "status": "PASS",
+        "detail": "E6-CH-06"
+      },
+      {
+        "name": "matrix.row.5.unique_id",
+        "status": "PASS",
+        "detail": "E6-CH-06"
+      },
+      {
+        "name": "matrix.row.E6-CH-06.family",
+        "status": "PASS",
+        "detail": "challenge"
+      },
+      {
+        "name": "matrix.row.E6-CH-06.identity",
+        "status": "PASS",
+        "detail": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a"
+      },
+      {
+        "name": "matrix.row.6.object",
+        "status": "PASS",
+        "detail": "E6-CH-07"
+      },
+      {
+        "name": "matrix.row.6.unique_id",
+        "status": "PASS",
+        "detail": "E6-CH-07"
+      },
+      {
+        "name": "matrix.row.E6-CH-07.family",
+        "status": "PASS",
+        "detail": "challenge"
+      },
+      {
+        "name": "matrix.row.E6-CH-07.identity",
+        "status": "PASS",
+        "detail": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c"
+      },
+      {
+        "name": "matrix.row.7.object",
+        "status": "PASS",
+        "detail": "E6-L-01"
+      },
+      {
+        "name": "matrix.row.7.unique_id",
+        "status": "PASS",
+        "detail": "E6-L-01"
+      },
+      {
+        "name": "matrix.row.E6-L-01.family",
+        "status": "PASS",
+        "detail": "visual_loop"
+      },
+      {
+        "name": "matrix.row.E6-L-01.identity",
+        "status": "PASS",
+        "detail": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f"
+      },
+      {
+        "name": "matrix.row.8.object",
+        "status": "PASS",
+        "detail": "E6-L-02"
+      },
+      {
+        "name": "matrix.row.8.unique_id",
+        "status": "PASS",
+        "detail": "E6-L-02"
+      },
+      {
+        "name": "matrix.row.E6-L-02.family",
+        "status": "PASS",
+        "detail": "visual_loop"
+      },
+      {
+        "name": "matrix.row.E6-L-02.identity",
+        "status": "PASS",
+        "detail": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468"
+      },
+      {
+        "name": "matrix.row.9.object",
+        "status": "PASS",
+        "detail": "E6-L-03"
+      },
+      {
+        "name": "matrix.row.9.unique_id",
+        "status": "PASS",
+        "detail": "E6-L-03"
+      },
+      {
+        "name": "matrix.row.E6-L-03.family",
+        "status": "PASS",
+        "detail": "visual_loop"
+      },
+      {
+        "name": "matrix.row.E6-L-03.identity",
+        "status": "PASS",
+        "detail": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa"
+      },
+      {
+        "name": "matrix.row.10.object",
+        "status": "PASS",
+        "detail": "E6-L-04"
+      },
+      {
+        "name": "matrix.row.10.unique_id",
+        "status": "PASS",
+        "detail": "E6-L-04"
+      },
+      {
+        "name": "matrix.row.E6-L-04.family",
+        "status": "PASS",
+        "detail": "visual_loop"
+      },
+      {
+        "name": "matrix.row.E6-L-04.identity",
+        "status": "PASS",
+        "detail": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c"
+      },
+      {
+        "name": "matrix.row.11.object",
+        "status": "PASS",
+        "detail": "E6-L-05"
+      },
+      {
+        "name": "matrix.row.11.unique_id",
+        "status": "PASS",
+        "detail": "E6-L-05"
+      },
+      {
+        "name": "matrix.row.E6-L-05.family",
+        "status": "PASS",
+        "detail": "visual_loop"
+      },
+      {
+        "name": "matrix.row.E6-L-05.identity",
+        "status": "PASS",
+        "detail": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e"
+      },
+      {
+        "name": "matrix.row.12.object",
+        "status": "PASS",
+        "detail": "E6-L-06"
+      },
+      {
+        "name": "matrix.row.12.unique_id",
+        "status": "PASS",
+        "detail": "E6-L-06"
+      },
+      {
+        "name": "matrix.row.E6-L-06.family",
+        "status": "PASS",
+        "detail": "visual_loop"
+      },
+      {
+        "name": "matrix.row.E6-L-06.identity",
+        "status": "PASS",
+        "detail": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46"
+      },
+      {
+        "name": "matrix.row.13.object",
+        "status": "PASS",
+        "detail": "E6-DR-01"
+      },
+      {
+        "name": "matrix.row.13.unique_id",
+        "status": "PASS",
+        "detail": "E6-DR-01"
+      },
+      {
+        "name": "matrix.row.E6-DR-01.family",
+        "status": "PASS",
+        "detail": "visual_drill"
+      },
+      {
+        "name": "matrix.row.E6-DR-01.identity",
+        "status": "PASS",
+        "detail": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c"
+      },
+      {
+        "name": "matrix.row.14.object",
+        "status": "PASS",
+        "detail": "E6-DR-02"
+      },
+      {
+        "name": "matrix.row.14.unique_id",
+        "status": "PASS",
+        "detail": "E6-DR-02"
+      },
+      {
+        "name": "matrix.row.E6-DR-02.family",
+        "status": "PASS",
+        "detail": "visual_drill"
+      },
+      {
+        "name": "matrix.row.E6-DR-02.identity",
+        "status": "PASS",
+        "detail": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf"
+      },
+      {
+        "name": "matrix.row.15.object",
+        "status": "PASS",
+        "detail": "E6-DR-03"
+      },
+      {
+        "name": "matrix.row.15.unique_id",
+        "status": "PASS",
+        "detail": "E6-DR-03"
+      },
+      {
+        "name": "matrix.row.E6-DR-03.family",
+        "status": "PASS",
+        "detail": "visual_drill"
+      },
+      {
+        "name": "matrix.row.E6-DR-03.identity",
+        "status": "PASS",
+        "detail": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f"
+      },
+      {
+        "name": "matrix.row.16.object",
+        "status": "PASS",
+        "detail": "E6-DR-04"
+      },
+      {
+        "name": "matrix.row.16.unique_id",
+        "status": "PASS",
+        "detail": "E6-DR-04"
+      },
+      {
+        "name": "matrix.row.E6-DR-04.family",
+        "status": "PASS",
+        "detail": "visual_drill"
+      },
+      {
+        "name": "matrix.row.E6-DR-04.identity",
+        "status": "PASS",
+        "detail": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b"
+      },
+      {
+        "name": "matrix.row.17.object",
+        "status": "PASS",
+        "detail": "E6-DR-05"
+      },
+      {
+        "name": "matrix.row.17.unique_id",
+        "status": "PASS",
+        "detail": "E6-DR-05"
+      },
+      {
+        "name": "matrix.row.E6-DR-05.family",
+        "status": "PASS",
+        "detail": "visual_drill"
+      },
+      {
+        "name": "matrix.row.E6-DR-05.identity",
+        "status": "PASS",
+        "detail": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189"
+      },
+      {
+        "name": "matrix.row.18.object",
+        "status": "PASS",
+        "detail": "E6-DR-06"
+      },
+      {
+        "name": "matrix.row.18.unique_id",
+        "status": "PASS",
+        "detail": "E6-DR-06"
+      },
+      {
+        "name": "matrix.row.E6-DR-06.family",
+        "status": "PASS",
+        "detail": "visual_drill"
+      },
+      {
+        "name": "matrix.row.E6-DR-06.identity",
+        "status": "PASS",
+        "detail": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c"
+      },
+      {
+        "name": "matrix.family_cardinality",
+        "status": "PASS",
+        "detail": {
+          "challenge": 6,
+          "visual_loop": 6,
+          "visual_drill": 6
+        }
+      },
+      {
+        "name": "matrix.root_identity",
+        "status": "PASS",
+        "detail": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa"
+      },
+      {
+        "name": "matrix.c11c_anchor",
+        "status": "PASS",
+        "detail": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+      },
+      {
+        "name": "matrix.d48_anchor",
+        "status": "PASS",
+        "detail": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+      },
+      {
+        "name": "matrix.snapshot_binding",
+        "status": "PASS",
+        "detail": {
+          "authority": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+          "audit": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675"
+        }
+      },
+      {
+        "name": "matrix.previous_snapshot_equivalence_not_claimed",
+        "status": "PASS",
+        "detail": {
+          "status": "READ_ONLY_AUDIT_REFERENCE_REBOUND_CANDIDATE_NOT_OPERATOR_FROZEN",
+          "previous_reference_snapshot": "ChallengeEngineV01_STATELESS_LATEST_CHECKOUT_271126.zip",
+          "previous_reference_sha256": "dd050012d500d735f1a3f9be4b9055a3d39d454ef2c7cf0b8a71673b3ee4b079",
+          "new_reference_snapshot": "ChallengeEngineV01_STATELESS.zip",
+          "new_reference_sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+          "reason": "The operator supplied the complete checkout export in this conversation; its raw ZIP SHA-256 was recomputed in this session.",
+          "verification_scope": {
+            "source_pins_rechecked": "22/22",
+            "challenge_definitions_rechecked": "6/6",
+            "historical_receipts_rechecked": "5/5"
+          },
+          "equivalence_to_previous_archive": "NOT_CLAIMED",
+          "governance_effect": "NONE; MATRIX_REMAINS_UNFROZEN; E6_ACCEPTED_REMAINS_0; MEDIA_AUTHORITY_FALSE; RELEASE_AUTHORITY_NONE"
+        }
+      },
+      {
+        "name": "matrix.g3_lineage",
+        "status": "PASS",
+        "detail": {
+          "run": "G3CLI_20261127T205708Z_1D456212",
+          "sha": "f34b9b7fbd9fc822e686e82f0567b4a2d0e30bd1dd3ad76a8a1b55e08b488e9e"
+        }
+      },
+      {
+        "name": "matrix.governance_held",
+        "status": "PASS",
+        "detail": {
+          "e6_accepted": 0,
+          "matrix_frozen": false,
+          "e6_media_authorized": false,
+          "d4_8_v2": "BLOCKED_IMMUTABLE",
+          "renderer": "OFF",
+          "dispatch": false,
+          "audio_generation": false,
+          "mux": false,
+          "production_media": false,
+          "release_authority": "NONE",
+          "hydration_v2": {
+            "status": "BLOCKED_E6_REUSE_EVIDENCE_INCOMPLETE",
+            "passed": 1801,
+            "total": 1803,
+            "historical_divergences": 2,
+            "no_auto_waiver": true
+          }
+        }
+      },
+      {
+        "name": "matrix.unfrozen_candidate",
+        "status": "PASS",
+        "detail": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED"
+      },
+      {
+        "name": "source_pins.all_22",
+        "status": "PASS",
+        "detail": 22
+      },
+      {
+        "name": "source_pins.distinct_paths",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "historical_receipts.all_5",
+        "status": "PASS",
+        "detail": [
+          "G0_A3",
+          "G2_CHALLENGE_RUNTIME",
+          "G3_CLI_PLAN_READBACK",
+          "LSEQ_FULL_TIMEBASE",
+          "DRILL_READBACK"
+        ]
+      },
+      {
+        "name": "g3.receipt_status",
+        "status": "PASS",
+        "detail": "PASS_G3_DRILL_REUSE_LINKED_AND_THREE_FAMILY_CLI_PLAN_READBACKS"
+      },
+      {
+        "name": "g3.run_id",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.g3_reused_evidence_links_sha256",
+        "status": "PASS",
+        "detail": {
+          "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/G3_REUSED_EVIDENCE_LINKS.json",
+          "bytes": 8696,
+          "sha256": "8c92bf035e628ca5856746901713c74a22d1329894bae362cbbf55851773fbda",
+          "status": "PASS"
+        }
+      },
+      {
+        "name": "g3.g3_drill_reuse_linkage_sha256",
+        "status": "PASS",
+        "detail": {
+          "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/G3_DRILL_REUSE_LINKAGE.json",
+          "bytes": 3757,
+          "sha256": "6c4368d5861c936e33df6de69d2d53fdf1b496088e87c7f250edf7a9e63bed1a",
+          "status": "PASS"
+        }
+      },
+      {
+        "name": "g3.g3_source_pin_index_sha256",
+        "status": "PASS",
+        "detail": {
+          "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/G3_SOURCE_PINS.json",
+          "bytes": 6270,
+          "sha256": "353f09e4c6a70c3dc99ca6f634c327aeeea2aa0b99bc274ccb665576a5cc4e30",
+          "status": "PASS"
+        }
+      },
+      {
+        "name": "g3.source_pins_before_status",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pins_after_status",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pins_11_equal",
+        "status": "PASS",
+        "detail": {
+          "before": 11,
+          "after": 11
+        }
+      },
+      {
+        "name": "g3.source_pin_status.c11e_production_cli.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.universal_producer_cli.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.c11e_production_service.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.universal_producer.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.universal_editorial_model.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.editorial_render_bridge.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.d_render_adapter.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.c11e_e4b_loop_family_stage_contract.py",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.producer_schema.json",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "g3.source_pin_status.C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.receipt_status",
+        "status": "PASS",
+        "detail": "PASS_CHALLENGE_18_NESTED_RUNTIME_READBACK_TEST_ONLY"
+      },
+      {
+        "name": "challenge.receipt_run",
+        "status": "PASS",
+        "detail": {
+          "authorization_sha256": "2158323450507a4e5877eb863583ed32f5b96d5ffcf752049336f7c04f50d5ea",
+          "e6_accepted": 0,
+          "processes_completed": 18,
+          "release_authority": "NONE",
+          "report_path": "C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+          "report_sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+          "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+          "schema": "C11E-E6-CHALLENGE-RUNTIME-READBACK-RECEIPT-V1",
+          "status": "PASS_CHALLENGE_18_NESTED_RUNTIME_READBACK_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.report_status",
+        "status": "PASS",
+        "detail": "PASS_CHALLENGE_18_NESTED_RUNTIME_READBACK_TEST_ONLY"
+      },
+      {
+        "name": "challenge.godot_19_processes",
+        "status": "PASS",
+        "detail": {
+          "completed": 19,
+          "planned": 19
+        }
+      },
+      {
+        "name": "challenge.godot_identity",
+        "status": "PASS",
+        "detail": {
+          "bytes": 179589128,
+          "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+          "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+          "version": "4.7.1.stable.mono.official.a13da4feb"
+        }
+      },
+      {
+        "name": "challenge.governance_no_media",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.legacy_auditor_pin_is_known_historical",
+        "status": "PASS",
+        "detail": "eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203"
+      },
+      {
+        "name": "challenge.current_consumer_pin",
+        "status": "PASS",
+        "detail": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc"
+      },
+      {
+        "name": "challenge.legacy_auditor_is_not_rewritten",
+        "status": "PASS",
+        "detail": "bab22a8d9876ad4cf68c909b7a549f5899984788cfa158483abe73659f665579"
+      },
+      {
+        "name": "challenge.editor_import",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.nested_probe_count",
+        "status": "PASS",
+        "detail": 18
+      },
+      {
+        "name": "challenge.six_selectors_match_matrix",
+        "status": "PASS",
+        "detail": {
+          "matrix": [
+            "CHALLENGE_001",
+            "CHALLENGE_002",
+            "CHALLENGE_004",
+            "CHALLENGE_005",
+            "CHALLENGE_006",
+            "CHALLENGE_007"
+          ],
+          "report": [
+            "CHALLENGE_001",
+            "CHALLENGE_002",
+            "CHALLENGE_004",
+            "CHALLENGE_005",
+            "CHALLENGE_006",
+            "CHALLENGE_007"
+          ]
+        }
+      },
+      {
+        "name": "challenge.probe.1.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_001",
+          "variant": "A",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.1.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.2.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_001",
+          "variant": "B_REPEAT",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.2.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.3.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_001",
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.3.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.4.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_002",
+          "variant": "A",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.4.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.5.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_002",
+          "variant": "B_REPEAT",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.5.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.6.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_002",
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.6.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.7.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_004",
+          "variant": "A",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.7.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.8.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_004",
+          "variant": "B_REPEAT",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.8.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.9.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_004",
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.9.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.10.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_005",
+          "variant": "A",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.10.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.11.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_005",
+          "variant": "B_REPEAT",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.11.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.12.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_005",
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.12.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.13.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_006",
+          "variant": "A",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.13.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.14.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_006",
+          "variant": "B_REPEAT",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.14.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.15.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_006",
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.15.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.16.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_007",
+          "variant": "A",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.16.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.17.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_007",
+          "variant": "B_REPEAT",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.17.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.probe.18.status",
+        "status": "PASS",
+        "detail": {
+          "selector": "CHALLENGE_007",
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "status": "PASS_TEST_ONLY"
+        }
+      },
+      {
+        "name": "challenge.probe.18.effects",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.variants_A_B_C_per_selector",
+        "status": "PASS",
+        "detail": {
+          "CHALLENGE_001": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ],
+          "CHALLENGE_002": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ],
+          "CHALLENGE_004": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ],
+          "CHALLENGE_005": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ],
+          "CHALLENGE_006": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ],
+          "CHALLENGE_007": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ]
+        }
+      },
+      {
+        "name": "challenge.log_files_38",
+        "status": "PASS",
+        "detail": 38
+      },
+      {
+        "name": "challenge.report_sidecar",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "challenge.receipt_sidecar",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.receipt_status",
+        "status": "PASS",
+        "detail": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW"
+      },
+      {
+        "name": "loop.counts",
+        "status": "PASS",
+        "detail": {
+          "selector_count": 6,
+          "source_png_frames": 3990,
+          "qimage_compositions": 3990,
+          "godot_processes": 3
+        }
+      },
+      {
+        "name": "loop.governance_no_media",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.report_status",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.completed_selectors",
+        "status": "PASS",
+        "detail": {
+          "count": 6
+        }
+      },
+      {
+        "name": "loop.E6-L-01.report_row",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-01.source.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+          "actual": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de"
+        }
+      },
+      {
+        "name": "loop.E6-L-01.source.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 660,
+          "actual": 660
+        }
+      },
+      {
+        "name": "loop.E6-L-01.source.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 660,
+          "first_pts": 0,
+          "last_pts": 337408
+        }
+      },
+      {
+        "name": "loop.E6-L-01.composite.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "0601197f9a73263a486d18f0770124a3d8eeb09599108abd1947332c070363dd",
+          "actual": "0601197f9a73263a486d18f0770124a3d8eeb09599108abd1947332c070363dd"
+        }
+      },
+      {
+        "name": "loop.E6-L-01.composite.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 660,
+          "actual": 660
+        }
+      },
+      {
+        "name": "loop.E6-L-01.composite.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 660,
+          "first_pts": 0,
+          "last_pts": 337408
+        }
+      },
+      {
+        "name": "loop.E6-L-02.report_row",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-02.source.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f",
+          "actual": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f"
+        }
+      },
+      {
+        "name": "loop.E6-L-02.source.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 690,
+          "actual": 690
+        }
+      },
+      {
+        "name": "loop.E6-L-02.source.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 690,
+          "first_pts": 0,
+          "last_pts": 352768
+        }
+      },
+      {
+        "name": "loop.E6-L-02.composite.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "6aeb805cb151eb3f3c09babee55ad8f66319751f7ef0f673b87204a161188d39",
+          "actual": "6aeb805cb151eb3f3c09babee55ad8f66319751f7ef0f673b87204a161188d39"
+        }
+      },
+      {
+        "name": "loop.E6-L-02.composite.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 690,
+          "actual": 690
+        }
+      },
+      {
+        "name": "loop.E6-L-02.composite.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 690,
+          "first_pts": 0,
+          "last_pts": 352768
+        }
+      },
+      {
+        "name": "loop.E6-L-03.report_row",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-03.source.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb",
+          "actual": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb"
+        }
+      },
+      {
+        "name": "loop.E6-L-03.source.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 660,
+          "actual": 660
+        }
+      },
+      {
+        "name": "loop.E6-L-03.source.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 660,
+          "first_pts": 0,
+          "last_pts": 337408
+        }
+      },
+      {
+        "name": "loop.E6-L-03.composite.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "0610a8ca87abab0731ee3c5977b80f9cd265c5bf272c28b6eea21c3b0845e20a",
+          "actual": "0610a8ca87abab0731ee3c5977b80f9cd265c5bf272c28b6eea21c3b0845e20a"
+        }
+      },
+      {
+        "name": "loop.E6-L-03.composite.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 660,
+          "actual": 660
+        }
+      },
+      {
+        "name": "loop.E6-L-03.composite.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 660,
+          "first_pts": 0,
+          "last_pts": 337408
+        }
+      },
+      {
+        "name": "loop.E6-L-04.report_row",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-04.source.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+          "actual": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b"
+        }
+      },
+      {
+        "name": "loop.E6-L-04.source.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 600,
+          "actual": 600
+        }
+      },
+      {
+        "name": "loop.E6-L-04.source.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 600,
+          "first_pts": 0,
+          "last_pts": 306688
+        }
+      },
+      {
+        "name": "loop.E6-L-04.composite.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "6b4d76f4ffcbf0812d8c6cd039df1b0eab7dedcaedcf9e015165ad1be24f659e",
+          "actual": "6b4d76f4ffcbf0812d8c6cd039df1b0eab7dedcaedcf9e015165ad1be24f659e"
+        }
+      },
+      {
+        "name": "loop.E6-L-04.composite.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 600,
+          "actual": 600
+        }
+      },
+      {
+        "name": "loop.E6-L-04.composite.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 600,
+          "first_pts": 0,
+          "last_pts": 306688
+        }
+      },
+      {
+        "name": "loop.E6-L-05.report_row",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-05.source.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+          "actual": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541"
+        }
+      },
+      {
+        "name": "loop.E6-L-05.source.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 690,
+          "actual": 690
+        }
+      },
+      {
+        "name": "loop.E6-L-05.source.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 690,
+          "first_pts": 0,
+          "last_pts": 352768
+        }
+      },
+      {
+        "name": "loop.E6-L-05.composite.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "49d748ed8d3b032586dd7a354a3efdc2f51d1c024935109de684f69f3e20815f",
+          "actual": "49d748ed8d3b032586dd7a354a3efdc2f51d1c024935109de684f69f3e20815f"
+        }
+      },
+      {
+        "name": "loop.E6-L-05.composite.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 690,
+          "actual": 690
+        }
+      },
+      {
+        "name": "loop.E6-L-05.composite.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 690,
+          "first_pts": 0,
+          "last_pts": 352768
+        }
+      },
+      {
+        "name": "loop.E6-L-06.report_row",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-06.source.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+          "actual": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f"
+        }
+      },
+      {
+        "name": "loop.E6-L-06.source.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 690,
+          "actual": 690
+        }
+      },
+      {
+        "name": "loop.E6-L-06.source.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 690,
+          "first_pts": 0,
+          "last_pts": 352768
+        }
+      },
+      {
+        "name": "loop.E6-L-06.composite.manifest_sha",
+        "status": "PASS",
+        "detail": {
+          "expected": "f2b2e0a84bac4b6d5867a1cb5a4edc02dab755348dd17ef06d80bed7e68be9e1",
+          "actual": "f2b2e0a84bac4b6d5867a1cb5a4edc02dab755348dd17ef06d80bed7e68be9e1"
+        }
+      },
+      {
+        "name": "loop.E6-L-06.composite.frame_count",
+        "status": "PASS",
+        "detail": {
+          "expected": 690,
+          "actual": 690
+        }
+      },
+      {
+        "name": "loop.E6-L-06.composite.frame_index_pts_duration",
+        "status": "PASS",
+        "detail": {
+          "records": 690,
+          "first_pts": 0,
+          "last_pts": 352768
+        }
+      },
+      {
+        "name": "loop.manifests_total_counts",
+        "status": "PASS",
+        "detail": {
+          "source": 3990,
+          "composite": 3990
+        }
+      },
+      {
+        "name": "loop.frame_zero_visual_acceptance",
+        "status": "PASS",
+        "detail": "PASS_FRAME_ZERO_QIMAGE_6_OF_6_VISUALLY_ACCEPTED"
+      },
+      {
+        "name": "loop.visual_acceptance_archive_identity",
+        "status": "PASS",
+        "detail": {
+          "filename": "e6_l4_attempt5_capture_namespace_alignment_v1.zip",
+          "bytes": 12914785,
+          "sha256": "fe3d1faa789cd4af6bfc41f5d5f67376cb7973a32502933355f19e667829b231"
+        }
+      },
+      {
+        "name": "loop.E6-L-01.source_rgb24_copy_identity",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-01.qimage_selector_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-01.qimage_metadata",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-02.source_rgb24_copy_identity",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-02.qimage_selector_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-02.qimage_metadata",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-03.source_rgb24_copy_identity",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-03.qimage_selector_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-03.qimage_metadata",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-04.source_rgb24_copy_identity",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-04.qimage_selector_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-04.qimage_metadata",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-05.source_rgb24_copy_identity",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-05.qimage_selector_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-05.qimage_metadata",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-06.source_rgb24_copy_identity",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-06.qimage_selector_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.E6-L-06.qimage_metadata",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.rgb24_payloads_18",
+        "status": "PASS",
+        "detail": 18
+      },
+      {
+        "name": "loop.qimage_receipt",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.qimage_report",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "loop.qimage_receipt_sidecar",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.matrix_rows",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.audit_receipt_status",
+        "status": "PASS",
+        "detail": "PASS_STATIC_CHALLENGE_AND_DRILL_RECONCILIATION_RUNTIME_HELD"
+      },
+      {
+        "name": "drill.report_status",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.hydration_terminal",
+        "status": "PASS",
+        "detail": {
+          "status": "BLOCKED_E6_REUSE_EVIDENCE_INCOMPLETE",
+          "check_count": 1803,
+          "passed_checks": 1801,
+          "failed_checks": 2
+        }
+      },
+      {
+        "name": "drill.E6-DR-01.historical_nested_280",
+        "status": "PASS",
+        "detail": {
+          "count": 280
+        }
+      },
+      {
+        "name": "drill.E6-DR-02.historical_nested_280",
+        "status": "PASS",
+        "detail": {
+          "count": 280
+        }
+      },
+      {
+        "name": "drill.E6-DR-03.historical_nested_280",
+        "status": "PASS",
+        "detail": {
+          "count": 280
+        }
+      },
+      {
+        "name": "drill.E6-DR-04.historical_nested_280",
+        "status": "PASS",
+        "detail": {
+          "count": 280
+        }
+      },
+      {
+        "name": "drill.E6-DR-05.historical_nested_280",
+        "status": "PASS",
+        "detail": {
+          "count": 280
+        }
+      },
+      {
+        "name": "drill.E6-DR-06.historical_nested_280",
+        "status": "PASS",
+        "detail": {
+          "count": 280
+        }
+      },
+      {
+        "name": "drill.historical_nested_1680",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.two_ch004_only_divergences",
+        "status": "PASS",
+        "detail": [
+          {
+            "check": "CH004_E4A7_NESTED:$.source_pins.d9_editorial.path",
+            "path": "tools/c11d/d9/universal_editorial_model.py"
+          },
+          {
+            "check": "CH004_E4A7_NESTED:$.source_pins.e1_service.path",
+            "path": "c11c-suite/c11c-producer/c11e_production_service.py"
+          }
+        ]
+      },
+      {
+        "name": "drill.E6-DR-01.matrix_receipt_link",
+        "status": "PASS",
+        "detail": {
+          "receipt_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+          "receipt_bytes": 83131,
+          "actual_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+          "source_pin_count": 91,
+          "source_pins_pre_post_equal": true,
+          "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_immediately_pre_renderer_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "native_source": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+            "sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+            "bytes": 1186767,
+            "authoring_sha256": "961e186a0b5e467137c5cc5f407dd4c215e12fd260127213e8bc0bdd3942598e",
+            "manifest_sha256": "279b6a398c1e405be4023a6be7245ccc8d4841c700268233df86769480523f4e",
+            "ffprobe": {
+              "format": {
+                "bit_rate": "351634",
+                "duration": "27.000000",
+                "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+                "format_long_name": "QuickTime / MOV",
+                "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+                "nb_programs": 0,
+                "nb_stream_groups": 0,
+                "nb_streams": 1,
+                "probe_score": 100,
+                "size": "1186767",
+                "start_time": "0.000000",
+                "tags": {
+                  "compatible_brands": "isomiso2avc1mp41",
+                  "encoder": "Lavf63.1.100",
+                  "major_brand": "isom",
+                  "minor_version": "512"
+                }
+              },
+              "streams": [
+                {
+                  "avg_frame_rate": "30/1",
+                  "bit_rate": "348629",
+                  "bits_per_raw_sample": "8",
+                  "chroma_location": "left",
+                  "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "codec_name": "h264",
+                  "codec_tag": "0x31637661",
+                  "codec_tag_string": "avc1",
+                  "codec_type": "video",
+                  "coded_height": 1280,
+                  "coded_width": 720,
+                  "color_range": "pc",
+                  "color_space": "bt470bg",
+                  "display_aspect_ratio": "9:16",
+                  "disposition": {
+                    "attached_pic": 0,
+                    "captions": 0,
+                    "clean_effects": 0,
+                    "comment": 0,
+                    "default": 1,
+                    "dependent": 0,
+                    "descriptions": 0,
+                    "dub": 0,
+                    "forced": 0,
+                    "hearing_impaired": 0,
+                    "karaoke": 0,
+                    "lyrics": 0,
+                    "metadata": 0,
+                    "multilayer": 0,
+                    "non_diegetic": 0,
+                    "original": 0,
+                    "still_image": 0,
+                    "timed_thumbnails": 0,
+                    "visual_impaired": 0
+                  },
+                  "duration": "27.000000",
+                  "duration_ts": 414720,
+                  "extradata_size": 49,
+                  "field_order": "progressive",
+                  "has_b_frames": 2,
+                  "height": 1280,
+                  "id": "0x1",
+                  "index": 0,
+                  "is_avc": "true",
+                  "level": 31,
+                  "mime_codec_string": "avc1.64001f",
+                  "nal_length_size": "4",
+                  "nb_frames": "810",
+                  "nb_read_frames": "810",
+                  "pix_fmt": "yuvj420p",
+                  "profile": "High",
+                  "r_frame_rate": "30/1",
+                  "refs": 4,
+                  "sample_aspect_ratio": "1:1",
+                  "start_pts": 0,
+                  "start_time": "0.000000",
+                  "tags": {
+                    "encoder": "Lavc63.1.100 libx264",
+                    "handler_name": "VideoHandler",
+                    "language": "und"
+                  },
+                  "time_base": "1/15360",
+                  "width": 720
+                }
+              ]
+            }
+          },
+          "historical_nested_checks": 280,
+          "media_A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\E4C-TRK-T2-6239dd21_A_music_840001.mp4",
+            "sha256": "7373f3644f130296a55a70a1f6f25e3763cee4966ba83cfc5763b4e71a1a3365",
+            "bytes": 1570268
+          },
+          "media_C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\E4C-TRK-T2-6239dd21_C_changed_music_840002.mp4",
+            "sha256": "03dea7c193aae61a4cc33d62a4abac74920b64b206ba4c931652ed0cb218959d",
+            "bytes": 1569166
+          },
+          "video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "final_C_video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "final_C_audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "av_start_delta_seconds_A": 0.0,
+          "av_start_delta_seconds_C": 0.0,
+          "delivery_profile_id": "REVIEW_720",
+          "family_music_profile": "FLOWING_VECTOR",
+          "family_music_route": "C11_C_FAMILY_MUSIC_V4",
+          "family_music_seed_A_B": 840001,
+          "family_music_seed_C": 840002,
+          "d_silent_composition_sha256": "8ee500e6dddc73c33b4bd1df5d8870365bbc4540622807eb8009a72e263a788a",
+          "d_silent_composition_bytes": 900239,
+          "d_consumer_plan_sha256": "79595391457f4a4aa1d9f2877d422e8a39a1db214df5b080a991e67cbe1f40d8"
+        }
+      },
+      {
+        "name": "drill.E6-DR-01.receipt_contract",
+        "status": "PASS",
+        "detail": {
+          "status": "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION",
+          "family": "tracking",
+          "tier": 2,
+          "source_pin_count": 91
+        }
+      },
+      {
+        "name": "drill.E6-DR-01.91_pin_sets",
+        "status": "PASS",
+        "detail": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "name": "drill.E6-DR-01.no_E6_acceptance",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.E6-DR-02.matrix_receipt_link",
+        "status": "PASS",
+        "detail": {
+          "receipt_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+          "receipt_bytes": 83156,
+          "actual_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+          "source_pin_count": 91,
+          "source_pins_pre_post_equal": true,
+          "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_immediately_pre_renderer_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "native_source": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+            "sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+            "bytes": 1303237,
+            "authoring_sha256": "38a66eb74b97751cece330d45ed4afc62997fac39b8db126de2c9ad0e46423e5",
+            "manifest_sha256": "496683be6260036e3ee5bafd5c4749d3c2cad1a7a6ac11a23937f4c1d2ad3287",
+            "ffprobe": {
+              "format": {
+                "bit_rate": "453299",
+                "duration": "23.000000",
+                "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+                "format_long_name": "QuickTime / MOV",
+                "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+                "nb_programs": 0,
+                "nb_stream_groups": 0,
+                "nb_streams": 1,
+                "probe_score": 100,
+                "size": "1303237",
+                "start_time": "0.000000",
+                "tags": {
+                  "compatible_brands": "isomiso2avc1mp41",
+                  "encoder": "Lavf63.1.100",
+                  "major_brand": "isom",
+                  "minor_version": "512"
+                }
+              },
+              "streams": [
+                {
+                  "avg_frame_rate": "30/1",
+                  "bit_rate": "450146",
+                  "bits_per_raw_sample": "8",
+                  "chroma_location": "left",
+                  "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "codec_name": "h264",
+                  "codec_tag": "0x31637661",
+                  "codec_tag_string": "avc1",
+                  "codec_type": "video",
+                  "coded_height": 1280,
+                  "coded_width": 720,
+                  "color_range": "pc",
+                  "color_space": "bt470bg",
+                  "display_aspect_ratio": "9:16",
+                  "disposition": {
+                    "attached_pic": 0,
+                    "captions": 0,
+                    "clean_effects": 0,
+                    "comment": 0,
+                    "default": 1,
+                    "dependent": 0,
+                    "descriptions": 0,
+                    "dub": 0,
+                    "forced": 0,
+                    "hearing_impaired": 0,
+                    "karaoke": 0,
+                    "lyrics": 0,
+                    "metadata": 0,
+                    "multilayer": 0,
+                    "non_diegetic": 0,
+                    "original": 0,
+                    "still_image": 0,
+                    "timed_thumbnails": 0,
+                    "visual_impaired": 0
+                  },
+                  "duration": "23.000000",
+                  "duration_ts": 353280,
+                  "extradata_size": 49,
+                  "field_order": "progressive",
+                  "has_b_frames": 2,
+                  "height": 1280,
+                  "id": "0x1",
+                  "index": 0,
+                  "is_avc": "true",
+                  "level": 31,
+                  "mime_codec_string": "avc1.64001f",
+                  "nal_length_size": "4",
+                  "nb_frames": "690",
+                  "nb_read_frames": "690",
+                  "pix_fmt": "yuvj420p",
+                  "profile": "High",
+                  "r_frame_rate": "30/1",
+                  "refs": 4,
+                  "sample_aspect_ratio": "1:1",
+                  "start_pts": 0,
+                  "start_time": "0.000000",
+                  "tags": {
+                    "encoder": "Lavc63.1.100 libx264",
+                    "handler_name": "VideoHandler",
+                    "language": "und"
+                  },
+                  "time_base": "1/15360",
+                  "width": 720
+                }
+              ]
+            }
+          },
+          "historical_nested_checks": 280,
+          "media_A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\E4C-PRS-T1-b3abbe94_A_music_840001.mp4",
+            "sha256": "c31632868968e24f29c88b435386efbcabb128ec6f28ffd35c8ebec8702d34f3",
+            "bytes": 1698277
+          },
+          "media_C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\E4C-PRS-T1-b3abbe94_C_changed_music_840002.mp4",
+            "sha256": "4870dd34ef8a3fd9e497d062d4c4c096fa99b152ae1046777d3d4c0e40b93bc5",
+            "bytes": 1698526
+          },
+          "video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "final_C_video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "final_C_audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "av_start_delta_seconds_A": 0.0,
+          "av_start_delta_seconds_C": 0.0,
+          "delivery_profile_id": "REVIEW_720",
+          "family_music_profile": "ORGANIC_BLOOM",
+          "family_music_route": "C11_C_FAMILY_MUSIC_V4",
+          "family_music_seed_A_B": 840001,
+          "family_music_seed_C": 840002,
+          "d_silent_composition_sha256": "78440512e6234e30a6e34d32bbdd34a25db468a5295b54157b55fe361458252f",
+          "d_silent_composition_bytes": 1128149,
+          "d_consumer_plan_sha256": "c82a9fceceb806f4ecf5f9b24309b9750c4399206dca362fe6e740fe3ba7768f"
+        }
+      },
+      {
+        "name": "drill.E6-DR-02.receipt_contract",
+        "status": "PASS",
+        "detail": {
+          "status": "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION",
+          "family": "pursuit",
+          "tier": 1,
+          "source_pin_count": 91
+        }
+      },
+      {
+        "name": "drill.E6-DR-02.91_pin_sets",
+        "status": "PASS",
+        "detail": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "name": "drill.E6-DR-02.no_E6_acceptance",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.E6-DR-03.matrix_receipt_link",
+        "status": "PASS",
+        "detail": {
+          "receipt_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+          "receipt_bytes": 83133,
+          "actual_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+          "source_pin_count": 91,
+          "source_pins_pre_post_equal": true,
+          "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_immediately_pre_renderer_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "native_source": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+            "sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+            "bytes": 567777,
+            "authoring_sha256": "6052e3bafd836479ac3d8f29a73d73d3c457cadd760126cf672da138e21a539a",
+            "manifest_sha256": "7feeb2c96b7d35aa7b849f9f9aeea2a0c1b61e08d3d45b16cba31c3c842c4714",
+            "ffprobe": {
+              "format": {
+                "bit_rate": "197487",
+                "duration": "23.000000",
+                "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+                "format_long_name": "QuickTime / MOV",
+                "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+                "nb_programs": 0,
+                "nb_stream_groups": 0,
+                "nb_streams": 1,
+                "probe_score": 100,
+                "size": "567777",
+                "start_time": "0.000000",
+                "tags": {
+                  "compatible_brands": "isomiso2avc1mp41",
+                  "encoder": "Lavf63.1.100",
+                  "major_brand": "isom",
+                  "minor_version": "512"
+                }
+              },
+              "streams": [
+                {
+                  "avg_frame_rate": "30/1",
+                  "bit_rate": "194359",
+                  "bits_per_raw_sample": "8",
+                  "chroma_location": "left",
+                  "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "codec_name": "h264",
+                  "codec_tag": "0x31637661",
+                  "codec_tag_string": "avc1",
+                  "codec_type": "video",
+                  "coded_height": 1280,
+                  "coded_width": 720,
+                  "color_range": "pc",
+                  "color_space": "bt470bg",
+                  "display_aspect_ratio": "9:16",
+                  "disposition": {
+                    "attached_pic": 0,
+                    "captions": 0,
+                    "clean_effects": 0,
+                    "comment": 0,
+                    "default": 1,
+                    "dependent": 0,
+                    "descriptions": 0,
+                    "dub": 0,
+                    "forced": 0,
+                    "hearing_impaired": 0,
+                    "karaoke": 0,
+                    "lyrics": 0,
+                    "metadata": 0,
+                    "multilayer": 0,
+                    "non_diegetic": 0,
+                    "original": 0,
+                    "still_image": 0,
+                    "timed_thumbnails": 0,
+                    "visual_impaired": 0
+                  },
+                  "duration": "23.000000",
+                  "duration_ts": 353280,
+                  "extradata_size": 49,
+                  "field_order": "progressive",
+                  "has_b_frames": 2,
+                  "height": 1280,
+                  "id": "0x1",
+                  "index": 0,
+                  "is_avc": "true",
+                  "level": 31,
+                  "mime_codec_string": "avc1.64001f",
+                  "nal_length_size": "4",
+                  "nb_frames": "690",
+                  "nb_read_frames": "690",
+                  "pix_fmt": "yuvj420p",
+                  "profile": "High",
+                  "r_frame_rate": "30/1",
+                  "refs": 4,
+                  "sample_aspect_ratio": "1:1",
+                  "start_pts": 0,
+                  "start_time": "0.000000",
+                  "tags": {
+                    "encoder": "Lavc63.1.100 libx264",
+                    "handler_name": "VideoHandler",
+                    "language": "und"
+                  },
+                  "time_base": "1/15360",
+                  "width": 720
+                }
+              ]
+            }
+          },
+          "historical_nested_checks": 280,
+          "media_A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\E4C-SAC-T1-57fdf44b_A_music_840001.mp4",
+            "sha256": "efad94a854de75509ce77f786d25361e3f26f3249fa39ff59aabb2850f7e4f40",
+            "bytes": 935952
+          },
+          "media_C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\E4C-SAC-T1-57fdf44b_C_changed_music_840002.mp4",
+            "sha256": "9820b75506d96279869ed41826016c5ebbf90b0a84c53836384eb82bc781340e",
+            "bytes": 936060
+          },
+          "video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "final_C_video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "final_C_audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "av_start_delta_seconds_A": 0.0,
+          "av_start_delta_seconds_C": 0.0,
+          "delivery_profile_id": "REVIEW_720",
+          "family_music_profile": "CIRCUIT_PULSE",
+          "family_music_route": "C11_C_FAMILY_MUSIC_V4",
+          "family_music_seed_A_B": 840001,
+          "family_music_seed_C": 840002,
+          "d_silent_composition_sha256": "d92a3f483342f46f90ec5bf742c3b2480126f2890b942f33f6632577daf974a3",
+          "d_silent_composition_bytes": 365771,
+          "d_consumer_plan_sha256": "d4446dd6c5097723c82a530f33fa0d404a9d2281033cd920d797203411337599"
+        }
+      },
+      {
+        "name": "drill.E6-DR-03.receipt_contract",
+        "status": "PASS",
+        "detail": {
+          "status": "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION",
+          "family": "saccade",
+          "tier": 1,
+          "source_pin_count": 91
+        }
+      },
+      {
+        "name": "drill.E6-DR-03.91_pin_sets",
+        "status": "PASS",
+        "detail": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "name": "drill.E6-DR-03.no_E6_acceptance",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.E6-DR-04.matrix_receipt_link",
+        "status": "PASS",
+        "detail": {
+          "receipt_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+          "receipt_bytes": 83256,
+          "actual_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+          "source_pin_count": 91,
+          "source_pins_pre_post_equal": true,
+          "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_immediately_pre_renderer_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "native_source": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+            "sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+            "bytes": 597310,
+            "authoring_sha256": "33ffe6952a210a750603fd9632c80f8ac003321e91ff2aa1a88b13ee683ea790",
+            "manifest_sha256": "834fe07911d4c2307bbd4113956544095ea35212a3ea81832a50b71c7b8b0115",
+            "ffprobe": {
+              "format": {
+                "bit_rate": "207760",
+                "duration": "23.000000",
+                "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+                "format_long_name": "QuickTime / MOV",
+                "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+                "nb_programs": 0,
+                "nb_stream_groups": 0,
+                "nb_streams": 1,
+                "probe_score": 100,
+                "size": "597310",
+                "start_time": "0.000000",
+                "tags": {
+                  "compatible_brands": "isomiso2avc1mp41",
+                  "encoder": "Lavf63.1.100",
+                  "major_brand": "isom",
+                  "minor_version": "512"
+                }
+              },
+              "streams": [
+                {
+                  "avg_frame_rate": "30/1",
+                  "bit_rate": "204604",
+                  "bits_per_raw_sample": "8",
+                  "chroma_location": "left",
+                  "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "codec_name": "h264",
+                  "codec_tag": "0x31637661",
+                  "codec_tag_string": "avc1",
+                  "codec_type": "video",
+                  "coded_height": 1280,
+                  "coded_width": 720,
+                  "color_range": "pc",
+                  "color_space": "bt470bg",
+                  "display_aspect_ratio": "9:16",
+                  "disposition": {
+                    "attached_pic": 0,
+                    "captions": 0,
+                    "clean_effects": 0,
+                    "comment": 0,
+                    "default": 1,
+                    "dependent": 0,
+                    "descriptions": 0,
+                    "dub": 0,
+                    "forced": 0,
+                    "hearing_impaired": 0,
+                    "karaoke": 0,
+                    "lyrics": 0,
+                    "metadata": 0,
+                    "multilayer": 0,
+                    "non_diegetic": 0,
+                    "original": 0,
+                    "still_image": 0,
+                    "timed_thumbnails": 0,
+                    "visual_impaired": 0
+                  },
+                  "duration": "23.000000",
+                  "duration_ts": 353280,
+                  "extradata_size": 49,
+                  "field_order": "progressive",
+                  "has_b_frames": 2,
+                  "height": 1280,
+                  "id": "0x1",
+                  "index": 0,
+                  "is_avc": "true",
+                  "level": 31,
+                  "mime_codec_string": "avc1.64001f",
+                  "nal_length_size": "4",
+                  "nb_frames": "690",
+                  "nb_read_frames": "690",
+                  "pix_fmt": "yuvj420p",
+                  "profile": "High",
+                  "r_frame_rate": "30/1",
+                  "refs": 4,
+                  "sample_aspect_ratio": "1:1",
+                  "start_pts": 0,
+                  "start_time": "0.000000",
+                  "tags": {
+                    "encoder": "Lavc63.1.100 libx264",
+                    "handler_name": "VideoHandler",
+                    "language": "und"
+                  },
+                  "time_base": "1/15360",
+                  "width": 720
+                }
+              ]
+            }
+          },
+          "historical_nested_checks": 280,
+          "media_A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\E4C-PSC-T1-b342a227_A_music_840001.mp4",
+            "sha256": "22f49ac08f8fd778a81364819d52b54fa0984361a75e30ac596004a1ebd7e19a",
+            "bytes": 985055
+          },
+          "media_C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\E4C-PSC-T1-b342a227_C_changed_music_840002.mp4",
+            "sha256": "19ca716b29b9387853f6ecdb39fc6c6b846685422c3ab1bc678c62f97e79b6fd",
+            "bytes": 984952
+          },
+          "video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "final_C_video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "final_C_audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "av_start_delta_seconds_A": 0.0,
+          "av_start_delta_seconds_C": 0.0,
+          "delivery_profile_id": "REVIEW_720",
+          "family_music_profile": "ORBITAL_RITUAL",
+          "family_music_route": "C11_C_FAMILY_MUSIC_V4",
+          "family_music_seed_A_B": 840001,
+          "family_music_seed_C": 840002,
+          "d_silent_composition_sha256": "fc46e44b5a29bbd653f7fccb82a774dcbbed0f9e37130abac101f8a0b62cdd01",
+          "d_silent_composition_bytes": 414040,
+          "d_consumer_plan_sha256": "9b0f9389e80614cbd3a7e2c8de3d56b3aaca29e5786c87fad305fc99bde663d8"
+        }
+      },
+      {
+        "name": "drill.E6-DR-04.receipt_contract",
+        "status": "PASS",
+        "detail": {
+          "status": "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION",
+          "family": "peripheral_scan",
+          "tier": 1,
+          "source_pin_count": 91
+        }
+      },
+      {
+        "name": "drill.E6-DR-04.91_pin_sets",
+        "status": "PASS",
+        "detail": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "name": "drill.E6-DR-04.no_E6_acceptance",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.E6-DR-05.matrix_receipt_link",
+        "status": "PASS",
+        "detail": {
+          "receipt_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+          "receipt_bytes": 83132,
+          "actual_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+          "source_pin_count": 91,
+          "source_pins_pre_post_equal": true,
+          "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_immediately_pre_renderer_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "native_source": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+            "sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+            "bytes": 1294684,
+            "authoring_sha256": "57d95242f4ed7f6dd7543552fd66a667774b485fc7741c0ea0e6566156a06b9f",
+            "manifest_sha256": "161c92d88c831a369cda5e93031626dae2d3827b6e107516683e048df931d479",
+            "ffprobe": {
+              "format": {
+                "bit_rate": "383610",
+                "duration": "27.000000",
+                "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+                "format_long_name": "QuickTime / MOV",
+                "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+                "nb_programs": 0,
+                "nb_stream_groups": 0,
+                "nb_streams": 1,
+                "probe_score": 100,
+                "size": "1294684",
+                "start_time": "0.000000",
+                "tags": {
+                  "compatible_brands": "isomiso2avc1mp41",
+                  "encoder": "Lavf63.1.100",
+                  "major_brand": "isom",
+                  "minor_version": "512"
+                }
+              },
+              "streams": [
+                {
+                  "avg_frame_rate": "30/1",
+                  "bit_rate": "380629",
+                  "bits_per_raw_sample": "8",
+                  "chroma_location": "left",
+                  "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "codec_name": "h264",
+                  "codec_tag": "0x31637661",
+                  "codec_tag_string": "avc1",
+                  "codec_type": "video",
+                  "coded_height": 1280,
+                  "coded_width": 720,
+                  "color_range": "pc",
+                  "color_space": "bt470bg",
+                  "display_aspect_ratio": "9:16",
+                  "disposition": {
+                    "attached_pic": 0,
+                    "captions": 0,
+                    "clean_effects": 0,
+                    "comment": 0,
+                    "default": 1,
+                    "dependent": 0,
+                    "descriptions": 0,
+                    "dub": 0,
+                    "forced": 0,
+                    "hearing_impaired": 0,
+                    "karaoke": 0,
+                    "lyrics": 0,
+                    "metadata": 0,
+                    "multilayer": 0,
+                    "non_diegetic": 0,
+                    "original": 0,
+                    "still_image": 0,
+                    "timed_thumbnails": 0,
+                    "visual_impaired": 0
+                  },
+                  "duration": "27.000000",
+                  "duration_ts": 414720,
+                  "extradata_size": 49,
+                  "field_order": "progressive",
+                  "has_b_frames": 2,
+                  "height": 1280,
+                  "id": "0x1",
+                  "index": 0,
+                  "is_avc": "true",
+                  "level": 31,
+                  "mime_codec_string": "avc1.64001f",
+                  "nal_length_size": "4",
+                  "nb_frames": "810",
+                  "nb_read_frames": "810",
+                  "pix_fmt": "yuvj420p",
+                  "profile": "High",
+                  "r_frame_rate": "30/1",
+                  "refs": 4,
+                  "sample_aspect_ratio": "1:1",
+                  "start_pts": 0,
+                  "start_time": "0.000000",
+                  "tags": {
+                    "encoder": "Lavc63.1.100 libx264",
+                    "handler_name": "VideoHandler",
+                    "language": "und"
+                  },
+                  "time_base": "1/15360",
+                  "width": 720
+                }
+              ]
+            }
+          },
+          "historical_nested_checks": 280,
+          "media_A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\E4C-TRK-T5-6239dd21_A_music_840001.mp4",
+            "sha256": "f2097c8380d75cf4af86e016b0b75100f7e24b6a350c7ff3d249ae3f39f33d72",
+            "bytes": 1702980
+          },
+          "media_C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\E4C-TRK-T5-6239dd21_C_changed_music_840002.mp4",
+            "sha256": "0b22f1e88dabc6176b59aea54d2ea913f699252d33fa3363e26ab4f7ac585a1c",
+            "bytes": 1701878
+          },
+          "video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "final_C_video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "final_C_audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "av_start_delta_seconds_A": 0.0,
+          "av_start_delta_seconds_C": 0.0,
+          "delivery_profile_id": "REVIEW_720",
+          "family_music_profile": "FLOWING_VECTOR",
+          "family_music_route": "C11_C_FAMILY_MUSIC_V4",
+          "family_music_seed_A_B": 840001,
+          "family_music_seed_C": 840002,
+          "d_silent_composition_sha256": "33551b0302635315b997711b5d39aab835a12cde37f0a39181a31fb9e31d8c14",
+          "d_silent_composition_bytes": 1032951,
+          "d_consumer_plan_sha256": "c296fcba083637896c15faf9d7e64c0d92871d1a7aec1e53d86247b5a6c29b54"
+        }
+      },
+      {
+        "name": "drill.E6-DR-05.receipt_contract",
+        "status": "PASS",
+        "detail": {
+          "status": "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION",
+          "family": "tracking",
+          "tier": 5,
+          "source_pin_count": 91
+        }
+      },
+      {
+        "name": "drill.E6-DR-05.91_pin_sets",
+        "status": "PASS",
+        "detail": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "name": "drill.E6-DR-05.no_E6_acceptance",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.E6-DR-06.matrix_receipt_link",
+        "status": "PASS",
+        "detail": {
+          "receipt_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+          "receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+          "receipt_bytes": 83256,
+          "actual_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+          "source_pin_count": 91,
+          "source_pins_pre_post_equal": true,
+          "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_immediately_pre_renderer_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+          "native_source": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+            "sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+            "bytes": 602821,
+            "authoring_sha256": "2b2b5c5ddcaf8288bed66b8af58ad0d28e31b010ebd3089a44f90017eb729d0d",
+            "manifest_sha256": "fa37ae4fdb414990f38a977a03191d2bc34b98e12182d972eab33f0ea4ca4999",
+            "ffprobe": {
+              "format": {
+                "bit_rate": "209676",
+                "duration": "23.000000",
+                "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+                "format_long_name": "QuickTime / MOV",
+                "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+                "nb_programs": 0,
+                "nb_stream_groups": 0,
+                "nb_streams": 1,
+                "probe_score": 100,
+                "size": "602821",
+                "start_time": "0.000000",
+                "tags": {
+                  "compatible_brands": "isomiso2avc1mp41",
+                  "encoder": "Lavf63.1.100",
+                  "major_brand": "isom",
+                  "minor_version": "512"
+                }
+              },
+              "streams": [
+                {
+                  "avg_frame_rate": "30/1",
+                  "bit_rate": "206521",
+                  "bits_per_raw_sample": "8",
+                  "chroma_location": "left",
+                  "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "codec_name": "h264",
+                  "codec_tag": "0x31637661",
+                  "codec_tag_string": "avc1",
+                  "codec_type": "video",
+                  "coded_height": 1280,
+                  "coded_width": 720,
+                  "color_range": "pc",
+                  "color_space": "bt470bg",
+                  "display_aspect_ratio": "9:16",
+                  "disposition": {
+                    "attached_pic": 0,
+                    "captions": 0,
+                    "clean_effects": 0,
+                    "comment": 0,
+                    "default": 1,
+                    "dependent": 0,
+                    "descriptions": 0,
+                    "dub": 0,
+                    "forced": 0,
+                    "hearing_impaired": 0,
+                    "karaoke": 0,
+                    "lyrics": 0,
+                    "metadata": 0,
+                    "multilayer": 0,
+                    "non_diegetic": 0,
+                    "original": 0,
+                    "still_image": 0,
+                    "timed_thumbnails": 0,
+                    "visual_impaired": 0
+                  },
+                  "duration": "23.000000",
+                  "duration_ts": 353280,
+                  "extradata_size": 49,
+                  "field_order": "progressive",
+                  "has_b_frames": 2,
+                  "height": 1280,
+                  "id": "0x1",
+                  "index": 0,
+                  "is_avc": "true",
+                  "level": 31,
+                  "mime_codec_string": "avc1.64001f",
+                  "nal_length_size": "4",
+                  "nb_frames": "690",
+                  "nb_read_frames": "690",
+                  "pix_fmt": "yuvj420p",
+                  "profile": "High",
+                  "r_frame_rate": "30/1",
+                  "refs": 4,
+                  "sample_aspect_ratio": "1:1",
+                  "start_pts": 0,
+                  "start_time": "0.000000",
+                  "tags": {
+                    "encoder": "Lavc63.1.100 libx264",
+                    "handler_name": "VideoHandler",
+                    "language": "und"
+                  },
+                  "time_base": "1/15360",
+                  "width": 720
+                }
+              ]
+            }
+          },
+          "historical_nested_checks": 280,
+          "media_A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\E4C-PSC-T5-b342a227_A_music_840001.mp4",
+            "sha256": "f53f89a0bcb18a773cdc475877f221496ba568c7402b4a30842fd50d43e31d42",
+            "bytes": 993279
+          },
+          "media_C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\E4C-PSC-T5-b342a227_C_changed_music_840002.mp4",
+            "sha256": "60df378a50936d3da23c7cd7104b1e77c3d73073307e98dfb701fd88e59e76a0",
+            "bytes": 993176
+          },
+          "video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "final_C_video_profile": {
+            "codec_name": "h264",
+            "profile": "High",
+            "width": 720,
+            "height": 1280,
+            "avg_frame_rate": "30/1",
+            "pix_fmt": "yuv420p",
+            "color_range": "tv",
+            "color_space": "bt709"
+          },
+          "final_C_audio_profile": {
+            "codec_name": "aac",
+            "profile": "LC",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo"
+          },
+          "av_start_delta_seconds_A": 0.0,
+          "av_start_delta_seconds_C": 0.0,
+          "delivery_profile_id": "REVIEW_720",
+          "family_music_profile": "ORBITAL_RITUAL",
+          "family_music_route": "C11_C_FAMILY_MUSIC_V4",
+          "family_music_seed_A_B": 840001,
+          "family_music_seed_C": 840002,
+          "d_silent_composition_sha256": "f0fdc99ae6aeceffbe0fb0b3ea786f3be8ae63921068b0098377c7a73b2dcae5",
+          "d_silent_composition_bytes": 422264,
+          "d_consumer_plan_sha256": "a23ce29f2602f889a99410519e404077d90452dee49d123a8d593fe1e154765b"
+        }
+      },
+      {
+        "name": "drill.E6-DR-06.receipt_contract",
+        "status": "PASS",
+        "detail": {
+          "status": "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION",
+          "family": "peripheral_scan",
+          "tier": 5,
+          "source_pin_count": 91
+        }
+      },
+      {
+        "name": "drill.E6-DR-06.91_pin_sets",
+        "status": "PASS",
+        "detail": [
+          91,
+          91,
+          91
+        ]
+      },
+      {
+        "name": "drill.E6-DR-06.no_E6_acceptance",
+        "status": "PASS",
+        "detail": null
+      },
+      {
+        "name": "drill.unique_source_pins_91",
+        "status": "PASS",
+        "detail": 91
+      },
+      {
+        "name": "drill.receipts_6",
+        "status": "PASS",
+        "detail": 6
+      },
+      {
+        "name": "drill.no_e6_media_reuse",
+        "status": "PASS",
+        "detail": null
+      }
+    ]
+  },
+  "limitations": [
+    {
+      "name": "Challenge_legacy_static_auditor_is_historical_not_terminal_G2",
+      "detail": "The Nov-19 static/prepare-only auditor still pins the superseded D consumer SHA eba81fff...; current checkout/G2-era consumer is c0fb83b9... . The original auditor and its historical receipt are left unchanged; terminal G2 is validated directly from its own receipt, report and 38 logs."
+    },
+    {
+      "name": "L4_report_sidecar_absent_report_rehashed",
+      "detail": "The QImage report has no separate sidecar in the supplied checkout; its bytes and SHA-256 are verified directly against the operator acceptance record."
+    },
+    {
+      "name": "LSEQ_full_sequence_PNG_payloads_not_present",
+      "detail": "The 3,990 source and 3,990 composite PNG records and their recorded hashes are present; PNG byte streams are absent. Six frame-zero QImage composites are operator-accepted and 18 RGB24 payloads are rehashed."
+    },
+    {
+      "name": "LSEQ_colorimetry_open",
+      "detail": "Loop source closure remains 116 PASS / 2 PENDING; color space, primaries and transfer are undeclared; no conversion normalization is allowed."
+    },
+    {
+      "name": "Drill_binary_media_not_rehashed",
+      "detail": "The six E4C receipt JSON files and 91 source-code/assets pins are verified. The current snapshot does not contain the six WAV files or the source MP4 binaries; component reuse remains conditional on their live-path rehash."
+    },
+    {
+      "name": "Drill_E6_editorial_pending",
+      "detail": "The six historic E4C MP4s use historical copy, not the E6 family fixture. E6 requires a D-owned editorial consumer/readback and final recomposition; no gameplay rerender or music regeneration is implied."
+    }
+  ],
+  "source_pins": [
+    {
+      "path": "c11c-suite/c11c-producer/c11e_e3_audio_pipeline.py",
+      "bytes": 39483,
+      "sha256": "46b087683a3dcb460601c925373b84e390999d44d73141328285e6c8a633ba5d",
+      "status": "PASS"
+    },
+    {
+      "path": "c11c-suite/c11c-producer/c11e_production_cli.py",
+      "bytes": 4867,
+      "sha256": "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "bytes": 12996,
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+      "bytes": 8128,
+      "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+      "status": "PASS"
+    },
+    {
+      "path": "profiles/presentation/c11c_visual_music_profiles.json",
+      "bytes": 7038,
+      "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+      "status": "PASS"
+    },
+    {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "bytes": 796318,
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+      "bytes": 26627,
+      "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4a6_challenge_live_editorial_envelope.py",
+      "bytes": 14855,
+      "sha256": "9ea0219f681a912760de3bcdf2469f8a3812a7afe7fb3f5ac569664f354ac18e",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4a_challenge_av_review.py",
+      "bytes": 30235,
+      "sha256": "a31083dcad457b2621610ae68d180a9797cdeb12537a300150e53ec880ee06de",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4c_drill_execution.py",
+      "bytes": 53851,
+      "sha256": "b7cbf7bd97f76f4c2e339840fc694d3f5b0e50186ba2456e45ff00e585751abe",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4c_peripheral_scan_tier_batch.py",
+      "bytes": 44063,
+      "sha256": "4ab6e3e6a0ab9c78054a46f11a0b937512eb7eba3eeba5c1a2776e139e8dd547",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4c_pursuit_tier_batch.py",
+      "bytes": 46399,
+      "sha256": "04dec31bc882c9d48ff0a47751a6dfb726b8160374eb552c04158dca9536b6ca",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4c_saccade_tier_batch.py",
+      "bytes": 42923,
+      "sha256": "48dacd836141927c73e9d18dea6d95fd936e4104a44c0af1dd93ced0dadb07a4",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4c_tracking_tier_batch.py",
+      "bytes": 32464,
+      "sha256": "da1eaee79868ca1591246f5c31925d321bec23f092bde72534bc9879f858a7f1",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_challenge_prepare_only_orchestrator_v1.py",
+      "bytes": 43033,
+      "sha256": "835a60767109cccca36ad42e7cbc2288210eee02de9df59d69e0433e911808f2",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_challenge_runtime_readback_execute_v1.py",
+      "bytes": 34315,
+      "sha256": "f61c5cc5d12461c9b9cc60d6b189b953bfcf18f347d09b80c191cd34fca31917",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_l4_loop_six_selector_executor_v1.py",
+      "bytes": 26967,
+      "sha256": "4c9c0aa552e48af49c957f63106d2f6987ca2175975ba9409b4d39aba7af4249",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1.py",
+      "bytes": 63592,
+      "sha256": "1a4fe1dd0f5de3c53e5b6eebedb3f1ad9c222aad79a912e4aba530891535c4d3",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_loop_option_c_frame_compositor_v3.py",
+      "bytes": 7795,
+      "sha256": "2c91a5539b02e492620ffd0ec5b45fbbf7953f4627ed060fe4cf7e46501e8093",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_smoke18_family_editorial_fixture_audit_v1.py",
+      "bytes": 11375,
+      "sha256": "025224add45324a30e10252c7635805ca413edf51f4a358bb42d5728ffa07d8f",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e6_smoke18_readonly_audit_v2.py",
+      "bytes": 33086,
+      "sha256": "21b2a309e4f8a619508e2a44f45b1b62d81783e0ec46a2db95d9725cd1248cad",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/universal_producer_cli.py",
+      "bytes": 3480,
+      "sha256": "c648a3722299b4700a9b74d1cabc6cac1fa48ad6275497ae8073bc07f442bb54",
+      "status": "PASS"
+    }
+  ],
+  "historical_receipts": {
+    "G0_A3": {
+      "path": "artifacts/tests/c11e/e6_g0_a3_active_lineage_reconciliation/G0A3_20261127T164951Z_CE264929/C11E_E6_G0_A3_ACTIVE_LINEAGE_RECONCILIATION_RECEIPT_V4_1_2.json",
+      "bytes": 91425,
+      "sha256": "a5fe6f52ae25e0df94ddc745ff3b5e1a76e74f2c48c3d61da62c7f716c39b1f4",
+      "status": "PASS"
+    },
+    "G2_CHALLENGE_RUNTIME": {
+      "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+      "bytes": 517,
+      "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94",
+      "status": "PASS"
+    },
+    "G3_CLI_PLAN_READBACK": {
+      "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/C11E_E6_G3_CLI_PLAN_READBACK_RECEIPT_V1.json",
+      "bytes": 22698,
+      "sha256": "f34b9b7fbd9fc822e686e82f0567b4a2d0e30bd1dd3ad76a8a1b55e08b488e9e",
+      "status": "PASS"
+    },
+    "LSEQ_FULL_TIMEBASE": {
+      "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+      "bytes": 1185,
+      "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "status": "PASS"
+    },
+    "DRILL_READBACK": {
+      "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_RECEIPT_V1.json",
+      "bytes": 946,
+      "sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867",
+      "status": "PASS"
+    }
+  },
+  "family_evidence": {
+    "challenge": {
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+        "bytes": 517,
+        "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94"
+      },
+      "report": {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+        "bytes": 27437,
+        "sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5"
+      },
+      "nested_probes": 18,
+      "processes_total": 19,
+      "log_files_rehashed": 38,
+      "godot_processes": 19,
+      "legacy_auditor": {
+        "path": "tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py",
+        "sha256": "bab22a8d9876ad4cf68c909b7a549f5899984788cfa158483abe73659f665579",
+        "historical_consumer_sha256": "eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203",
+        "current_consumer_sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+        "state": "HISTORICAL_AUDITOR_PRESERVED; TERMINAL_G2_VALIDATED_SEPARATELY"
+      },
+      "status": "PASS_TEST_ONLY_NO_MEDIA"
+    },
+    "visual_loop": {
+      "receipt": {
+        "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+        "bytes": 1185,
+        "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+      },
+      "report": {
+        "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+        "bytes": 23874,
+        "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+      },
+      "selectors": 6,
+      "source_frames_manifest_records": 3990,
+      "composite_manifest_records": 3990,
+      "manifests_rehashed": 12,
+      "rgb24_payloads_rehashed": 18,
+      "frame_zero_visual_acceptance": "PASS_6_OF_6_ONLY",
+      "full_png_payloads_present": false,
+      "status": "PASS_LSEQ_AND_FRAME_ZERO_EVIDENCE_RECONCILED; FULL_SEQUENCE_REVIEW_AND_AV_OPEN"
+    },
+    "visual_drill": {
+      "audit_receipt": {
+        "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_RECEIPT_V1.json",
+        "bytes": 946,
+        "sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867"
+      },
+      "audit_report": {
+        "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_REPORT_V1.json",
+        "bytes": 61760,
+        "sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b"
+      },
+      "hydration_report": {
+        "path": "artifacts/tests/c11e/e6_reuse_evidence_hydration_v2/E6HYDRATE_20261118T073344Z_1A9D7C52/E6HYDRATE_20261118T073344Z_1A9D7C52_REPORT_V2.json",
+        "bytes": 880211,
+        "sha256": "11f0eeba941f4740759132b3ba984eecf80c68a69aad27fe605a81a4ff8f5a77"
+      },
+      "e4c_receipts": 6,
+      "unique_source_pins": 91,
+      "historical_nested_checks": 1680,
+      "historical_drill_checks_pass": 1680,
+      "historical_unrelated_ch004_divergences": 2,
+      "media_binary_rehashed": false,
+      "status": "PASS_E4C_RECEIPTS_AND_SOURCE_PINS_RECONCILED; E6_FINAL_MEDIA_OPEN"
+    },
+    "g3": {
+      "receipt": {
+        "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/C11E_E6_G3_CLI_PLAN_READBACK_RECEIPT_V1.json",
+        "bytes": 22698,
+        "sha256": "f34b9b7fbd9fc822e686e82f0567b4a2d0e30bd1dd3ad76a8a1b55e08b488e9e"
+      },
+      "source_pins_before_after": 11,
+      "source_pin_sets_equal": true,
+      "status": "PASS_G3_DRILL_REUSE_LINKED_AND_THREE_FAMILY_CLI_PLAN_READBACKS"
+    }
+  },
+  "plan_sha256": "6c5c1f17d81c8ffaa8af484f6a5bc2b2a4c044fe746bf1029cd766c80703cd29",
+  "plan": {
+    "schema": "C11E-E6-SMOKE18-PLAN-ONLY-V2",
+    "mode": "PLAN_ONLY",
+    "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+    "matrix_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "source_snapshot_sha256": "0e8e6f76499031912b2b85c3b74dacf98ee649d2310530015811a014bf6e6675",
+    "top_level_rows": 18,
+    "family_counts": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "verified_source_pins": 22,
+    "verified_terminal_receipts": 5,
+    "family_evidence": {
+      "challenge": {
+        "receipt": {
+          "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+          "bytes": 517,
+          "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94"
+        },
+        "report": {
+          "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+          "bytes": 27437,
+          "sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5"
+        },
+        "nested_probes": 18,
+        "processes_total": 19,
+        "log_files_rehashed": 38,
+        "godot_processes": 19,
+        "legacy_auditor": {
+          "path": "tools/c11d/d9/c11e_e6_challenge_drill_readback_audit_v1.py",
+          "sha256": "bab22a8d9876ad4cf68c909b7a549f5899984788cfa158483abe73659f665579",
+          "historical_consumer_sha256": "eba81fff4c24ca75033c8f963665df1961136046c41fee0e88681fe55a631203",
+          "current_consumer_sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+          "state": "HISTORICAL_AUDITOR_PRESERVED; TERMINAL_G2_VALIDATED_SEPARATELY"
+        },
+        "status": "PASS_TEST_ONLY_NO_MEDIA"
+      },
+      "visual_loop": {
+        "receipt": {
+          "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+          "bytes": 1185,
+          "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+        },
+        "report": {
+          "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+          "bytes": 23874,
+          "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+        },
+        "selectors": 6,
+        "source_frames_manifest_records": 3990,
+        "composite_manifest_records": 3990,
+        "manifests_rehashed": 12,
+        "rgb24_payloads_rehashed": 18,
+        "frame_zero_visual_acceptance": "PASS_6_OF_6_ONLY",
+        "full_png_payloads_present": false,
+        "status": "PASS_LSEQ_AND_FRAME_ZERO_EVIDENCE_RECONCILED; FULL_SEQUENCE_REVIEW_AND_AV_OPEN"
+      },
+      "visual_drill": {
+        "audit_receipt": {
+          "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_RECEIPT_V1.json",
+          "bytes": 946,
+          "sha256": "04ea287ac6043a12de7aa2e0b7d0dee5847ed0dd69e3ebd534fe15b289f52867"
+        },
+        "audit_report": {
+          "path": "artifacts/tests/c11e/e6_challenge_drill_readback_audit/E6CDREADBACK_20261125T191800Z_FCEBD2BB/result/C11E_E6_CHALLENGE_DRILL_READBACK_AUDIT_REPORT_V1.json",
+          "bytes": 61760,
+          "sha256": "024bd018965cbc81daae8189164a90883972de94b5d2afbb039539a42816db9b"
+        },
+        "hydration_report": {
+          "path": "artifacts/tests/c11e/e6_reuse_evidence_hydration_v2/E6HYDRATE_20261118T073344Z_1A9D7C52/E6HYDRATE_20261118T073344Z_1A9D7C52_REPORT_V2.json",
+          "bytes": 880211,
+          "sha256": "11f0eeba941f4740759132b3ba984eecf80c68a69aad27fe605a81a4ff8f5a77"
+        },
+        "e4c_receipts": 6,
+        "unique_source_pins": 91,
+        "historical_nested_checks": 1680,
+        "historical_drill_checks_pass": 1680,
+        "historical_unrelated_ch004_divergences": 2,
+        "media_binary_rehashed": false,
+        "status": "PASS_E4C_RECEIPTS_AND_SOURCE_PINS_RECONCILED; E6_FINAL_MEDIA_OPEN"
+      },
+      "g3": {
+        "receipt": {
+          "path": "artifacts/tests/c11e/g3_cli_plan_readbacks/G3CLI_20261127T205708Z_1D456212/C11E_E6_G3_CLI_PLAN_READBACK_RECEIPT_V1.json",
+          "bytes": 22698,
+          "sha256": "f34b9b7fbd9fc822e686e82f0567b4a2d0e30bd1dd3ad76a8a1b55e08b488e9e"
+        },
+        "source_pins_before_after": 11,
+        "source_pin_sets_equal": true,
+        "status": "PASS_G3_DRILL_REUSE_LINKED_AND_THREE_FAMILY_CLI_PLAN_READBACKS"
+      }
+    },
+    "family_route_status": {
+      "challenge": {
+        "historical": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false
+      },
+      "visual_loop": {
+        "historical": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false
+      },
+      "visual_drill": {
+        "historical": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false
+      }
+    },
+    "rows": [
+      {
+        "scenario_id": "E6-CH-01",
+        "family": "challenge",
+        "selector": "CHALLENGE_001",
+        "row_identity_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+        "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-CH-02",
+        "family": "challenge",
+        "selector": "CHALLENGE_002",
+        "row_identity_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+        "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-CH-04",
+        "family": "challenge",
+        "selector": "CHALLENGE_004",
+        "row_identity_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+        "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-CH-05",
+        "family": "challenge",
+        "selector": "CHALLENGE_005",
+        "row_identity_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+        "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-CH-06",
+        "family": "challenge",
+        "selector": "CHALLENGE_006",
+        "row_identity_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+        "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-CH-07",
+        "family": "challenge",
+        "selector": "CHALLENGE_007",
+        "row_identity_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+        "historical_evidence": "G2_18_OF_18_NESTED_RUNTIME_READBACK_PASS_TEST_ONLY",
+        "next_required_work": "SIX_SELECTOR_AV_BATCH_EXECUTOR_AND_E6_FIXTURE_RENDER/MUX/REVIEW_NOT_IMPLEMENTED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-L-01",
+        "family": "visual_loop",
+        "selector": "radial_bloom",
+        "row_identity_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+        "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-L-02",
+        "family": "visual_loop",
+        "selector": "harmonic_membrane",
+        "row_identity_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+        "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-L-03",
+        "family": "visual_loop",
+        "selector": "dipole_field",
+        "row_identity_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+        "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-L-04",
+        "family": "visual_loop",
+        "selector": "swarm",
+        "row_identity_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+        "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-L-05",
+        "family": "visual_loop",
+        "selector": "astrolabe",
+        "row_identity_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+        "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-L-06",
+        "family": "visual_loop",
+        "selector": "interference_plane",
+        "row_identity_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+        "historical_evidence": "LSEQ_3990_SOURCE_PLUS_3990_QIMAGE_SEQUENCE_PASS_TEST_ONLY; FRAME_ZERO_QIMAGE_6_OF_6_OPERATOR_ACCEPTED",
+        "next_required_work": "COLORIMETRY/PROFILE_ADJUDICATION_AND_FINAL_OPTION_C_ENCODE/MUX/REVIEW_NOT_CLOSED",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-DR-01",
+        "family": "visual_drill",
+        "selector": "tracking/tier-2",
+        "row_identity_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+        "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-DR-02",
+        "family": "visual_drill",
+        "selector": "pursuit/tier-1",
+        "row_identity_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+        "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-DR-03",
+        "family": "visual_drill",
+        "selector": "saccade/tier-1",
+        "row_identity_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+        "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-DR-04",
+        "family": "visual_drill",
+        "selector": "peripheral_scan/tier-1",
+        "row_identity_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+        "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-DR-05",
+        "family": "visual_drill",
+        "selector": "tracking/tier-5",
+        "row_identity_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+        "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false,
+        "e6_accepted": false
+      },
+      {
+        "scenario_id": "E6-DR-06",
+        "family": "visual_drill",
+        "selector": "peripheral_scan/tier-5",
+        "row_identity_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+        "historical_evidence": "SIX_E4C_RECEIPTS_AND_91_SOURCE_PINS_VERIFIED; 1680_HISTORICAL_DRILL_CHECKS_PASS",
+        "next_required_work": "E6_EDITORIAL_CONSUMER/READBACK_AND_SIX_ROW_RECOMPOSITION_NOT_IMPLEMENTED; MEDIA_REHASH_PENDING",
+        "execution_ready": false,
+        "e6_accepted": false
+      }
+    ],
+    "global_blockers": [
+      "MATRIX_NOT_FROZEN",
+      "E6_ACCEPTED_0_OF_18",
+      "CHALLENGE_AV_BATCH_NOT_IMPLEMENTED",
+      "LOOP_COLORIMETRY_AND_FINAL_AV_ROUTE_NOT_CLOSED",
+      "DRILL_E6_EDITORIAL_AND_FINAL_AV_ROUTE_NOT_IMPLEMENTED",
+      "G4_POLICY_AND_EXECUTION_MANIFEST_NOT_APPROVED",
+      "G5_ONE_SHOT_AUTHORIZATION_NOT_GRANTED"
+    ],
+    "execution": {
+      "external_processes_invoked": 0,
+      "godot_invoked": false,
+      "ffmpeg_invoked": false,
+      "ffprobe_invoked": false,
+      "renderer_invoked": false,
+      "audio_generated": false,
+      "mux_invoked": false,
+      "dispatch": false,
+      "media_created": 0,
+      "batch_id_reserved": false,
+      "e6_accepted": 0,
+      "release_authority": "NONE"
+    },
+    "runner_sha256": "661592da82bf1c0cb3615b491c1510de87d8a40ecda48de6c6ec56113f5b946e",
+    "disposition": "HISTORICAL_EVIDENCE_RECONCILED; NEW FAMILY EXECUTORS AND GOVERNANCE GATES REMAIN OPEN"
+  },
+  "boundary": {
+    "read_only_project_inputs": true,
+    "write_scope": "artifacts/tests/c11e/e6_smoke18_plan_only/E6SMK18PLANV2_20261128T091115Z_A66AB383/ only",
+    "production_source_touched": false,
+    "historical_acceptance_replayed": false,
+    "closed_g2_lseq_e4c_reexecuted": false,
+    "external_processes_invoked": 0,
+    "media_created": 0,
+    "renderer_audio_mux_dispatch_enabled": false,
+    "matrix_frozen": false,
+    "e6_accepted": 0,
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED"
+  }
+}
