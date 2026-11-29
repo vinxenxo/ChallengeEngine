@@ -1,0 +1,90 @@
+{
+  "schema": "C11DE-HARNESS-OVERLAY-COMPLIANCE-RECORD-V1",
+  "status": "TEMPLATE_NOT_EVIDENCE",
+  "iteration_id": "REPLACE_WITH_UNIQUE_ID",
+  "created_local": "REPLACE_WITH_OFFSET_AWARE_TIMESTAMP",
+  "task_type": "ADD_ONLY_OVERLAY",
+  "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "baseline_snapshot": {
+    "filename": "REPLACE_WITH_EXACT_OPERATOR_SNAPSHOT_NAME",
+    "sha256": "REPLACE_WITH_FULL_SHA256",
+    "bytes": 0,
+    "receipt_sha256": "REPLACE_WITH_FULL_RECEIPT_SHA256",
+    "omissions_reviewed": false
+  },
+  "harness": {
+    "read_status": "REQUIRED_PASS",
+    "sections_read": [],
+    "current_authority_path": "REQUIRED",
+    "incident_ids_consulted": [],
+    "entry_gate_record_path": "REQUIRED"
+  },
+  "protected_anchors": {
+    "release/C11C_FREEZE_PACKAGE_MANIFEST.json": {
+      "expected_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "pre_sha256": "REQUIRED",
+      "post_sha256": "REQUIRED",
+      "unchanged": true
+    },
+    "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json": {
+      "expected_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "pre_sha256": "REQUIRED",
+      "post_sha256": "REQUIRED",
+      "unchanged": true
+    },
+    "AGENTS.md": {
+      "expected_sha256": "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+      "pre_sha256": "REQUIRED",
+      "post_sha256": "REQUIRED",
+      "unchanged": true
+    },
+    ".continue/rules/CONTINUE.md": {
+      "expected_sha256": "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+      "pre_sha256": "REQUIRED",
+      "post_sha256": "REQUIRED",
+      "unchanged": true
+    }
+  },
+  "change_allowlist": [],
+  "power_shell_51": {
+    "applicable": "DETERMINE_PER_ITERATION",
+    "not_applicable_reason": "REQUIRED_WHEN_FALSE",
+    "ast_parse_status": "REQUIRED_PASS_OR_NOT_APPLICABLE_WITH_REASON",
+    "child_exit_code": "REQUIRED_OR_NOT_APPLICABLE_WITH_REASON",
+    "stdout_sha256": "REQUIRED_OR_NOT_APPLICABLE_WITH_REASON",
+    "stderr_sha256": "REQUIRED_OR_NOT_APPLICABLE_WITH_REASON"
+  },
+  "package": {
+    "applicable": "DETERMINE_PER_ITERATION",
+    "not_applicable_reason": "REQUIRED_WHEN_FALSE",
+    "zip_name": "REQUIRED_OR_NOT_APPLICABLE_WITH_REASON",
+    "zip_sha256": "REQUIRED",
+    "zip_bytes": 0,
+    "sidecar_match": false,
+    "crc_pass": false,
+    "exact_member_inventory_pass": false,
+    "payload_hashes_pass": false,
+    "destination_preflight_pass": false,
+    "isolated_rehearsal_pass1": "REQUIRED_OR_NOT_APPLICABLE_REASON",
+    "isolated_rehearsal_pass2": "REQUIRED_OR_NOT_APPLICABLE_REASON",
+    "collision_negative_control": "REQUIRED_OR_NOT_APPLICABLE_REASON",
+    "rollback_failure_injection": "REQUIRED_OR_NOT_APPLICABLE_REASON"
+  },
+  "tests": [],
+  "runtime": {
+    "renderer": "OFF",
+    "ffmpeg": "OFF",
+    "ffprobe": "OFF",
+    "audio": "OFF",
+    "mux": "OFF",
+    "media_created": 0
+  },
+  "governance": {
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "c11c_mutated": false,
+    "d4_8_v2_mutated": false,
+    "release_authority": "NONE"
+  },
+  "final_disposition": "INCOMPLETE_UNTIL_ALL_REQUIRED_FIELDS_ARE_REPLACED_WITH_EVIDENCE"
+}

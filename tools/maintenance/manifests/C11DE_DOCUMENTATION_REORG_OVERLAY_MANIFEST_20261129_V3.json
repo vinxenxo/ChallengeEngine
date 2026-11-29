@@ -1,0 +1,69 @@
+{
+  "schema": "C11DE-DOCUMENTATION-REORG-OVERLAY-MANIFEST-V3",
+  "schema_version": "3.0",
+  "created_date": "2026-11-29",
+  "source_snapshot": {
+    "archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261129_100359_871_a87cb52b.zip",
+    "sha256": "ae6da5470f571644313141d0f7e9d15d1ccbf470594d61148ce55827cc000b02",
+    "bytes": 71123067
+  },
+  "purpose": "182 exact-hash documentation moves, five referenced historical documents retained, exhaustive all-match live reference scan, no deletion and no baseline C mutation.",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "docs/current/e/C11DE_DOCUMENTATION_REORGANIZATION_POLICY_20261129_V3.md",
+      "bytes": 3663,
+      "sha256": "9311cd5e6248c9c67d619189b4139c40c383946282c4f7c0d78054c20445dfb1"
+    },
+    {
+      "path": "docs/current/e/C11DE_DOCUMENTATION_REORG_HANDOVER_20261129_V3.md",
+      "bytes": 2454,
+      "sha256": "0e113c68513f3ad0e74274b67a8facb481ff807875d126caeac64ae5beed55a4"
+    },
+    {
+      "path": "docs/current/e/C11DE_DOCUMENTATION_REORG_RETENTION_REGISTER_20261129_V3.md",
+      "bytes": 4419,
+      "sha256": "168792a48a0768c09ab4f03d0959d92cdea60ab98c114539af1c7b5bddf15a94"
+    },
+    {
+      "path": "docs/current/e/C11DE_DOCUMENTATION_REORG_SUPERSESSION_20261129_V3.md",
+      "bytes": 1280,
+      "sha256": "c91c0494d36a7a31cc767dc96a6373e400fa9f0f36d4d24e9ce5ed3668dccfce"
+    },
+    {
+      "path": "docs/current/e/C11DE_DOCUMENTATION_START_HERE_20261129_V3.md",
+      "bytes": 2126,
+      "sha256": "a24d1e74c896b6658c9e6d8436e63a6479a83669f6e95ae213a32bf0e9851dd0"
+    },
+    {
+      "path": "docs/master-prompts/README_C11E_MASTER_PROMPT_ENTRYPOINTS_20261129_V3.md",
+      "bytes": 872,
+      "sha256": "cc0f611733523cf98297f196600317addbb2ff7edcc9e5299e69fcc0c88a10bd"
+    },
+    {
+      "path": "prompts/README_C11E_PROMPT_ENTRYPOINTS_20261129_V3.md",
+      "bytes": 1308,
+      "sha256": "6069a285a470472ce01213ed1b076bed249866277bd2925bc04758866ed0a5c1"
+    },
+    {
+      "path": "tools/maintenance/Reorganize_C11_DE_Documentation_V3.ps1",
+      "bytes": 53018,
+      "sha256": "695362532099daa6c477f1d83d0f3988c7223d28ef034c4f0e2b7a2dddc57168"
+    },
+    {
+      "path": "tools/maintenance/manifests/C11DE_DOCUMENTATION_REORG_MOVES_20261129_V3.json",
+      "bytes": 164275,
+      "sha256": "26de7ff0a4ea8d39440bd88afaa568c098a084b0b9f8a48152d3d013ca7abcbd"
+    }
+  ],
+  "non_actions": [
+    "No deletion",
+    "No C11-C document or manifest mutation",
+    "No D4.8 mutation",
+    "No AGENTS/.continue mutation",
+    "No Git checks",
+    "No media/runtime execution",
+    "No Smoke18 execution",
+    "V1/V2 Apply not authorized"
+  ]
+}

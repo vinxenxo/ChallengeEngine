@@ -1,0 +1,104 @@
+{
+    "schema":  "C11DE-DOCUMENTATION-REORG-PREFLIGHT-RECEIPT-V3",
+    "status":  "PASS_PREFLIGHT_READY_TO_MOVE",
+    "run_id":  "DOCREORG_20261129_130700_0244d2c3",
+    "mode":  "Apply",
+    "source_snapshot_sha256":  "ae6da5470f571644313141d0f7e9d15d1ccbf470594d61148ce55827cc000b02",
+    "move_manifest_sha256":  "26de7ff0a4ea8d39440bd88afaa568c098a084b0b9f8a48152d3d013ca7abcbd",
+    "overlay_manifest_sha256":  "88c3c071805f89d6324f1c28012fba8b7c2f6f4793690828d93cf4569fa685d6",
+    "protected_anchors":  [
+                              {
+                                  "sha256":  "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+                                  "path":  "AGENTS.md"
+                              },
+                              {
+                                  "sha256":  "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+                                  "path":  ".continue/rules/CONTINUE.md"
+                              },
+                              {
+                                  "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+                                  "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json"
+                              },
+                              {
+                                  "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+                                  "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json"
+                              }
+                          ],
+    "moves_total":  182,
+    "pending_moves":  182,
+    "already_archived":  0,
+    "inbound_reference_scan":  {
+                                   "scanned_files":  29222,
+                                   "directories_visited":  4699,
+                                   "hit_count":  0,
+                                   "hits":  [
+
+                                            ]
+                               },
+    "retained_reference_evidence":  [
+                                        {
+                                            "retained_document":  "docs/current/e/C11E_CURRENT_AUTHORITY_20261124_V228.md",
+                                            "retained_document_sha256":  "43b754bbe518015ef45c283671a16d1f0856655cbf6b42c1828c4c82156cb9a0",
+                                            "evidence_path":  "artifacts/tests/c11e/e6_l4_attempt5_qimage_recovery_v6_package_closure_v1_install/QIMGCLSV1INST_20261124T182421Z_F713FD5E/C11E_E6_L4_ATTEMPT5_QIMAGE_RECOVERY_V6_PACKAGE_CLOSURE_V1_INSTALL_RECEIPT.json",
+                                            "evidence_line":  21,
+                                            "matched_literal":  "C11E_CURRENT_AUTHORITY_20261124_V228.md",
+                                            "matched_line_text":  "                      \"path\":  \"docs/current/e/C11E_CURRENT_AUTHORITY_20261124_V228.md\",",
+                                            "evidence_bytes":  5744,
+                                            "evidence_sha256":  "717411efcec7832136ff036be5ceae010d40754f5dbc4e42a5052410a5e97130",
+                                            "status":  "PASS_RETAINED_HISTORICAL_REFERENCE_VERIFIED"
+                                        },
+                                        {
+                                            "retained_document":  "docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V133.md",
+                                            "retained_document_sha256":  "105a600ce1e83f5b16359fd4bdc7f2677d7a7be2243b3554f9f9a9b12fcf83a7",
+                                            "evidence_path":  "artifacts/tests/c11e/e6_l4_attempt5_qimage_recovery_v6_package_closure_v1_install/QIMGCLSV1INST_20261124T182421Z_F713FD5E/C11E_E6_L4_ATTEMPT5_QIMAGE_RECOVERY_V6_PACKAGE_CLOSURE_V1_INSTALL_RECEIPT.json",
+                                            "evidence_line":  46,
+                                            "matched_literal":  "C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V133.md",
+                                            "matched_line_text":  "                      \"path\":  \"docs/current/e/C11E_E6_SMOKE18_EXECUTION_ROADMAP_20261124_V133.md\",",
+                                            "evidence_bytes":  5744,
+                                            "evidence_sha256":  "717411efcec7832136ff036be5ceae010d40754f5dbc4e42a5052410a5e97130",
+                                            "status":  "PASS_RETAINED_HISTORICAL_REFERENCE_VERIFIED"
+                                        },
+                                        {
+                                            "retained_document":  "docs/master-prompts/C11E_FIRST_PROMPT_20261124_V123.md",
+                                            "retained_document_sha256":  "1b81a9b79c2d80a8cd7cf17e45ac2b049f1e113247a29be4bdbadb7c449ff2f3",
+                                            "evidence_path":  "artifacts/tests/c11e/e6_l4_attempt5_qimage_recovery_v6_package_closure_v1_install/QIMGCLSV1INST_20261124T182421Z_F713FD5E/C11E_E6_L4_ATTEMPT5_QIMAGE_RECOVERY_V6_PACKAGE_CLOSURE_V1_INSTALL_RECEIPT.json",
+                                            "evidence_line":  61,
+                                            "matched_literal":  "C11E_FIRST_PROMPT_20261124_V123.md",
+                                            "matched_line_text":  "                      \"path\":  \"docs/master-prompts/C11E_FIRST_PROMPT_20261124_V123.md\",",
+                                            "evidence_bytes":  5744,
+                                            "evidence_sha256":  "717411efcec7832136ff036be5ceae010d40754f5dbc4e42a5052410a5e97130",
+                                            "status":  "PASS_RETAINED_HISTORICAL_REFERENCE_VERIFIED"
+                                        },
+                                        {
+                                            "retained_document":  "docs/master-prompts/C11E_MASTER_HANDOVER_20261124_V33.md",
+                                            "retained_document_sha256":  "42583e1656f56124aadc068b0213b8baf646267eab22d0092a7201317f5943d3",
+                                            "evidence_path":  "artifacts/tests/c11e/e6_l4_attempt5_qimage_recovery_v6_package_closure_v1_install/QIMGCLSV1INST_20261124T182421Z_F713FD5E/C11E_E6_L4_ATTEMPT5_QIMAGE_RECOVERY_V6_PACKAGE_CLOSURE_V1_INSTALL_RECEIPT.json",
+                                            "evidence_line":  66,
+                                            "matched_literal":  "C11E_MASTER_HANDOVER_20261124_V33.md",
+                                            "matched_line_text":  "                      \"path\":  \"docs/master-prompts/C11E_MASTER_HANDOVER_20261124_V33.md\",",
+                                            "evidence_bytes":  5744,
+                                            "evidence_sha256":  "717411efcec7832136ff036be5ceae010d40754f5dbc4e42a5052410a5e97130",
+                                            "status":  "PASS_RETAINED_HISTORICAL_REFERENCE_VERIFIED"
+                                        },
+                                        {
+                                            "retained_document":  "docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261124_V233.md",
+                                            "retained_document_sha256":  "3a2993c7edfe45ec280a5a274342204ba526a58b243154daff8f9a1ab1777a15",
+                                            "evidence_path":  "artifacts/tests/c11e/e6_l4_attempt5_qimage_recovery_v6_package_closure_v1_install/QIMGCLSV1INST_20261124T182421Z_F713FD5E/C11E_E6_L4_ATTEMPT5_QIMAGE_RECOVERY_V6_PACKAGE_CLOSURE_V1_INSTALL_RECEIPT.json",
+                                            "evidence_line":  71,
+                                            "matched_literal":  "C11E_NEXT_WINDOW_START_PROMPT_20261124_V233.md",
+                                            "matched_line_text":  "                      \"path\":  \"docs/master-prompts/C11E_NEXT_WINDOW_START_PROMPT_20261124_V233.md\",",
+                                            "evidence_bytes":  5744,
+                                            "evidence_sha256":  "717411efcec7832136ff036be5ceae010d40754f5dbc4e42a5052410a5e97130",
+                                            "status":  "PASS_RETAINED_HISTORICAL_REFERENCE_VERIFIED"
+                                        }
+                                    ],
+    "long_path_scan":  "WINDOWS_EXTENDED_LENGTH_PATH_IO_USED_FOR_TEXT_REFERENCES",
+    "generated_outputs":  [
+                              "docs/current/e/C11DE_DOCUMENTATION_REORGANIZATION_MAP_20261129_V3.json",
+                              "docs/current/e/C11DE_DOCUMENTATION_REORGANIZATION_MAP_20261129_V3.md",
+                              "docs/current/e/C11DE_DOCUMENTATION_CATALOG_20261129_V3.json",
+                              "docs/current/e/C11DE_DOCUMENTATION_CATALOG_20261129_V3.md"
+                          ],
+    "no_files_deleted":  true,
+    "no_overwrite":  true
+}

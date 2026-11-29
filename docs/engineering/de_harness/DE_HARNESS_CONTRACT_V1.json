@@ -1,0 +1,92 @@
+{
+  "schema": "C11DE-MANDATORY-ENGINEERING-HARNESS-V1",
+  "status": "ACTIVE_PROCESS_GATE",
+  "created_date": "2026-11-29",
+  "scope": [
+    "C11-D",
+    "C11-E",
+    "shared D+E"
+  ],
+  "entrypoint": "docs/engineering/de_harness/00_START_HERE.md",
+  "required_reading": [
+    "docs/engineering/de_harness/01_MANDATORY_ITERATION_GATE.md",
+    "docs/engineering/de_harness/02_POWERSHELL_51_RULES.md",
+    "docs/engineering/de_harness/03_OVERLAY_AND_INSTALLER_STANDARD.md",
+    "docs/engineering/de_harness/04_HASH_PATH_AND_EVIDENCE_RULES.md",
+    "docs/engineering/de_harness/05_CODE_TESTING_AND_RUNTIME_GOVERNANCE.md",
+    "docs/engineering/de_harness/06_INCIDENT_LESSONS_REGISTER.md"
+  ],
+  "mandatory_for_task_types": [
+    "DOCS_ONLY",
+    "ADD_ONLY_OVERLAY",
+    "REPLACE_EXACT_OVERLAY",
+    "SOURCE_CODE_CHANGE",
+    "AUDIT_ONLY",
+    "RUNTIME_EXECUTION"
+  ],
+  "mandatory_records": {
+    "iteration_record": "docs/engineering/de_harness/07_ITERATION_COMPLIANCE_RECORD_TEMPLATE.md",
+    "overlay_json_record": "docs/engineering/de_harness/08_OVERLAY_COMPLIANCE_RECORD_TEMPLATE.json",
+    "must_be_completed": true,
+    "blank_fields_are_failure": true
+  },
+  "protected_anchors": {
+    "release/C11C_FREEZE_PACKAGE_MANIFEST.json": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "AGENTS.md": "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+    ".continue/rules/CONTINUE.md": "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728"
+  },
+  "defaults": {
+    "powershell": "Windows PowerShell 5.1",
+    "git_checks": "SKIPPED",
+    "commits": "OPERATOR_MANAGED",
+    "source_file_pins": "ENFORCED",
+    "max_operational_path_chars": 220,
+    "overlay_default": "ADD_ONLY",
+    "installer_staging": "REQUIRED_BEFORE_CHECKOUT_WRITES",
+    "installer_rehearsal_passes": 2,
+    "rollback_negative_control": "REQUIRED",
+    "renderer": "OFF_BY_DEFAULT",
+    "media_creation": "OFF_BY_DEFAULT",
+    "release_authority": "NONE_UNLESS_CURRENT_AUTHORITY_AND_EXPLICIT_APPROVAL_SAY_OTHERWISE"
+  },
+  "pass_predicate": [
+    "current_authority_resolved",
+    "active_checkout_and_snapshot_identity_recorded",
+    "protected_anchors_pre_and_post_verified",
+    "exact_change_allowlist_recorded",
+    "all_applicable_power_shell_ast_and_process_checks_passed",
+    "all_applicable_tests_have_real_exit_codes_and_exact_counts",
+    "all_package_paths_and_hashes_verified",
+    "preflight_and_two_pass_isolated_rehearsal_passed_when_installer_applies",
+    "failure_injected_rollback_proven_when_transactional_installer_applies",
+    "receipt_and_postimages_verified",
+    "no_unapproved_files_changed",
+    "governance_state_unchanged_or_separately_authorized"
+  ],
+  "stop_conditions": [
+    "protected_anchor_hash_mismatch",
+    "zip_or_sidecar_mismatch",
+    "manifest_or_member_inventory_mismatch",
+    "unknown_or_divergent_destination",
+    "reparse_point_or_path_containment_failure",
+    "operational_path_over_budget",
+    "source_pin_or_schema_uncertainty",
+    "nonzero_child_exit_or_missing_expected_marker",
+    "missing_or_invalid_receipt",
+    "rollback_ownership_ambiguity",
+    "consumed_one_shot_authorization",
+    "unapproved_renderer_or_media_invocation"
+  ],
+  "enforcement_note": "This V1 is a mandatory documented process gate. It does not claim an automated CI hook or automatic PowerShell enforcement has been installed.",
+  "baseline_snapshot": {
+    "filename": "ChallengeEngineV01_STATELESS_AI_WORK_20261129_131325_448_7348e0b3.zip",
+    "sha256": "befae503298ddd01678e85290be68307152bf146a721e844ba4744a5d5789065",
+    "bytes": 70709029,
+    "source_files_scanned": 43989,
+    "included_files": 29440,
+    "path_limit_skip_count": 214,
+    "scoped_media_inventory_only_count": 8673,
+    "representative_media_samples": 6
+  }
+}
