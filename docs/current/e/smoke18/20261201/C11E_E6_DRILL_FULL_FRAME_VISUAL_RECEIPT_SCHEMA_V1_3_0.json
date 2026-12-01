@@ -1,0 +1,60 @@
+{
+  "schema": "C11E-E6-DRILL-FULL-FRAME-VISUAL-READBACK-RECEIPT-V1_3_0",
+  "status": "PASS_6_ROW_4380_FRAME_FULL_IN_MEMORY_QIMAGE_COMPOSITION_TEST_ONLY",
+  "required_report_fields": [
+    "run_id",
+    "created_utc",
+    "source_evidence",
+    "toolchain",
+    "counts",
+    "rows",
+    "source_component_checks_pre",
+    "source_component_checks_post",
+    "source_anchor_pins_pre",
+    "source_anchor_pins_post",
+    "ledger_video_metadata",
+    "execution_boundary"
+  ],
+  "expected_counts": {
+    "drill_rows": 6,
+    "native_mp4_sources": 6,
+    "frames_decoded": 4380,
+    "qimages_composed_in_memory": 4380,
+    "pre_roll_frames": 540,
+    "game_frames": 3300,
+    "end_cta_frames": 540,
+    "d_family_title_frames": 3840,
+    "subtitle_frames": 3300,
+    "call_to_action_frames": 3300,
+    "source_components_rehashed_pre": 30,
+    "source_components_rehashed_post": 30,
+    "source_anchor_pins_pre": 11,
+    "source_anchor_pins_post": 11
+  },
+  "row_timebases": {
+    "E6-DR-01": {"total": 810, "pre_roll": 90, "game": 630, "end_cta": 90},
+    "E6-DR-02": {"total": 690, "pre_roll": 90, "game": 510, "end_cta": 90},
+    "E6-DR-03": {"total": 690, "pre_roll": 90, "game": 510, "end_cta": 90},
+    "E6-DR-04": {"total": 690, "pre_roll": 90, "game": 510, "end_cta": 90},
+    "E6-DR-05": {"total": 810, "pre_roll": 90, "game": 630, "end_cta": 90},
+    "E6-DR-06": {"total": 690, "pre_roll": 90, "game": 510, "end_cta": 90}
+  },
+  "required_upstream_evidence": {
+    "plan_run_id": "DRILLE6PLAN_20261201T194427Z_6E0D0E1D",
+    "plan_report_sha256": "07a5e5f19f6fd5bfd3e7cda306668a77c9a8ce212892e7e7f376c593190e03a4",
+    "plan_receipt_sha256": "6d00285750ed98787a1268899ecb7fe25cab2026801973194e716fcf0a46152",
+    "sampled_visual_run_id": "DRILLE6VISUALTEST_20261201T195905Z_AB887645",
+    "sampled_visual_report_sha256": "87349be6328fcd1f72c5f79bb50543cb707cedec9031a25c918f26c1564c7699",
+    "sampled_visual_receipt_sha256": "2328861efba7f4b5ed216fc5811806103b20871dd0d5f3fcb1518fdd2deb0f3a",
+    "audio_readback_run_id": "DRILLE6AUDIOREADBACK_20261201T205003Z_7E27E463",
+    "audio_readback_report_sha256": "63f1b488a2563398ced1e447b711d6824e5b6c50020afeb381752693ed27d757",
+    "audio_readback_receipt_sha256": "9c035c98807b29b04649c530f5941a331b40bfae9385b1cbd476ab8843678b16"
+  },
+  "image_contract": {"width": 720, "height": 1280, "format": "RGB24", "write_files": false},
+  "phase_assertions": {
+    "PRE_ROLL": ["D_FAMILY_TITLE_VISIBLE", "NATIVE_BODY_PIXEL_IDENTICAL", "NATIVE_FOOTER_PIXEL_IDENTICAL"],
+    "GAME": ["D_FAMILY_TITLE_VISIBLE", "SUBTITLE_VISIBLE", "CALL_TO_ACTION_VISIBLE", "NATIVE_GAMEPLAY_BODY_PIXEL_IDENTICAL"],
+    "END_CTA": ["C11C_NATIVE_FULL_FRAME_PASSTHROUGH", "D_EDITORIAL_NOT_VISIBLE"]
+  },
+  "governance": {"e6_accepted": "0/18", "g4": "BLOCKED", "g5": "NOT_AUTHORIZED", "release_authority": "NONE"}
+}
