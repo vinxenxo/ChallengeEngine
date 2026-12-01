@@ -1,0 +1,56 @@
+{
+  "schema": "C11E-DRILL-DIRECT-ACTIVE-INSTALL-CONTRACT-V1",
+  "schema_version": "1.1.3",
+  "date": "2026-12-01",
+  "active_project_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "execution_model": "STREAM_DECLARED_ZIP_ENTRIES_DIRECTLY_TO_SINGLE_ACTIVE_CHECKOUT",
+  "full_checkout_copy_allowed": false,
+  "staged_checkout_allowed": false,
+  "checkout_clone_allowed": false,
+  "robocopy_allowed": false,
+  "target_profiles": {
+    "VERIFY": {
+      "writes_to_project_checkout": false,
+      "writes_external_receipt": true,
+      "allowed_target": "exact active checkout read-only"
+    },
+    "ACTIVE_CHECKOUT": {
+      "root_exact_match_required": true,
+      "expected_active_root_parameter_required": true,
+      "external_preflight_receipt_schema": "C11E-ACTIVE-INSTALL-DIRECT-PREFLIGHT-RECEIPT-V1",
+      "preflight_receipt_is_authorization": false,
+      "apply_approval_template": "AUTHORIZE_C11E_DRILL_ADAPTER_DIRECT_ACTIVE_ADD_ONLY_V1|<archive_sha256>|<active_project_root>|<preflight_receipt_sha256>",
+      "rollback_approval_template": "AUTHORIZE_C11E_DRILL_ADAPTER_DIRECT_ACTIVE_ROLLBACK_V1|<install_receipt_sha256>|<active_project_root>",
+      "write_target": "primary active checkout only",
+      "operation": "ADD_ONLY",
+      "status": "NOT_AUTHORIZED_NOT_EXECUTED"
+    }
+  },
+  "preflight_receipt_requirements": [
+    "exact_archive_sha256_and_sidecar",
+    "exact_active_project_root",
+    "native_powershell_5_1",
+    "exact_archive_member_inventory_and_hashes",
+    "nine_protected_source_pins",
+    "21_destination_preimages",
+    "no_divergent_collisions",
+    "220_character_destination_and_temp_path_budget",
+    "project_checkout_mutated_false",
+    "full_checkout_copy_performed_false",
+    "staged_checkout_created_false"
+  ],
+  "rollback_policy": "REMOVE_ONLY_RECEIPT_OWNED_POSTIMAGES_WHEN_EXACT_SHA_MATCHES_AND_ONLY_EMPTY_RECEIPT_OWNED_DIRECTORIES",
+  "v1_0_1_receipt_reusable": false,
+  "v1_1_2_clone_helper_reusable": false,
+  "package_build_issues_active_authorization": false,
+  "adapter_mode": "plan-only",
+  "e6_accepted": "0/18",
+  "release_authority": "NONE",
+  "candidate_package": "C11E_SMOKE18_DRILL_E6_ADAPTER_OVERLAY_V1_1_3_20261201.zip",
+  "direct_installer": "C11E_DRILL_E6_ADAPTER_DIRECT_CHECKOUT_INSTALLER_V1_1_3_20261201.ps1",
+  "supersedes": [
+    "V1.1.2 full-checkout-copy external helper",
+    "V1.1.1 staged rollback failure path"
+  ],
+  "v1_1_2_failure": "ISOLATED_CHECKOUT_COPY_FAILED: ROBOCOPY_EXIT_9"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "C11E-DRILL-DIRECT-ACTIVE-INSTALL-CONTRACT-V1",
+  "package_id": "C11E_SMOKE18_AUDIO_SOURCE_READBACK_OVERLAY_V1_2_0_20261201",
+  "full_checkout_copy_allowed": false,
+  "staged_checkout_allowed": false,
+  "checkout_clone_allowed": false,
+  "robocopy_allowed": false,
+  "active_checkout": {
+    "target_profile": "ACTIVE_CHECKOUT_DIRECT",
+    "root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "requires_expected_active_root_exact_match": true,
+    "requires_direct_read_only_preflight_receipt_and_sidecar": true,
+    "approval_template": "AUTHORIZE_C11E_SMOKE18_DRILL_AUDIO_READBACK_DIRECT_ACTIVE_ADD_ONLY_V1_2_0|<archive_sha256>|C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS|<preflight_receipt_sha256>",
+    "rollback_template": "AUTHORIZE_C11E_SMOKE18_DRILL_AUDIO_READBACK_DIRECT_ACTIVE_ROLLBACK_V1_2_0|<install_receipt_sha256>|C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS"
+  },
+  "direct_preflight": {
+    "schema": "C11E-ACTIVE-INSTALL-DIRECT-PREFLIGHT-RECEIPT-V1",
+    "status": "PASS_DIRECT_ACTIVE_CHECKOUT_READ_ONLY_PREFLIGHT",
+    "writes_project_checkout": false,
+    "writes_only_external_receipt": true,
+    "required_protected_source_pins": 9,
+    "required_payload_destinations": 15
+  },
+  "external_preflight_receipt_is_authorization": false,
+  "installer_member": "C11E_SMOKE18_AUDIO_SOURCE_READBACK_DIRECT_INSTALLER_V1_2_0_20261201.ps1",
+  "payload_destinations": 15,
+  "max_path_chars": 220
+}

@@ -1,0 +1,573 @@
+{
+  "schema": "C11E-E6-SMOKE18-DRILL-SOURCE-BINDINGS-V1",
+  "created_date": "2026-11-30",
+  "purpose": "Read-only compact binding extract from the operator-supplied V3 row ledger; not an executable manifest or authorization.",
+  "authority": {
+    "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "snapshot_archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261129_193035_337_3ca96eb0.zip",
+    "snapshot_sha256": "ea2ee4ccf56ddb420a78de16c66fa8d648d5157f7cec21418ff5bd29c32bef83",
+    "matrix_v4_candidate_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+    "matrix_v4_root_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "matrix_state": "CANDIDATE_NOT_FROZEN",
+    "source_ledger_path": "SMOKE18_ROW_RECONCILIATION_AUDIT_ONLY_20261130_V3.json",
+    "source_ledger_sha256": "ecad8349a82d754e5a7fe47aba19900da8e95c1395f7730e416ab1ad7fc8cdb9",
+    "source_ledger_date": "2026-11-30"
+  },
+  "family_fixture": {
+    "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+    "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+    "fixture_id": "E6_EDITORIAL_DRILL_V1",
+    "status": "OPERATOR_SCOPE_APPROVED_TEST_ONLY_COPY_CANDIDATES_PREPARE_ONLY",
+    "copy": {
+      "fixture_id": "E6_EDITORIAL_DRILL_V1",
+      "title": "E6 · DRILL EN PRUEBA",
+      "subtitle": "CONTROL DE SERIES EN PRUEBA",
+      "call_to_action": "INICIAR SERIE",
+      "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+      "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+    }
+  },
+  "revalidation_disposition": {
+    "native_gameplay_mp4": "6/6_OPERATOR_REPORTED_LIVE_PATH_SIZE_SHA_PASS_ON_2026_11_30",
+    "family_music_wav": "18/18_OPERATOR_REPORTED_LIVE_PATH_SIZE_SHA_PASS_ON_2026_11_30",
+    "E4C_receipt": "6/6_PASS",
+    "aggregate": "30/30_PASS",
+    "reuse_scope": "NATIVE_COMPONENTS_ONLY",
+    "must_rehash_before_future_execution": true
+  },
+  "rows": [
+    {
+      "row_id": "E6-DR-01",
+      "family": "visual_drill",
+      "selector": "tracking",
+      "tier": 2,
+      "gameplay_seed": 12345,
+      "music_profile_id": "FLOWING_VECTOR",
+      "music_profile_source": {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 27,
+        "total_frames": 810,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        }
+      },
+      "native_gameplay_mp4": {
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "bytes": 1186767,
+        "sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "expected_stream": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 810,
+          "pixel_format": "yuvj420p",
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "audio_streams": 0
+        }
+      },
+      "family_music_wav": {
+        "A": {
+          "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_A_seed_840001.wav",
+          "bytes": 4762844,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_B_repeat_seed_840001.wav",
+          "bytes": 4762844,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_C_changed_seed_840002.wav",
+          "bytes": 4762844,
+          "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "bytes": 83131,
+        "sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+        "source_pin_count": 91,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_pre_post_equal": true
+      },
+      "matrix_v4_candidate_row_identity_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+      "source_revalidation_2026_11_30": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "reusable_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY; NOT_E6_FINAL_OUTPUT",
+      "execution_authority": "NONE"
+    },
+    {
+      "row_id": "E6-DR-02",
+      "family": "visual_drill",
+      "selector": "pursuit",
+      "tier": 1,
+      "gameplay_seed": 12345,
+      "music_profile_id": "ORGANIC_BLOOM",
+      "music_profile_source": {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "total_frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "native_gameplay_mp4": {
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "bytes": 1303237,
+        "sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "expected_stream": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 690,
+          "pixel_format": "yuvj420p",
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "audio_streams": 0
+        }
+      },
+      "family_music_wav": {
+        "A": {
+          "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_A_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_B_repeat_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_C_changed_seed_840002.wav",
+          "bytes": 4057244,
+          "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "bytes": 83156,
+        "sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+        "source_pin_count": 91,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_pre_post_equal": true
+      },
+      "matrix_v4_candidate_row_identity_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+      "source_revalidation_2026_11_30": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "reusable_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY; NOT_E6_FINAL_OUTPUT",
+      "execution_authority": "NONE"
+    },
+    {
+      "row_id": "E6-DR-03",
+      "family": "visual_drill",
+      "selector": "saccade",
+      "tier": 1,
+      "gameplay_seed": 12345,
+      "music_profile_id": "CIRCUIT_PULSE",
+      "music_profile_source": {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "total_frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "native_gameplay_mp4": {
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "bytes": 567777,
+        "sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "expected_stream": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 690,
+          "pixel_format": "yuvj420p",
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "audio_streams": 0
+        }
+      },
+      "family_music_wav": {
+        "A": {
+          "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_A_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_B_repeat_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_C_changed_seed_840002.wav",
+          "bytes": 4057244,
+          "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "bytes": 83133,
+        "sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+        "source_pin_count": 91,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_pre_post_equal": true
+      },
+      "matrix_v4_candidate_row_identity_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+      "source_revalidation_2026_11_30": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "reusable_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY; NOT_E6_FINAL_OUTPUT",
+      "execution_authority": "NONE"
+    },
+    {
+      "row_id": "E6-DR-04",
+      "family": "visual_drill",
+      "selector": "peripheral_scan",
+      "tier": 1,
+      "gameplay_seed": 12345,
+      "music_profile_id": "ORBITAL_RITUAL",
+      "music_profile_source": {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "total_frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "native_gameplay_mp4": {
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "bytes": 597310,
+        "sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "expected_stream": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 690,
+          "pixel_format": "yuvj420p",
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "audio_streams": 0
+        }
+      },
+      "family_music_wav": {
+        "A": {
+          "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_A_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_B_repeat_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_C_changed_seed_840002.wav",
+          "bytes": 4057244,
+          "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "bytes": 83256,
+        "sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+        "source_pin_count": 91,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_pre_post_equal": true
+      },
+      "matrix_v4_candidate_row_identity_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+      "source_revalidation_2026_11_30": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "reusable_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY; NOT_E6_FINAL_OUTPUT",
+      "execution_authority": "NONE"
+    },
+    {
+      "row_id": "E6-DR-05",
+      "family": "visual_drill",
+      "selector": "tracking",
+      "tier": 5,
+      "gameplay_seed": 12345,
+      "music_profile_id": "FLOWING_VECTOR",
+      "music_profile_source": {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 27,
+        "total_frames": 810,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        }
+      },
+      "native_gameplay_mp4": {
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "bytes": 1294684,
+        "sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "expected_stream": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 810,
+          "pixel_format": "yuvj420p",
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "audio_streams": 0
+        }
+      },
+      "family_music_wav": {
+        "A": {
+          "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_A_seed_840001.wav",
+          "bytes": 4762844,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_B_repeat_seed_840001.wav",
+          "bytes": 4762844,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_C_changed_seed_840002.wav",
+          "bytes": 4762844,
+          "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "bytes": 83132,
+        "sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+        "source_pin_count": 91,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_pre_post_equal": true
+      },
+      "matrix_v4_candidate_row_identity_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+      "source_revalidation_2026_11_30": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "reusable_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY; NOT_E6_FINAL_OUTPUT",
+      "execution_authority": "NONE"
+    },
+    {
+      "row_id": "E6-DR-06",
+      "family": "visual_drill",
+      "selector": "peripheral_scan",
+      "tier": 5,
+      "gameplay_seed": 12345,
+      "music_profile_id": "ORBITAL_RITUAL",
+      "music_profile_source": {
+        "path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+      },
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "total_frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "native_gameplay_mp4": {
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "bytes": 602821,
+        "sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "expected_stream": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 690,
+          "pixel_format": "yuvj420p",
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "audio_streams": 0
+        }
+      },
+      "family_music_wav": {
+        "A": {
+          "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_A_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_B_repeat_seed_840001.wav",
+          "bytes": 4057244,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_C_changed_seed_840002.wav",
+          "bytes": 4057244,
+          "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "bytes": 83256,
+        "sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+        "source_pin_count": 91,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_pre_post_equal": true
+      },
+      "matrix_v4_candidate_row_identity_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+      "source_revalidation_2026_11_30": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "reusable_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY; NOT_E6_FINAL_OUTPUT",
+      "execution_authority": "NONE"
+    }
+  ],
+  "aggregate": {
+    "row_count": 6,
+    "native_gameplay_mp4_count": 6,
+    "family_music_wav_count": 18,
+    "E4C_receipt_count": 6,
+    "total_source_components": 30,
+    "total_source_frames": 4380,
+    "silent_D_compositions_planned": 6,
+    "final_A_B_C_A_V_outputs_planned": 18
+  },
+  "constraints": [
+    "Do not rerender gameplay or regenerate music.",
+    "Do not treat historical E4C final MP4s as E6 final outputs.",
+    "Do not change canonical definitions, E1 intents, historical E4C receipts, source MP4s or WAVs.",
+    "The candidate row identity hashes do not freeze Matrix V4 and do not grant E6 acceptance.",
+    "No media, FFmpeg, FFprobe, audio, mux, renderer or dispatch is authorized by this document."
+  ]
+}

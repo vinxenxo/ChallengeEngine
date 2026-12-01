@@ -1,0 +1,471 @@
+{
+  "composition_plan": {
+    "approval": {
+      "composition_proposal_sha256": "700447531e299be44d119c52caa44ee797ec00fbad6a0d7a08ad5bbeff82b5e2",
+      "decision_record_sha256": "bceef9a22c27447ccbef5487339c25626e4cb4c5d32509809b832411655914e8",
+      "editorial_family_title_amendment_sha256": "1d0d5393368ca1e1ecb867059314e28463205fffc81e8af902909896e0ac7331",
+      "editorial_role_style_amendment_sha256": "9d1a47ff9752e5fb60d8c4c474c47033b82f8f2c095ab6e28e43143a9ff92fd2",
+      "status": "USER_DIRECTED_V2_D_OWNED_CONTRACT_ONLY",
+      "timebase_proposal_sha256": "44ab3b0fa09a6f7d42cd8cf2f1122cada6cbffe16a7a6b53c2af5e88d5daddc8"
+    },
+    "e6_overlay_binding": {
+      "base_e4c_plan_sha256": "79595391457f4a4aa1d9f2877d422e8a39a1db214df5b080a991e67cbe1f40d8",
+      "e1_intent_sha256": "e4623febf02d001c4339c3e93f6acff1df6ee3c509a0d30091d1b794c61ddedd",
+      "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+      "fixture_copy_status": "BOUND_IN_DERIVED_PLAN_ONLY_VISUAL_CONSUMPTION_NOT_PROVEN",
+      "fixture_id": "E6_EDITORIAL_DRILL_V1",
+      "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+      "historical_e4c_visible_fields_provenance": {
+        "call_to_action": "Mantén la mirada en el objetivo",
+        "subtitle": "Sigue el objetivo con precisión",
+        "title": "SEGUIMIENTO VISUAL · NIVEL 2"
+      },
+      "matrix_v4_candidate_row_identity_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+      "matrix_v4_candidate_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "matrix_v4_root_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+      "mode": "PLAN_ONLY_TEST_ONLY_NOT_RENDERED",
+      "native_end_cta_authority": "C11C_NATIVE_FULL_FRAME_PASSTHROUGH",
+      "native_gameplay_mp4_sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+      "row_id": "E6-DR-01",
+      "schema": "C11E-E6-DRILL-EDITORIAL-PLAN-BINDING-V1",
+      "source_bindings_sha256": "915209820af9acce89afeecb9c17f7625b36c156f966e84dece454a9e25923fe",
+      "v3_ledger_sha256": "ecad8349a82d754e5a7fe47aba19900da8e95c1395f7730e416ab1ad7fc8cdb9"
+    },
+    "family_music": {
+      "d3_v5_invoked": false,
+      "gameplay_seed_field": "request.seed",
+      "music_seed_field": "request.music_seed",
+      "profile_id": "FLOWING_VECTOR",
+      "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4"
+    },
+    "geometry": {
+      "background_rgb_hex": "05070B",
+      "body_rect": {
+        "height": 896,
+        "width": 720,
+        "x": 0,
+        "y": 192
+      },
+      "canvas": {
+        "aspect_ratio": "9:16",
+        "height": 1280,
+        "width": 720,
+        "x": 0,
+        "y": 0
+      },
+      "delivery_profile_id": "REVIEW_720",
+      "editorial_text_blocks": {
+        "call_to_action": {
+          "font": "NotoSansMono-Regular",
+          "font_size_px": 15,
+          "height": 66,
+          "line_height_px": 22,
+          "max_chars_per_line_conservative": 71,
+          "max_lines": 3,
+          "region": "BOTTOM_BAND",
+          "width": 648,
+          "x": 36,
+          "y": 1151
+        },
+        "subtitle": {
+          "font": "Inter-Bold",
+          "font_size_px": 15,
+          "height": 92,
+          "line_height_px": 19,
+          "max_chars_per_line_conservative": 41,
+          "max_lines": 4,
+          "region": "TOP_BAND",
+          "width": 648,
+          "x": 36,
+          "y": 100
+        },
+        "title": {
+          "font": "Inter-Bold",
+          "font_size_px": 15,
+          "height": 92,
+          "line_height_px": 19,
+          "max_chars_per_line_conservative": 41,
+          "max_lines": 4,
+          "region": "TOP_BAND",
+          "width": 648,
+          "x": 36,
+          "y": 0
+        }
+      },
+      "footer_rect": {
+        "height": 192,
+        "width": 720,
+        "x": 0,
+        "y": 1088
+      },
+      "header_rect": {
+        "height": 192,
+        "width": 720,
+        "x": 0,
+        "y": 0
+      },
+      "line_break_policy": "D_OWNED_LAYOUT_BREAKS_ONLY_SOURCE_EDITORIAL_VALUE_AND_HASH_UNCHANGED",
+      "overflow_policy": "NO_TRUNCATION_NO_ELLIPSIS_FAIL_CLOSED_IF_FONT_COVERAGE_OR_LAYOUT_CAPACITY_IS_NOT_PROVEN",
+      "source_frame_transform": {
+        "aspect_ratio_preserved": true,
+        "excluded_native_regions": [
+          "header_rect",
+          "footer_rect"
+        ],
+        "interpolation": false,
+        "mode": "PIXEL_EXACT_BODY_CROP",
+        "native_body_pixel_identity_required": true,
+        "nonuniform_stretch": false,
+        "resampling": false,
+        "scale": 1.0,
+        "source_frame_count_mutation": false,
+        "source_frame_index_mapping": "IDENTITY",
+        "source_frame_order": "IDENTITY",
+        "temporal_resampling": false
+      },
+      "source_frame_viewport": {
+        "height": 896,
+        "width": 720,
+        "x": 0,
+        "y": 192
+      },
+      "source_geometry_authority": {
+        "body_ratio": 0.7,
+        "bytes": 8837,
+        "footer_ratio": 0.15,
+        "function": "get_social_regions",
+        "header_ratio": 0.15,
+        "logical_source_canvas": {
+          "height": 960,
+          "width": 540
+        },
+        "path": "core/presentation/PresentationProfile.gd",
+        "pixel_scale": 1.3333333333333333,
+        "semantic_note": "get_social_regions is full-width social geometry; get_composition_geometry is safe-area compatibility geometry and is not used as the Drill body viewport.",
+        "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+      }
+    },
+    "governance": {
+      "audio_generated": false,
+      "c11c_source_mutation": false,
+      "d4_8": "BLOCKED",
+      "d9_10": "PREPARE_ONLY",
+      "ffmpeg_invoked": false,
+      "godot_invoked": false,
+      "media_created": false,
+      "release_authority": "NONE",
+      "renderer_activation": false,
+      "renderer_dispatch_invoked": false,
+      "renderer_native_input_emitted": false
+    },
+    "intent_identity": {
+      "editorial_hash": "12ba02690f50c18f8eede7322f0ac9b28a6d2157228c06f509ee453a7f2fe075",
+      "intent_sha256": "e4623febf02d001c4339c3e93f6acff1df6ee3c509a0d30091d1b794c61ddedd",
+      "plan_hash": "d4303ac486d45ea425900f1f705b7678ed65c45cbe389eeeb448e9a04748de37",
+      "request_hash": "976d907e69ed4b4f3a55286be08cd88daaac70f13ea45787cea37d2d1f9a3064",
+      "request_id": "E4C-TRK-T2-6239dd21"
+    },
+    "native_phase_ownership": {
+      "d_may_override_native_end_cta": false,
+      "native_end_cta_header_authoritative": true,
+      "source_phase_contract_sha256": "7ccebe7547939ef41c996dfca950df314506a5d27b983ff6600b3c0c8ad1ac00"
+    },
+    "plan_sha256": "1dc6221300d961c006752fbb3735fcf2cbf85f4de61fa13c7f15bc86c4ef86d3",
+    "schema": "C11E-E4C-DRILL-VISUAL-COMPOSITION-PLAN-V2",
+    "selection": {
+      "content_type": "visual_drills",
+      "family_id": "tracking",
+      "variant_id": "tier-2"
+    },
+    "source_pins": {
+      "assets/fonts/Inter-Bold.otf": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d",
+      "assets/fonts/NotoSansMono-Regular.ttf": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f",
+      "c11c_editorial_layer": {
+        "path": "core/presentation/C11CVisualEditorialLayer.gd",
+        "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+      },
+      "c11c_phase_source_pins": [
+        {
+          "bytes": 1219,
+          "path": "core/presentation/CountdownPresentationLogic.gd",
+          "sha256": "b163ea114cc48af2dfd957ee92d00d524ea5b96b5966850f5ca8d6e5ec933379"
+        },
+        {
+          "bytes": 1899,
+          "path": "core/presentation/VisualDrillPresentationPhaseLogic.gd",
+          "sha256": "6555d08ac3c0098b20a57e924b0c4ff2df006a23fa00a81b254fa5ebd5bb2494"
+        },
+        {
+          "bytes": 11830,
+          "path": "core/presentation/VisualDrillPresentationBinder.gd",
+          "sha256": "cb6acc408252b8b794177d8f5923a3b151646eebdfd1efe9a30fdd6221de82c0"
+        },
+        {
+          "bytes": 13876,
+          "path": "core/presentation/rendering/VisualContentPlayer.gd",
+          "sha256": "58d86d56ebd7507c9e800c83010103b9be12f1b5dca9356da61ca623e4cf0145"
+        },
+        {
+          "bytes": 19047,
+          "path": "core/presentation/C11CVisualEditorialLayer.gd",
+          "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+        },
+        {
+          "bytes": 8981,
+          "path": "core/presentation/PresentationUI.gd",
+          "sha256": "a55fea5a4525ea247144a4da88242f4ac602c3a014f7d02b50d032ce99224730"
+        },
+        {
+          "bytes": 1742,
+          "path": "core/presentation/SocialUIBinder.gd",
+          "sha256": "b15a062bf327d0c2bbc4ead0e877914f912528cc56e388df20dd84eb89863a3c"
+        },
+        {
+          "bytes": 2087,
+          "path": "core/presentation/UnifiedSocialFrame.gd",
+          "sha256": "d80c07103f56a2abfe34be60547285e61b0d03b50a5ed93c3c72d4241f6585ba"
+        },
+        {
+          "bytes": 17066,
+          "path": "c11c-suite/c11c-producer/run_visual_drill_production.ps1",
+          "sha256": "ad6a7f0a6ce87804363810123f76ff0765b1582426cb2c8f69f6864ec3a0c808"
+        },
+        {
+          "bytes": 6640,
+          "path": "c11c-suite/c11c-producer/C11CVisualDrillProducerEnvelopeGenerator.gd",
+          "sha256": "9e2a2f394db7efce6f646600d0bb8f4ee8488c87a184df1a0fb7f7cdcb9066e9"
+        }
+      ],
+      "c11c_typography": {
+        "path": "core/presentation/C11CVisualTypography.gd",
+        "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+      },
+      "drill_palette_bank": {
+        "path": "tools/prototypes/c11c_common/C11CDrillPaletteBank.gd",
+        "sha256": "757786a6bcc4e819fd43c1c41ea29e8b00dbe3b3f2f5c72fa19776a368b3c8ec"
+      },
+      "editorial_family_title_amendment": {
+        "path": "definitions/c11d/production/C11E_E4C_DRILL_EDITORIAL_FAMILY_TITLE_AMENDMENT_R1_20261114.json",
+        "sha256": "1d0d5393368ca1e1ecb867059314e28463205fffc81e8af902909896e0ac7331"
+      },
+      "editorial_role_style_amendment": {
+        "path": "definitions/c11d/production/C11E_E4C_DRILL_EDITORIAL_ROLE_STYLE_AMENDMENT_R1_20261114.json",
+        "sha256": "9d1a47ff9752e5fb60d8c4c474c47033b82f8f2c095ab6e28e43143a9ff92fd2"
+      },
+      "presentation_profile": {
+        "bytes": 8837,
+        "path": "core/presentation/PresentationProfile.gd",
+        "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+      }
+    },
+    "status": "D_OWNED_V2_SOCIAL_BODY_CONSUMER_READY_FOR_ISOLATED_REQUALIFICATION",
+    "text": {
+      "editorial_role_style_contract": {
+        "game_subtitle_role_block": {
+          "alignment": "CENTER",
+          "color_role": "palette.text_secondary",
+          "font": "Inter-Bold",
+          "font_size_px": 22,
+          "height": 29,
+          "line_height_px": 29,
+          "max_lines": 1,
+          "region": "TOP_BAND",
+          "width": 648,
+          "x": 36,
+          "y": 163
+        },
+        "palette_resolution": {
+          "match_policy": "UNIQUE_NEAREST_PALETTE_WITH_MINIMUM_SEPARATION_OR_FAIL_CLOSED",
+          "maximum_channel_delta": 8,
+          "method": "NEAREST_C11C_FAMILY_PALETTE_BACKGROUND_FROM_NATIVE_GAME_BODY_EDGE_MEDIAN",
+          "minimum_nearest_neighbor_separation": 1,
+          "palette_roles": {
+            "call_to_action": "text_data",
+            "subtitle": "text_secondary"
+          },
+          "sample_x": [
+            8,
+            16,
+            704,
+            712
+          ],
+          "sample_y": [
+            205,
+            300,
+            500,
+            700,
+            900,
+            1000,
+            1080
+          ],
+          "source": "UNMODIFIED_C11C_NATIVE_GAME_FRAME"
+        },
+        "roles": {
+          "call_to_action": {
+            "alignment": "CENTER",
+            "color_role": "palette.text_data",
+            "font": "NotoSansMono-Regular",
+            "font_size_px": 16,
+            "line_height_px": 22,
+            "outline_alpha": 0.78,
+            "outline_color_rgb": [
+              0,
+              0,
+              0
+            ],
+            "outline_width_px": 1,
+            "size_projection": "C11C_FOOTER_FONT_SIZE_16_DELIVERY_PX",
+            "source_role": "C11C_FOOTER",
+            "vertical_alignment": "TOP"
+          },
+          "family_title": {
+            "alignment": "CENTER",
+            "authority": "R6_FAMILY_TITLE_AMENDMENT_R1",
+            "color_rgb": [
+              235,
+              215,
+              161
+            ],
+            "font": "Inter-Bold",
+            "font_size_px": 22,
+            "line_height_px": 29,
+            "outline_width_px": 0
+          },
+          "subtitle": {
+            "alignment": "CENTER",
+            "color_role": "palette.text_secondary",
+            "font": "Inter-Bold",
+            "font_size_px": 22,
+            "line_height_px": 29,
+            "outline_alpha": 0.72,
+            "outline_color_rgb": [
+              0,
+              0,
+              0
+            ],
+            "outline_width_px": 1,
+            "size_projection": "D_720PX_SINGLE_LINE_HEADER_FIT_TO_R6_RESERVED_HEADER_BAND",
+            "source_role": "C11C_HEADER",
+            "vertical_alignment": "BOTTOM"
+          }
+        },
+        "schema": "C11E-E4C-DRILL-EDITORIAL-ROLE-STYLE-CONTRACT-V1",
+        "scope": {
+          "c11c_source_mutation": false,
+          "d_owned_consumer_only": true,
+          "end_cta_full_frame_passthrough_required": true,
+          "game_body_pixel_identity_required": true,
+          "native_frame_mutation": false,
+          "pre_roll_body_and_footer_passthrough_required": true,
+          "production_dispatch": false,
+          "release_authority": "NONE",
+          "renderer_activation": false
+        },
+        "style_authority": {
+          "drill_palette_bank": {
+            "path": "tools/prototypes/c11c_common/C11CDrillPaletteBank.gd",
+            "sha256": "757786a6bcc4e819fd43c1c41ea29e8b00dbe3b3f2f5c72fa19776a368b3c8ec"
+          },
+          "editorial_layer": {
+            "path": "core/presentation/C11CVisualEditorialLayer.gd",
+            "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+          },
+          "typography_service": {
+            "path": "core/presentation/C11CVisualTypography.gd",
+            "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+          }
+        }
+      },
+      "family_title_style": {
+        "alignment": "CENTER",
+        "animation": "STATIC_NO_ANIMATION_OBSERVED_IN_TRACKING_TIER_1_PRE_ROLL",
+        "color_rgb": [
+          235,
+          215,
+          161
+        ],
+        "font": "Inter-Bold",
+        "font_size_px": 22,
+        "line_height_px": 29,
+        "max_lines": 3,
+        "native_title_mask": {
+          "height": 102,
+          "width": 352,
+          "x": 184,
+          "y": 64
+        },
+        "rect": {
+          "height": 104,
+          "width": 648,
+          "x": 36,
+          "y": 63
+        }
+      },
+      "field_phase_visibility": {
+        "call_to_action": [
+          "GAME"
+        ],
+        "subtitle": [
+          "GAME"
+        ],
+        "title": [
+          "PRE_ROLL",
+          "GAME"
+        ]
+      },
+      "game_subtitle_block": {
+        "alignment": "CENTER",
+        "color_role": "palette.text_secondary",
+        "font": "Inter-Bold",
+        "font_size_px": 22,
+        "height": 29,
+        "line_height_px": 29,
+        "max_lines": 1,
+        "region": "TOP_BAND",
+        "width": 648,
+        "x": 36,
+        "y": 163
+      },
+      "language_metadata_only": "es",
+      "layout_static_for_sequence": true,
+      "phase_visibility": {
+        "DONE": false,
+        "END_CTA": false,
+        "GAME": true,
+        "PRE_ROLL": true
+      },
+      "raw_editorial_preserved": false,
+      "visible_fields": {
+        "call_to_action": "INICIAR SERIE",
+        "subtitle": "CONTROL DE SERIES EN PRUEBA",
+        "title": "E6 · DRILL EN PRUEBA"
+      }
+    },
+    "timebase": {
+      "end_cta_seconds": 3.0,
+      "formula": "final_presentation_frame_index = pre_roll_frames + game_payload_frame_index",
+      "frame_count_order_fps_preserved": true,
+      "pre_roll_seconds": 3.0,
+      "source_fps_is_authoritative": true,
+      "temporal_resampling": false
+    }
+  },
+  "dispatch_invoked": false,
+  "duration_seconds": 27,
+  "fps": 30,
+  "gameplay_seed": 12345,
+  "media_created": false,
+  "music_profile_id": "FLOWING_VECTOR",
+  "phase_frames": {
+    "END_CTA": 90,
+    "GAME": 630,
+    "PRE_ROLL": 90
+  },
+  "release_authority": "NONE",
+  "renderer_input_emitted": false,
+  "row_id": "E6-DR-01",
+  "schema": "C11E-E6-DRILL-DERIVED-COMPOSITION-PLAN-WRAPPER-V1",
+  "selector": "tracking/tier-2",
+  "status": "PLAN_ONLY_TEST_ONLY_NOT_RENDERED",
+  "total_frames": 810
+}

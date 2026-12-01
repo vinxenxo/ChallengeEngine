@@ -1,0 +1,217 @@
+{
+  "authority": {
+    "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "commits": "OPERATOR_MANAGED",
+    "git_checks": "SKIPPED",
+    "release_authority": "NONE",
+    "snapshot_archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261201_110132_595_da4a44a3.zip",
+    "snapshot_sha256": "6803ce37fac589b5586dd41dfbd10ef9b7a1f2bdb043a72673afa7f1fcb1c6c8"
+  },
+  "candidate": {
+    "active_checkout_install": "NOT_AUTHORIZED_NOT_PERFORMED",
+    "adapter_path": "tools/c11d/d9/c11e_e6_smoke18_drill_editorial_consumer_v1.py",
+    "cli_modes": [
+      "plan-only"
+    ],
+    "external_installer_rehearsal": "V1_0_1_PASS_OWN_PACKAGE_ONLY; V1_1_1_BLOCKED_STAGED_ROLLBACK; V1_1_2_BLOCKED_FULL_CHECKOUT_COPY_ROBOCOPY_EXIT_9; V1_1_3_DIRECT_CHECKOUT_VERIFY_PENDING_NATIVE_PS51; ACTIVE_INSTALL_NOT_AUTHORIZED",
+    "native_ps51_ast": "NOT_EXECUTED_BUILD_HOST; V1_1_3_SELF_PARSING_BEFORE_ACTION",
+    "target_plan_only_run": "NOT_RUN",
+    "target_pyside6": "6.11.2",
+    "target_python": "3.13.14",
+    "test_path": "tests/c11d/d9/test_c11e_e6_smoke18_drill_editorial_consumer_v1.py",
+    "unit_tests": {
+      "environment": "Python 3.13.5/Linux",
+      "passed": 11,
+      "status": "PASS",
+      "total": 11
+    }
+  },
+  "component_contract": {
+    "A_B_same_music_seed": 840001,
+    "C_music_seed": 840002,
+    "checks": "30_DISTINCT_COMPONENTS_REHASHED_PRE_AND_POST",
+    "e4c_receipts": 6,
+    "family_music_wav": 18,
+    "native_gameplay_mp4": 6,
+    "reuse_scope": "NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_ONLY_NOT_E6_FINAL_MP4",
+    "rows": 6,
+    "unique_source_components": 30
+  },
+  "date": "2026-11-30",
+  "fixture": {
+    "fixture_id": "E6_EDITORIAL_DRILL_V1",
+    "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+    "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+    "visible_fields": {
+      "call_to_action": "INICIAR SERIE",
+      "subtitle": "CONTROL DE SERIES EN PRUEBA",
+      "title": "E6 · DRILL EN PRUEBA"
+    }
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "matrix_v4": "CANDIDATE_NOT_FROZEN",
+    "media_authorized": false,
+    "release_authority": "NONE",
+    "active_install": "NOT_AUTHORIZED"
+  },
+  "historical_api": {
+    "forbidden": [
+      "build_composition_plan",
+      "E4C full request executor",
+      "compose_frame",
+      "MP4 decode",
+      "subprocess",
+      "renderer",
+      "Godot",
+      "FFmpeg",
+      "FFprobe",
+      "audio generation",
+      "mux",
+      "dispatch"
+    ],
+    "only_builder": "build_composition_plan_for_existing_media",
+    "validator": "validate_plan"
+  },
+  "matrix": {
+    "bytes": 151984,
+    "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+    "root_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "row_identity_recomputation": "19/19_PASS_CANDIDATE_NOT_FROZEN",
+    "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7"
+  },
+  "next_gate": "NATIVE_POWERSHELL_51_SELF_AST_AND_DIRECT_PRIMARY_CHECKOUT_MODE_VERIFY_OF_V1_1_3; REVIEW_DIRECT_PREFLIGHT_RECEIPT; SEPARATE_OPERATOR_APPROVAL_REQUIRED_FOR_DIRECT_ACTIVE_APPLY",
+  "output": {
+    "expected_root": "artifacts/tests/c11e/e6_drill_editorial_consumer_v1/<RUN_ID>",
+    "media_created": false,
+    "mode": "PLAN_ONLY",
+    "plan_count": 6,
+    "receipt_count": 1,
+    "report_count": 1,
+    "sidecars": true,
+    "visual_fixture_consumption": "NOT_PROVEN_NO_FRAMES_COMPOSED"
+  },
+  "rows": [
+    {
+      "duration_seconds": 27,
+      "fps": 30,
+      "music_profile": "FLOWING_VECTOR",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 630,
+        "PRE_ROLL": 90
+      },
+      "row_id": "E6-DR-01",
+      "selector": "tracking/tier-2",
+      "total_frames": 810
+    },
+    {
+      "duration_seconds": 23,
+      "fps": 30,
+      "music_profile": "ORGANIC_BLOOM",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "row_id": "E6-DR-02",
+      "selector": "pursuit/tier-1",
+      "total_frames": 690
+    },
+    {
+      "duration_seconds": 23,
+      "fps": 30,
+      "music_profile": "CIRCUIT_PULSE",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "row_id": "E6-DR-03",
+      "selector": "saccade/tier-1",
+      "total_frames": 690
+    },
+    {
+      "duration_seconds": 23,
+      "fps": 30,
+      "music_profile": "ORBITAL_RITUAL",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "row_id": "E6-DR-04",
+      "selector": "peripheral_scan/tier-1",
+      "total_frames": 690
+    },
+    {
+      "duration_seconds": 27,
+      "fps": 30,
+      "music_profile": "FLOWING_VECTOR",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 630,
+        "PRE_ROLL": 90
+      },
+      "row_id": "E6-DR-05",
+      "selector": "tracking/tier-5",
+      "total_frames": 810
+    },
+    {
+      "duration_seconds": 23,
+      "fps": 30,
+      "music_profile": "ORBITAL_RITUAL",
+      "phase_frames": {
+        "END_CTA": 90,
+        "GAME": 510,
+        "PRE_ROLL": 90
+      },
+      "row_id": "E6-DR-06",
+      "selector": "peripheral_scan/tier-5",
+      "total_frames": 690
+    }
+  ],
+  "schema": "C11E-E6-SMOKE18-DRILL-EDITORIAL-CONSUMER-CONTRACT-V4",
+  "schema_version": "4.0",
+  "status": "PLAN_ONLY_ADAPTER_CANDIDATE_V1_1_3_DIRECT_PRIMARY_CHECKOUT_INSTALLER_VERIFY_PENDING",
+  "requalifier_pin": {
+    "path": "tools/c11d/d9/REQUALIFY_C11E_E4C_DRILL_AV_FROM_EXISTING_EVIDENCE_V2.py",
+    "bytes": 39252,
+    "sha256": "91399fc9341d01e10e1bbe7cdcf093e19ad4074afbf9fca2ec47c20492babebb",
+    "status": "EXACT_EXISTING_CHECKOUT_PATH"
+  },
+  "installer_contract": {
+    "contract_schema": "C11E-DRILL-DIRECT-ACTIVE-INSTALL-CONTRACT-V1",
+    "target_profile": "ACTIVE_CHECKOUT_DIRECT_ONLY",
+    "active_checkout": {
+      "root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+      "requires_expected_active_root_exact_match": true,
+      "requires_direct_preflight_receipt_and_sidecar": true,
+      "requires_archive_sha_and_project_root_match": true,
+      "requires_read_only_verify_before_apply": true,
+      "approval_template": "AUTHORIZE_C11E_DRILL_ADAPTER_DIRECT_ACTIVE_ADD_ONLY_V1|<archive_sha256>|<active_project_root>|<preflight_receipt_sha256>",
+      "rollback_approval_template": "AUTHORIZE_C11E_DRILL_ADAPTER_DIRECT_ACTIVE_ROLLBACK_V1|<install_receipt_sha256>|<active_project_root>",
+      "active_apply_status": "NOT_AUTHORIZED_NOT_PERFORMED"
+    },
+    "full_checkout_copy_allowed": false,
+    "staged_checkout_allowed": false,
+    "archive_extraction_allowed": false,
+    "external_preflight_receipt_is_authorization": false,
+    "active_install_approval_issued_by_package_build": false,
+    "installer": "C11E_DRILL_E6_ADAPTER_DIRECT_CHECKOUT_INSTALLER_V1_1_3_20261201.ps1"
+  },
+  "installer_delivery": {
+    "candidate": "V1.1.3",
+    "installer": "C11E_DRILL_E6_ADAPTER_DIRECT_CHECKOUT_INSTALLER_V1_1_3_20261201.ps1",
+    "archive": "C11E_SMOKE18_DRILL_E6_ADAPTER_OVERLAY_V1_1_3_20261201.zip",
+    "execution_model": "DIRECT_ZIP_STREAM_TO_PRIMARY_CHECKOUT",
+    "full_checkout_copy": false,
+    "staged_checkout": false,
+    "robocopy": false,
+    "package_extraction": false,
+    "verify": "READ_ONLY_DIRECT_PRIMARY_CHECKOUT",
+    "apply": "EXPLICIT_RECEIPT_BOUND_DIRECT_PRIMARY_CHECKOUT_AUTHORIZATION"
+  }
+}

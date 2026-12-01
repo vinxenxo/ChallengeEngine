@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "derived_plans": 6,
+    "rows": 6,
+    "source_anchor_pins": 11,
+    "source_component_checks_post": 30,
+    "source_component_checks_pre": 30,
+    "source_components": 30,
+    "total_frames": 4380
+  },
+  "e6_accepted": "0/18",
+  "execution_boundary": {
+    "audio_generated": false,
+    "batch_id_consumed": false,
+    "dispatch_invoked": false,
+    "e6_accepted": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "fixture_bound_in_derived_plan": true,
+    "godot_invoked": false,
+    "media_created": false,
+    "mode": "PLAN_ONLY",
+    "mux_invoked": false,
+    "release_authority": "NONE",
+    "renderer_invoked": false,
+    "visual_fixture_consumption": "NOT_PROVEN_NO_FRAMES_COMPOSED"
+  },
+  "g4": "BLOCKED",
+  "g5": "NOT_AUTHORIZED",
+  "matrix_v4_state": "CANDIDATE_NOT_FROZEN",
+  "report": {
+    "bytes": 41337,
+    "path": "REPORT_V1.json",
+    "sha256": "07a5e5f19f6fd5bfd3e7cda306668a77c9a8ce212892e7e7f376c593190e03a4"
+  },
+  "run_id": "DRILLE6PLAN_20261201T194427Z_6E0D0E1D",
+  "schema": "C11E-E6-SMOKE18-DRILL-EDITORIAL-PLAN-ONLY-RECEIPT-V1",
+  "source_snapshot_sha256": "ea2ee4ccf56ddb420a78de16c66fa8d648d5157f7cec21418ff5bd29c32bef83",
+  "status": "PASS_SIX_DERIVED_PLANS_PREPARED_TEST_ONLY_NOT_RENDERED"
+}

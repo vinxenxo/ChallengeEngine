@@ -1,0 +1,3642 @@
+{
+  "created_utc": "2026-11-30",
+  "task": "C11E-LIVE-CHECKOUT-SOURCE-RECONCILIATION / AUDIT_ONLY",
+  "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "no_checkout_access_from_this_environment": true,
+  "matrix_v4_candidate": {
+    "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+    "file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+    "root_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "state": "CANDIDATE_NOT_FROZEN",
+    "live_verification": {
+      "label": "MATRIX_V4_CANDIDATE",
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "observed_bytes": 151984,
+      "expected_bytes": 151984,
+      "observed_live_sha256_from_console": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "correct_reference_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "correct_reference_source": "SMOKE18_LOOP_SOURCE_BRANCH_OPERATOR_DECISION_V1.json: baseline.matrix_v4_candidate_sha256",
+      "auditor_expected_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1c582d549b7",
+      "auditor_expected_sha256_length": 63,
+      "valid_sha256_length": 64,
+      "live_sha256_length": 64,
+      "adjudication": "LIVE_MATRIX_BYTES_AND_SHA_MATCH_CORRECT_64_HEX_REFERENCE; AUDITOR_CONSTANT_OMITTED_ONE_A_AFTER_AF1",
+      "original_audit_result_preserved": "MISMATCH / BLOCKED / EXIT_2; NOT_RETROACTIVELY_RELABELED_PASS",
+      "new_read_or_rerun_required": false
+    },
+    "row_identity_verification": {
+      "source_archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261129_193035_337_3ca96eb0.zip",
+      "source_archive_sha256": "ea2ee4ccf56ddb420a78de16c66fa8d648d5157f7cec21418ff5bd29c32bef83",
+      "matrix_payload_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "matrix_payload_bytes": 151984,
+      "matrix_payload_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "matrix_identity_sha256_stored": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+      "matrix_identity_sha256_recomputed": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+      "matrix_identity_match": true,
+      "row_count": 18,
+      "row_hash_algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(',', ':'), ensure_ascii=False)))",
+      "rows_recomputed_and_matched": 18,
+      "rows_total": 18,
+      "status": "PASS_18_OF_18_ROW_IDENTITIES_AND_MATRIX_IDENTITY_RECOMPUTED_FROM_VERIFIED_SNAPSHOT_PAYLOAD",
+      "rows": [
+        {
+          "matrix_scenario_id": "E6-CH-01",
+          "row_identity_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+          "recomputed_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-CH-02",
+          "row_identity_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+          "recomputed_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-CH-04",
+          "row_identity_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+          "recomputed_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-CH-05",
+          "row_identity_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+          "recomputed_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-CH-06",
+          "row_identity_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+          "recomputed_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-CH-07",
+          "row_identity_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+          "recomputed_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-L-01",
+          "row_identity_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+          "recomputed_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-L-02",
+          "row_identity_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+          "recomputed_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-L-03",
+          "row_identity_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+          "recomputed_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-L-04",
+          "row_identity_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+          "recomputed_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-L-05",
+          "row_identity_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+          "recomputed_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-L-06",
+          "row_identity_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+          "recomputed_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-DR-01",
+          "row_identity_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+          "recomputed_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-DR-02",
+          "row_identity_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+          "recomputed_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-DR-03",
+          "row_identity_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+          "recomputed_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-DR-04",
+          "row_identity_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+          "recomputed_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-DR-05",
+          "row_identity_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+          "recomputed_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+          "match": true
+        },
+        {
+          "matrix_scenario_id": "E6-DR-06",
+          "row_identity_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+          "recomputed_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+          "match": true
+        }
+      ],
+      "candidate_governance": "CANDIDATE_NOT_FROZEN; NOT_E6_ACCEPTANCE"
+    }
+  },
+  "row_counts": {
+    "total": 18,
+    "challenge": 6,
+    "loop": 6,
+    "drill": 6
+  },
+  "disposition_counts": {
+    "REUSE": 7,
+    "FRESH_REQUIRED": 5,
+    "BLOCKED": 6
+  },
+  "disposition_semantics": {
+    "REUSE": "Historical component candidate retained; live rehash and E6-specific composition/QA still required. Not E6 acceptance.",
+    "FRESH_REQUIRED": "No suitable existing AV candidate; fresh AV output required under later exact authorization.",
+    "BLOCKED": "A decision or technical input prerequisite prevents selecting the source/output now."
+  },
+  "scope_limits": {
+    "no_G0_G1_G2_E4C_G3_reruns": true,
+    "no_Godot_or_FFmpeg_or_FFprobe_or_audio_or_mux_or_renderer": true,
+    "media_created": 0,
+    "D9_C6_auxiliary_not_critical_path": true,
+    "D9_auxiliary_run_id": "D9LOCALADDONLY_20261130T195153028Z_31604_57b4fa982b2c4fa792c29aca287195ba",
+    "C6_auxiliary_run_id": "C6SEEDREADBACK_20261130T200945569Z_24216_dd868800584548a09248ceec2e286a5a",
+    "D9_C6_receipt_hashes": "NOT_PRESENT_IN_OPERATOR_TRANSCRIPT; run ids only"
+  },
+  "live_verification": {
+    "date": "2026-11-30",
+    "mode": "READ_ONLY_LIVE_SOURCE_RECONCILIATION",
+    "project_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "script_path": "READONLY_VERIFY_SMOKE18_REUSE_CANDIDATES_20261130.ps1",
+    "script_sha256": "42f9f5cdc468a0f10a7c35a71d3867c08125b75de27dca53256a442b7c3ffd5a",
+    "declared_effects": {
+      "write_operations": 0,
+      "external_child_processes": 0,
+      "godot": 0,
+      "ffmpeg": 0,
+      "ffprobe": 0,
+      "media_created": 0
+    },
+    "raw_execution_result": {
+      "checks": 46,
+      "direct_pass": 45,
+      "mismatch": 1,
+      "failures": 1,
+      "exit_code": 2,
+      "status_literal": "BLOCKED_MISSING_OR_MISMATCH_OR_READ_ERROR"
+    },
+    "direct_pass_breakdown": {
+      "challenge_canonical_definitions": "6/6",
+      "shared_profiles_engine_and_fixture": "4/4",
+      "ch004_e4a7_receipt_base_video_and_outputs": "5/5",
+      "drill_receipts_native_mp4_and_music_wavs": "30/30"
+    },
+    "matrix_v4_adjudication": {
+      "label": "MATRIX_V4_CANDIDATE",
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "observed_bytes": 151984,
+      "expected_bytes": 151984,
+      "observed_live_sha256_from_console": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "correct_reference_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "correct_reference_source": "SMOKE18_LOOP_SOURCE_BRANCH_OPERATOR_DECISION_V1.json: baseline.matrix_v4_candidate_sha256",
+      "auditor_expected_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1c582d549b7",
+      "auditor_expected_sha256_length": 63,
+      "valid_sha256_length": 64,
+      "live_sha256_length": 64,
+      "adjudication": "LIVE_MATRIX_BYTES_AND_SHA_MATCH_CORRECT_64_HEX_REFERENCE; AUDITOR_CONSTANT_OMITTED_ONE_A_AFTER_AF1",
+      "original_audit_result_preserved": "MISMATCH / BLOCKED / EXIT_2; NOT_RETROACTIVELY_RELABELED_PASS",
+      "new_read_or_rerun_required": false
+    },
+    "drill_live_components": {
+      "e4c_receipts": "6/6_PASS",
+      "native_gameplay_mp4": "6/6_PASS",
+      "family_music_wav": "18/18_PASS",
+      "total": "30/30_PASS",
+      "permitted_disposition": "REUSE_NATIVE_COMPONENTS_ONLY_AFTER_EXACT_PATH_SIZE_SHA_MATCH",
+      "e4c_final_mp4_disposition": "NOT_REUSABLE_AS_FINAL_E6_DUE_TO_EDITORIAL_COPY_MISMATCH"
+    },
+    "ch004_live_anchor": {
+      "e4a7_receipt": "PASS",
+      "e4a6_base_silent_video": "PASS",
+      "e4a7_outputs": "3/3_PASS",
+      "limits": [
+        "audio_listening_review_pending",
+        "E6_editorial_fixture_runtime_consumption_not_proven"
+      ],
+      "hydration_v2_adjudication": {
+        "raw_report": {
+          "checks": 1803,
+          "passed": 1801,
+          "failed": 2,
+          "failure_category": "historical_source_pin_divergence"
+        },
+        "semantic_review_v4": "PASS_CH004_SEMANTIC_NONINTERFERENCE_CONFIRMED_REQUIRES_E6_LEDGER_REQUALIFICATION",
+        "d9_pin_reconciliation_v2": {
+          "accepted_source_pins": "33/33",
+          "route_dependencies": "9/9",
+          "fixed_evidence_pins": "13/13",
+          "observed_ch004_hashes": "2/2"
+        },
+        "reuse_requalification_adjudication": "CH004_V4_SEMANTIC_NONINTERFERENCE_PASS_AND_D9_PIN_RECONCILIATION_V2_ACCEPTED; HISTORICAL PREIMAGES NOT RESTORED; REPORT NOT MUTATED",
+        "interpretation": "historical divergence is adjudicated; do not mutate or relabel the hydration report; E6 reuse remains candidate-only"
+      }
+    },
+    "loop": {
+      "live_paths_rehashed_by_this_script": false,
+      "provisional_source_binding": "HISTORICAL_MP4_FOR_ALL_SIX_ROWS",
+      "decision_scope": "FIRST_TEST_OVERLAY_SOURCE_BINDING_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+      "final_e6_source_branch": "NOT_FROZEN_NOT_ACCEPTED",
+      "lseq_role": "SEPARATE_ACCEPTED_TEST_ONLY_EVIDENCE_NOT_FALLBACK_OR_PIXEL_EQUIVALENT_SOURCE",
+      "color_conversion_qualified": false,
+      "L2_ready": false
+    },
+    "auxiliary_evidence_only": {
+      "D9": "PASS_CONFIGURATION_ONLY_18_OF_18; NOT_ON_SMOKE18_CRITICAL_PATH",
+      "C6": "PASS_EFFECTIVE_SEED_READBACK_6_OF_6; NOT_ON_SMOKE18_CRITICAL_PATH",
+      "D9_C6_integration": "NOT_OPENED"
+    },
+    "global_governance": {
+      "E6_ACCEPTED": "0/18",
+      "MATRIX_V4": "CANDIDATE_NOT_FROZEN",
+      "G4": "BLOCKED",
+      "G5": "NOT_AUTHORIZED",
+      "release_authority": "NONE"
+    }
+  },
+  "source_evidence": {
+    "reuse_ledger": "C11E_E6_SMOKE18_EVIDENCE_REUSE_REQUALIFIED_DRAFT_V2.json",
+    "reuse_ledger_file_sha256": "f328f95d013c8a0108350a812884ce3c9ca5a8e182e9d1c98c7c013627737cfa",
+    "matrix_predecessor": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V3_CANDIDATE_20261128.json",
+    "matrix_predecessor_sha256": "1ed6b28fb3d2a0dda87f4823f8627f7a72b3fae99bedb94ee41308c1889cf2e6",
+    "loop_branch_dossier": "LOOP_SOURCE_BRANCH_DECISION_DOSSIER_V1.json",
+    "loop_branch_dossier_sha256": "df9cfad872b9c853d16129c947cc95b838add608e0ff867b4f348e943ae14595",
+    "executor_gap_matrix": "SMOKE18_FAMILY_EXECUTOR_GAP_MATRIX_20261128.md",
+    "launch_gate_audit": "SMOKE18_LAUNCH_GATE_AUDIT_20261128.json"
+  },
+  "rows": [
+    {
+      "row_id": "E6-CH-001",
+      "family": "CHALLENGE",
+      "selector": "CHALLENGE_001",
+      "status": "FRESH_REQUIRED",
+      "reuse_scope": "NO_MATCHING_AV_COMPONENT_REUSE_EVIDENCE; FRESH_AV_REQUIRED",
+      "identity": {
+        "stable_key": "E6-CH-001|challenge|CHALLENGE_001|ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "canonical_definition_path": "challenges/CHALLENGE_001.json",
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "canonical_definition_bytes": 1085,
+        "row_identity_sha256_v3_predecessor": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c"
+      },
+      "mechanic": "key",
+      "gameplay_seed": 193847,
+      "timing": {
+        "source": {
+          "fps": 60,
+          "frames": 540,
+          "duration_seconds": 9
+        },
+        "review_proposal": {
+          "fps": 30,
+          "frames": 270,
+          "duration_seconds": 9,
+          "status": "DERIVED_PROPOSAL_REQUIRES_RUNTIME_FFPROBE_CONFIRMATION"
+        }
+      },
+      "music": {
+        "profile_id": "challenge_8bit_v1",
+        "profile_contract": "D3_V5_TEST_ONLY",
+        "profile_version": "1.0",
+        "style_profile_path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "style_profile_sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "tempo_bpm_test_only": 104,
+        "variation_index": 0,
+        "e1_tempo_bpm": "MUST_REMAIN_NULL",
+        "e1_duration_seconds": "MUST_REMAIN_NULL"
+      },
+      "challenge_music_seed_pattern": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002,
+        "authority": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+      },
+      "probes": [
+        {
+          "variant": "A",
+          "gameplay_seed": 193847,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "f845c046e11394ae1388582bc03d8a9c92e9e77a4c3f259a779eaaedda4ab825",
+          "historical_static_d_envelope_sha256": "05b05727c6ea5e78197f32d2a550b299d2f0c6db7456d20d0265575fb5f7b506",
+          "requalification_e1_intent_sha256": "f845c046e11394ae1388582bc03d8a9c92e9e77a4c3f259a779eaaedda4ab825",
+          "requalification_d_envelope_sha256": "05b05727c6ea5e78197f32d2a550b299d2f0c6db7456d20d0265575fb5f7b506",
+          "g2_runtime_envelope_sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802",
+          "g2_runtime_intent_hash": "47f34c347c521ec9b41ead6d5ac48ce2100ec34b357f3bcd9276818f10b09106",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 540,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 193847,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "525d2d86b839ce9da10334e121f3b0f6ae5a745bde4c0d066f34721f5ac0b733",
+          "historical_static_d_envelope_sha256": "006b72b280bd1f5535d16340d2cfa20b73b37af2dca4a177dbe4d3d291689a82",
+          "requalification_e1_intent_sha256": "525d2d86b839ce9da10334e121f3b0f6ae5a745bde4c0d066f34721f5ac0b733",
+          "requalification_d_envelope_sha256": "006b72b280bd1f5535d16340d2cfa20b73b37af2dca4a177dbe4d3d291689a82",
+          "g2_runtime_envelope_sha256": "a0945682a3610a4c48827babf942d489a5adea87bb9580490a259738c2b18d8e",
+          "g2_runtime_intent_hash": "556e65777a43e2907dabd5d3b8bd4c8bbb5f9f3e4e00fd438104c05f224e543d",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 540,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 193847,
+          "music_seed": 840002,
+          "historical_static_e1_intent_sha256": "f829b901a89624d5ffabf8e6b49c2acd1cdb2686fe7c8a146de5ad979111dc33",
+          "historical_static_d_envelope_sha256": "84db9e6f0bc8d96cc41cc8cffbdedf3f5b5c8308757c048886f43053a8768cbe",
+          "requalification_e1_intent_sha256": "f829b901a89624d5ffabf8e6b49c2acd1cdb2686fe7c8a146de5ad979111dc33",
+          "requalification_d_envelope_sha256": "84db9e6f0bc8d96cc41cc8cffbdedf3f5b5c8308757c048886f43053a8768cbe",
+          "g2_runtime_envelope_sha256": "7c403082681099be1b63d01973511ea7f79f7e8d15d89115a3b0c555a56028e3",
+          "g2_runtime_intent_hash": "6e8a7c79c7634af109e3af8296ac70074b0597ff5e85da43ddd4c518c93f61de",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 540,
+          "renderer_input_emitted": false,
+          "media_created": false
+        }
+      ],
+      "evidence": {
+        "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "g2_runtime_status": "18_OF_18_PASS_TEST_ONLY_READBACK_NO_RENDERER_INPUT_NO_MEDIA",
+        "reuse_anchor": null,
+        "e6_acceptance": "NOT_ACCEPTED"
+      },
+      "live_checkout_status": "PASS_CANONICAL_DEFINITION_20261130",
+      "decision_note": "G2 proves readback only and created no AV media; AV row must be fresh under a future separately authorized executor.",
+      "live_source_reconciliation_20261130": {
+        "canonical_definition": "PASS"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-CH-01",
+        "row_identity_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+        "recomputed_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-CH-002",
+      "family": "CHALLENGE",
+      "selector": "CHALLENGE_002",
+      "status": "FRESH_REQUIRED",
+      "reuse_scope": "NO_MATCHING_AV_COMPONENT_REUSE_EVIDENCE; FRESH_AV_REQUIRED",
+      "identity": {
+        "stable_key": "E6-CH-002|challenge|CHALLENGE_002|db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "canonical_definition_path": "challenges/CHALLENGE_002.json",
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "canonical_definition_bytes": 1218,
+        "row_identity_sha256_v3_predecessor": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf"
+      },
+      "mechanic": "parking",
+      "gameplay_seed": 987654,
+      "timing": {
+        "source": {
+          "fps": 60,
+          "frames": 600,
+          "duration_seconds": 10
+        },
+        "review_proposal": {
+          "fps": 30,
+          "frames": 300,
+          "duration_seconds": 10,
+          "status": "DERIVED_PROPOSAL_REQUIRES_RUNTIME_FFPROBE_CONFIRMATION"
+        }
+      },
+      "music": {
+        "profile_id": "challenge_8bit_v1",
+        "profile_contract": "D3_V5_TEST_ONLY",
+        "profile_version": "1.0",
+        "style_profile_path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "style_profile_sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "tempo_bpm_test_only": 104,
+        "variation_index": 0,
+        "e1_tempo_bpm": "MUST_REMAIN_NULL",
+        "e1_duration_seconds": "MUST_REMAIN_NULL"
+      },
+      "challenge_music_seed_pattern": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002,
+        "authority": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+      },
+      "probes": [
+        {
+          "variant": "A",
+          "gameplay_seed": 987654,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "98d4dc3a7c90f9196e7b82ecf734604e6606be15fcfac14dbf8198c06abaa7da",
+          "historical_static_d_envelope_sha256": "db7941ba0f2fba63ec499e768df2e1df7afc04fbcca744286b1f36cfade86261",
+          "requalification_e1_intent_sha256": "98d4dc3a7c90f9196e7b82ecf734604e6606be15fcfac14dbf8198c06abaa7da",
+          "requalification_d_envelope_sha256": "db7941ba0f2fba63ec499e768df2e1df7afc04fbcca744286b1f36cfade86261",
+          "g2_runtime_envelope_sha256": "2c477978f7edaf77cded373aedf4cf3f7ad74eb93740dd894d61287bfc69602b",
+          "g2_runtime_intent_hash": "589fbbacee610237cdde5ad8d2cc818f87a1ddc05b95bf626c9d07c5b6c57063",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 600,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 987654,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "8ecff39bceb3f7079b06d76aeee3b9960bff2ffb74389687a04be679eb76461d",
+          "historical_static_d_envelope_sha256": "4f09fa4f4de4aa6f4951e7bc59484b9d053acdcfc97b74928f7708b1ea783336",
+          "requalification_e1_intent_sha256": "8ecff39bceb3f7079b06d76aeee3b9960bff2ffb74389687a04be679eb76461d",
+          "requalification_d_envelope_sha256": "4f09fa4f4de4aa6f4951e7bc59484b9d053acdcfc97b74928f7708b1ea783336",
+          "g2_runtime_envelope_sha256": "80195369e9de754eb4cfe916ea3f1af138af743ba67f63d33197c3f9d66f3d0b",
+          "g2_runtime_intent_hash": "6b96878906b7eeb5b862c0896f0bdba9648d4db53bbb05c3fe2408e0aa09f3e2",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 600,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 987654,
+          "music_seed": 840002,
+          "historical_static_e1_intent_sha256": "98faefa61df6c29b5450966d5637f37bc5eda529cd4f35443a8322f209d794dc",
+          "historical_static_d_envelope_sha256": "9221408153ddc83c479cdeb98fdb17b4e356ec4d3ebec8c014fbf6575c7e9ee1",
+          "requalification_e1_intent_sha256": "98faefa61df6c29b5450966d5637f37bc5eda529cd4f35443a8322f209d794dc",
+          "requalification_d_envelope_sha256": "9221408153ddc83c479cdeb98fdb17b4e356ec4d3ebec8c014fbf6575c7e9ee1",
+          "g2_runtime_envelope_sha256": "c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab",
+          "g2_runtime_intent_hash": "e7059fcd8d2e654574deb9d4fdf0e44cfa6f0a3827f68b98ba4acf36a953ce2e",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 600,
+          "renderer_input_emitted": false,
+          "media_created": false
+        }
+      ],
+      "evidence": {
+        "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "g2_runtime_status": "18_OF_18_PASS_TEST_ONLY_READBACK_NO_RENDERER_INPUT_NO_MEDIA",
+        "reuse_anchor": null,
+        "e6_acceptance": "NOT_ACCEPTED"
+      },
+      "live_checkout_status": "PASS_CANONICAL_DEFINITION_20261130",
+      "decision_note": "G2 proves readback only and created no AV media; AV row must be fresh under a future separately authorized executor.",
+      "live_source_reconciliation_20261130": {
+        "canonical_definition": "PASS"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-CH-02",
+        "row_identity_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+        "recomputed_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-CH-004",
+      "family": "CHALLENGE",
+      "selector": "CHALLENGE_004",
+      "status": "REUSE",
+      "reuse_scope": "E4A7_CH004_ANCHOR_CANDIDATE_ONLY; NOT_FINAL_E6",
+      "identity": {
+        "stable_key": "E6-CH-004|challenge|CHALLENGE_004|6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "canonical_definition_path": "challenges/CHALLENGE_004.json",
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "canonical_definition_bytes": 1543,
+        "row_identity_sha256_v3_predecessor": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677"
+      },
+      "mechanic": "parking_v2",
+      "gameplay_seed": 314159,
+      "timing": {
+        "source": {
+          "fps": 60,
+          "frames": 900,
+          "duration_seconds": 15
+        },
+        "review_proposal": {
+          "fps": 30,
+          "frames": 450,
+          "duration_seconds": 15,
+          "status": "DERIVED_PROPOSAL_REQUIRES_RUNTIME_FFPROBE_CONFIRMATION"
+        }
+      },
+      "music": {
+        "profile_id": "challenge_8bit_v1",
+        "profile_contract": "D3_V5_TEST_ONLY",
+        "profile_version": "1.0",
+        "style_profile_path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "style_profile_sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "tempo_bpm_test_only": 104,
+        "variation_index": 0,
+        "e1_tempo_bpm": "MUST_REMAIN_NULL",
+        "e1_duration_seconds": "MUST_REMAIN_NULL"
+      },
+      "challenge_music_seed_pattern": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002,
+        "authority": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+      },
+      "probes": [
+        {
+          "variant": "A",
+          "gameplay_seed": 314159,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "f3cb41d435ac472dc0baa019ba75c583c5af7fd49406636dada2f289c2cd0972",
+          "historical_static_d_envelope_sha256": "1bdd69e5d502c991a0df791183ba31808fa3cd118754651a9e619c1ed15edc87",
+          "requalification_e1_intent_sha256": "f3cb41d435ac472dc0baa019ba75c583c5af7fd49406636dada2f289c2cd0972",
+          "requalification_d_envelope_sha256": "1bdd69e5d502c991a0df791183ba31808fa3cd118754651a9e619c1ed15edc87",
+          "g2_runtime_envelope_sha256": "67cd1de1a554afb47144560e6f347233a10717a04533e7ce51f793c29209a0d9",
+          "g2_runtime_intent_hash": "e55854d8a0fda4c07c09ab36edffe89230142973001f78e1d5547473bd5d5525",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 900,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 314159,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "8b3f238d1a474a7f44c3f46274ddd51c79b978bb3a1edb3e3ccc3448461bfcf0",
+          "historical_static_d_envelope_sha256": "d3acf4b6f3300ad4967200bbc89ae606501b1ef932f48dcbb1f0b88e2674deae",
+          "requalification_e1_intent_sha256": "8b3f238d1a474a7f44c3f46274ddd51c79b978bb3a1edb3e3ccc3448461bfcf0",
+          "requalification_d_envelope_sha256": "d3acf4b6f3300ad4967200bbc89ae606501b1ef932f48dcbb1f0b88e2674deae",
+          "g2_runtime_envelope_sha256": "cdc186e59a7e7c559b38aa52896abf0ccfca9003348c56a623a1c6d3a04bf31e",
+          "g2_runtime_intent_hash": "dbb03730b2ee2b2335b79fdf5ccdffa5a871b452b788589d1fe566846e4c6a84",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 900,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 314159,
+          "music_seed": 840002,
+          "historical_static_e1_intent_sha256": "56a6c1f10bcac7345c8a66df9cfb2dc324d9d515604953e83697e5fcac747de2",
+          "historical_static_d_envelope_sha256": "c556d73e8e50bb30cd72c7cbe2a1c37b4a8a4af67e2af63f548abf08affb2700",
+          "requalification_e1_intent_sha256": "56a6c1f10bcac7345c8a66df9cfb2dc324d9d515604953e83697e5fcac747de2",
+          "requalification_d_envelope_sha256": "c556d73e8e50bb30cd72c7cbe2a1c37b4a8a4af67e2af63f548abf08affb2700",
+          "g2_runtime_envelope_sha256": "2fbbdd83a9f5f7ba9f47422cd82313a5cca39aacba7f7dc63148c35e3daa3e28",
+          "g2_runtime_intent_hash": "f3fb99657557fb3f6a0685eca8d9da739a172094d89d5ae85d26f44f09855497",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 900,
+          "renderer_input_emitted": false,
+          "media_created": false
+        }
+      ],
+      "evidence": {
+        "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "g2_runtime_status": "18_OF_18_PASS_TEST_ONLY_READBACK_NO_RENDERER_INPUT_NO_MEDIA",
+        "reuse_anchor": {
+          "receipt_path": "artifacts/tests/c11e/e4a_d_composited_av_review/RUN_20261106T070808Z-62F31F9C/C11E_E4A7_D_COMPOSITED_CHALLENGE_AV_RECEIPT.json",
+          "receipt_sha256": "102cf07a0b8920318c3ba211a3bd4374c3e080018486363d701f81e65613aaa0",
+          "scope": "ISOLATED_CHALLENGE_004_D_COMPOSITED_D3_V5_AUDIO_MUX_REVIEW_TEST_ONLY",
+          "status": "PASS_ISOLATED_E4A7_D_COMPOSITED_CHALLENGE_AV_TEST_ONLY",
+          "base_silent_video_sha256": "841b03531301c7e70c0e09ce3e9f536241d2072a87792e099ed7a955bef8c52f",
+          "delivery_outputs": {
+            "A": {
+              "path": "CHALLENGE_004_D_COMPOSITED_CHALLENGE_004_WITH_AUDIO_A.mp4",
+              "sha256": "03f5f93322d30d138e63c43eb590848bf7e28f91ab9e1b2123666ce3881c138b",
+              "bytes": 1045687,
+              "av_start_drift_seconds": 0.0,
+              "av_end_drift_seconds": 0.0,
+              "video": {
+                "codec": "h264",
+                "profile": "High",
+                "width": 720,
+                "height": 1280,
+                "avg_frame_rate": "30/1",
+                "duration_seconds": 15.0,
+                "pixel_format": "yuv420p",
+                "color_range": "tv",
+                "frames": 450
+              },
+              "audio": {
+                "codec": "aac",
+                "profile": "LC",
+                "channels": 2,
+                "channel_layout": "stereo",
+                "sample_rate_hz": 48000,
+                "duration_seconds": 15.0
+              },
+              "audio_quality": {
+                "non_silent": true,
+                "mean_volume_db": -17.1,
+                "max_sample_db": -6.6,
+                "sha256": "03f5f93322d30d138e63c43eb590848bf7e28f91ab9e1b2123666ce3881c138b"
+              }
+            },
+            "B_REPEAT": {
+              "path": "CHALLENGE_004_D_COMPOSITED_CHALLENGE_004_WITH_AUDIO_B_REPEAT.mp4",
+              "sha256": "03f5f93322d30d138e63c43eb590848bf7e28f91ab9e1b2123666ce3881c138b",
+              "bytes": 1045687,
+              "av_start_drift_seconds": 0.0,
+              "av_end_drift_seconds": 0.0,
+              "video": {
+                "codec": "h264",
+                "profile": "High",
+                "width": 720,
+                "height": 1280,
+                "avg_frame_rate": "30/1",
+                "duration_seconds": 15.0,
+                "pixel_format": "yuv420p",
+                "color_range": "tv",
+                "frames": 450
+              },
+              "audio": {
+                "codec": "aac",
+                "profile": "LC",
+                "channels": 2,
+                "channel_layout": "stereo",
+                "sample_rate_hz": 48000,
+                "duration_seconds": 15.0
+              },
+              "audio_quality": {
+                "non_silent": true,
+                "mean_volume_db": -17.1,
+                "max_sample_db": -6.6,
+                "sha256": "03f5f93322d30d138e63c43eb590848bf7e28f91ab9e1b2123666ce3881c138b"
+              }
+            },
+            "C_CHANGED_MUSIC_SEED": {
+              "path": "CHALLENGE_004_D_COMPOSITED_CHALLENGE_004_WITH_AUDIO_C_CHANGED_MUSIC_SEED.mp4",
+              "sha256": "41b9a361a052ef1abef4aef154e55a96891cf9e6c843a9c00f4e2532bb71b8df",
+              "bytes": 1044513,
+              "av_start_drift_seconds": 0.0,
+              "av_end_drift_seconds": 0.0,
+              "video": {
+                "codec": "h264",
+                "profile": "High",
+                "width": 720,
+                "height": 1280,
+                "avg_frame_rate": "30/1",
+                "duration_seconds": 15.0,
+                "pixel_format": "yuv420p",
+                "color_range": "tv",
+                "frames": 450
+              },
+              "audio": {
+                "codec": "aac",
+                "profile": "LC",
+                "channels": 2,
+                "channel_layout": "stereo",
+                "sample_rate_hz": 48000,
+                "duration_seconds": 15.0
+              },
+              "audio_quality": {
+                "non_silent": true,
+                "mean_volume_db": -17.2,
+                "max_sample_db": -6.3,
+                "sha256": "41b9a361a052ef1abef4aef154e55a96891cf9e6c843a9c00f4e2532bb71b8df"
+              }
+            }
+          },
+          "visual_review": "PASS_REPORTED_BY_OPERATOR_2026-11-06",
+          "audio_listening_review": "PENDING",
+          "e6_disposition": "CONDITIONAL_COMPONENT_REUSE_ONLY; E6_EDITORIAL_FIXTURE_CONSUMPTION_NOT_PROVEN; AUDIO_LISTENING_REVIEW_PENDING; HYDRATION_HAS_TWO_CH004_NO_AUTO_WAIVER_DIVERGENCES",
+          "final_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_UNTIL_E6_FIXTURE_IS_APPLIED_AND_REVIEWED"
+        },
+        "e6_acceptance": "NOT_ACCEPTED"
+      },
+      "live_checkout_status": "PASS_LIVE_HASH_AND_SIZE_MATCH_20261130_FOR_CH004_E4A7_ANCHOR_ARTIFACTS_ONLY",
+      "decision_note": "E4A7 is a live-verified anchor only. The two historical hydration source-pin divergences are already adjudicated by CH004 semantic noninterference V4 and D9 pin reconciliation V2; retain the raw hydration report at 1801/1803 and do not mutate it. Remaining E6 predicates: human audio listening review and proof that the actual E6 runtime consumer consumes the E6 editorial fixture. Not final E6 reuse and not E6 acceptance.",
+      "live_source_reconciliation_20261130": {
+        "e4a7_receipt": "PASS",
+        "e4a6_base_silent_video": "PASS",
+        "e4a7_outputs": "3/3_PASS",
+        "reuse_status": "ANCHOR_CANDIDATE_ONLY_NOT_FINAL_E6",
+        "still_open": [
+          "audio_listening_review_pending",
+          "E6_editorial_fixture_runtime_consumption_not_proven"
+        ],
+        "hydration_v2_divergences": {
+          "raw_hydration_failures": 2,
+          "failure_category": "historical_source_pin_divergence",
+          "adjudication": "CH004_V4_SEMANTIC_NONINTERFERENCE_PASS_AND_D9_PIN_RECONCILIATION_V2_ACCEPTED",
+          "paths": [
+            "tools/c11d/d9/universal_editorial_model.py",
+            "c11c-suite/c11c-producer/c11e_production_service.py"
+          ],
+          "historical_preimages_restored": false,
+          "original_hydration_report_mutated": false,
+          "interpretation": "DOCUMENTED_AND_SEMANTICALLY_ADJUDICATED; preserve raw 1801/1803 report; do not count as an unreviewed blocker or rewrite the historic report",
+          "E6_acceptance": "NOT_GRANTED"
+        },
+        "hydration_adjudication_note": "Historical source-pin divergences adjudicated by CH004 semantic noninterference V4 and D9 pin reconciliation V2; raw report retained at 1801/1803. Remaining predicates: audio listening review and actual E6 fixture runtime consumption."
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-CH-04",
+        "row_identity_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+        "recomputed_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-CH-005",
+      "family": "CHALLENGE",
+      "selector": "CHALLENGE_005",
+      "status": "FRESH_REQUIRED",
+      "reuse_scope": "NO_MATCHING_AV_COMPONENT_REUSE_EVIDENCE; FRESH_AV_REQUIRED",
+      "identity": {
+        "stable_key": "E6-CH-005|challenge|CHALLENGE_005|e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "canonical_definition_path": "challenges/CHALLENGE_005.json",
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "canonical_definition_bytes": 917,
+        "row_identity_sha256_v3_predecessor": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee"
+      },
+      "mechanic": "hit_v1",
+      "gameplay_seed": 998877,
+      "timing": {
+        "source": {
+          "fps": 60,
+          "frames": 420,
+          "duration_seconds": 7
+        },
+        "review_proposal": {
+          "fps": 30,
+          "frames": 210,
+          "duration_seconds": 7,
+          "status": "DERIVED_PROPOSAL_REQUIRES_RUNTIME_FFPROBE_CONFIRMATION"
+        }
+      },
+      "music": {
+        "profile_id": "challenge_8bit_v1",
+        "profile_contract": "D3_V5_TEST_ONLY",
+        "profile_version": "1.0",
+        "style_profile_path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "style_profile_sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "tempo_bpm_test_only": 104,
+        "variation_index": 0,
+        "e1_tempo_bpm": "MUST_REMAIN_NULL",
+        "e1_duration_seconds": "MUST_REMAIN_NULL"
+      },
+      "challenge_music_seed_pattern": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002,
+        "authority": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+      },
+      "probes": [
+        {
+          "variant": "A",
+          "gameplay_seed": 998877,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "ccfcd691cfd1a81e68e86fbb75f07db7a037f3472d691d31ce8250d35551286a",
+          "historical_static_d_envelope_sha256": "0378ff82e6dafdd8bfec1955b2fc1b9681d29044e7ec026d1770d1192ad5a753",
+          "requalification_e1_intent_sha256": "ccfcd691cfd1a81e68e86fbb75f07db7a037f3472d691d31ce8250d35551286a",
+          "requalification_d_envelope_sha256": "0378ff82e6dafdd8bfec1955b2fc1b9681d29044e7ec026d1770d1192ad5a753",
+          "g2_runtime_envelope_sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3",
+          "g2_runtime_intent_hash": "73782a573cefa04ad97433740595362abfd63ed3cee51834ab6087be94a2f89d",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 420,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 998877,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "9ce9b4b47a000c8c6f0e02af77b213365d359e19b20405d041031e6f5734b58a",
+          "historical_static_d_envelope_sha256": "bf997b59adff8af5127df3e3950d4f995a011f228031f425fc94ddf9fbb70920",
+          "requalification_e1_intent_sha256": "9ce9b4b47a000c8c6f0e02af77b213365d359e19b20405d041031e6f5734b58a",
+          "requalification_d_envelope_sha256": "bf997b59adff8af5127df3e3950d4f995a011f228031f425fc94ddf9fbb70920",
+          "g2_runtime_envelope_sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df",
+          "g2_runtime_intent_hash": "cec32e99f02fb68b0b6351de83022dd45337d44ca206f47478208b48df37b41a",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 420,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 998877,
+          "music_seed": 840002,
+          "historical_static_e1_intent_sha256": "da8ecadfdb5ac7dab64661febc71cc989ba691501483cdba11684d7480dbccd2",
+          "historical_static_d_envelope_sha256": "399ba3488fd8b0e8d61fbd606e8c232962099604f068860e475fe9713c1dd2e4",
+          "requalification_e1_intent_sha256": "da8ecadfdb5ac7dab64661febc71cc989ba691501483cdba11684d7480dbccd2",
+          "requalification_d_envelope_sha256": "399ba3488fd8b0e8d61fbd606e8c232962099604f068860e475fe9713c1dd2e4",
+          "g2_runtime_envelope_sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1",
+          "g2_runtime_intent_hash": "bb30f74b0c1ce57ba83cbf34980a75fe9a26aa0f34495912872d620f2f9681e1",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 420,
+          "renderer_input_emitted": false,
+          "media_created": false
+        }
+      ],
+      "evidence": {
+        "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "g2_runtime_status": "18_OF_18_PASS_TEST_ONLY_READBACK_NO_RENDERER_INPUT_NO_MEDIA",
+        "reuse_anchor": null,
+        "e6_acceptance": "NOT_ACCEPTED"
+      },
+      "live_checkout_status": "PASS_CANONICAL_DEFINITION_20261130",
+      "decision_note": "G2 proves readback only and created no AV media; AV row must be fresh under a future separately authorized executor.",
+      "live_source_reconciliation_20261130": {
+        "canonical_definition": "PASS"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-CH-05",
+        "row_identity_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+        "recomputed_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-CH-006",
+      "family": "CHALLENGE",
+      "selector": "CHALLENGE_006",
+      "status": "FRESH_REQUIRED",
+      "reuse_scope": "NO_MATCHING_AV_COMPONENT_REUSE_EVIDENCE; FRESH_AV_REQUIRED",
+      "identity": {
+        "stable_key": "E6-CH-006|challenge|CHALLENGE_006|2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "canonical_definition_path": "challenges/CHALLENGE_006.json",
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "canonical_definition_bytes": 1097,
+        "row_identity_sha256_v3_predecessor": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a"
+      },
+      "mechanic": "catch_v1",
+      "gameplay_seed": 884422,
+      "timing": {
+        "source": {
+          "fps": 60,
+          "frames": 540,
+          "duration_seconds": 9
+        },
+        "review_proposal": {
+          "fps": 30,
+          "frames": 270,
+          "duration_seconds": 9,
+          "status": "DERIVED_PROPOSAL_REQUIRES_RUNTIME_FFPROBE_CONFIRMATION"
+        }
+      },
+      "music": {
+        "profile_id": "challenge_8bit_v1",
+        "profile_contract": "D3_V5_TEST_ONLY",
+        "profile_version": "1.0",
+        "style_profile_path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "style_profile_sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "tempo_bpm_test_only": 104,
+        "variation_index": 0,
+        "e1_tempo_bpm": "MUST_REMAIN_NULL",
+        "e1_duration_seconds": "MUST_REMAIN_NULL"
+      },
+      "challenge_music_seed_pattern": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002,
+        "authority": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+      },
+      "probes": [
+        {
+          "variant": "A",
+          "gameplay_seed": 884422,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "4cf4c051211291b4594d8cd728ed1ad7783b38bd44818e09109e0b68b2ce0bf4",
+          "historical_static_d_envelope_sha256": "ef1781573d4f6a6737ffb6ae3c0c4da724ae821c1043ff29c9dc89071acd53da",
+          "requalification_e1_intent_sha256": "4cf4c051211291b4594d8cd728ed1ad7783b38bd44818e09109e0b68b2ce0bf4",
+          "requalification_d_envelope_sha256": "ef1781573d4f6a6737ffb6ae3c0c4da724ae821c1043ff29c9dc89071acd53da",
+          "g2_runtime_envelope_sha256": "9486eb8e47298260fe8bc15d20567162dc8cb73a9331173e394a8ce0007445da",
+          "g2_runtime_intent_hash": "7198529268772ca9c2af53a6de40396900da50b2c56a5506dc68437a09f6711d",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 540,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 884422,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "6e6c2d55a5e8c634ab240a885247c215af79838648471fd9796c556154b1356c",
+          "historical_static_d_envelope_sha256": "094be05578415368da3f1afd6be0c7bcbd041802ee15134db628d658df4bfd2f",
+          "requalification_e1_intent_sha256": "6e6c2d55a5e8c634ab240a885247c215af79838648471fd9796c556154b1356c",
+          "requalification_d_envelope_sha256": "094be05578415368da3f1afd6be0c7bcbd041802ee15134db628d658df4bfd2f",
+          "g2_runtime_envelope_sha256": "658bd88069974dd1b5c86a381df9996f3d570622986f637eac7ff9a0b8f6db0b",
+          "g2_runtime_intent_hash": "c4f8df6be89bf323c1350e28e3146336615e7e0041f1ee071397c66764b16171",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 540,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 884422,
+          "music_seed": 840002,
+          "historical_static_e1_intent_sha256": "407a95efc5aacb476f04100211f89066c114af5f3596b02de391d43c68f68504",
+          "historical_static_d_envelope_sha256": "a4d54e56689a08e6ad43ad3b7a33a938a4ddabe4c7ea0ead40cb8b81f04297fa",
+          "requalification_e1_intent_sha256": "407a95efc5aacb476f04100211f89066c114af5f3596b02de391d43c68f68504",
+          "requalification_d_envelope_sha256": "a4d54e56689a08e6ad43ad3b7a33a938a4ddabe4c7ea0ead40cb8b81f04297fa",
+          "g2_runtime_envelope_sha256": "b26b7329d4a94f2a365e0d65984da4371068b58d194ccd0f84388fefb7dba366",
+          "g2_runtime_intent_hash": "c11070222263c56ba3e122a514276daf84d58c3a3c40f86257438db428f33d2c",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 540,
+          "renderer_input_emitted": false,
+          "media_created": false
+        }
+      ],
+      "evidence": {
+        "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "g2_runtime_status": "18_OF_18_PASS_TEST_ONLY_READBACK_NO_RENDERER_INPUT_NO_MEDIA",
+        "reuse_anchor": null,
+        "e6_acceptance": "NOT_ACCEPTED"
+      },
+      "live_checkout_status": "PASS_CANONICAL_DEFINITION_20261130",
+      "decision_note": "G2 proves readback only and created no AV media; AV row must be fresh under a future separately authorized executor.",
+      "live_source_reconciliation_20261130": {
+        "canonical_definition": "PASS"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-CH-06",
+        "row_identity_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+        "recomputed_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-CH-007",
+      "family": "CHALLENGE",
+      "selector": "CHALLENGE_007",
+      "status": "FRESH_REQUIRED",
+      "reuse_scope": "NO_MATCHING_AV_COMPONENT_REUSE_EVIDENCE; FRESH_AV_REQUIRED",
+      "identity": {
+        "stable_key": "E6-CH-007|challenge|CHALLENGE_007|269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "canonical_definition_path": "challenges/CHALLENGE_007.json",
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "canonical_definition_bytes": 1388,
+        "row_identity_sha256_v3_predecessor": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c"
+      },
+      "mechanic": "find_v1",
+      "gameplay_seed": 7770001,
+      "timing": {
+        "source": {
+          "fps": 60,
+          "frames": 600,
+          "duration_seconds": 10
+        },
+        "review_proposal": {
+          "fps": 30,
+          "frames": 300,
+          "duration_seconds": 10,
+          "status": "DERIVED_PROPOSAL_REQUIRES_RUNTIME_FFPROBE_CONFIRMATION"
+        }
+      },
+      "music": {
+        "profile_id": "challenge_8bit_v1",
+        "profile_contract": "D3_V5_TEST_ONLY",
+        "profile_version": "1.0",
+        "style_profile_path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "style_profile_sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "tempo_bpm_test_only": 104,
+        "variation_index": 0,
+        "e1_tempo_bpm": "MUST_REMAIN_NULL",
+        "e1_duration_seconds": "MUST_REMAIN_NULL"
+      },
+      "challenge_music_seed_pattern": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002,
+        "authority": "PROPOSAL_ONLY_NOT_AUTHORIZED"
+      },
+      "probes": [
+        {
+          "variant": "A",
+          "gameplay_seed": 7770001,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "f653166a6f43949edcd8e00e60bfe39910359e62c122d3b45d63b4786f82d01c",
+          "historical_static_d_envelope_sha256": "3d53eeda801c60c13e42967f8aa3a7b3914e2e7a5c8056e48b94cdd3c1e447b4",
+          "requalification_e1_intent_sha256": "f653166a6f43949edcd8e00e60bfe39910359e62c122d3b45d63b4786f82d01c",
+          "requalification_d_envelope_sha256": "3d53eeda801c60c13e42967f8aa3a7b3914e2e7a5c8056e48b94cdd3c1e447b4",
+          "g2_runtime_envelope_sha256": "f5b11c166a0af8f8171fe4a81c17a4cbb699dba699d7f382b8b786c89ff9e82e",
+          "g2_runtime_intent_hash": "b2fb7b2d999c640f57f42a5e1e6d53a92535c4133005cd9afe4dd5426c8eb6d3",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 600,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "B_REPEAT",
+          "gameplay_seed": 7770001,
+          "music_seed": 840001,
+          "historical_static_e1_intent_sha256": "834b17956951d60c9410983e9f6c1e4cb46ac4f3d9357955e5d98032d3a97b34",
+          "historical_static_d_envelope_sha256": "0d0591fb226db01b80aac95572084535e1f9ec0426813204a51dcd0c6a0457d7",
+          "requalification_e1_intent_sha256": "834b17956951d60c9410983e9f6c1e4cb46ac4f3d9357955e5d98032d3a97b34",
+          "requalification_d_envelope_sha256": "0d0591fb226db01b80aac95572084535e1f9ec0426813204a51dcd0c6a0457d7",
+          "g2_runtime_envelope_sha256": "a275462646d4a326ed1774a650affe9dc6e21fc0fd9a184060aaf31580ee9ea8",
+          "g2_runtime_intent_hash": "01b27d9d66b5d568f3a8ce132b11cd9192a220acbc698e44e930f7070798d136",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 600,
+          "renderer_input_emitted": false,
+          "media_created": false
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "gameplay_seed": 7770001,
+          "music_seed": 840002,
+          "historical_static_e1_intent_sha256": "2a2d88b0ab6ed14c3a82cfc1a806198356f6d47099994e7f41d1ac372fcefde6",
+          "historical_static_d_envelope_sha256": "450850d0585475c83aa383cc4ac39cd4c9c80e98272de217ec3287c34c8e75fc",
+          "requalification_e1_intent_sha256": "2a2d88b0ab6ed14c3a82cfc1a806198356f6d47099994e7f41d1ac372fcefde6",
+          "requalification_d_envelope_sha256": "450850d0585475c83aa383cc4ac39cd4c9c80e98272de217ec3287c34c8e75fc",
+          "g2_runtime_envelope_sha256": "b7db5bd742479bf11ae5c8d55254ea29e47928ec653945c3120ec114412d4de4",
+          "g2_runtime_intent_hash": "fb68247dad2a4d42183d4661daddf9cf387471a41f42651b6f1d96aa928be045",
+          "g2_runtime_status": "PASS_TEST_ONLY",
+          "frames_seen": 600,
+          "renderer_input_emitted": false,
+          "media_created": false
+        }
+      ],
+      "evidence": {
+        "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+        "g2_runtime_status": "18_OF_18_PASS_TEST_ONLY_READBACK_NO_RENDERER_INPUT_NO_MEDIA",
+        "reuse_anchor": null,
+        "e6_acceptance": "NOT_ACCEPTED"
+      },
+      "live_checkout_status": "PASS_CANONICAL_DEFINITION_20261130",
+      "decision_note": "G2 proves readback only and created no AV media; AV row must be fresh under a future separately authorized executor.",
+      "live_source_reconciliation_20261130": {
+        "canonical_definition": "PASS"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-CH-07",
+        "row_identity_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+        "recomputed_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-L-01",
+      "family": "LOOP",
+      "selector": "fractal_bloom/radial_bloom",
+      "status": "BLOCKED",
+      "reuse_scope": "BLOCKED_FOR_FINAL_E6_REUSE; HISTORICAL_MP4_PROVISIONALLY_SELECTED_FOR_FIRST_TEST_OVERLAY_ONLY; MATRIX_FREEZE_AND_COLOR_CONSUMER_QUALIFICATION_PENDING",
+      "identity": {
+        "stable_key": "E6-L-01|visual_loop|fractal_bloom/radial_bloom|seed=100006",
+        "row_identity_sha256_v4_candidate": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+        "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance."
+      },
+      "gameplay_seed": 100006,
+      "timing": {
+        "frames": 660,
+        "duration_seconds": 22.0,
+        "fps": 30,
+        "time_base": "1/15360",
+        "pts_step": 512,
+        "pts_last": 337408
+      },
+      "music": "PRESERVE_EXISTING_C11C_FAMILY_NATIVE_MUSIC",
+      "music_seed": 500006,
+      "music_profile_id": null,
+      "music_profile_resolution": "MUST_BE_READ_FROM_PINNED_PRIOR_RECEIPT_OR_CANONICAL_PROFILE; DO_NOT_INFER",
+      "source_candidates": {
+        "HISTORICAL_MP4": {
+          "origin": "R1V",
+          "file": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/fractal_bloom/A/FractalBloom_v1_seed_100006_R1V_Q5_20261107_235828_6DE382A1_FRACTAL_BLOOM_A.mp4",
+            "bytes": 15113165,
+            "sha256": "7971ced1d9cdbb7dd76a0d8d76e766faa9a051fc27419c9e737c41264796f659",
+            "historically_rehashed": true,
+            "historical_rehash_run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "historical_rehash_timestamp_utc": "2026-11-20T07:38:29.102554+00:00",
+            "live_rehash_this_iteration": false
+          },
+          "frame_inventory": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/fractal_bloom/A/FractalBloom_v1_seed_100006_R1V_Q5_20261107_235828_6DE382A1_FRACTAL_BLOOM_A_r1v_frame_inventory.json",
+            "bytes": 200785,
+            "sha256": "ca453475e682af75bc0ac382d11e3e17ae44d9aa05cd76b36aa3956ea3737006",
+            "expected_sha256": "ca453475e682af75bc0ac382d11e3e17ae44d9aa05cd76b36aa3956ea3737006",
+            "expected_bytes": null
+          },
+          "decoded_yuv_pixel_hash_manifest": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/fractal_bloom/A/FractalBloom_v1_seed_100006_R1V_Q5_20261107_235828_6DE382A1_FRACTAL_BLOOM_A_r1v_pixel_hashes.json",
+            "bytes": 48037,
+            "sha256": "a768391968140b215764a3fb6914cb39a322319aad0762a9fe71ecbeab359d7b",
+            "expected_sha256": "a768391968140b215764a3fb6914cb39a322319aad0762a9fe71ecbeab359d7b",
+            "expected_bytes": null
+          },
+          "global_pixel_stream_sha256": "f8931b76448f04b6cddd507fbb473c9fe55c0650108881a14f8aa920fd43cc9a",
+          "ffprobe_sidecar": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/fractal_bloom/A/FractalBloom_v1_seed_100006_R1V_Q5_20261107_235828_6DE382A1_FRACTAL_BLOOM_A_ffprobe.json",
+            "bytes": 436,
+            "sha256": "ecefa6a235d75d8ffa6f208b74ca491c59178bce5211d62ac134733d65471c5e",
+            "scope_note": "REDUCED_436_BYTE_SIDECAR; does not itself show pix_fmt/color_range/profile/time_base/bit depth"
+          },
+          "source_closure_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/input_authorities/LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+            "bytes": 61412,
+            "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+            "run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "created_utc": "2026-11-20T07:38:29.102554+00:00"
+          },
+          "stream_contract": {
+            "codec": "h264",
+            "codec_profile": "UNDECLARED_IN_REDUCED_ROW_01_FFPROBE_SIDECAR",
+            "width": 720,
+            "height": 1280,
+            "fps": "30/1",
+            "time_base": "1/15360",
+            "frame_count": 660,
+            "duration_seconds": 22.0,
+            "pts_start": 0,
+            "pts_step": 512,
+            "pts_last": 337408,
+            "encoded_pixel_format": "yuvj420p",
+            "decoded_pixel_format": "yuv420p",
+            "chroma_subsampling": "4:2:0 (DERIVED_FROM_PIXEL_FORMAT_TOKEN_ONLY)",
+            "decoded_bytes_per_frame": 1382400,
+            "decoded_frame_files_persisted": false,
+            "separate_bit_depth_field": "UNDECLARED",
+            "plane_offsets_strides_and_layout": "UNDECLARED",
+            "chroma_location": "UNDECLARED_NOT_PRESENT_IN_PINNED_STREAM_METADATA",
+            "color_range_raw_token": "pc",
+            "color_range_semantics": "REQUIRES_OPERATOR_DECISION; raw token preserved as-is",
+            "color_primaries": "UNDECLARED",
+            "color_transfer": "UNDECLARED",
+            "matrix_color_space": "UNDECLARED",
+            "orientation_rotation": "UNDECLARED",
+            "alpha": "NOT_DECLARED_AS_A_SOURCE_STREAM_FIELD",
+            "packet_duration_and_dts": "NOT_CONSISTENTLY_DECLARED; DO_NOT_INFER"
+          },
+          "raw_decoded_rgb24_buffer_present": false,
+          "live_rehash": "NOT_RUN_20261130"
+        },
+        "LSEQ_DIRECT_CAPTURE": {
+          "source_type": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE_NOT_MP4_DECODE",
+          "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+          "run_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+            "bytes": 1185,
+            "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+          },
+          "run_report": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+            "bytes": 23874,
+            "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+          },
+          "source_sequence_metadata": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_sequence_metadata.json",
+            "bytes": 765,
+            "sha256": "b4ba88b08494b71087d34bf21b1b4ab93209e934253ef6aff8120a48990b3d68"
+          },
+          "source_frames_manifest": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+            "bytes": 245850,
+            "sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+            "record_count": 660
+          },
+          "evidence_status": {
+            "run_status_literal": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "per_selector_receipt_status_literal": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "source_png_frames": 660,
+            "qimage_compositions": 660,
+            "test_only": true,
+            "full_sequence_visual_review": "PASS_6_OF_6_CONFIRMED_BY_20261125_V9_INCIDENT_REGISTER_AND_REAFFIRMED_BY_20261129_V241_V41",
+            "frame_zero_l4_acceptance": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+            "historical_lseq_receipt_pending_label_superseded_for_full_sequence_review": true,
+            "synthetic_resampler_review": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "smoke18_e6_acceptance": "NOT_ACCEPTED"
+          },
+          "full_sequence_visual_review": "PASS_6_OF_6",
+          "synthetic_resampler_review": "PENDING",
+          "live_rehash": "NOT_RUN_20261130"
+        }
+      },
+      "decision_state": "REQUIRES_OPERATOR_DECISION",
+      "operator_choice": null,
+      "colorimetry": {
+        "encoded_pix_fmt": "yuvj420p",
+        "decoded_pix_fmt": "yuv420p",
+        "range_raw_token": "pc",
+        "primaries": "UNDECLARED",
+        "transfer": "UNDECLARED",
+        "matrix_color_space": "UNDECLARED",
+        "chroma_location": "UNDECLARED",
+        "color_conversion_qualified": false,
+        "L2_ready": false
+      },
+      "live_checkout_status": "NOT_VERIFIED_20261130",
+      "decision_note": "The 2026-11-29 operator-delegated decision selects HISTORICAL_MP4 for all six rows only for first test-overlay source binding. It does not freeze Matrix V4 or authorize final E6 reuse. LSEQ remains separate accepted test-only capture/QImage evidence, not fallback or pixel-equivalent input. Color conversion is not qualified; preserve yuvj420p/pc and undeclared metadata.",
+      "provisional_source_binding_20261129": {
+        "selected_for_first_test_overlay": "HISTORICAL_MP4",
+        "scope": "PROVISIONAL_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+        "live_source_rehash_20261130": "NOT_CHECKED_BY_46_ITEM_SCRIPT",
+        "final_row_status": "BLOCKED_PENDING_MATRIX_FREEZE_COLOR_AND_CONSUMER_QUALIFICATION"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-L-01",
+        "row_identity_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+        "recomputed_sha256": "e34330466c1d111f78c888666de608704617498a5084926c40fa93d192c34b9f",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      },
+      "live_source_status": "NOT_CHECKED_BY_2026_11_30_46_ITEM_LIVE_AUDIT; PROVISIONAL_MP4_BRANCH_ONLY_FOR_FIRST_TEST_OVERLAY"
+    },
+    {
+      "row_id": "E6-L-02",
+      "family": "LOOP",
+      "selector": "geometric_waves/harmonic_membrane",
+      "status": "BLOCKED",
+      "reuse_scope": "BLOCKED_FOR_FINAL_E6_REUSE; HISTORICAL_MP4_PROVISIONALLY_SELECTED_FOR_FIRST_TEST_OVERLAY_ONLY; MATRIX_FREEZE_AND_COLOR_CONSUMER_QUALIFICATION_PENDING",
+      "identity": {
+        "stable_key": "E6-L-02|visual_loop|geometric_waves/harmonic_membrane|seed=100001",
+        "row_identity_sha256_v4_candidate": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+        "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance."
+      },
+      "gameplay_seed": 100001,
+      "timing": {
+        "frames": 690,
+        "duration_seconds": 23.0,
+        "fps": 30,
+        "time_base": "1/15360",
+        "pts_step": 512,
+        "pts_last": 352768
+      },
+      "music": "PRESERVE_EXISTING_C11C_FAMILY_NATIVE_MUSIC",
+      "music_seed": 500001,
+      "music_profile_id": null,
+      "music_profile_resolution": "MUST_BE_READ_FROM_PINNED_PRIOR_RECEIPT_OR_CANONICAL_PROFILE; DO_NOT_INFER",
+      "source_candidates": {
+        "HISTORICAL_MP4": {
+          "origin": "R1V",
+          "file": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/geometric_waves/A/GeometricWaves_v1_seed_100001_Q5_024454_45F195_GEOMETRIC_WAVES_A.mp4",
+            "bytes": 13728044,
+            "sha256": "b7b841ed48b9ac28bdfa28bed63ab398ebaa611bc5cfabe9dddd0e33dc249eca",
+            "historically_rehashed": true,
+            "historical_rehash_run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "historical_rehash_timestamp_utc": "2026-11-20T07:38:29.102554+00:00",
+            "live_rehash_this_iteration": false
+          },
+          "frame_inventory": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/geometric_waves/A/GeometricWaves_v1_seed_100001_Q5_024454_45F195_GEOMETRIC_WAVES_A_r1v_frame_inventory.json",
+            "bytes": 209746,
+            "sha256": "7a3bda60906f05c53449b19bf93154e230b3c364eb256fac220a96e9363f383e",
+            "expected_sha256": "7a3bda60906f05c53449b19bf93154e230b3c364eb256fac220a96e9363f383e",
+            "expected_bytes": null
+          },
+          "decoded_yuv_pixel_hash_manifest": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/geometric_waves/A/GeometricWaves_v1_seed_100001_Q5_024454_45F195_GEOMETRIC_WAVES_A_r1v_pixel_hashes.json",
+            "bytes": 50197,
+            "sha256": "8b9275e5e829ad483237bb59a3d59605b6f74d2ad156c8514f742d426bd451ff",
+            "expected_sha256": "8b9275e5e829ad483237bb59a3d59605b6f74d2ad156c8514f742d426bd451ff",
+            "expected_bytes": null
+          },
+          "global_pixel_stream_sha256": "3b930cb76d123d555f3ae7c07c668a3824173760fef74e60658ec51b5ca65e48",
+          "ffprobe_sidecar": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/geometric_waves/A/GeometricWaves_v1_seed_100001_Q5_024454_45F195_GEOMETRIC_WAVES_A_ffprobe.json",
+            "bytes": 436,
+            "sha256": "9cbb5ed7acd4bb02aa69d8609ed4ef2452067fc8a965f8d2ed2f2bd87d4854d3",
+            "scope_note": "ENRICHED_HISTORICAL_SOURCE_STREAM_SIDECAR"
+          },
+          "source_closure_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/input_authorities/LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+            "bytes": 61412,
+            "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+            "run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "created_utc": "2026-11-20T07:38:29.102554+00:00"
+          },
+          "stream_contract": {
+            "codec": "h264",
+            "codec_profile": "High_RECORDED_IN_ENRICHED_STREAM_EVIDENCE",
+            "width": 720,
+            "height": 1280,
+            "fps": "30/1",
+            "time_base": "1/15360",
+            "frame_count": 690,
+            "duration_seconds": 23.0,
+            "pts_start": 0,
+            "pts_step": 512,
+            "pts_last": 352768,
+            "encoded_pixel_format": "yuvj420p",
+            "decoded_pixel_format": "yuv420p",
+            "chroma_subsampling": "4:2:0 (DERIVED_FROM_PIXEL_FORMAT_TOKEN_ONLY)",
+            "decoded_bytes_per_frame": 1382400,
+            "decoded_frame_files_persisted": false,
+            "separate_bit_depth_field": "UNDECLARED",
+            "plane_offsets_strides_and_layout": "UNDECLARED",
+            "chroma_location": "UNDECLARED_NOT_PRESENT_IN_PINNED_STREAM_METADATA",
+            "color_range_raw_token": "pc",
+            "color_range_semantics": "REQUIRES_OPERATOR_DECISION; raw token preserved as-is",
+            "color_primaries": "UNDECLARED",
+            "color_transfer": "UNDECLARED",
+            "matrix_color_space": "UNDECLARED",
+            "orientation_rotation": "UNDECLARED",
+            "alpha": "NOT_DECLARED_AS_A_SOURCE_STREAM_FIELD",
+            "packet_duration_and_dts": "NOT_CONSISTENTLY_DECLARED; DO_NOT_INFER"
+          },
+          "raw_decoded_rgb24_buffer_present": false,
+          "live_rehash": "NOT_RUN_20261130"
+        },
+        "LSEQ_DIRECT_CAPTURE": {
+          "source_type": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE_NOT_MP4_DECODE",
+          "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+          "run_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+            "bytes": 1185,
+            "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+          },
+          "run_report": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+            "bytes": 23874,
+            "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+          },
+          "source_sequence_metadata": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_sequence_metadata.json",
+            "bytes": 780,
+            "sha256": "7905111e67adc56f4d05aaccb8d7e6fca19ad362b59875b74197b16ac09a58ed"
+          },
+          "source_frames_manifest": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+            "bytes": 257040,
+            "sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f",
+            "record_count": 690
+          },
+          "evidence_status": {
+            "run_status_literal": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "per_selector_receipt_status_literal": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "source_png_frames": 690,
+            "qimage_compositions": 690,
+            "test_only": true,
+            "full_sequence_visual_review": "PASS_6_OF_6_CONFIRMED_BY_20261125_V9_INCIDENT_REGISTER_AND_REAFFIRMED_BY_20261129_V241_V41",
+            "frame_zero_l4_acceptance": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+            "historical_lseq_receipt_pending_label_superseded_for_full_sequence_review": true,
+            "synthetic_resampler_review": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "smoke18_e6_acceptance": "NOT_ACCEPTED"
+          },
+          "full_sequence_visual_review": "PASS_6_OF_6",
+          "synthetic_resampler_review": "PENDING",
+          "live_rehash": "NOT_RUN_20261130"
+        }
+      },
+      "decision_state": "REQUIRES_OPERATOR_DECISION",
+      "operator_choice": null,
+      "colorimetry": {
+        "encoded_pix_fmt": "yuvj420p",
+        "decoded_pix_fmt": "yuv420p",
+        "range_raw_token": "pc",
+        "primaries": "UNDECLARED",
+        "transfer": "UNDECLARED",
+        "matrix_color_space": "UNDECLARED",
+        "chroma_location": "UNDECLARED",
+        "color_conversion_qualified": false,
+        "L2_ready": false
+      },
+      "live_checkout_status": "NOT_VERIFIED_20261130",
+      "decision_note": "The 2026-11-29 operator-delegated decision selects HISTORICAL_MP4 for all six rows only for first test-overlay source binding. It does not freeze Matrix V4 or authorize final E6 reuse. LSEQ remains separate accepted test-only capture/QImage evidence, not fallback or pixel-equivalent input. Color conversion is not qualified; preserve yuvj420p/pc and undeclared metadata.",
+      "provisional_source_binding_20261129": {
+        "selected_for_first_test_overlay": "HISTORICAL_MP4",
+        "scope": "PROVISIONAL_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+        "live_source_rehash_20261130": "NOT_CHECKED_BY_46_ITEM_SCRIPT",
+        "final_row_status": "BLOCKED_PENDING_MATRIX_FREEZE_COLOR_AND_CONSUMER_QUALIFICATION"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-L-02",
+        "row_identity_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+        "recomputed_sha256": "7695c0b86083cdc189f0b6f3f77c2c1baa419bcbe8feb401e2f7711b344b8468",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      },
+      "live_source_status": "NOT_CHECKED_BY_2026_11_30_46_ITEM_LIVE_AUDIT; PROVISIONAL_MP4_BRANCH_ONLY_FOR_FIRST_TEST_OVERLAY"
+    },
+    {
+      "row_id": "E6-L-03",
+      "family": "LOOP",
+      "selector": "invisible_forces/dipole_field",
+      "status": "BLOCKED",
+      "reuse_scope": "BLOCKED_FOR_FINAL_E6_REUSE; HISTORICAL_MP4_PROVISIONALLY_SELECTED_FOR_FIRST_TEST_OVERLAY_ONLY; MATRIX_FREEZE_AND_COLOR_CONSUMER_QUALIFICATION_PENDING",
+      "identity": {
+        "stable_key": "E6-L-03|visual_loop|invisible_forces/dipole_field|seed=100021",
+        "row_identity_sha256_v4_candidate": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+        "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance."
+      },
+      "gameplay_seed": 100021,
+      "timing": {
+        "frames": 660,
+        "duration_seconds": 22.0,
+        "fps": 30,
+        "time_base": "1/15360",
+        "pts_step": 512,
+        "pts_last": 337408
+      },
+      "music": "PRESERVE_EXISTING_C11C_FAMILY_NATIVE_MUSIC",
+      "music_seed": 500021,
+      "music_profile_id": null,
+      "music_profile_resolution": "MUST_BE_READ_FROM_PINNED_PRIOR_RECEIPT_OR_CANONICAL_PROFILE; DO_NOT_INFER",
+      "source_candidates": {
+        "HISTORICAL_MP4": {
+          "origin": "R1V",
+          "file": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/invisible_forces/A/InvisibleForces_v1_seed_100021_Q5_024454_45F195_INVISIBLE_FORCES_A.mp4",
+            "bytes": 1987428,
+            "sha256": "57e4b08026fa8e5874937122fb1dd81ec74f97adab3c6804426716980fae4763",
+            "historically_rehashed": true,
+            "historical_rehash_run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "historical_rehash_timestamp_utc": "2026-11-20T07:38:29.102554+00:00",
+            "live_rehash_this_iteration": false
+          },
+          "frame_inventory": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/invisible_forces/A/InvisibleForces_v1_seed_100021_Q5_024454_45F195_INVISIBLE_FORCES_A_r1v_frame_inventory.json",
+            "bytes": 200817,
+            "sha256": "e575cca5b3e15c314ad4233e1385bbc9193444dcb66a7fe7e93b226e99f578f2",
+            "expected_sha256": "e575cca5b3e15c314ad4233e1385bbc9193444dcb66a7fe7e93b226e99f578f2",
+            "expected_bytes": null
+          },
+          "decoded_yuv_pixel_hash_manifest": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/invisible_forces/A/InvisibleForces_v1_seed_100021_Q5_024454_45F195_INVISIBLE_FORCES_A_r1v_pixel_hashes.json",
+            "bytes": 48037,
+            "sha256": "73259e936008cf98dcfe3d980f32647364867711c8363d0b56a7eb000fef68c0",
+            "expected_sha256": "73259e936008cf98dcfe3d980f32647364867711c8363d0b56a7eb000fef68c0",
+            "expected_bytes": null
+          },
+          "global_pixel_stream_sha256": "21ba141eeee479dd1d6287c8505480b91cee5cf4de58f39178c7063de80ee47b",
+          "ffprobe_sidecar": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/invisible_forces/A/InvisibleForces_v1_seed_100021_Q5_024454_45F195_INVISIBLE_FORCES_A_ffprobe.json",
+            "bytes": 436,
+            "sha256": "ecefa6a235d75d8ffa6f208b74ca491c59178bce5211d62ac134733d65471c5e",
+            "scope_note": "ENRICHED_HISTORICAL_SOURCE_STREAM_SIDECAR"
+          },
+          "source_closure_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/input_authorities/LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+            "bytes": 61412,
+            "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+            "run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "created_utc": "2026-11-20T07:38:29.102554+00:00"
+          },
+          "stream_contract": {
+            "codec": "h264",
+            "codec_profile": "High_RECORDED_IN_ENRICHED_STREAM_EVIDENCE",
+            "width": 720,
+            "height": 1280,
+            "fps": "30/1",
+            "time_base": "1/15360",
+            "frame_count": 660,
+            "duration_seconds": 22.0,
+            "pts_start": 0,
+            "pts_step": 512,
+            "pts_last": 337408,
+            "encoded_pixel_format": "yuvj420p",
+            "decoded_pixel_format": "yuv420p",
+            "chroma_subsampling": "4:2:0 (DERIVED_FROM_PIXEL_FORMAT_TOKEN_ONLY)",
+            "decoded_bytes_per_frame": 1382400,
+            "decoded_frame_files_persisted": false,
+            "separate_bit_depth_field": "UNDECLARED",
+            "plane_offsets_strides_and_layout": "UNDECLARED",
+            "chroma_location": "UNDECLARED_NOT_PRESENT_IN_PINNED_STREAM_METADATA",
+            "color_range_raw_token": "pc",
+            "color_range_semantics": "REQUIRES_OPERATOR_DECISION; raw token preserved as-is",
+            "color_primaries": "UNDECLARED",
+            "color_transfer": "UNDECLARED",
+            "matrix_color_space": "UNDECLARED",
+            "orientation_rotation": "UNDECLARED",
+            "alpha": "NOT_DECLARED_AS_A_SOURCE_STREAM_FIELD",
+            "packet_duration_and_dts": "NOT_CONSISTENTLY_DECLARED; DO_NOT_INFER"
+          },
+          "raw_decoded_rgb24_buffer_present": false,
+          "live_rehash": "NOT_RUN_20261130"
+        },
+        "LSEQ_DIRECT_CAPTURE": {
+          "source_type": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE_NOT_MP4_DECODE",
+          "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+          "run_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+            "bytes": 1185,
+            "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+          },
+          "run_report": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+            "bytes": 23874,
+            "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+          },
+          "source_sequence_metadata": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_sequence_metadata.json",
+            "bytes": 780,
+            "sha256": "b7450467dc20815953837710f41cb834a2db8db2ba37580bef408870cab3ae52"
+          },
+          "source_frames_manifest": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+            "bytes": 245850,
+            "sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb",
+            "record_count": 660
+          },
+          "evidence_status": {
+            "run_status_literal": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "per_selector_receipt_status_literal": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "source_png_frames": 660,
+            "qimage_compositions": 660,
+            "test_only": true,
+            "full_sequence_visual_review": "PASS_6_OF_6_CONFIRMED_BY_20261125_V9_INCIDENT_REGISTER_AND_REAFFIRMED_BY_20261129_V241_V41",
+            "frame_zero_l4_acceptance": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+            "historical_lseq_receipt_pending_label_superseded_for_full_sequence_review": true,
+            "synthetic_resampler_review": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "smoke18_e6_acceptance": "NOT_ACCEPTED"
+          },
+          "full_sequence_visual_review": "PASS_6_OF_6",
+          "synthetic_resampler_review": "PENDING",
+          "live_rehash": "NOT_RUN_20261130"
+        }
+      },
+      "decision_state": "REQUIRES_OPERATOR_DECISION",
+      "operator_choice": null,
+      "colorimetry": {
+        "encoded_pix_fmt": "yuvj420p",
+        "decoded_pix_fmt": "yuv420p",
+        "range_raw_token": "pc",
+        "primaries": "UNDECLARED",
+        "transfer": "UNDECLARED",
+        "matrix_color_space": "UNDECLARED",
+        "chroma_location": "UNDECLARED",
+        "color_conversion_qualified": false,
+        "L2_ready": false
+      },
+      "live_checkout_status": "NOT_VERIFIED_20261130",
+      "decision_note": "The 2026-11-29 operator-delegated decision selects HISTORICAL_MP4 for all six rows only for first test-overlay source binding. It does not freeze Matrix V4 or authorize final E6 reuse. LSEQ remains separate accepted test-only capture/QImage evidence, not fallback or pixel-equivalent input. Color conversion is not qualified; preserve yuvj420p/pc and undeclared metadata.",
+      "provisional_source_binding_20261129": {
+        "selected_for_first_test_overlay": "HISTORICAL_MP4",
+        "scope": "PROVISIONAL_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+        "live_source_rehash_20261130": "NOT_CHECKED_BY_46_ITEM_SCRIPT",
+        "final_row_status": "BLOCKED_PENDING_MATRIX_FREEZE_COLOR_AND_CONSUMER_QUALIFICATION"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-L-03",
+        "row_identity_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+        "recomputed_sha256": "55a1174be19e220869de061b4fc5ea642105b243f208225c46217f20be4188fa",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      },
+      "live_source_status": "NOT_CHECKED_BY_2026_11_30_46_ITEM_LIVE_AUDIT; PROVISIONAL_MP4_BRANCH_ONLY_FOR_FIRST_TEST_OVERLAY"
+    },
+    {
+      "row_id": "E6-L-04",
+      "family": "LOOP",
+      "selector": "living_particles/swarm",
+      "status": "BLOCKED",
+      "reuse_scope": "BLOCKED_FOR_FINAL_E6_REUSE; HISTORICAL_MP4_PROVISIONALLY_SELECTED_FOR_FIRST_TEST_OVERLAY_ONLY; MATRIX_FREEZE_AND_COLOR_CONSUMER_QUALIFICATION_PENDING",
+      "identity": {
+        "stable_key": "E6-L-04|visual_loop|living_particles/swarm|seed=100016",
+        "row_identity_sha256_v4_candidate": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+        "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance."
+      },
+      "gameplay_seed": 100016,
+      "timing": {
+        "frames": 600,
+        "duration_seconds": 20.0,
+        "fps": 30,
+        "time_base": "1/15360",
+        "pts_step": 512,
+        "pts_last": 306688
+      },
+      "music": "PRESERVE_EXISTING_C11C_FAMILY_NATIVE_MUSIC",
+      "music_seed": 500016,
+      "music_profile_id": null,
+      "music_profile_resolution": "MUST_BE_READ_FROM_PINNED_PRIOR_RECEIPT_OR_CANONICAL_PROFILE; DO_NOT_INFER",
+      "source_candidates": {
+        "HISTORICAL_MP4": {
+          "origin": "R1V",
+          "file": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/living_particles/A/LivingParticles_v1_seed_100016_Q5_024454_45F195_LIVING_PARTICLES_A.mp4",
+            "bytes": 3541957,
+            "sha256": "f72b7251d6d62ec2c091c91f48efb67222fe5ebb1432f3e51d82a23f46c4b5f7",
+            "historically_rehashed": true,
+            "historical_rehash_run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "historical_rehash_timestamp_utc": "2026-11-20T07:38:29.102554+00:00",
+            "live_rehash_this_iteration": false
+          },
+          "frame_inventory": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/living_particles/A/LivingParticles_v1_seed_100016_Q5_024454_45F195_LIVING_PARTICLES_A_r1v_frame_inventory.json",
+            "bytes": 182926,
+            "sha256": "2f17687167c7c72e19662824266981bd9f8263a2da8bf9b386809875a3638e68",
+            "expected_sha256": "2f17687167c7c72e19662824266981bd9f8263a2da8bf9b386809875a3638e68",
+            "expected_bytes": null
+          },
+          "decoded_yuv_pixel_hash_manifest": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/living_particles/A/LivingParticles_v1_seed_100016_Q5_024454_45F195_LIVING_PARTICLES_A_r1v_pixel_hashes.json",
+            "bytes": 43717,
+            "sha256": "692e0bbee2471c87acad00069714e345fdf496b3980fe58cc217f21cf3560b96",
+            "expected_sha256": "692e0bbee2471c87acad00069714e345fdf496b3980fe58cc217f21cf3560b96",
+            "expected_bytes": null
+          },
+          "global_pixel_stream_sha256": "6328b118ac92b9f7f37586a86d79d11d4a23e08776beb9fbf7d76a6fd2c37abf",
+          "ffprobe_sidecar": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/living_particles/A/LivingParticles_v1_seed_100016_Q5_024454_45F195_LIVING_PARTICLES_A_ffprobe.json",
+            "bytes": 436,
+            "sha256": "7845e317de07a1d7a0c456dea992ad4006d048099349a0e54d2ff9db4e9e9a37",
+            "scope_note": "ENRICHED_HISTORICAL_SOURCE_STREAM_SIDECAR"
+          },
+          "source_closure_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/input_authorities/LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+            "bytes": 61412,
+            "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+            "run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "created_utc": "2026-11-20T07:38:29.102554+00:00"
+          },
+          "stream_contract": {
+            "codec": "h264",
+            "codec_profile": "High_RECORDED_IN_ENRICHED_STREAM_EVIDENCE",
+            "width": 720,
+            "height": 1280,
+            "fps": "30/1",
+            "time_base": "1/15360",
+            "frame_count": 600,
+            "duration_seconds": 20.0,
+            "pts_start": 0,
+            "pts_step": 512,
+            "pts_last": 306688,
+            "encoded_pixel_format": "yuvj420p",
+            "decoded_pixel_format": "yuv420p",
+            "chroma_subsampling": "4:2:0 (DERIVED_FROM_PIXEL_FORMAT_TOKEN_ONLY)",
+            "decoded_bytes_per_frame": 1382400,
+            "decoded_frame_files_persisted": false,
+            "separate_bit_depth_field": "UNDECLARED",
+            "plane_offsets_strides_and_layout": "UNDECLARED",
+            "chroma_location": "UNDECLARED_NOT_PRESENT_IN_PINNED_STREAM_METADATA",
+            "color_range_raw_token": "pc",
+            "color_range_semantics": "REQUIRES_OPERATOR_DECISION; raw token preserved as-is",
+            "color_primaries": "UNDECLARED",
+            "color_transfer": "UNDECLARED",
+            "matrix_color_space": "UNDECLARED",
+            "orientation_rotation": "UNDECLARED",
+            "alpha": "NOT_DECLARED_AS_A_SOURCE_STREAM_FIELD",
+            "packet_duration_and_dts": "NOT_CONSISTENTLY_DECLARED; DO_NOT_INFER"
+          },
+          "raw_decoded_rgb24_buffer_present": false,
+          "live_rehash": "NOT_RUN_20261130"
+        },
+        "LSEQ_DIRECT_CAPTURE": {
+          "source_type": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE_NOT_MP4_DECODE",
+          "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+          "run_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+            "bytes": 1185,
+            "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+          },
+          "run_report": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+            "bytes": 23874,
+            "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+          },
+          "source_sequence_metadata": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_sequence_metadata.json",
+            "bytes": 773,
+            "sha256": "1c310954516b29619ce338ff3e732ec303de9cba6da0d56eb25c94480f509726"
+          },
+          "source_frames_manifest": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+            "bytes": 223470,
+            "sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+            "record_count": 600
+          },
+          "evidence_status": {
+            "run_status_literal": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "per_selector_receipt_status_literal": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "source_png_frames": 600,
+            "qimage_compositions": 600,
+            "test_only": true,
+            "full_sequence_visual_review": "PASS_6_OF_6_CONFIRMED_BY_20261125_V9_INCIDENT_REGISTER_AND_REAFFIRMED_BY_20261129_V241_V41",
+            "frame_zero_l4_acceptance": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+            "historical_lseq_receipt_pending_label_superseded_for_full_sequence_review": true,
+            "synthetic_resampler_review": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "smoke18_e6_acceptance": "NOT_ACCEPTED"
+          },
+          "full_sequence_visual_review": "PASS_6_OF_6",
+          "synthetic_resampler_review": "PENDING",
+          "live_rehash": "NOT_RUN_20261130"
+        }
+      },
+      "decision_state": "REQUIRES_OPERATOR_DECISION",
+      "operator_choice": null,
+      "colorimetry": {
+        "encoded_pix_fmt": "yuvj420p",
+        "decoded_pix_fmt": "yuv420p",
+        "range_raw_token": "pc",
+        "primaries": "UNDECLARED",
+        "transfer": "UNDECLARED",
+        "matrix_color_space": "UNDECLARED",
+        "chroma_location": "UNDECLARED",
+        "color_conversion_qualified": false,
+        "L2_ready": false
+      },
+      "live_checkout_status": "NOT_VERIFIED_20261130",
+      "decision_note": "The 2026-11-29 operator-delegated decision selects HISTORICAL_MP4 for all six rows only for first test-overlay source binding. It does not freeze Matrix V4 or authorize final E6 reuse. LSEQ remains separate accepted test-only capture/QImage evidence, not fallback or pixel-equivalent input. Color conversion is not qualified; preserve yuvj420p/pc and undeclared metadata.",
+      "provisional_source_binding_20261129": {
+        "selected_for_first_test_overlay": "HISTORICAL_MP4",
+        "scope": "PROVISIONAL_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+        "live_source_rehash_20261130": "NOT_CHECKED_BY_46_ITEM_SCRIPT",
+        "final_row_status": "BLOCKED_PENDING_MATRIX_FREEZE_COLOR_AND_CONSUMER_QUALIFICATION"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-L-04",
+        "row_identity_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+        "recomputed_sha256": "d5ba0a3bb0b73261920eaa244db01ad7bcb6ef07551d8baa06ca5f379b824b2c",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      },
+      "live_source_status": "NOT_CHECKED_BY_2026_11_30_46_ITEM_LIVE_AUDIT; PROVISIONAL_MP4_BRANCH_ONLY_FOR_FIRST_TEST_OVERLAY"
+    },
+    {
+      "row_id": "E6-L-05",
+      "family": "LOOP",
+      "selector": "sacred_symmetry/astrolabe",
+      "status": "BLOCKED",
+      "reuse_scope": "BLOCKED_FOR_FINAL_E6_REUSE; HISTORICAL_MP4_PROVISIONALLY_SELECTED_FOR_FIRST_TEST_OVERLAY_ONLY; MATRIX_FREEZE_AND_COLOR_CONSUMER_QUALIFICATION_PENDING",
+      "identity": {
+        "stable_key": "E6-L-05|visual_loop|sacred_symmetry/astrolabe|seed=100011",
+        "row_identity_sha256_v4_candidate": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+        "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance."
+      },
+      "gameplay_seed": 100011,
+      "timing": {
+        "frames": 690,
+        "duration_seconds": 23.0,
+        "fps": 30,
+        "time_base": "1/15360",
+        "pts_step": 512,
+        "pts_last": 352768
+      },
+      "music": "PRESERVE_EXISTING_C11C_FAMILY_NATIVE_MUSIC",
+      "music_seed": 500011,
+      "music_profile_id": null,
+      "music_profile_resolution": "MUST_BE_READ_FROM_PINNED_PRIOR_RECEIPT_OR_CANONICAL_PROFILE; DO_NOT_INFER",
+      "source_candidates": {
+        "HISTORICAL_MP4": {
+          "origin": "R1V",
+          "file": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/sacred_symmetry/A/SacredSymmetry_v1_seed_100011_Q5_024454_45F195_SACRED_SYMMETRY_A.mp4",
+            "bytes": 7445254,
+            "sha256": "b51ef05b64598584ace695bce46c66a8194b25bb7121f3fa64ccd225931ce1a5",
+            "historically_rehashed": true,
+            "historical_rehash_run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "historical_rehash_timestamp_utc": "2026-11-20T07:38:29.102554+00:00",
+            "live_rehash_this_iteration": false
+          },
+          "frame_inventory": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/sacred_symmetry/A/SacredSymmetry_v1_seed_100011_Q5_024454_45F195_SACRED_SYMMETRY_A_r1v_frame_inventory.json",
+            "bytes": 209735,
+            "sha256": "874088d16c10622f1b7bc0be9a1e6db1894f9c6810ed2ff826e57cd1723a0e6a",
+            "expected_sha256": "874088d16c10622f1b7bc0be9a1e6db1894f9c6810ed2ff826e57cd1723a0e6a",
+            "expected_bytes": null
+          },
+          "decoded_yuv_pixel_hash_manifest": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/sacred_symmetry/A/SacredSymmetry_v1_seed_100011_Q5_024454_45F195_SACRED_SYMMETRY_A_r1v_pixel_hashes.json",
+            "bytes": 50197,
+            "sha256": "c31051f3e2a0150029ef9eb131a002c39eebd4d90ff5638d731fc8a58ebb070e",
+            "expected_sha256": "c31051f3e2a0150029ef9eb131a002c39eebd4d90ff5638d731fc8a58ebb070e",
+            "expected_bytes": null
+          },
+          "global_pixel_stream_sha256": "c56a42e262ab814fcfff3b07c51e5421d26e2a3e557b87e20b5e3b9900886092",
+          "ffprobe_sidecar": {
+            "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/source/sacred_symmetry/A/SacredSymmetry_v1_seed_100011_Q5_024454_45F195_SACRED_SYMMETRY_A_ffprobe.json",
+            "bytes": 436,
+            "sha256": "9cbb5ed7acd4bb02aa69d8609ed4ef2452067fc8a965f8d2ed2f2bd87d4854d3",
+            "scope_note": "ENRICHED_HISTORICAL_SOURCE_STREAM_SIDECAR"
+          },
+          "source_closure_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/input_authorities/LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+            "bytes": 61412,
+            "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+            "run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "created_utc": "2026-11-20T07:38:29.102554+00:00"
+          },
+          "stream_contract": {
+            "codec": "h264",
+            "codec_profile": "High_RECORDED_IN_ENRICHED_STREAM_EVIDENCE",
+            "width": 720,
+            "height": 1280,
+            "fps": "30/1",
+            "time_base": "1/15360",
+            "frame_count": 690,
+            "duration_seconds": 23.0,
+            "pts_start": 0,
+            "pts_step": 512,
+            "pts_last": 352768,
+            "encoded_pixel_format": "yuvj420p",
+            "decoded_pixel_format": "yuv420p",
+            "chroma_subsampling": "4:2:0 (DERIVED_FROM_PIXEL_FORMAT_TOKEN_ONLY)",
+            "decoded_bytes_per_frame": 1382400,
+            "decoded_frame_files_persisted": false,
+            "separate_bit_depth_field": "UNDECLARED",
+            "plane_offsets_strides_and_layout": "UNDECLARED",
+            "chroma_location": "UNDECLARED_NOT_PRESENT_IN_PINNED_STREAM_METADATA",
+            "color_range_raw_token": "pc",
+            "color_range_semantics": "REQUIRES_OPERATOR_DECISION; raw token preserved as-is",
+            "color_primaries": "UNDECLARED",
+            "color_transfer": "UNDECLARED",
+            "matrix_color_space": "UNDECLARED",
+            "orientation_rotation": "UNDECLARED",
+            "alpha": "NOT_DECLARED_AS_A_SOURCE_STREAM_FIELD",
+            "packet_duration_and_dts": "NOT_CONSISTENTLY_DECLARED; DO_NOT_INFER"
+          },
+          "raw_decoded_rgb24_buffer_present": false,
+          "live_rehash": "NOT_RUN_20261130"
+        },
+        "LSEQ_DIRECT_CAPTURE": {
+          "source_type": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE_NOT_MP4_DECODE",
+          "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+          "run_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+            "bytes": 1185,
+            "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+          },
+          "run_report": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+            "bytes": 23874,
+            "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+          },
+          "source_sequence_metadata": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_sequence_metadata.json",
+            "bytes": 772,
+            "sha256": "a829c8b091e6b2298982392c01bdda24624ebab1753180baf01d1e79305ce7b9"
+          },
+          "source_frames_manifest": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+            "bytes": 257040,
+            "sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+            "record_count": 690
+          },
+          "evidence_status": {
+            "run_status_literal": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "per_selector_receipt_status_literal": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "source_png_frames": 690,
+            "qimage_compositions": 690,
+            "test_only": true,
+            "full_sequence_visual_review": "PASS_6_OF_6_CONFIRMED_BY_20261125_V9_INCIDENT_REGISTER_AND_REAFFIRMED_BY_20261129_V241_V41",
+            "frame_zero_l4_acceptance": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+            "historical_lseq_receipt_pending_label_superseded_for_full_sequence_review": true,
+            "synthetic_resampler_review": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "smoke18_e6_acceptance": "NOT_ACCEPTED"
+          },
+          "full_sequence_visual_review": "PASS_6_OF_6",
+          "synthetic_resampler_review": "PENDING",
+          "live_rehash": "NOT_RUN_20261130"
+        }
+      },
+      "decision_state": "REQUIRES_OPERATOR_DECISION",
+      "operator_choice": null,
+      "colorimetry": {
+        "encoded_pix_fmt": "yuvj420p",
+        "decoded_pix_fmt": "yuv420p",
+        "range_raw_token": "pc",
+        "primaries": "UNDECLARED",
+        "transfer": "UNDECLARED",
+        "matrix_color_space": "UNDECLARED",
+        "chroma_location": "UNDECLARED",
+        "color_conversion_qualified": false,
+        "L2_ready": false
+      },
+      "live_checkout_status": "NOT_VERIFIED_20261130",
+      "decision_note": "The 2026-11-29 operator-delegated decision selects HISTORICAL_MP4 for all six rows only for first test-overlay source binding. It does not freeze Matrix V4 or authorize final E6 reuse. LSEQ remains separate accepted test-only capture/QImage evidence, not fallback or pixel-equivalent input. Color conversion is not qualified; preserve yuvj420p/pc and undeclared metadata.",
+      "provisional_source_binding_20261129": {
+        "selected_for_first_test_overlay": "HISTORICAL_MP4",
+        "scope": "PROVISIONAL_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+        "live_source_rehash_20261130": "NOT_CHECKED_BY_46_ITEM_SCRIPT",
+        "final_row_status": "BLOCKED_PENDING_MATRIX_FREEZE_COLOR_AND_CONSUMER_QUALIFICATION"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-L-05",
+        "row_identity_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+        "recomputed_sha256": "fed3b4bf9baaf0389591b2f764f1994b4356adea770fcc643221a5da72c54c7e",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      },
+      "live_source_status": "NOT_CHECKED_BY_2026_11_30_46_ITEM_LIVE_AUDIT; PROVISIONAL_MP4_BRANCH_ONLY_FOR_FIRST_TEST_OVERLAY"
+    },
+    {
+      "row_id": "E6-L-06",
+      "family": "LOOP",
+      "selector": "geometric_waves/interference_plane",
+      "status": "BLOCKED",
+      "reuse_scope": "BLOCKED_FOR_FINAL_E6_REUSE; HISTORICAL_MP4_PROVISIONALLY_SELECTED_FOR_FIRST_TEST_OVERLAY_ONLY; MATRIX_FREEZE_AND_COLOR_CONSUMER_QUALIFICATION_PENDING",
+      "identity": {
+        "stable_key": "E6-L-06|visual_loop|geometric_waves/interference_plane|seed=100002",
+        "row_identity_sha256_v4_candidate": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+        "matrix_path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "matrix_file_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "matrix_status": "ROW_IDENTITIES_RECONCILED_CURRENT_SUPPLIED_CHECKOUT_BOUND_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance."
+      },
+      "gameplay_seed": 100002,
+      "timing": {
+        "frames": 690,
+        "duration_seconds": 23.0,
+        "fps": 30,
+        "time_base": "1/15360",
+        "pts_step": 512,
+        "pts_last": 352768
+      },
+      "music": "PRESERVE_EXISTING_C11C_FAMILY_NATIVE_MUSIC",
+      "music_seed": 500002,
+      "music_profile_id": null,
+      "music_profile_resolution": "MUST_BE_READ_FROM_PINNED_PRIOR_RECEIPT_OR_CANONICAL_PROFILE; DO_NOT_INFER",
+      "source_candidates": {
+        "HISTORICAL_MP4": {
+          "origin": "LOOP22",
+          "file": {
+            "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/source/geometric/A/GeometricWaves_v1_seed_100002_L22_191801_27ABF3_R02_A.mp4",
+            "bytes": 9930602,
+            "sha256": "b052cf084d33d4f5cebc13e0e63b02c4ccdd6332d69d3bb634b345c69b9873bd",
+            "historically_rehashed": true,
+            "historical_rehash_run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "historical_rehash_timestamp_utc": "2026-11-20T07:38:29.102554+00:00",
+            "live_rehash_this_iteration": false
+          },
+          "frame_inventory": {
+            "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/source/geometric/A/GeometricWaves_v1_seed_100002_L22_191801_27ABF3_R02_A_r1v_frame_inventory.json",
+            "bytes": 210217,
+            "sha256": "2ddd51665a8eec47fa6f17626dc8d24c513e200855fadb4fc3fc4eb23fb92c35",
+            "expected_sha256": "2ddd51665a8eec47fa6f17626dc8d24c513e200855fadb4fc3fc4eb23fb92c35",
+            "expected_bytes": null
+          },
+          "decoded_yuv_pixel_hash_manifest": {
+            "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/source/geometric/A/GeometricWaves_v1_seed_100002_L22_191801_27ABF3_R02_A_r1v_pixel_hashes.json",
+            "bytes": 50145,
+            "sha256": "4a507c702b09b49bfb57680605362793529989d76ccce1318c31b2cd1336d114",
+            "expected_sha256": "4a507c702b09b49bfb57680605362793529989d76ccce1318c31b2cd1336d114",
+            "expected_bytes": null
+          },
+          "global_pixel_stream_sha256": "d75a96bbb643cbf75d082438e7b6209cb292c292014bd33cf19192ccd1a37f86",
+          "ffprobe_sidecar": {
+            "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/source/geometric/A/GeometricWaves_v1_seed_100002_L22_191801_27ABF3_R02_A_ffprobe.json",
+            "bytes": 436,
+            "sha256": "9cbb5ed7acd4bb02aa69d8609ed4ef2452067fc8a965f8d2ed2f2bd87d4854d3",
+            "scope_note": "ENRICHED_HISTORICAL_SOURCE_STREAM_SIDECAR"
+          },
+          "source_closure_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/input_authorities/LOOP_SOURCE_CLOSURE_RECEIPT_V2.json",
+            "bytes": 61412,
+            "sha256": "4763bf2e9b7e23ece40801407d615b80a58d84b91b33353c668d70d06502da4b",
+            "run_id": "E6LOOPSRCV2_20261120T073829Z_F66E421D",
+            "created_utc": "2026-11-20T07:38:29.102554+00:00"
+          },
+          "stream_contract": {
+            "codec": "h264",
+            "codec_profile": "High_RECORDED_IN_ENRICHED_STREAM_EVIDENCE",
+            "width": 720,
+            "height": 1280,
+            "fps": "30/1",
+            "time_base": "1/15360",
+            "frame_count": 690,
+            "duration_seconds": 23.0,
+            "pts_start": 0,
+            "pts_step": 512,
+            "pts_last": 352768,
+            "encoded_pixel_format": "yuvj420p",
+            "decoded_pixel_format": "yuv420p",
+            "chroma_subsampling": "4:2:0 (DERIVED_FROM_PIXEL_FORMAT_TOKEN_ONLY)",
+            "decoded_bytes_per_frame": 1382400,
+            "decoded_frame_files_persisted": false,
+            "separate_bit_depth_field": "UNDECLARED",
+            "plane_offsets_strides_and_layout": "UNDECLARED",
+            "chroma_location": "UNDECLARED_NOT_PRESENT_IN_PINNED_STREAM_METADATA",
+            "color_range_raw_token": "pc",
+            "color_range_semantics": "REQUIRES_OPERATOR_DECISION; raw token preserved as-is",
+            "color_primaries": "UNDECLARED",
+            "color_transfer": "UNDECLARED",
+            "matrix_color_space": "UNDECLARED",
+            "orientation_rotation": "UNDECLARED",
+            "alpha": "NOT_DECLARED_AS_A_SOURCE_STREAM_FIELD",
+            "packet_duration_and_dts": "NOT_CONSISTENTLY_DECLARED; DO_NOT_INFER"
+          },
+          "raw_decoded_rgb24_buffer_present": false,
+          "live_rehash": "NOT_RUN_20261130"
+        },
+        "LSEQ_DIRECT_CAPTURE": {
+          "source_type": "C11C_DIRECT_SCENE_SUBVIEWPORT_CAPTURE_NOT_MP4_DECODE",
+          "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+          "run_receipt": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/receipt.json",
+            "bytes": 1185,
+            "sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f"
+          },
+          "run_report": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/report.json",
+            "bytes": 23874,
+            "sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6"
+          },
+          "source_sequence_metadata": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_sequence_metadata.json",
+            "bytes": 781,
+            "sha256": "e8bfbba2264a000bae4af4ef13d6237d7ed925e94f01715aef44abde14c62e5d"
+          },
+          "source_frames_manifest": {
+            "path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+            "bytes": 257040,
+            "sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+            "record_count": 690
+          },
+          "evidence_status": {
+            "run_status_literal": "PASS_SIX_LOOP_FULL_TIMEBASE_SOURCE_AND_QIMAGE_PNG_SEQUENCES_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "per_selector_receipt_status_literal": "PASS_FULL_SOURCE_AND_QIMAGE_PNG_SEQUENCE_TEST_ONLY_PENDING_OPERATOR_FULL_SEQUENCE_REVIEW",
+            "source_png_frames": 690,
+            "qimage_compositions": 690,
+            "test_only": true,
+            "full_sequence_visual_review": "PASS_6_OF_6_CONFIRMED_BY_20261125_V9_INCIDENT_REGISTER_AND_REAFFIRMED_BY_20261129_V241_V41",
+            "frame_zero_l4_acceptance": "PASS_EXACT_RGB24_PIXEL_IDENTITY_TO_ACCEPTED_L4_FRAME_ZERO",
+            "historical_lseq_receipt_pending_label_superseded_for_full_sequence_review": true,
+            "synthetic_resampler_review": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "smoke18_e6_acceptance": "NOT_ACCEPTED"
+          },
+          "full_sequence_visual_review": "PASS_6_OF_6",
+          "synthetic_resampler_review": "PENDING",
+          "live_rehash": "NOT_RUN_20261130"
+        }
+      },
+      "decision_state": "REQUIRES_OPERATOR_DECISION",
+      "operator_choice": null,
+      "colorimetry": {
+        "encoded_pix_fmt": "yuvj420p",
+        "decoded_pix_fmt": "yuv420p",
+        "range_raw_token": "pc",
+        "primaries": "UNDECLARED",
+        "transfer": "UNDECLARED",
+        "matrix_color_space": "UNDECLARED",
+        "chroma_location": "UNDECLARED",
+        "color_conversion_qualified": false,
+        "L2_ready": false
+      },
+      "live_checkout_status": "NOT_VERIFIED_20261130",
+      "decision_note": "The 2026-11-29 operator-delegated decision selects HISTORICAL_MP4 for all six rows only for first test-overlay source binding. It does not freeze Matrix V4 or authorize final E6 reuse. LSEQ remains separate accepted test-only capture/QImage evidence, not fallback or pixel-equivalent input. Color conversion is not qualified; preserve yuvj420p/pc and undeclared metadata.",
+      "provisional_source_binding_20261129": {
+        "selected_for_first_test_overlay": "HISTORICAL_MP4",
+        "scope": "PROVISIONAL_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+        "live_source_rehash_20261130": "NOT_CHECKED_BY_46_ITEM_SCRIPT",
+        "final_row_status": "BLOCKED_PENDING_MATRIX_FREEZE_COLOR_AND_CONSUMER_QUALIFICATION"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-L-06",
+        "row_identity_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+        "recomputed_sha256": "edd5098eb3be7dcfbae6bd18bfe18a2169be1ab299d2ccd23bfb30722eab3a46",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      },
+      "live_source_status": "NOT_CHECKED_BY_2026_11_30_46_ITEM_LIVE_AUDIT; PROVISIONAL_MP4_BRANCH_ONLY_FOR_FIRST_TEST_OVERLAY"
+    },
+    {
+      "row_id": "E6-DR-01",
+      "family": "DRILL",
+      "selector": "tracking/tier-2",
+      "status": "REUSE",
+      "reuse_scope": "REUSE_NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_COMPONENTS_ONLY; NOT_FINAL_E6_MP4",
+      "identity": {
+        "stable_key": "E6-DR-01|visual_drill|tracking/tier-2|f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "row_identity_sha256_v3_predecessor": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c"
+      },
+      "gameplay_seed": 12345,
+      "tier": 2,
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 27,
+        "frames": 810,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        }
+      },
+      "music": {
+        "profile_id": "FLOWING_VECTOR",
+        "profile_source_path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "profile_source_sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "family_music_source_sha256": {
+          "A": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "B": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "C": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40"
+        },
+        "family_music_inputs": {
+          "A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+            "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+            "bytes": 4762844,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "B": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+            "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+            "bytes": 4762844,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+            "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+            "bytes": 4762844,
+            "seed": 840002,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          }
+        }
+      },
+      "native_source_mp4": {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "bytes": 1186767,
+        "authoring_sha256": "961e186a0b5e467137c5cc5f407dd4c215e12fd260127213e8bc0bdd3942598e",
+        "manifest_sha256": "279b6a398c1e405be4023a6be7245ccc8d4841c700268233df86769480523f4e",
+        "ffprobe": {
+          "format": {
+            "bit_rate": "351634",
+            "duration": "27.000000",
+            "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+            "format_long_name": "QuickTime / MOV",
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "nb_streams": 1,
+            "probe_score": 100,
+            "size": "1186767",
+            "start_time": "0.000000",
+            "tags": {
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf63.1.100",
+              "major_brand": "isom",
+              "minor_version": "512"
+            }
+          },
+          "streams": [
+            {
+              "avg_frame_rate": "30/1",
+              "bit_rate": "348629",
+              "bits_per_raw_sample": "8",
+              "chroma_location": "left",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "codec_name": "h264",
+              "codec_tag": "0x31637661",
+              "codec_tag_string": "avc1",
+              "codec_type": "video",
+              "coded_height": 1280,
+              "coded_width": 720,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "display_aspect_ratio": "9:16",
+              "disposition": {
+                "attached_pic": 0,
+                "captions": 0,
+                "clean_effects": 0,
+                "comment": 0,
+                "default": 1,
+                "dependent": 0,
+                "descriptions": 0,
+                "dub": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "karaoke": 0,
+                "lyrics": 0,
+                "metadata": 0,
+                "multilayer": 0,
+                "non_diegetic": 0,
+                "original": 0,
+                "still_image": 0,
+                "timed_thumbnails": 0,
+                "visual_impaired": 0
+              },
+              "duration": "27.000000",
+              "duration_ts": 414720,
+              "extradata_size": 49,
+              "field_order": "progressive",
+              "has_b_frames": 2,
+              "height": 1280,
+              "id": "0x1",
+              "index": 0,
+              "is_avc": "true",
+              "level": 31,
+              "mime_codec_string": "avc1.64001f",
+              "nal_length_size": "4",
+              "nb_frames": "810",
+              "nb_read_frames": "810",
+              "pix_fmt": "yuvj420p",
+              "profile": "High",
+              "r_frame_rate": "30/1",
+              "refs": 4,
+              "sample_aspect_ratio": "1:1",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "tags": {
+                "encoder": "Lavc63.1.100 libx264",
+                "handler_name": "VideoHandler",
+                "language": "und"
+              },
+              "time_base": "1/15360",
+              "width": 720
+            }
+          ]
+        }
+      },
+      "family_music_inputs": {
+        "A": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "bytes": 4762844,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "bytes": 4762844,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+          "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+          "bytes": 4762844,
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+        "bytes": 83131,
+        "source_pin_count": 91,
+        "source_pins_pre_post_equal": true,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550"
+      },
+      "editorial": {
+        "historical_row_copy": {
+          "call_to_action": "Mantén la mirada en el objetivo",
+          "subtitle": "Sigue el objetivo con precisión",
+          "title": "SEGUIMIENTO VISUAL · NIVEL 2"
+        },
+        "E6_family_fixture": {
+          "fixture_id": "E6_EDITORIAL_DRILL_V1",
+          "title": "E6 · DRILL EN PRUEBA",
+          "subtitle": "CONTROL DE SERIES EN PRUEBA",
+          "call_to_action": "INICIAR SERIE",
+          "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+          "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+        },
+        "historical_copy_matches_E6_fixture": false,
+        "E6_family_fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fixture_consumption_status": "NOT_PROVEN_BY_E4C_OR_G3; E6 fixture is scoped TEST_ONLY and its actual runtime consumption remains open"
+      },
+      "reuse_evidence": {
+        "candidate": true,
+        "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+        "current_media_rehash": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+        "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+        "nested_historical_checks": 1680,
+        "total_nested_checks": 1680,
+        "e6_acceptance": "NOT_GRANTED",
+        "final_E4C_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_WHILE_HISTORICAL_COPY_DIFFERS_FROM_E6_FIXTURE",
+        "reusable_components": "NATIVE_SOURCE_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_RECEIPT_HASH_CANDIDATES; LIVE_PATH_REHASH_REQUIRED; NO_C11C_RERENDER_OR_MUSIC_REGENERATION"
+      },
+      "live_checkout_status": "PASS_5_OF_5_DRILL_COMPONENTS_HASH_AND_SIZE_MATCH_20261130; COMPONENTS_ONLY",
+      "decision_note": "Reuse source components after exact live path/size/SHA checks. Do not rerender gameplay or regenerate music. Existing E4C final MP4 is not E6 final because historical copy differs from E6 editorial fixture; E6 recomposition remains required.",
+      "live_source_reconciliation_20261130": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-DR-01",
+        "row_identity_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+        "recomputed_sha256": "ac0f42cb19cdc9902126a42aa60da0625421093e9d9de74b1bfd67279e69817c",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-DR-02",
+      "family": "DRILL",
+      "selector": "pursuit/tier-1",
+      "status": "REUSE",
+      "reuse_scope": "REUSE_NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_COMPONENTS_ONLY; NOT_FINAL_E6_MP4",
+      "identity": {
+        "stable_key": "E6-DR-02|visual_drill|pursuit/tier-1|8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "row_identity_sha256_v3_predecessor": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf"
+      },
+      "gameplay_seed": 12345,
+      "tier": 1,
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "music": {
+        "profile_id": "ORGANIC_BLOOM",
+        "profile_source_path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "profile_source_sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "family_music_source_sha256": {
+          "A": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "B": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "C": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662"
+        },
+        "family_music_inputs": {
+          "A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_A_seed_840001.wav",
+            "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "B": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_B_repeat_seed_840001.wav",
+            "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_C_changed_seed_840002.wav",
+            "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+            "bytes": 4057244,
+            "seed": 840002,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          }
+        }
+      },
+      "native_source_mp4": {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "bytes": 1303237,
+        "authoring_sha256": "38a66eb74b97751cece330d45ed4afc62997fac39b8db126de2c9ad0e46423e5",
+        "manifest_sha256": "496683be6260036e3ee5bafd5c4749d3c2cad1a7a6ac11a23937f4c1d2ad3287",
+        "ffprobe": {
+          "format": {
+            "bit_rate": "453299",
+            "duration": "23.000000",
+            "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+            "format_long_name": "QuickTime / MOV",
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "nb_streams": 1,
+            "probe_score": 100,
+            "size": "1303237",
+            "start_time": "0.000000",
+            "tags": {
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf63.1.100",
+              "major_brand": "isom",
+              "minor_version": "512"
+            }
+          },
+          "streams": [
+            {
+              "avg_frame_rate": "30/1",
+              "bit_rate": "450146",
+              "bits_per_raw_sample": "8",
+              "chroma_location": "left",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "codec_name": "h264",
+              "codec_tag": "0x31637661",
+              "codec_tag_string": "avc1",
+              "codec_type": "video",
+              "coded_height": 1280,
+              "coded_width": 720,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "display_aspect_ratio": "9:16",
+              "disposition": {
+                "attached_pic": 0,
+                "captions": 0,
+                "clean_effects": 0,
+                "comment": 0,
+                "default": 1,
+                "dependent": 0,
+                "descriptions": 0,
+                "dub": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "karaoke": 0,
+                "lyrics": 0,
+                "metadata": 0,
+                "multilayer": 0,
+                "non_diegetic": 0,
+                "original": 0,
+                "still_image": 0,
+                "timed_thumbnails": 0,
+                "visual_impaired": 0
+              },
+              "duration": "23.000000",
+              "duration_ts": 353280,
+              "extradata_size": 49,
+              "field_order": "progressive",
+              "has_b_frames": 2,
+              "height": 1280,
+              "id": "0x1",
+              "index": 0,
+              "is_avc": "true",
+              "level": 31,
+              "mime_codec_string": "avc1.64001f",
+              "nal_length_size": "4",
+              "nb_frames": "690",
+              "nb_read_frames": "690",
+              "pix_fmt": "yuvj420p",
+              "profile": "High",
+              "r_frame_rate": "30/1",
+              "refs": 4,
+              "sample_aspect_ratio": "1:1",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "tags": {
+                "encoder": "Lavc63.1.100 libx264",
+                "handler_name": "VideoHandler",
+                "language": "und"
+              },
+              "time_base": "1/15360",
+              "width": 720
+            }
+          ]
+        }
+      },
+      "family_music_inputs": {
+        "A": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_A_seed_840001.wav",
+          "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_B_repeat_seed_840001.wav",
+          "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_C_changed_seed_840002.wav",
+          "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+          "bytes": 4057244,
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+        "bytes": 83156,
+        "source_pin_count": 91,
+        "source_pins_pre_post_equal": true,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550"
+      },
+      "editorial": {
+        "historical_row_copy": {
+          "call_to_action": "Mantén el objetivo a la vista",
+          "subtitle": "Sigue la trayectoria del objetivo en movimiento",
+          "title": "PERSECUCIÓN VISUAL · NIVEL 1"
+        },
+        "E6_family_fixture": {
+          "fixture_id": "E6_EDITORIAL_DRILL_V1",
+          "title": "E6 · DRILL EN PRUEBA",
+          "subtitle": "CONTROL DE SERIES EN PRUEBA",
+          "call_to_action": "INICIAR SERIE",
+          "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+          "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+        },
+        "historical_copy_matches_E6_fixture": false,
+        "E6_family_fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fixture_consumption_status": "NOT_PROVEN_BY_E4C_OR_G3; E6 fixture is scoped TEST_ONLY and its actual runtime consumption remains open"
+      },
+      "reuse_evidence": {
+        "candidate": true,
+        "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+        "current_media_rehash": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+        "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+        "nested_historical_checks": 1680,
+        "total_nested_checks": 1680,
+        "e6_acceptance": "NOT_GRANTED",
+        "final_E4C_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_WHILE_HISTORICAL_COPY_DIFFERS_FROM_E6_FIXTURE",
+        "reusable_components": "NATIVE_SOURCE_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_RECEIPT_HASH_CANDIDATES; LIVE_PATH_REHASH_REQUIRED; NO_C11C_RERENDER_OR_MUSIC_REGENERATION"
+      },
+      "live_checkout_status": "PASS_5_OF_5_DRILL_COMPONENTS_HASH_AND_SIZE_MATCH_20261130; COMPONENTS_ONLY",
+      "decision_note": "Reuse source components after exact live path/size/SHA checks. Do not rerender gameplay or regenerate music. Existing E4C final MP4 is not E6 final because historical copy differs from E6 editorial fixture; E6 recomposition remains required.",
+      "live_source_reconciliation_20261130": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-DR-02",
+        "row_identity_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+        "recomputed_sha256": "7bfa805bb9d16c78cc6089c4a33bd84cdc6a694b6f40442f9755af86e8b61bdf",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-DR-03",
+      "family": "DRILL",
+      "selector": "saccade/tier-1",
+      "status": "REUSE",
+      "reuse_scope": "REUSE_NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_COMPONENTS_ONLY; NOT_FINAL_E6_MP4",
+      "identity": {
+        "stable_key": "E6-DR-03|visual_drill|saccade/tier-1|1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "row_identity_sha256_v3_predecessor": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f"
+      },
+      "gameplay_seed": 12345,
+      "tier": 1,
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "music": {
+        "profile_id": "CIRCUIT_PULSE",
+        "profile_source_path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "profile_source_sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "family_music_source_sha256": {
+          "A": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "B": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "C": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5"
+        },
+        "family_music_inputs": {
+          "A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_A_seed_840001.wav",
+            "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "B": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_B_repeat_seed_840001.wav",
+            "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_C_changed_seed_840002.wav",
+            "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+            "bytes": 4057244,
+            "seed": 840002,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          }
+        }
+      },
+      "native_source_mp4": {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "bytes": 567777,
+        "authoring_sha256": "6052e3bafd836479ac3d8f29a73d73d3c457cadd760126cf672da138e21a539a",
+        "manifest_sha256": "7feeb2c96b7d35aa7b849f9f9aeea2a0c1b61e08d3d45b16cba31c3c842c4714",
+        "ffprobe": {
+          "format": {
+            "bit_rate": "197487",
+            "duration": "23.000000",
+            "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+            "format_long_name": "QuickTime / MOV",
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "nb_streams": 1,
+            "probe_score": 100,
+            "size": "567777",
+            "start_time": "0.000000",
+            "tags": {
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf63.1.100",
+              "major_brand": "isom",
+              "minor_version": "512"
+            }
+          },
+          "streams": [
+            {
+              "avg_frame_rate": "30/1",
+              "bit_rate": "194359",
+              "bits_per_raw_sample": "8",
+              "chroma_location": "left",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "codec_name": "h264",
+              "codec_tag": "0x31637661",
+              "codec_tag_string": "avc1",
+              "codec_type": "video",
+              "coded_height": 1280,
+              "coded_width": 720,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "display_aspect_ratio": "9:16",
+              "disposition": {
+                "attached_pic": 0,
+                "captions": 0,
+                "clean_effects": 0,
+                "comment": 0,
+                "default": 1,
+                "dependent": 0,
+                "descriptions": 0,
+                "dub": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "karaoke": 0,
+                "lyrics": 0,
+                "metadata": 0,
+                "multilayer": 0,
+                "non_diegetic": 0,
+                "original": 0,
+                "still_image": 0,
+                "timed_thumbnails": 0,
+                "visual_impaired": 0
+              },
+              "duration": "23.000000",
+              "duration_ts": 353280,
+              "extradata_size": 49,
+              "field_order": "progressive",
+              "has_b_frames": 2,
+              "height": 1280,
+              "id": "0x1",
+              "index": 0,
+              "is_avc": "true",
+              "level": 31,
+              "mime_codec_string": "avc1.64001f",
+              "nal_length_size": "4",
+              "nb_frames": "690",
+              "nb_read_frames": "690",
+              "pix_fmt": "yuvj420p",
+              "profile": "High",
+              "r_frame_rate": "30/1",
+              "refs": 4,
+              "sample_aspect_ratio": "1:1",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "tags": {
+                "encoder": "Lavc63.1.100 libx264",
+                "handler_name": "VideoHandler",
+                "language": "und"
+              },
+              "time_base": "1/15360",
+              "width": 720
+            }
+          ]
+        }
+      },
+      "family_music_inputs": {
+        "A": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_A_seed_840001.wav",
+          "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_B_repeat_seed_840001.wav",
+          "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_C_changed_seed_840002.wav",
+          "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+          "bytes": 4057244,
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+        "bytes": 83133,
+        "source_pin_count": 91,
+        "source_pins_pre_post_equal": true,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550"
+      },
+      "editorial": {
+        "historical_row_copy": {
+          "call_to_action": "Localiza el objetivo en cada salto",
+          "subtitle": "Sigue los desplazamientos rápidos del objetivo",
+          "title": "MOVIMIENTOS SACÁDICOS · NIVEL 1"
+        },
+        "E6_family_fixture": {
+          "fixture_id": "E6_EDITORIAL_DRILL_V1",
+          "title": "E6 · DRILL EN PRUEBA",
+          "subtitle": "CONTROL DE SERIES EN PRUEBA",
+          "call_to_action": "INICIAR SERIE",
+          "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+          "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+        },
+        "historical_copy_matches_E6_fixture": false,
+        "E6_family_fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fixture_consumption_status": "NOT_PROVEN_BY_E4C_OR_G3; E6 fixture is scoped TEST_ONLY and its actual runtime consumption remains open"
+      },
+      "reuse_evidence": {
+        "candidate": true,
+        "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+        "current_media_rehash": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+        "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+        "nested_historical_checks": 1680,
+        "total_nested_checks": 1680,
+        "e6_acceptance": "NOT_GRANTED",
+        "final_E4C_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_WHILE_HISTORICAL_COPY_DIFFERS_FROM_E6_FIXTURE",
+        "reusable_components": "NATIVE_SOURCE_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_RECEIPT_HASH_CANDIDATES; LIVE_PATH_REHASH_REQUIRED; NO_C11C_RERENDER_OR_MUSIC_REGENERATION"
+      },
+      "live_checkout_status": "PASS_5_OF_5_DRILL_COMPONENTS_HASH_AND_SIZE_MATCH_20261130; COMPONENTS_ONLY",
+      "decision_note": "Reuse source components after exact live path/size/SHA checks. Do not rerender gameplay or regenerate music. Existing E4C final MP4 is not E6 final because historical copy differs from E6 editorial fixture; E6 recomposition remains required.",
+      "live_source_reconciliation_20261130": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-DR-03",
+        "row_identity_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+        "recomputed_sha256": "5f532111f63b01cd83d90eebd69b7eea72f487ce8051e0e9f17bde1edfcc812f",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-DR-04",
+      "family": "DRILL",
+      "selector": "peripheral_scan/tier-1",
+      "status": "REUSE",
+      "reuse_scope": "REUSE_NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_COMPONENTS_ONLY; NOT_FINAL_E6_MP4",
+      "identity": {
+        "stable_key": "E6-DR-04|visual_drill|peripheral_scan/tier-1|5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "row_identity_sha256_v3_predecessor": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b"
+      },
+      "gameplay_seed": 12345,
+      "tier": 1,
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "music": {
+        "profile_id": "ORBITAL_RITUAL",
+        "profile_source_path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "profile_source_sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "family_music_source_sha256": {
+          "A": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "B": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "C": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9"
+        },
+        "family_music_inputs": {
+          "A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_A_seed_840001.wav",
+            "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "B": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+            "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+            "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+            "bytes": 4057244,
+            "seed": 840002,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          }
+        }
+      },
+      "native_source_mp4": {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "bytes": 597310,
+        "authoring_sha256": "33ffe6952a210a750603fd9632c80f8ac003321e91ff2aa1a88b13ee683ea790",
+        "manifest_sha256": "834fe07911d4c2307bbd4113956544095ea35212a3ea81832a50b71c7b8b0115",
+        "ffprobe": {
+          "format": {
+            "bit_rate": "207760",
+            "duration": "23.000000",
+            "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+            "format_long_name": "QuickTime / MOV",
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "nb_streams": 1,
+            "probe_score": 100,
+            "size": "597310",
+            "start_time": "0.000000",
+            "tags": {
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf63.1.100",
+              "major_brand": "isom",
+              "minor_version": "512"
+            }
+          },
+          "streams": [
+            {
+              "avg_frame_rate": "30/1",
+              "bit_rate": "204604",
+              "bits_per_raw_sample": "8",
+              "chroma_location": "left",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "codec_name": "h264",
+              "codec_tag": "0x31637661",
+              "codec_tag_string": "avc1",
+              "codec_type": "video",
+              "coded_height": 1280,
+              "coded_width": 720,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "display_aspect_ratio": "9:16",
+              "disposition": {
+                "attached_pic": 0,
+                "captions": 0,
+                "clean_effects": 0,
+                "comment": 0,
+                "default": 1,
+                "dependent": 0,
+                "descriptions": 0,
+                "dub": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "karaoke": 0,
+                "lyrics": 0,
+                "metadata": 0,
+                "multilayer": 0,
+                "non_diegetic": 0,
+                "original": 0,
+                "still_image": 0,
+                "timed_thumbnails": 0,
+                "visual_impaired": 0
+              },
+              "duration": "23.000000",
+              "duration_ts": 353280,
+              "extradata_size": 49,
+              "field_order": "progressive",
+              "has_b_frames": 2,
+              "height": 1280,
+              "id": "0x1",
+              "index": 0,
+              "is_avc": "true",
+              "level": 31,
+              "mime_codec_string": "avc1.64001f",
+              "nal_length_size": "4",
+              "nb_frames": "690",
+              "nb_read_frames": "690",
+              "pix_fmt": "yuvj420p",
+              "profile": "High",
+              "r_frame_rate": "30/1",
+              "refs": 4,
+              "sample_aspect_ratio": "1:1",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "tags": {
+                "encoder": "Lavc63.1.100 libx264",
+                "handler_name": "VideoHandler",
+                "language": "und"
+              },
+              "time_base": "1/15360",
+              "width": 720
+            }
+          ]
+        }
+      },
+      "family_music_inputs": {
+        "A": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_A_seed_840001.wav",
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+          "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+          "bytes": 4057244,
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+        "bytes": 83256,
+        "source_pin_count": 91,
+        "source_pins_pre_post_equal": true,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550"
+      },
+      "editorial": {
+        "historical_row_copy": {
+          "call_to_action": "Detecta las señales sin confundir amenazas y distractores",
+          "subtitle": "Mantén la mirada en el ancla central",
+          "title": "ESCANEO PERIFÉRICO · NIVEL 1"
+        },
+        "E6_family_fixture": {
+          "fixture_id": "E6_EDITORIAL_DRILL_V1",
+          "title": "E6 · DRILL EN PRUEBA",
+          "subtitle": "CONTROL DE SERIES EN PRUEBA",
+          "call_to_action": "INICIAR SERIE",
+          "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+          "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+        },
+        "historical_copy_matches_E6_fixture": false,
+        "E6_family_fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fixture_consumption_status": "NOT_PROVEN_BY_E4C_OR_G3; E6 fixture is scoped TEST_ONLY and its actual runtime consumption remains open"
+      },
+      "reuse_evidence": {
+        "candidate": true,
+        "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+        "current_media_rehash": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+        "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+        "nested_historical_checks": 1680,
+        "total_nested_checks": 1680,
+        "e6_acceptance": "NOT_GRANTED",
+        "final_E4C_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_WHILE_HISTORICAL_COPY_DIFFERS_FROM_E6_FIXTURE",
+        "reusable_components": "NATIVE_SOURCE_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_RECEIPT_HASH_CANDIDATES; LIVE_PATH_REHASH_REQUIRED; NO_C11C_RERENDER_OR_MUSIC_REGENERATION"
+      },
+      "live_checkout_status": "PASS_5_OF_5_DRILL_COMPONENTS_HASH_AND_SIZE_MATCH_20261130; COMPONENTS_ONLY",
+      "decision_note": "Reuse source components after exact live path/size/SHA checks. Do not rerender gameplay or regenerate music. Existing E4C final MP4 is not E6 final because historical copy differs from E6 editorial fixture; E6 recomposition remains required.",
+      "live_source_reconciliation_20261130": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-DR-04",
+        "row_identity_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+        "recomputed_sha256": "8d8140a9f757de8b3d322d9eb6a6e71d6bd2cfe496e2cc7bea4b3ba2df0e752b",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-DR-05",
+      "family": "DRILL",
+      "selector": "tracking/tier-5",
+      "status": "REUSE",
+      "reuse_scope": "REUSE_NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_COMPONENTS_ONLY; NOT_FINAL_E6_MP4",
+      "identity": {
+        "stable_key": "E6-DR-05|visual_drill|tracking/tier-5|d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "row_identity_sha256_v3_predecessor": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189"
+      },
+      "gameplay_seed": 12345,
+      "tier": 5,
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 27,
+        "frames": 810,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        }
+      },
+      "music": {
+        "profile_id": "FLOWING_VECTOR",
+        "profile_source_path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "profile_source_sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "family_music_source_sha256": {
+          "A": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "B": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "C": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40"
+        },
+        "family_music_inputs": {
+          "A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+            "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+            "bytes": 4762844,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "B": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+            "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+            "bytes": 4762844,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+            "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+            "bytes": 4762844,
+            "seed": 840002,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          }
+        }
+      },
+      "native_source_mp4": {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "bytes": 1294684,
+        "authoring_sha256": "57d95242f4ed7f6dd7543552fd66a667774b485fc7741c0ea0e6566156a06b9f",
+        "manifest_sha256": "161c92d88c831a369cda5e93031626dae2d3827b6e107516683e048df931d479",
+        "ffprobe": {
+          "format": {
+            "bit_rate": "383610",
+            "duration": "27.000000",
+            "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+            "format_long_name": "QuickTime / MOV",
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "nb_streams": 1,
+            "probe_score": 100,
+            "size": "1294684",
+            "start_time": "0.000000",
+            "tags": {
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf63.1.100",
+              "major_brand": "isom",
+              "minor_version": "512"
+            }
+          },
+          "streams": [
+            {
+              "avg_frame_rate": "30/1",
+              "bit_rate": "380629",
+              "bits_per_raw_sample": "8",
+              "chroma_location": "left",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "codec_name": "h264",
+              "codec_tag": "0x31637661",
+              "codec_tag_string": "avc1",
+              "codec_type": "video",
+              "coded_height": 1280,
+              "coded_width": 720,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "display_aspect_ratio": "9:16",
+              "disposition": {
+                "attached_pic": 0,
+                "captions": 0,
+                "clean_effects": 0,
+                "comment": 0,
+                "default": 1,
+                "dependent": 0,
+                "descriptions": 0,
+                "dub": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "karaoke": 0,
+                "lyrics": 0,
+                "metadata": 0,
+                "multilayer": 0,
+                "non_diegetic": 0,
+                "original": 0,
+                "still_image": 0,
+                "timed_thumbnails": 0,
+                "visual_impaired": 0
+              },
+              "duration": "27.000000",
+              "duration_ts": 414720,
+              "extradata_size": 49,
+              "field_order": "progressive",
+              "has_b_frames": 2,
+              "height": 1280,
+              "id": "0x1",
+              "index": 0,
+              "is_avc": "true",
+              "level": 31,
+              "mime_codec_string": "avc1.64001f",
+              "nal_length_size": "4",
+              "nb_frames": "810",
+              "nb_read_frames": "810",
+              "pix_fmt": "yuvj420p",
+              "profile": "High",
+              "r_frame_rate": "30/1",
+              "refs": 4,
+              "sample_aspect_ratio": "1:1",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "tags": {
+                "encoder": "Lavc63.1.100 libx264",
+                "handler_name": "VideoHandler",
+                "language": "und"
+              },
+              "time_base": "1/15360",
+              "width": 720
+            }
+          ]
+        }
+      },
+      "family_music_inputs": {
+        "A": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "bytes": 4762844,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "bytes": 4762844,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+          "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+          "bytes": 4762844,
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+        "bytes": 83132,
+        "source_pin_count": 91,
+        "source_pins_pre_post_equal": true,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550"
+      },
+      "editorial": {
+        "historical_row_copy": {
+          "call_to_action": "Mantén la mirada en el objetivo",
+          "subtitle": "Sigue el objetivo con precisión",
+          "title": "SEGUIMIENTO VISUAL · NIVEL 5"
+        },
+        "E6_family_fixture": {
+          "fixture_id": "E6_EDITORIAL_DRILL_V1",
+          "title": "E6 · DRILL EN PRUEBA",
+          "subtitle": "CONTROL DE SERIES EN PRUEBA",
+          "call_to_action": "INICIAR SERIE",
+          "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+          "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+        },
+        "historical_copy_matches_E6_fixture": false,
+        "E6_family_fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fixture_consumption_status": "NOT_PROVEN_BY_E4C_OR_G3; E6 fixture is scoped TEST_ONLY and its actual runtime consumption remains open"
+      },
+      "reuse_evidence": {
+        "candidate": true,
+        "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+        "current_media_rehash": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+        "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+        "nested_historical_checks": 1680,
+        "total_nested_checks": 1680,
+        "e6_acceptance": "NOT_GRANTED",
+        "final_E4C_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_WHILE_HISTORICAL_COPY_DIFFERS_FROM_E6_FIXTURE",
+        "reusable_components": "NATIVE_SOURCE_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_RECEIPT_HASH_CANDIDATES; LIVE_PATH_REHASH_REQUIRED; NO_C11C_RERENDER_OR_MUSIC_REGENERATION"
+      },
+      "live_checkout_status": "PASS_5_OF_5_DRILL_COMPONENTS_HASH_AND_SIZE_MATCH_20261130; COMPONENTS_ONLY",
+      "decision_note": "Reuse source components after exact live path/size/SHA checks. Do not rerender gameplay or regenerate music. Existing E4C final MP4 is not E6 final because historical copy differs from E6 editorial fixture; E6 recomposition remains required.",
+      "live_source_reconciliation_20261130": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-DR-05",
+        "row_identity_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+        "recomputed_sha256": "9efa72800bdfee6338f74cb08f90547a69f58bd3cc8085ed1cb6d5f5f73f7189",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    },
+    {
+      "row_id": "E6-DR-06",
+      "family": "DRILL",
+      "selector": "peripheral_scan/tier-5",
+      "status": "REUSE",
+      "reuse_scope": "REUSE_NATIVE_GAMEPLAY_MP4_AND_FAMILY_MUSIC_WAV_COMPONENTS_ONLY; NOT_FINAL_E6_MP4",
+      "identity": {
+        "stable_key": "E6-DR-06|visual_drill|peripheral_scan/tier-5|9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "row_identity_sha256_v3_predecessor": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+        "row_identity_hash_note": "V4 candidate row digest independently recomputed from canonical JSON and matched. The candidate is still unfrozen and this is not E6 acceptance.",
+        "row_identity_sha256_v4_candidate": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c"
+      },
+      "gameplay_seed": 12345,
+      "tier": 5,
+      "timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "music": {
+        "profile_id": "ORBITAL_RITUAL",
+        "profile_source_path": "profiles/presentation/c11c_visual_music_profiles.json",
+        "profile_source_sha256": "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "family_music_source_sha256": {
+          "A": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "B": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "C": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9"
+        },
+        "family_music_inputs": {
+          "A": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_A_seed_840001.wav",
+            "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "B": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+            "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+            "bytes": 4057244,
+            "seed": 840001,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          },
+          "C": {
+            "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+            "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+            "bytes": 4057244,
+            "seed": 840002,
+            "sample_rate_hz": 44100,
+            "channels": 2
+          }
+        }
+      },
+      "native_source_mp4": {
+        "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "bytes": 602821,
+        "authoring_sha256": "2b2b5c5ddcaf8288bed66b8af58ad0d28e31b010ebd3089a44f90017eb729d0d",
+        "manifest_sha256": "fa37ae4fdb414990f38a977a03191d2bc34b98e12182d972eab33f0ea4ca4999",
+        "ffprobe": {
+          "format": {
+            "bit_rate": "209676",
+            "duration": "23.000000",
+            "filename": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+            "format_long_name": "QuickTime / MOV",
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "nb_streams": 1,
+            "probe_score": 100,
+            "size": "602821",
+            "start_time": "0.000000",
+            "tags": {
+              "compatible_brands": "isomiso2avc1mp41",
+              "encoder": "Lavf63.1.100",
+              "major_brand": "isom",
+              "minor_version": "512"
+            }
+          },
+          "streams": [
+            {
+              "avg_frame_rate": "30/1",
+              "bit_rate": "206521",
+              "bits_per_raw_sample": "8",
+              "chroma_location": "left",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "codec_name": "h264",
+              "codec_tag": "0x31637661",
+              "codec_tag_string": "avc1",
+              "codec_type": "video",
+              "coded_height": 1280,
+              "coded_width": 720,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "display_aspect_ratio": "9:16",
+              "disposition": {
+                "attached_pic": 0,
+                "captions": 0,
+                "clean_effects": 0,
+                "comment": 0,
+                "default": 1,
+                "dependent": 0,
+                "descriptions": 0,
+                "dub": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "karaoke": 0,
+                "lyrics": 0,
+                "metadata": 0,
+                "multilayer": 0,
+                "non_diegetic": 0,
+                "original": 0,
+                "still_image": 0,
+                "timed_thumbnails": 0,
+                "visual_impaired": 0
+              },
+              "duration": "23.000000",
+              "duration_ts": 353280,
+              "extradata_size": 49,
+              "field_order": "progressive",
+              "has_b_frames": 2,
+              "height": 1280,
+              "id": "0x1",
+              "index": 0,
+              "is_avc": "true",
+              "level": 31,
+              "mime_codec_string": "avc1.64001f",
+              "nal_length_size": "4",
+              "nb_frames": "690",
+              "nb_read_frames": "690",
+              "pix_fmt": "yuvj420p",
+              "profile": "High",
+              "r_frame_rate": "30/1",
+              "refs": 4,
+              "sample_aspect_ratio": "1:1",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "tags": {
+                "encoder": "Lavc63.1.100 libx264",
+                "handler_name": "VideoHandler",
+                "language": "und"
+              },
+              "time_base": "1/15360",
+              "width": 720
+            }
+          ]
+        }
+      },
+      "family_music_inputs": {
+        "A": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_A_seed_840001.wav",
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "B": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "bytes": 4057244,
+          "seed": 840001,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        },
+        "C": {
+          "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+          "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+          "bytes": 4057244,
+          "seed": 840002,
+          "sample_rate_hz": 44100,
+          "channels": 2
+        }
+      },
+      "E4C_receipt": {
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+        "bytes": 83256,
+        "source_pin_count": 91,
+        "source_pins_pre_post_equal": true,
+        "source_pins_pre_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550",
+        "source_pins_post_sha256": "e4d883e63852a471a4a22cce855596943f999147087857765cf1effcff78d550"
+      },
+      "editorial": {
+        "historical_row_copy": {
+          "call_to_action": "Detecta las señales sin confundir amenazas y distractores",
+          "subtitle": "Mantén la mirada en el ancla central",
+          "title": "ESCANEO PERIFÉRICO · NIVEL 5"
+        },
+        "E6_family_fixture": {
+          "fixture_id": "E6_EDITORIAL_DRILL_V1",
+          "title": "E6 · DRILL EN PRUEBA",
+          "subtitle": "CONTROL DE SERIES EN PRUEBA",
+          "call_to_action": "INICIAR SERIE",
+          "consumer_route": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+          "consumer_status": "E4C_CONSUMER_PINNED; E6_EDITORIAL_READBACK_NOT_YET_PROVEN"
+        },
+        "historical_copy_matches_E6_fixture": false,
+        "E6_family_fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fixture_consumption_status": "NOT_PROVEN_BY_E4C_OR_G3; E6 fixture is scoped TEST_ONLY and its actual runtime consumption remains open"
+      },
+      "reuse_evidence": {
+        "candidate": true,
+        "operator_review": "E4C_OPERATOR_APPROVED_REUSED_NOT_REPEATED",
+        "current_media_rehash": "NOT_PERFORMED_REUSED_HISTORIC_HYDRATION_1680_PASS",
+        "reuse_disposition": "REUSE_CANDIDATE_READY_FOR_FROZEN_SMOKE18_MATRIX_NOT_E6_ACCEPTED",
+        "nested_historical_checks": 1680,
+        "total_nested_checks": 1680,
+        "e6_acceptance": "NOT_GRANTED",
+        "final_E4C_mp4_reuse": "NOT_ACCEPTABLE_AS_FINAL_E6_OUTPUT_WHILE_HISTORICAL_COPY_DIFFERS_FROM_E6_FIXTURE",
+        "reusable_components": "NATIVE_SOURCE_MP4_AND_FAMILY_MUSIC_WAV_A_B_C_RECEIPT_HASH_CANDIDATES; LIVE_PATH_REHASH_REQUIRED; NO_C11C_RERENDER_OR_MUSIC_REGENERATION"
+      },
+      "live_checkout_status": "PASS_5_OF_5_DRILL_COMPONENTS_HASH_AND_SIZE_MATCH_20261130; COMPONENTS_ONLY",
+      "decision_note": "Reuse source components after exact live path/size/SHA checks. Do not rerender gameplay or regenerate music. Existing E4C final MP4 is not E6 final because historical copy differs from E6 editorial fixture; E6 recomposition remains required.",
+      "live_source_reconciliation_20261130": {
+        "e4c_receipt": "PASS",
+        "native_gameplay_mp4": "PASS",
+        "family_music_wav_A_B_C": "PASS",
+        "scope": "REUSE_NATIVE_COMPONENTS_ONLY_NOT_E4C_FINAL_MP4",
+        "e6_editorial_recomposition": "REQUIRED_NOT_YET_PROVEN",
+        "e6_acceptance": "NOT_GRANTED",
+        "per_row_component_checks": "5/5_PASS (1 receipt + 1 native MP4 + 3 family music WAVs)"
+      },
+      "matrix_v4_identity": {
+        "scenario_id": "E6-DR-06",
+        "row_identity_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+        "recomputed_sha256": "ad497f3124dc1aca1f78ce3bee7a002182d5637c07eee6603b5a543bb749103c",
+        "canonical_row_hash_match": true,
+        "algorithm": "SHA256(UTF8(json.dumps(row_without_row_identity_sha256, sort_keys=True, separators=(comma, colon), ensure_ascii=False)))"
+      }
+    }
+  ],
+  "global_state": {
+    "E6_ACCEPTED": "0/18",
+    "MATRIX_V4": "CANDIDATE_NOT_FROZEN",
+    "G4": "BLOCKED",
+    "G5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "revision": {
+    "version": "V3",
+    "date": "2026-11-30",
+    "supersedes": "SMOKE18_ROW_RECONCILIATION_AUDIT_ONLY_20261130_V2.json",
+    "changes": [
+      "Extracted Matrix V4 payload from snapshot archive whose SHA-256 matches the 2026-11-29 baseline.",
+      "Verified Matrix V4 payload bytes and SHA-256 against correct 64-character digest.",
+      "Independently recomputed matrix identity SHA-256 and all 18 row identity SHA-256 values.",
+      "Mapped each report row to exact Matrix V4 scenario_id and attached its row identity digest.",
+      "Clarified Loop operator decision scope: HISTORICAL_MP4 is provisional for first test overlay only.",
+      "Clarified CH004 historical hydration source-pin divergences are adjudicated; audio listening and runtime E6 fixture consumption remain open.",
+      "Inspected the pinned Drill E4C consumer, fixture auditor and E4C entrypoint from the verified snapshot; confirmed no direct E6 fixture six-row runtime consumer."
+    ],
+    "prior_v2_preserved": true,
+    "no_checkout_writes": true
+  },
+  "loop_source_decision": {
+    "artifact": "SMOKE18_LOOP_SOURCE_BRANCH_OPERATOR_DECISION_V1.json",
+    "sha256": "854263d8060584fddd243f9a566e66030091e2e654ed25407a0a969644d64c0f",
+    "decision_status": "ADOPTED_FOR_FIRST_TEST_OVERLAY_SOURCE_BINDING_ONLY",
+    "canonical_loop_source_branch_for_first_overlay_only": "HISTORICAL_MP4_FOR_ALL_SIX_ROWS",
+    "hybrid_mapping": false,
+    "row_count": 6,
+    "row_selection": {
+      "E6-L-01": "HISTORICAL_MP4",
+      "E6-L-02": "HISTORICAL_MP4",
+      "E6-L-03": "HISTORICAL_MP4",
+      "E6-L-04": "HISTORICAL_MP4",
+      "E6-L-05": "HISTORICAL_MP4",
+      "E6-L-06": "HISTORICAL_MP4"
+    },
+    "per_row_scope": "PROVISIONAL_SOURCE_BINDING_FOR_FIRST_TEST_OVERLAY_ONLY_NOT_MATRIX_FREEZE_OR_E6_REUSE_ACCEPTANCE",
+    "final_matrix_source_authority": "NOT_FROZEN_NOT_ACCEPTED",
+    "lseq_is_fallback": false
+  },
+  "drill_consumer_source_inspection": {
+    "inspection_mode": "STATIC_SOURCE_READ_FROM_VERIFIED_2026_11_29_SNAPSHOT",
+    "consumer": {
+      "path": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+      "bytes": 79200,
+      "sha256": "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8",
+      "input_contract": "build_composition_plan(intent, project_root) validates a single E1 intent and derives editorial fields from intent.editorial; selection is taken from intent.request.selection.",
+      "composition_contract": "compose_frame(source_frame, plan, phase, player_frame_index, gameplay_frame_count, ...) consumes one QImage frame and a built composition plan.",
+      "family_fixture_direct_read": false,
+      "six_row_batch_orchestration": false,
+      "status": "EXISTING_E4C_SINGLE_INTENT_FRAME_CONSUMER_NOT_E6_FIXTURE_BATCH_CONSUMER"
+    },
+    "fixture_auditor": {
+      "path": "tools/c11d/d9/c11e_e6_smoke18_family_editorial_fixture_audit_v1.py",
+      "bytes": 11375,
+      "sha256": "025224add45324a30e10252c7635805ca413edf51f4a358bb42d5728ffa07d8f",
+      "status": "PASS_PREPARE_ONLY_18_ROWS_30_TARGETS_RUNTIME_CONSUMPTION_NOT_PROVEN",
+      "behavior": "Reads fixture and builds per-row/per-target editorial mapping plan; writes plan/receipt/sidecar when executed; does not invoke E4C consumer or validate final composed pixels/text readback.",
+      "runtime_fixture_consumption_proven": false
+    },
+    "drill_execution_entrypoint": {
+      "path": "tools/c11d/d9/c11e_e4c_drill_execution.py",
+      "bytes": 53851,
+      "sha256": "b7cbf7bd97f76f4c2e339840fc694d3f5b0e50186ba2456e45ff00e585751abe",
+      "scope": "ONE_CANONICAL_REQUEST_E4C_QUALIFICATION_NOT_SIX_ROW_E6_EDITORIAL_BATCH"
+    },
+    "conclusion": "REUSE_30_NATIVE_COMPONENTS; IMPLEMENT_OR_ADMIT_E6_FIXTURE_READBACK_AND_SIX_ROW_EDITORIAL_RECOMPOSITION_CONSUMER; NO_GAMEPLAY_RERENDER_OR_MUSIC_REGENERATION",
+    "runtime_executed": false,
+    "checkout_modified": false
+  }
+}
