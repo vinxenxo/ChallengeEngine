@@ -1,0 +1,57 @@
+{
+  "schema": "C11E-SMOKE18-CHALLENGE-SIX-ROW-BINDING-DIRECT-INSTALL-CONTRACT-V1_4_1",
+  "package_id": "C11E_SMOKE18_CHALLENGE_SIX_ROW_BINDING_OVERLAY_V1_4_1_20261201",
+  "active_checkout": {
+    "target_profile": "ACTIVE_CHECKOUT_DIRECT",
+    "root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "requires_expected_active_root_exact_match": true,
+    "requires_direct_read_only_preflight_receipt_and_sidecar": true
+  },
+  "direct_preflight": {
+    "schema": "C11E-ACTIVE-INSTALL-DIRECT-PREFLIGHT-RECEIPT-V1",
+    "required_protected_source_pins": 9,
+    "required_payload_destinations": 16,
+    "writes_project_checkout": false,
+    "writes_only_external_receipt": true,
+    "target_profile": "ACTIVE_CHECKOUT_DIRECT"
+  },
+  "installer_member": "C11E_SMOKE18_CHALLENGE_SIX_ROW_BINDING_DIRECT_INSTALLER_V1_4_1_20261201.ps1",
+  "full_checkout_copy_allowed": false,
+  "staged_checkout_allowed": false,
+  "checkout_clone_allowed": false,
+  "robocopy_allowed": false,
+  "active_apply": {
+    "approval_text_prefix": "AUTHORIZE_C11E_SMOKE18_CHALLENGE_SIX_ROW_BINDING_DIRECT_ACTIVE_ADD_ONLY_V1_4_1",
+    "operation": "ADD_ONLY",
+    "destination": "ACTIVE_CHECKOUT_ONLY",
+    "rollback_requires_receipt_bound_approval": true
+  },
+  "path_budget": {
+    "maximum_characters": 220,
+    "temporary_suffix": ".<32_HEX_GUID>.tmp",
+    "preflight_checks_worst_case_temporary_path": true
+  },
+  "receipt_policy": {
+    "receipt_directory_must_be_outside_checkout": true,
+    "verify_writes_only_external_preflight_receipt": true,
+    "apply_receipt_and_plan_external": true,
+    "sidecars_sha256_exact_filename_binding": true
+  },
+  "source_pins": {
+    "must_match_before_and_after_apply": true,
+    "count": 9
+  },
+  "runtime_boundary": {
+    "python_helper_mode": "PREPARE_ONLY_READ_ONLY_INPUTS_JSON_OUTPUTS",
+    "godot": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "audio": false,
+    "mux": false,
+    "encode": false,
+    "media": false,
+    "batch_id": false,
+    "dispatch": false,
+    "release_authority": "NONE"
+  }
+}
