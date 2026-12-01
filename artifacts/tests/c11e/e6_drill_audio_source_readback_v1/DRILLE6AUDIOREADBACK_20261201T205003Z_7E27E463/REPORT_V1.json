@@ -1,0 +1,1207 @@
+{
+  "counts": {
+    "ab_repeat_pairs": 6,
+    "c_changed_seed_variants": 6,
+    "drill_rows": 6,
+    "source_anchor_pins_post": 11,
+    "source_anchor_pins_pre": 11,
+    "source_components_rehashed_post": 30,
+    "source_components_rehashed_pre": 30,
+    "wav_sources": 18
+  },
+  "created_utc": "2026-12-01T20:50:03.885185+00:00",
+  "execution_boundary": {
+    "audio_generated": false,
+    "audio_played": false,
+    "batch_id_consumed": false,
+    "e6_accepted": false,
+    "encode_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "godot_invoked": false,
+    "media_files_created": false,
+    "mux_invoked": false,
+    "purpose": "PRE_G5_TEST_ONLY_READ_ONLY_EXISTING_DRILL_AUDIO_SOURCE_AUDIT",
+    "release_authority": "NONE",
+    "renderer_dispatch_invoked": false,
+    "wav_files_read": 18
+  },
+  "rows": [
+    {
+      "A_B_same_seed_and_sha256": true,
+      "C_changed_seed_and_sha256": true,
+      "duration_seconds": 27,
+      "row_id": "E6-DR-01",
+      "variants": {
+        "A": {
+          "bytes": 4762844,
+          "channels": 2,
+          "duration_seconds": 27,
+          "frames_per_channel": 1190700,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.110206794,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277"
+        },
+        "B": {
+          "bytes": 4762844,
+          "channels": 2,
+          "duration_seconds": 27,
+          "frames_per_channel": 1190700,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.110206794,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277"
+        },
+        "C": {
+          "bytes": 4762844,
+          "channels": 2,
+          "duration_seconds": 27,
+          "frames_per_channel": 1190700,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.113443258,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40"
+        }
+      }
+    },
+    {
+      "A_B_same_seed_and_sha256": true,
+      "C_changed_seed_and_sha256": true,
+      "duration_seconds": 23,
+      "row_id": "E6-DR-02",
+      "variants": {
+        "A": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.123865966,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba"
+        },
+        "B": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.123865966,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba"
+        },
+        "C": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.11101624,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662"
+        }
+      }
+    },
+    {
+      "A_B_same_seed_and_sha256": true,
+      "C_changed_seed_and_sha256": true,
+      "duration_seconds": 23,
+      "row_id": "E6-DR-03",
+      "variants": {
+        "A": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.111447421,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c"
+        },
+        "B": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.111447421,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c"
+        },
+        "C": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.116278818,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5"
+        }
+      }
+    },
+    {
+      "A_B_same_seed_and_sha256": true,
+      "C_changed_seed_and_sha256": true,
+      "duration_seconds": 23,
+      "row_id": "E6-DR-04",
+      "variants": {
+        "A": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.117346195,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5"
+        },
+        "B": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.117346195,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5"
+        },
+        "C": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.11145912,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9"
+        }
+      }
+    },
+    {
+      "A_B_same_seed_and_sha256": true,
+      "C_changed_seed_and_sha256": true,
+      "duration_seconds": 27,
+      "row_id": "E6-DR-05",
+      "variants": {
+        "A": {
+          "bytes": 4762844,
+          "channels": 2,
+          "duration_seconds": 27,
+          "frames_per_channel": 1190700,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.110206794,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277"
+        },
+        "B": {
+          "bytes": 4762844,
+          "channels": 2,
+          "duration_seconds": 27,
+          "frames_per_channel": 1190700,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.110206794,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277"
+        },
+        "C": {
+          "bytes": 4762844,
+          "channels": 2,
+          "duration_seconds": 27,
+          "frames_per_channel": 1190700,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.113443258,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40"
+        }
+      }
+    },
+    {
+      "A_B_same_seed_and_sha256": true,
+      "C_changed_seed_and_sha256": true,
+      "duration_seconds": 23,
+      "row_id": "E6-DR-06",
+      "variants": {
+        "A": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.117346195,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5"
+        },
+        "B": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.117346195,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5"
+        },
+        "C": {
+          "bytes": 4057244,
+          "channels": 2,
+          "duration_seconds": 23,
+          "frames_per_channel": 1014300,
+          "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+          "peak": 0.349975586,
+          "rms": 0.11145912,
+          "sample_rate_hz": 44100,
+          "sample_width_bytes": 2,
+          "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9"
+        }
+      }
+    }
+  ],
+  "run_id": "DRILLE6AUDIOREADBACK_20261201T205003Z_7E27E463",
+  "schema": "C11E-E6-DRILL-AUDIO-SOURCE-READBACK-TEST-ONLY-V1_2_1",
+  "source_anchor_pins_post": [
+    {
+      "bytes": 796318,
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "status": "PASS"
+    },
+    {
+      "bytes": 12996,
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4181,
+      "path": "AGENTS.md",
+      "sha256": "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 2176,
+      "path": ".continue/rules/CONTINUE.md",
+      "sha256": "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+      "status": "PASS"
+    },
+    {
+      "bytes": 79200,
+      "path": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+      "sha256": "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8",
+      "status": "PASS"
+    },
+    {
+      "bytes": 53851,
+      "path": "tools/c11d/d9/c11e_e4c_drill_execution.py",
+      "sha256": "b7cbf7bd97f76f4c2e339840fc694d3f5b0e50186ba2456e45ff00e585751abe",
+      "status": "PASS"
+    },
+    {
+      "bytes": 39252,
+      "path": "tools/c11d/d9/REQUALIFY_C11E_E4C_DRILL_AV_FROM_EXISTING_EVIDENCE_V2.py",
+      "sha256": "91399fc9341d01e10e1bbe7cdcf093e19ad4074afbf9fca2ec47c20492babebb",
+      "status": "PASS"
+    },
+    {
+      "bytes": 8128,
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+      "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+      "status": "PASS"
+    },
+    {
+      "bytes": 151984,
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "status": "PASS"
+    },
+    {
+      "bytes": 191408,
+      "path": "docs/current/e/smoke18/20261130/SMOKE18_ROW_RECONCILIATION_AUDIT_ONLY_20261130_V3.json",
+      "sha256": "ecad8349a82d754e5a7fe47aba19900da8e95c1395f7730e416ab1ad7fc8cdb9",
+      "status": "PASS"
+    },
+    {
+      "bytes": 24209,
+      "path": "docs/current/e/smoke18/20261130/C11E_E6_SMOKE18_DRILL_SOURCE_BINDINGS_20261130_V1.json",
+      "sha256": "915209820af9acce89afeecb9c17f7625b36c156f966e84dece454a9e25923fe",
+      "status": "PASS"
+    }
+  ],
+  "source_anchor_pins_pre": [
+    {
+      "bytes": 796318,
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "status": "PASS"
+    },
+    {
+      "bytes": 12996,
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4181,
+      "path": "AGENTS.md",
+      "sha256": "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 2176,
+      "path": ".continue/rules/CONTINUE.md",
+      "sha256": "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+      "status": "PASS"
+    },
+    {
+      "bytes": 79200,
+      "path": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+      "sha256": "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8",
+      "status": "PASS"
+    },
+    {
+      "bytes": 53851,
+      "path": "tools/c11d/d9/c11e_e4c_drill_execution.py",
+      "sha256": "b7cbf7bd97f76f4c2e339840fc694d3f5b0e50186ba2456e45ff00e585751abe",
+      "status": "PASS"
+    },
+    {
+      "bytes": 39252,
+      "path": "tools/c11d/d9/REQUALIFY_C11E_E4C_DRILL_AV_FROM_EXISTING_EVIDENCE_V2.py",
+      "sha256": "91399fc9341d01e10e1bbe7cdcf093e19ad4074afbf9fca2ec47c20492babebb",
+      "status": "PASS"
+    },
+    {
+      "bytes": 8128,
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+      "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+      "status": "PASS"
+    },
+    {
+      "bytes": 151984,
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+      "status": "PASS"
+    },
+    {
+      "bytes": 191408,
+      "path": "docs/current/e/smoke18/20261130/SMOKE18_ROW_RECONCILIATION_AUDIT_ONLY_20261130_V3.json",
+      "sha256": "ecad8349a82d754e5a7fe47aba19900da8e95c1395f7730e416ab1ad7fc8cdb9",
+      "status": "PASS"
+    },
+    {
+      "bytes": 24209,
+      "path": "docs/current/e/smoke18/20261130/C11E_E6_SMOKE18_DRILL_SOURCE_BINDINGS_20261130_V1.json",
+      "sha256": "915209820af9acce89afeecb9c17f7625b36c156f966e84dece454a9e25923fe",
+      "status": "PASS"
+    }
+  ],
+  "source_component_checks_post": [
+    {
+      "bytes": 83131,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-01",
+      "sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+      "status": "PASS"
+    },
+    {
+      "bytes": 1186767,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-01",
+      "sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-01",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-01",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-01",
+      "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83156,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-02",
+      "sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+      "status": "PASS"
+    },
+    {
+      "bytes": 1303237,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-02",
+      "sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-02",
+      "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-02",
+      "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-02",
+      "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83133,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-03",
+      "sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+      "status": "PASS"
+    },
+    {
+      "bytes": 567777,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-03",
+      "sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-03",
+      "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-03",
+      "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-03",
+      "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83256,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-04",
+      "sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+      "status": "PASS"
+    },
+    {
+      "bytes": 597310,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-04",
+      "sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-04",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-04",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-04",
+      "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83132,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-05",
+      "sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+      "status": "PASS"
+    },
+    {
+      "bytes": 1294684,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-05",
+      "sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-05",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-05",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-05",
+      "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83256,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-06",
+      "sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+      "status": "PASS"
+    },
+    {
+      "bytes": 602821,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-06",
+      "sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-06",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-06",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-06",
+      "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+      "status": "PASS"
+    }
+  ],
+  "source_component_checks_pre": [
+    {
+      "bytes": 83131,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-01",
+      "sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+      "status": "PASS"
+    },
+    {
+      "bytes": 1186767,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-01",
+      "sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-01",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-01",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-01",
+      "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83156,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-02",
+      "sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+      "status": "PASS"
+    },
+    {
+      "bytes": 1303237,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-02",
+      "sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-02",
+      "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-02",
+      "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-02",
+      "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83133,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-03",
+      "sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+      "status": "PASS"
+    },
+    {
+      "bytes": 567777,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-03",
+      "sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-03",
+      "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-03",
+      "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-03",
+      "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83256,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-04",
+      "sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+      "status": "PASS"
+    },
+    {
+      "bytes": 597310,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-04",
+      "sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-04",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-04",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-04",
+      "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83132,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-05",
+      "sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+      "status": "PASS"
+    },
+    {
+      "bytes": 1294684,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-05",
+      "sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-05",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-05",
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4762844,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-05",
+      "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+      "status": "PASS"
+    },
+    {
+      "bytes": 83256,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+      "role": "E4C_RECEIPT",
+      "row_id": "E6-DR-06",
+      "sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+      "status": "PASS"
+    },
+    {
+      "bytes": 602821,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+      "role": "NATIVE_GAMEPLAY_MP4",
+      "row_id": "E6-DR-06",
+      "sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_A_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_A",
+      "row_id": "E6-DR-06",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_B_repeat_seed_840001.wav",
+      "role": "FAMILY_MUSIC_WAV_B",
+      "row_id": "E6-DR-06",
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "status": "PASS"
+    },
+    {
+      "bytes": 4057244,
+      "path": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\qualification\\family_music_C_changed_seed_840002.wav",
+      "role": "FAMILY_MUSIC_WAV_C",
+      "row_id": "E6-DR-06",
+      "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+      "status": "PASS"
+    }
+  ],
+  "source_evidence": {
+    "plan_receipt_sha256": "6d00285750ed98787a1268899eecb7fe25cab2026801973194e716fcf0a46152",
+    "plan_report_sha256": "07a5e5f19f6fd5bfd3e7cda306668a77c9a8ce212892e7e7f376c593190e03a4",
+    "plan_run_id": "DRILLE6PLAN_20261201T194427Z_6E0D0E1D",
+    "source_bindings_sha256": "915209820af9acce89afeecb9c17f7625b36c156f966e84dece454a9e25923fe",
+    "visual_receipt_sha256": "2328861efba7f4b5ed216fc5811806103b20871dd0d5f3fcb1518fdd2deb0f3a",
+    "visual_report_sha256": "87349be6328fcd1f72c5f79bb50543cb707cedec9031a25c918f26c1564c7699",
+    "visual_run_id": "DRILLE6VISUALTEST_20261201T195905Z_AB887645"
+  },
+  "status": "PASS_6_ROW_18_EXISTING_WAV_PCM_SOURCE_READBACK_TEST_ONLY",
+  "toolchain": {
+    "audio_parser": "PYTHON_STDLIB_WAVE",
+    "path_binding": "CANONICAL_RESOLVED_IDENTITY_RELATIVE_BINDING_VS_ABSOLUTE_REPORT_PATH",
+    "python": "3.13.14",
+    "readback_version": "1.2.1"
+  },
+  "wav_source_checks": [
+    {
+      "bytes": 4762844,
+      "channels": 2,
+      "duration_seconds": 27,
+      "frames_per_channel": 1190700,
+      "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_A_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.110206794,
+      "row_id": "E6-DR-01",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "variant": "A"
+    },
+    {
+      "bytes": 4762844,
+      "channels": 2,
+      "duration_seconds": 27,
+      "frames_per_channel": 1190700,
+      "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_B_repeat_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.110206794,
+      "row_id": "E6-DR-01",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "variant": "B"
+    },
+    {
+      "bytes": 4762844,
+      "channels": 2,
+      "duration_seconds": 27,
+      "frames_per_channel": 1190700,
+      "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_C_changed_seed_840002.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.113443258,
+      "row_id": "E6-DR-01",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+      "variant": "C"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_A_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.123865966,
+      "row_id": "E6-DR-02",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+      "variant": "A"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_B_repeat_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.123865966,
+      "row_id": "E6-DR-02",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+      "variant": "B"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_C_changed_seed_840002.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.11101624,
+      "row_id": "E6-DR-02",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+      "variant": "C"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_A_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.111447421,
+      "row_id": "E6-DR-03",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+      "variant": "A"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_B_repeat_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.111447421,
+      "row_id": "E6-DR-03",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+      "variant": "B"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_C_changed_seed_840002.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.116278818,
+      "row_id": "E6-DR-03",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+      "variant": "C"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_A_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.117346195,
+      "row_id": "E6-DR-04",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "variant": "A"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_B_repeat_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.117346195,
+      "row_id": "E6-DR-04",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "variant": "B"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_C_changed_seed_840002.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.11145912,
+      "row_id": "E6-DR-04",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+      "variant": "C"
+    },
+    {
+      "bytes": 4762844,
+      "channels": 2,
+      "duration_seconds": 27,
+      "frames_per_channel": 1190700,
+      "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_A_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.110206794,
+      "row_id": "E6-DR-05",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "variant": "A"
+    },
+    {
+      "bytes": 4762844,
+      "channels": 2,
+      "duration_seconds": 27,
+      "frames_per_channel": 1190700,
+      "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_B_repeat_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.110206794,
+      "row_id": "E6-DR-05",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+      "variant": "B"
+    },
+    {
+      "bytes": 4762844,
+      "channels": 2,
+      "duration_seconds": 27,
+      "frames_per_channel": 1190700,
+      "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_C_changed_seed_840002.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.113443258,
+      "row_id": "E6-DR-05",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+      "variant": "C"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_A_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.117346195,
+      "row_id": "E6-DR-06",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "variant": "A"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_B_repeat_seed_840001.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.117346195,
+      "row_id": "E6-DR-06",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+      "variant": "B"
+    },
+    {
+      "bytes": 4057244,
+      "channels": 2,
+      "duration_seconds": 23,
+      "frames_per_channel": 1014300,
+      "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_C_changed_seed_840002.wav",
+      "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+      "peak": 0.349975586,
+      "rms": 0.11145912,
+      "row_id": "E6-DR-06",
+      "sample_rate_hz": 44100,
+      "sample_width_bytes": 2,
+      "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+      "variant": "C"
+    }
+  ]
+}
