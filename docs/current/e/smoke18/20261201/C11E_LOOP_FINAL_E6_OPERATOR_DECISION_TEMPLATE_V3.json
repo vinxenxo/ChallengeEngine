@@ -1,0 +1,62 @@
+{
+  "schema": "C11E-SMOKE18-LOOP-FINAL-E6-OPERATOR-DECISION-TEMPLATE-V3",
+  "decision_status": "REQUIRES_OPERATOR_DECISION",
+  "scope": "FINAL_E6_SOURCE_BRANCH_AND_COLORIMETRY_RESAMPLER_QUALIFICATION_ONLY",
+  "baseline": {
+    "matrix_v4_candidate_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+    "matrix_status": "CANDIDATE_NOT_FROZEN",
+    "provisional_first_test_source_branch": "HISTORICAL_MP4_FOR_ALL_SIX_ROWS",
+    "provisional_branch_scope": "FIRST_SOURCE_BINDING_TEST_OVERLAY_ONLY_NOT_FINAL_MATRIX_OR_E6_REUSE_AUTHORITY",
+    "lseq_is_fallback": false,
+    "matrix_identity_root": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa"
+  },
+  "final_source_branch": {
+    "canonical_branch": null,
+    "per_row_mapping": {
+      "E6-L-01": null,
+      "E6-L-02": null,
+      "E6-L-03": null,
+      "E6-L-04": null,
+      "E6-L-05": null,
+      "E6-L-06": null
+    },
+    "source_lineage_receipt_sha256": null,
+    "operator_decision_reference": null
+  },
+  "colorimetry": {
+    "range": null,
+    "primaries": null,
+    "transfer": null,
+    "matrix_coefficients": null,
+    "chroma_location": null,
+    "bit_depth": null,
+    "pixel_format": null,
+    "plane_layout": null,
+    "stride_policy": null,
+    "source_metadata_evidence_path": null,
+    "source_metadata_evidence_sha256": null
+  },
+  "resampler": {
+    "algorithm": null,
+    "implementation": null,
+    "quality_parameters": null,
+    "expected_kernel_or_filter": null,
+    "source_to_output_rate_policy": null,
+    "acceptance_method": null,
+    "operator_decision_reference": null
+  },
+  "prohibitions": [
+    "DO_NOT_INFER_COLOR_RANGE_FROM_YUVJ420P_OR_PC_TOKEN",
+    "DO_NOT_NORMALIZE_COLOR_METADATA_WITHOUT_EXPLICIT_DECISION",
+    "DO_NOT_USE_LSEQ_AS_SILENT_MP4_FALLBACK",
+    "DO_NOT_FREEZE_MATRIX_V4_BY_THIS_TEMPLATE",
+    "DO_NOT_RUN_LSEQ_AGAIN",
+    "DO_NOT_START_LOOP_FULL_DURATION_CONSUMER_UNTIL_DECISIONS_AND_CURRENT_SOURCE_REHASH_PASS"
+  ],
+  "governance": {
+    "test_only_engineering_allowed": true,
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  }
+}

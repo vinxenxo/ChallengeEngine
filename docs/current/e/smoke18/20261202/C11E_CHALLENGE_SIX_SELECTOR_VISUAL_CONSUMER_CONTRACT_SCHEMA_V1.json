@@ -1,0 +1,295 @@
+{
+  "$defs": {
+    "probe": {
+      "additionalProperties": true,
+      "properties": {
+        "execution_boundary": {
+          "additionalProperties": true,
+          "properties": {
+            "godot_processes_started": {
+              "const": 0
+            },
+            "media_created": {
+              "const": false
+            },
+            "release_authority": {
+              "const": "NONE"
+            },
+            "renderer_invoked": {
+              "const": false
+            }
+          },
+          "type": "object"
+        },
+        "expected_consumer_summary_if_later_authorized": {
+          "additionalProperties": true,
+          "properties": {
+            "native_cta_owner_frames": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "type": "object"
+        },
+        "sampling_contract": {
+          "additionalProperties": true,
+          "properties": {
+            "full_frame_pass_not_claimed": {
+              "const": true
+            },
+            "viewport_pixel_hashes": {
+              "const": 0
+            }
+          },
+          "required": [
+            "samples",
+            "viewport_pixel_hashes",
+            "full_frame_pass_not_claimed"
+          ],
+          "type": "object"
+        },
+        "status": {
+          "const": "PREPARED_NOT_EXECUTED"
+        },
+        "variant": {
+          "enum": [
+            "A",
+            "B_REPEAT",
+            "C_CHANGED_MUSIC_SEED"
+          ]
+        }
+      },
+      "required": [
+        "target_id",
+        "variant",
+        "status",
+        "source",
+        "seeds",
+        "visual_projection",
+        "timebase",
+        "phase_ranges",
+        "field_contract",
+        "sampling_contract",
+        "expected_consumer_summary_if_later_authorized",
+        "execution_boundary"
+      ],
+      "type": "object"
+    },
+    "row": {
+      "additionalProperties": true,
+      "properties": {
+        "nested_consumer_probes": {
+          "items": {
+            "$ref": "#/$defs/probe"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        },
+        "selector": {
+          "enum": [
+            "CHALLENGE_001",
+            "CHALLENGE_002",
+            "CHALLENGE_004",
+            "CHALLENGE_005",
+            "CHALLENGE_006",
+            "CHALLENGE_007"
+          ]
+        }
+      },
+      "required": [
+        "row_id",
+        "selector",
+        "matrix_row_identity_sha256",
+        "canonical_definition",
+        "reuse_disposition",
+        "visual_source_slot",
+        "source_timebase",
+        "triplet_visual_projection_sha256",
+        "nested_consumer_probes"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "C11E-E6-CHALLENGE-SIX-SELECTOR-VISUAL-CONSUMER-CONTRACT-V1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "consumer_source_contract": {
+      "additionalProperties": true,
+      "properties": {
+        "execution_cardinality": {
+          "const": "18_INDEPENDENT_PROBE_DESCRIPTORS; ONE_ENVELOPE_PER_FUTURE_CONSUMER_INSTANCE; NO_MULTISELECTOR_MOVIE_ORCHESTRATOR_ASSERTED"
+        },
+        "future_godot_readback_requires_separate_one_shot_authorization": {
+          "const": true
+        }
+      },
+      "required": [
+        "consumer_path",
+        "consumer_sha256",
+        "adapter_path",
+        "adapter_sha256",
+        "activation_contract",
+        "execution_cardinality",
+        "future_godot_readback_requires_separate_one_shot_authorization"
+      ],
+      "type": "object"
+    },
+    "created_utc": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "governance": {
+      "additionalProperties": true,
+      "properties": {
+        "e6_accepted": {
+          "const": "0/18"
+        },
+        "g3b": {
+          "const": "NOT_COMPLETE"
+        },
+        "g4": {
+          "const": "BLOCKED"
+        },
+        "g5": {
+          "const": "NOT_AUTHORIZED"
+        },
+        "godot": {
+          "const": false
+        },
+        "matrix_v4": {
+          "const": "CANDIDATE_NOT_FROZEN"
+        },
+        "media_created": {
+          "const": false
+        },
+        "release_authority": {
+          "const": "NONE"
+        }
+      },
+      "required": [
+        "e6_accepted",
+        "matrix_v4",
+        "g3b",
+        "g4",
+        "g5",
+        "release_authority"
+      ],
+      "type": "object"
+    },
+    "rows": {
+      "items": {
+        "$ref": "#/$defs/row"
+      },
+      "maxItems": 6,
+      "minItems": 6,
+      "type": "array"
+    },
+    "run_id": {
+      "pattern": "^CHALLESIXVISCONTRACT_[0-9]{8}T[0-9]{6}Z_[0-9A-F]{8}$",
+      "type": "string"
+    },
+    "sampling_contract": {
+      "additionalProperties": true,
+      "properties": {
+        "no_pixel_hash_or_human_visual_acceptance_claimed": {
+          "const": true
+        },
+        "no_viewport_pixels_generated": {
+          "const": true
+        },
+        "samples_are_in_memory_visual_qa_targets_only": {
+          "const": true
+        },
+        "timebase": {
+          "const": "SOURCE_FPS_HALF_OPEN"
+        }
+      },
+      "required": [
+        "timebase",
+        "selection_method",
+        "samples_are_in_memory_visual_qa_targets_only",
+        "no_viewport_pixels_generated",
+        "no_pixel_hash_or_human_visual_acceptance_claimed"
+      ],
+      "type": "object"
+    },
+    "schema": {
+      "const": "C11E-E6-CHALLENGE-SIX-SELECTOR-VISUAL-CONSUMER-CONTRACT-V1"
+    },
+    "source_checks": {
+      "items": {
+        "additionalProperties": true,
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "source_reconciliation": {
+      "additionalProperties": true,
+      "properties": {
+        "g2_runtime_logs_rehashed": {
+          "const": 38
+        },
+        "matrix_identities": {
+          "const": 18
+        },
+        "nested_probes": {
+          "const": 18
+        },
+        "rows": {
+          "const": 6
+        },
+        "run_id": {
+          "const": "CHALLE6ROWBIND_20261201T230115Z_BAE38A63"
+        },
+        "visual_source_slots": {
+          "const": 6
+        }
+      },
+      "required": [
+        "run_id",
+        "manifest",
+        "report",
+        "receipt",
+        "rows",
+        "nested_probes",
+        "visual_source_slots",
+        "matrix_identities",
+        "g2_runtime_logs_rehashed"
+      ],
+      "type": "object"
+    },
+    "status": {
+      "const": "PASS_SIX_SELECTOR_VISUAL_CONSUMER_CONTRACT_PREPARE_ONLY_NO_MEDIA_TEST_ONLY"
+    }
+  },
+  "required": [
+    "schema",
+    "status",
+    "run_id",
+    "created_utc",
+    "source_reconciliation",
+    "consumer_source_contract",
+    "sampling_contract",
+    "rows",
+    "source_checks",
+    "governance"
+  ],
+  "title": "C11-E Challenge six-selector visual consumer PREPARE_ONLY contract",
+  "type": "object"
+}

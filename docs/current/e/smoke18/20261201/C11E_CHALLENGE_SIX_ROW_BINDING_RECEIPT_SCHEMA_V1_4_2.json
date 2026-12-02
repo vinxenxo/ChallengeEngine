@@ -1,0 +1,74 @@
+{
+  "schema": "C11E-CHALLENGE-SIX-ROW-BINDING-RECEIPT-SCHEMA-V1_4_2",
+  "status_literal": "PASS_SIX_CHALLENGE_ROWS_18_CURRENT_BINDINGS_RECONCILED_PREPARE_ONLY_TEST_ONLY",
+  "run_id_prefix": "CHALLE6ROWBIND_",
+  "row_cardinality": {
+    "smoke18_top_level_rows": 18,
+    "challenge_rows": 6,
+    "loop_rows": 6,
+    "drill_rows": 6,
+    "challenge_nested_probes": 18,
+    "logical_visual_source_slots": 6
+  },
+  "challenge_selectors": [
+    "CHALLENGE_001",
+    "CHALLENGE_002",
+    "CHALLENGE_004",
+    "CHALLENGE_005",
+    "CHALLENGE_006",
+    "CHALLENGE_007"
+  ],
+  "nested_variants": [
+    "A",
+    "B_REPEAT",
+    "C_CHANGED_MUSIC_SEED"
+  ],
+  "source_cardinality": {
+    "current_bound_envelopes": 18,
+    "source_e1_intents": 18,
+    "source_d_envelopes": 18,
+    "mandatory_source_content_files": 54,
+    "g2_runtime_logs": 38,
+    "matrix_row_identities": 18
+  },
+  "sha256_crosslinks": {
+    "matrix_v4_candidate": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+    "matrix_identity_root": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "binding_manifest": "1e0cf76c7664d3224678f887b9915afad21ce27eef71e4e73e16a4e6a54e8ff3",
+    "binding_receipt": "ef0e2b7b6c3efdbb6a715730b783da79c0c13f5ca9df34e00e2ce6cbfcbc6b83",
+    "g2_report": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+    "g2_receipt": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94"
+  },
+  "sidecar_policy": {
+    "binding_manifest_receipt_and_g2_report_receipt_sidecars": "REQUIRED_EXACT_CONTENT",
+    "source_intent_source_d_envelope_and_bound_envelope_sidecars": "VERIFY_IF_PRESENT; ABSENCE_RECORDED; NEVER_SYNTHESIZE",
+    "present_mismatch": "BLOCKED"
+  },
+  "lineage_policy": "MATRIX_HISTORICAL_STATIC_REFERENCE_HASHES_ARE_RETAINED_SEPARATELY_FROM_CURRENT_BINDING_SOURCE_INPUT_HASHES; NO_FALSE_EQUALITY_REQUIRED",
+  "result_limitations": [
+    "No viewport pixel hash or screenshot",
+    "No human visual acceptance",
+    "No Challenge audio generation/playback/listening",
+    "No media creation, MovieWriter, FFmpeg, FFprobe, mux, encode, Godot or dispatch",
+    "No E6 row acceptance"
+  ],
+  "governance": {
+    "e6_accepted": "0/18",
+    "matrix_v4": "CANDIDATE_NOT_FROZEN",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "d4_8_v2": "BLOCKED_IMMUTABLE",
+    "release_authority": "NONE"
+  },
+  "source_counts": {
+    "mandatory_content_files": 54,
+    "optional_sidecar_records": 54,
+    "optional_sidecar_statuses": [
+      "PASS",
+      "OPTIONAL_ABSENT_NOT_SYNTHESIZED"
+    ],
+    "total_binding_component_records": 108,
+    "sidecars_synthesized": 0
+  }
+}

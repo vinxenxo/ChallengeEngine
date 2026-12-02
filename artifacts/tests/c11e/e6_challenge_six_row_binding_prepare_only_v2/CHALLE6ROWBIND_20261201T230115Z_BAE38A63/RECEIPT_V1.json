@@ -1,0 +1,59 @@
+{
+  "counts": {
+    "binding_source_component_records": 108,
+    "binding_source_files_rehashed": 54,
+    "challenge_nested_probes": 18,
+    "challenge_rows": 6,
+    "current_bound_envelopes": 18,
+    "drill_rows": 6,
+    "historical_source_d_envelopes": 18,
+    "logical_visual_source_slots": 6,
+    "loop_rows": 6,
+    "matrix_row_identities_recomputed": 18,
+    "optional_sidecars_absent_not_synthesized": 0,
+    "optional_sidecars_present_and_verified": 54,
+    "runtime_log_files_rehashed": 38,
+    "smoke18_top_level_rows": 18,
+    "source_e1_intents": 18
+  },
+  "governance": {
+    "audio_generated": false,
+    "batch_id_consumed": false,
+    "d4_8_v2": "BLOCKED_IMMUTABLE",
+    "dispatch": false,
+    "e6_accepted": "0/18",
+    "ffmpeg": false,
+    "ffprobe": false,
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "godot_invoked_by_this_run": false,
+    "matrix_v4": "CANDIDATE_NOT_FROZEN",
+    "media_created": false,
+    "mux": false,
+    "release_authority": "NONE",
+    "renderer": "OFF"
+  },
+  "manifest": {
+    "bytes": 57291,
+    "path": "CHALLENGE_SIX_ROW_BINDING_MANIFEST_V1.json",
+    "sha256": "4391777cb0c0e66c4f47a940f274e45f1651c94f97baf609fc3a3d6da9ccf5c0",
+    "sidecar_sha256": "a28219ffc39f97b7bd7d7eddde2182257f014b8cb36a0883f6d3cdb1e42b092f"
+  },
+  "post_write_rehash": {
+    "all_mandatory_preimages_unchanged": true,
+    "binding_source_records": 108,
+    "g2_runtime_logs": 38,
+    "optional_absent_sidecars_synthesized": 0,
+    "static_and_authority_pins": 41
+  },
+  "report": {
+    "bytes": 114584,
+    "path": "REPORT_V1.json",
+    "sha256": "3d1d6183832a226d9c86c4e33bbcfd5eaea67660795c5be3b39f6621a343ff16",
+    "sidecar_sha256": "522b6d186fd6a238e035ab7da99661cb40ef0f36b91f99a02bbd2b995acf90f2"
+  },
+  "run_id": "CHALLE6ROWBIND_20261201T230115Z_BAE38A63",
+  "schema": "C11E-E6-CHALLENGE-SIX-ROW-BINDING-RECEIPT-V1",
+  "status": "PASS_SIX_CHALLENGE_ROWS_18_CURRENT_BINDINGS_RECONCILED_PREPARE_ONLY_TEST_ONLY"
+}

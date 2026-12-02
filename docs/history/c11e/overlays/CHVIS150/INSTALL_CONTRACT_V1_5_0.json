@@ -1,0 +1,63 @@
+{
+  "active_apply": {
+    "apply_authorized_by_this_package": false,
+    "approval_fields": [
+      "archive_sha256",
+      "exact_active_root",
+      "preflight_receipt_sha256"
+    ],
+    "approval_prefix": "AUTHORIZE_C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_DIRECT_ACTIVE_ADD_ONLY_V1_5_0"
+  },
+  "active_checkout": {
+    "requires_direct_read_only_preflight_receipt_and_sidecar": true,
+    "requires_expected_active_root_exact_match": true,
+    "root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "target_profile": "ACTIVE_CHECKOUT_DIRECT"
+  },
+  "constraints": {
+    "checkout_clone_allowed": false,
+    "full_checkout_copy_allowed": false,
+    "manual_zip_extraction_into_checkout_allowed": false,
+    "max_path_chars": 220,
+    "operation": "ADD_ONLY",
+    "payload_destinations": 16,
+    "protected_source_pins": 24,
+    "robocopy_allowed": false,
+    "staged_checkout_allowed": false
+  },
+  "direct_preflight": {
+    "receipt_dir_must_be_outside_active_checkout": true,
+    "required_payload_destinations": 16,
+    "required_protected_source_pins": 24,
+    "schema": "C11E-ACTIVE-INSTALL-DIRECT-PREFLIGHT-RECEIPT-V1",
+    "writes_only_external_receipt": true,
+    "writes_project_checkout": false
+  },
+  "global_governance": {
+    "e6_accepted": "0/18",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "matrix_v4": "CANDIDATE_NOT_FROZEN",
+    "release_authority": "NONE"
+  },
+  "installer_member": "C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_DIRECT_INSTALLER_V1_5_0_20261202.ps1",
+  "modes": {
+    "Apply": "ADD_ONLY to 16 new destinations after exact preflight receipt and exact approval token",
+    "Rollback": "remove only postimages created by the referenced receipt, only when exact SHA matches",
+    "Verify": "read-only active source pins/destination/ZIP preflight; only external receipt and sidecar may be written"
+  },
+  "package_id": "C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_CONTRACT_OVERLAY_V1_5_0_20261202",
+  "post_apply": {
+    "helper_execution_after_audit_only": true,
+    "require_external_install_receipt_and_sidecar": true,
+    "require_postimage_rehash": true,
+    "require_protected_pin_rehash": true
+  },
+  "rollback": {
+    "approval_prefix": "AUTHORIZE_C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_DIRECT_ACTIVE_ROLLBACK_V1_5_0",
+    "owned_postimages_only": true,
+    "requires_exact_postimage_sha256": true
+  },
+  "schema": "C11E-SMOKE18-CHALLENGE-VISUAL-CONSUMER-DIRECT-INSTALL-CONTRACT-V1_5_0"
+}

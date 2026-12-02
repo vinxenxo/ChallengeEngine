@@ -1,0 +1,2395 @@
+{
+  "counts": {
+    "binding_source_component_records": 108,
+    "binding_source_files_rehashed": 54,
+    "challenge_nested_probes": 18,
+    "challenge_rows": 6,
+    "current_bound_envelopes": 18,
+    "drill_rows": 6,
+    "historical_source_d_envelopes": 18,
+    "logical_visual_source_slots": 6,
+    "loop_rows": 6,
+    "matrix_row_identities_recomputed": 18,
+    "optional_sidecars_absent_not_synthesized": 0,
+    "optional_sidecars_present_and_verified": 54,
+    "runtime_log_files_rehashed": 38,
+    "smoke18_top_level_rows": 18,
+    "source_e1_intents": 18
+  },
+  "created_utc": "2026-12-01T23:01:15.319425+00:00",
+  "evidence_checks": {
+    "authority_and_static_source_pins": [
+      {
+        "bytes": 796318,
+        "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+        "status": "PASS"
+      },
+      {
+        "bytes": 12996,
+        "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+        "status": "PASS"
+      },
+      {
+        "bytes": 4181,
+        "path": "AGENTS.md",
+        "sha256": "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2176,
+        "path": ".continue/rules/CONTINUE.md",
+        "sha256": "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+        "status": "PASS"
+      },
+      {
+        "bytes": 26627,
+        "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 8128,
+        "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+        "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "status": "PASS"
+      },
+      {
+        "bytes": 151984,
+        "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1943,
+        "path": "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+        "sha256": "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3313,
+        "path": "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+        "sha256": "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2",
+        "status": "PASS"
+      },
+      {
+        "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "status": "PASS"
+      },
+      {
+        "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+        "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/E6_CHALLENGE_EDITORIAL_BINDING_MANIFEST_V1.json",
+        "sha256": "1e0cf76c7664d3224678f887b9915afad21ce27eef71e4e73e16a4e6a54e8ff3",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/E6_CHALLENGE_EDITORIAL_BINDING_RECEIPT_V1.json",
+        "sha256": "ef0e2b7b6c3efdbb6a715730b783da79c0c13f5ca9df34e00e2ce6cbfcbc6b83",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json",
+        "sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json",
+        "sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/E6_CHALLENGE_EDITORIAL_BINDING_MANIFEST_V1.json.sha256",
+        "sha256": "981f5bd0bc7376f1cd619345e9c7e23e5a78c65950a6a21e417badc886bc9985",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/E6_CHALLENGE_EDITORIAL_BINDING_RECEIPT_V1.json.sha256",
+        "sha256": "4086e69968c9c62ec0a60d15b29ce5d345e9474c5d18192d7f5c14f128e39439",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_REPORT_V1.json.sha256",
+        "sha256": "5b6f334b1fde54f52595a6b012cc75cc3c32254d4761dba3e163e7cf4ae79c15",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/C11E_E6_CHALLENGE_RUNTIME_READBACK_RECEIPT_V1.json.sha256",
+        "sha256": "e0ead514502be9e6e987e14f8ec95ef4b026f0242b9c6a06a5d3c5d7417786bf",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1085,
+        "path": "challenges/CHALLENGE_001.json",
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1218,
+        "path": "challenges/CHALLENGE_002.json",
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1543,
+        "path": "challenges/CHALLENGE_004.json",
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "status": "PASS"
+      },
+      {
+        "bytes": 917,
+        "path": "challenges/CHALLENGE_005.json",
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1097,
+        "path": "challenges/CHALLENGE_006.json",
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1388,
+        "path": "challenges/CHALLENGE_007.json",
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1943,
+        "path": "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+        "sha256": "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3313,
+        "path": "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+        "sha256": "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      }
+    ],
+    "binding_intent_envelope_and_sidecar_checks": [
+      {
+        "bytes": 7669,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_A_E1_INTENT.json",
+        "sha256": "2759ffdccddc4fde0144f43d1ef586e509aaa3728195dd2ee72be600b2b36232",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_A_E1_INTENT.json.sha256",
+        "sha256": "88d7f55587022e530d4eae539935180c1f32847a95a5e81b7d8592e01c6b4ae1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14593,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_A_D_ENVELOPE.json",
+        "sha256": "85cc987332ead05b9cccbe8fc24a0150976eb2e71b5bd9170a1fc0d304ef7d05",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_A_D_ENVELOPE.json.sha256",
+        "sha256": "700560a1ed4b8a2eb25eb9299cf4918502795d437616608a4de3bb52abcfa626",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14629,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "6cb484a6e6ca51f3e801e74695833e807aade72c54f01ba4a9ac9d7018a26d2b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7683,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_B_REPEAT_E1_INTENT.json",
+        "sha256": "0b69449427bcd58d74f01b830a4fbb7bb34d08a5aa3b595998ea84aa9538751c",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_B_REPEAT_E1_INTENT.json.sha256",
+        "sha256": "4eb5f0424cc1c424b4a8d7e88d5b020c9690e6cdc19c7d5de2a76f09f4d38dba",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14614,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_B_REPEAT_D_ENVELOPE.json",
+        "sha256": "14ef6a71299c91c1b18b30aaea9b140d71ad3d5500fc9a684f6f6cbec7b7e104",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_B_REPEAT_D_ENVELOPE.json.sha256",
+        "sha256": "578fb5ce6cca8d332049cbb809672d71a12a65e0fd66b23397239733c8970bba",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14650,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "a0945682a3610a4c48827babf942d489a5adea87bb9580490a259738c2b18d8e",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "efda04ccee9019cbace822964eb0629663a5bdfa06c888eb008cce2ca88f653b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7707,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+        "sha256": "5ce34e7185eab94b2588ca84d4dfcefba07f4695e1c2b828453c89e586ee7c3f",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E1_INTENT.json.sha256",
+        "sha256": "f071d8b4ca63475aeddf32b4aeb1e97ee2da7500815b168435d902c7bfcd131d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14650,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+        "sha256": "ce64ddef0e74b418fe2cfbb3f1061d2641d8eb89f7552984dbe8528803fa8cc5",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json.sha256",
+        "sha256": "053b71a0a5e8a29cd16960565f7fd47af5e9b12f1f4a423cf08b0e762a9dfe9e",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14686,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "7c403082681099be1b63d01973511ea7f79f7e8d15d89115a3b0c555a56028e3",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "153d12fb6eec804f116564ad0aeb6fb77e18caf11bad7ca5922de6519b9c0022",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7673,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_A_E1_INTENT.json",
+        "sha256": "c48ce5fb5d8e7e565eed99a3fda0d381b7a10978a8cf87d051e5a765a27afdea",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_A_E1_INTENT.json.sha256",
+        "sha256": "7bc16160e9c8796fc550db0be489585c354e4d10336ff9fc5cd455934b24012c",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14613,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_A_D_ENVELOPE.json",
+        "sha256": "4a508a13a2b76cda85103c836c346f46c224086d9201fc1043e88e44b23a756f",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_A_D_ENVELOPE.json.sha256",
+        "sha256": "acad7005be83201d4fc6349ee94299a2cb5a7f6562e1cefb1c4704b24aca44cf",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14707,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2c477978f7edaf77cded373aedf4cf3f7ad74eb93740dd894d61287bfc69602b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "3ff1fe95c0b090d495b11a4abe2f9916886dc9a64e8914091dad1cdcca133acd",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7687,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_B_REPEAT_E1_INTENT.json",
+        "sha256": "0cdeed906de2817a517b734b51ce060102fac215e6c2ed9d5b216e227978aa1b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_B_REPEAT_E1_INTENT.json.sha256",
+        "sha256": "2b96d19f768f5cb3134ab0630fe43e6dd5a51b158c72d9ce5f8285ddbfd03062",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14634,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_B_REPEAT_D_ENVELOPE.json",
+        "sha256": "eae719119c912e103a8a98f94434d8816946944ee892f290a28112146de03ae5",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_B_REPEAT_D_ENVELOPE.json.sha256",
+        "sha256": "ddb32668f9b986b2d59edc8c490d8e9d8616826909428a030d0d022f3d815be2",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14728,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "80195369e9de754eb4cfe916ea3f1af138af743ba67f63d33197c3f9d66f3d0b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "63ef763c9ebe35221b353669f1691880f402be975e007e1e4067434926989863",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7711,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+        "sha256": "fab30eb40ce93f0470ae96879c87b631c9e15b614e455e9421940ffbab312ccd",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E1_INTENT.json.sha256",
+        "sha256": "7816e37feb225c43617eea19793e5eab4ab9f338122a89d493c168606b839190",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14670,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+        "sha256": "c276436ba5ca9db2a9c8af180177a6563d4a9af1016305dd1b793674dc3fb6e5",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json.sha256",
+        "sha256": "168d2205d7b17eeb37622e13388c6361384e4373c259bfdcba923fb05113805a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14764,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "550927061931aa5e67c0be341c00428966e39eb01b5f3eb9a1c012734dcdb06f",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7676,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_A_E1_INTENT.json",
+        "sha256": "4a1a33a540cc5a23a77fb9169521e97e2008936ec388dd55f49295680d277cd4",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_A_E1_INTENT.json.sha256",
+        "sha256": "084bb96dd0984b13b069284b4c25bcafe048a7b471f167ebaa41024dec86ea7b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14616,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_A_D_ENVELOPE.json",
+        "sha256": "181c04818e8f5eaa56b61eb24f517121463dea8b69c17d39a1327c5993a2a131",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_A_D_ENVELOPE.json.sha256",
+        "sha256": "1fe7baae51f96d71063310d6698c8fbddedb5addd906a3e6ff89aa80590eaa46",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14746,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "67cd1de1a554afb47144560e6f347233a10717a04533e7ce51f793c29209a0d9",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "07f7875ebb172bb5fdf65b0354947cb4d077b1b93e1af6988fa72085600404a9",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7690,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_B_REPEAT_E1_INTENT.json",
+        "sha256": "b3ebe6981c8d26c16f1821a79d3a255392b3e2abc958bf1e3e248f276f86cc90",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_B_REPEAT_E1_INTENT.json.sha256",
+        "sha256": "f72c1d9ef22862410217e2d5469eb2676a452ad226291d393b6de424cc9b403b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14637,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_B_REPEAT_D_ENVELOPE.json",
+        "sha256": "60f455f93c83ea1be6038f7062036caf656ec216dee186ff85ef1343e5eec6b1",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_B_REPEAT_D_ENVELOPE.json.sha256",
+        "sha256": "c29157f4b26890b96cb37b986c66aa58cb3f8cf435db28c70fb7ec6f0626d67c",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14767,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "cdc186e59a7e7c559b38aa52896abf0ccfca9003348c56a623a1c6d3a04bf31e",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "734674ccbae5a1989d5a40cd18710689740bb97e17279f4c84d04dda121301f5",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7714,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+        "sha256": "73c6d22cd7798a39eb472b5ada82ac42adbff9c18347c41db7a4aea935069e80",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E1_INTENT.json.sha256",
+        "sha256": "31eb5a89f6c7d02617b0f524f7e82eec8df059621b83ef732d14758e13d8424a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14673,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+        "sha256": "42ce4373a9c8e4428abfc3bbc76df63fbbf2113a4361b00d698c973dbded8802",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json.sha256",
+        "sha256": "4446d427f678e5f7c861d159246e58818e4a58f71992e4a9b5ac34cf09c90b3f",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14803,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2fbbdd83a9f5f7ba9f47422cd82313a5cca39aacba7f7dc63148c35e3daa3e28",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "f6f31dc1fb39ada94be9f6d0e1e9ad746db43127ae9f36da344a4f9f88e4bd27",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7671,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_A_E1_INTENT.json",
+        "sha256": "6e27835f4ecef733c137ac58faf7b0005ea5c25b3e07d70a0515d979b4e02f9f",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_A_E1_INTENT.json.sha256",
+        "sha256": "ef0e07f9e5b638a709e86c2876d56a97544c0447a22cbefd1cbe5fe1a97f9561",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14595,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_A_D_ENVELOPE.json",
+        "sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_A_D_ENVELOPE.json.sha256",
+        "sha256": "2f3ac4c35e10ce0f4ce09c980592cbdde5f18adb2ba772f5e12ef7eccef73d0b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14595,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "3458b0c6c5a8a9ec4dd2ee6c228db2de3580c6fd659cb952cd324abfd6e19eb2",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7685,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_B_REPEAT_E1_INTENT.json",
+        "sha256": "5d31d81dbbbbb0e5bd24857e79a8158cddcbfa29386395e3f6cf9ab56c52fa19",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_B_REPEAT_E1_INTENT.json.sha256",
+        "sha256": "3643f00d822a00b6b807a7b1904160ea4a85177533bcc76680eb051384bd316e",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14616,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_B_REPEAT_D_ENVELOPE.json",
+        "sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_B_REPEAT_D_ENVELOPE.json.sha256",
+        "sha256": "4cffbda4538791be71530ef44db19613600149862af9a59600dae754ed96c5a7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14616,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "94e0d669e444da02a0c04b548f3385fbbc248cdfd1d9df44a7f4dcbf0a88e488",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7709,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+        "sha256": "1d1bd1a6063d93116d9d3109f5d1350b5ee62c685faa845b4e8b72b4e72cb100",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E1_INTENT.json.sha256",
+        "sha256": "3bbba1786ed3344489261383ce9b8841e06665b3fe3c92e84df27d06ab03ffbf",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14652,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+        "sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json.sha256",
+        "sha256": "2e6cd18c82e306e2f693a6dcdf2556a8b6ef9ec7dd0e714e79783ee2858778d3",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14652,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "26d8b665e753ff284a2b98bf0927bccef38c4034a5048a1183f7c5b7dd617375",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7674,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_A_E1_INTENT.json",
+        "sha256": "b5b70968c64fd9c4badc6bd5a39e4252cf313c69c6b5edebb6507aabca77f1e6",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_A_E1_INTENT.json.sha256",
+        "sha256": "1f02aa20fa7be902e199924535f868244cc1e720c5649f6d3741b7fa4db22c7d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14598,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_A_D_ENVELOPE.json",
+        "sha256": "2f0a996f65d0d55c703d551e2897a8d740cd17375c36b9c7d4aef4d341b9fc01",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_A_D_ENVELOPE.json.sha256",
+        "sha256": "fcd8d043ae3c67f4b2bc0d5b8c20e1c1dbfa239955f2908add1ba566a47a333d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14634,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "9486eb8e47298260fe8bc15d20567162dc8cb73a9331173e394a8ce0007445da",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "70637ef3f8a4f584d45fd65b0ceb088fb934a3fd3d66a64fff624f829ac3d724",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7688,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_B_REPEAT_E1_INTENT.json",
+        "sha256": "160e45772eb68e1166caf9d254d28e784eb02eeab60620256ac9a5cb74ba6b17",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_B_REPEAT_E1_INTENT.json.sha256",
+        "sha256": "3276c9b82d320ffa3c23ece61e8e4ab93322bb72b50860eef1f6f59e2b0cd24a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14619,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_B_REPEAT_D_ENVELOPE.json",
+        "sha256": "80f91904e78959162a5700b4a19510ee230e3ca8e074e89d7a77441186ecaace",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_B_REPEAT_D_ENVELOPE.json.sha256",
+        "sha256": "548f5873cbc0ed5188054a7b75537fbd1b419852ae92c73cb3a08a81619a7d25",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14655,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "658bd88069974dd1b5c86a381df9996f3d570622986f637eac7ff9a0b8f6db0b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "aa82b75d760d7ee7e436fa0e809678501aeaff9b627e7c9129f0f49109f08d9b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7712,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+        "sha256": "7e84e89d7916ac8d5641a1ed7d51a30ad52fa807f83d316f03ac0f10fc63299c",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E1_INTENT.json.sha256",
+        "sha256": "89be4503b76023e2e7ef1b34de9b6ed6b1a5cad4bef6021cf999467843d4826d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14655,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+        "sha256": "ae2de70f0f65d0a02b7b21251ed30e27e09a0f4e9b407344ad89b60b4a75601f",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json.sha256",
+        "sha256": "a55134c27db9db3bb11bc7f2d01e9ebc94b25effaeed6cfd742a4146107b6dcc",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14691,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "b26b7329d4a94f2a365e0d65984da4371068b58d194ccd0f84388fefb7dba366",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "e4f02fc54d9ab448413fb5a8ddecf771804a6e85cb415cf6b943063066ec8073",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7674,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_A_E1_INTENT.json",
+        "sha256": "1fe4da32a4fff7dfe1d745704e984defac575bed34805c915e8170442ca48e6b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_A_E1_INTENT.json.sha256",
+        "sha256": "9a9d4fd4c3fe70e9e01073d2f75d3e9e33da22ed91d5395a71e8e80686360532",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14614,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_A_D_ENVELOPE.json",
+        "sha256": "fc535cd177d00db43378a8bf38222a76d0d0ec93831f542a386b512313b95c24",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_A_D_ENVELOPE.json.sha256",
+        "sha256": "f2c8811c730395bf1bf8bc40546f29cb6544e6721e5879c5a77e3cd5fe8a97ac",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14708,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "f5b11c166a0af8f8171fe4a81c17a4cbb699dba699d7f382b8b786c89ff9e82e",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "98f8de210cd41a24b6fa03913e77f1487ebfba71fdf3de6a7fed1c31b664280b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7688,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_B_REPEAT_E1_INTENT.json",
+        "sha256": "4c2241919d600ef2bc2e63a7097542b4bf218a7a67ff1d569a20fc1c040040d2",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_B_REPEAT_E1_INTENT.json.sha256",
+        "sha256": "688f6f3c76f41ac3e801885aaabbb055b376d0b4baee7e86ef1b74feeab582ae",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14635,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_B_REPEAT_D_ENVELOPE.json",
+        "sha256": "dbd62d6c2dfb1a295e1bb1d03bc8f298949dbd7a1c8b815850131b1c0e85201c",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_B_REPEAT_D_ENVELOPE.json.sha256",
+        "sha256": "c6820a8038b21945ad0217319938120a6bdf77d3970a4b4983cd008ed2951903",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14729,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "a275462646d4a326ed1774a650affe9dc6e21fc0fd9a184060aaf31580ee9ea8",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "0a7e10552d9e196ac04545db2024e47ea10ed9f7ba3b4b552c11504cc62a8c91",
+        "status": "PASS"
+      },
+      {
+        "bytes": 7712,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+        "sha256": "93cef0a18e952950dc8dd672523b5c0088629ed43c4ccba05eac07f1264301ae",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E1_INTENT.json.sha256",
+        "sha256": "613faadf07cf7eb5aeef851c564d2dddb96bf378bb3f28bb26038926393410ff",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14671,
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+        "sha256": "89c8985057ce6ab3f59d1f7c2daaa5edfd54529f2bea1017bf6d128be98e67a6",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json.sha256",
+        "sha256": "a7a5e378fe0d1a378b1a0e3da72fefabaaf3eb437e6d36f27b452d391920fbe2",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14765,
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "b7db5bd742479bf11ae5c8d55254ea29e47928ec653945c3120ec114412d4de4",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sha256": "7d403d83739386d9d0ed05df9d10833704d3115037f2860a10babc8281010c8e",
+        "status": "PASS"
+      }
+    ],
+    "g2_runtime_log_checks": [
+      {
+        "bytes": 2468,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/01_CHALLENGE_001_A.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "9b1c1a7b2a27c84957f5c6bca6765ba37e086c496d11ac71a41b7b8bed8b8cf6",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/01_CHALLENGE_001_A.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2468,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/02_CHALLENGE_001_B_REPEAT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "d3374b6a86c8438d66364d32b098918ba86a0fa8c83586834f8b3a0276dc22fe",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/02_CHALLENGE_001_B_REPEAT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2468,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/03_CHALLENGE_001_C_CHANGED_MUSIC_SEED.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "cdbf3e25875094ceb7dbae32ad8227b84ccc758a3b76b93ed5eea63035ca65dd",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/03_CHALLENGE_001_C_CHANGED_MUSIC_SEED.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2611,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/04_CHALLENGE_002_A.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "a91874b79c6588399d32010390bca29a642fde7b2a040684aefb10fcfb53ff3b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/04_CHALLENGE_002_A.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2611,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/05_CHALLENGE_002_B_REPEAT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "9e2aa2672e61910d6102ae498bedf0ce0dd73cb286a891e00a9d319ef67adaf0",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/05_CHALLENGE_002_B_REPEAT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2611,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/06_CHALLENGE_002_C_CHANGED_MUSIC_SEED.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "21062a496b0782b886e2b941add1b1a582c4ccf74f9f12f9c61ead94c64616b7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/06_CHALLENGE_002_C_CHANGED_MUSIC_SEED.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2458,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/07_CHALLENGE_004_A.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "a5e078583313e73a0d83eda3f73bb0be181db435b25061a9877538a4b66aabc8",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/07_CHALLENGE_004_A.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2458,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/08_CHALLENGE_004_B_REPEAT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "193a92585f0a5377d2dce9794c6ec852f4d1c07ae256714c89f47bd3cfa3a0c1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/08_CHALLENGE_004_B_REPEAT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2458,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/09_CHALLENGE_004_C_CHANGED_MUSIC_SEED.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "c9c65be594e01586357bb86c4cf543b1b2966bab19a71da2f007c0ca0fe71704",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/09_CHALLENGE_004_C_CHANGED_MUSIC_SEED.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2329,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/10_CHALLENGE_005_A.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "db397ebc4a20cf973933e79aa37f87189940e608563bfd3fc8740c12430c6614",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/10_CHALLENGE_005_A.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2329,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/11_CHALLENGE_005_B_REPEAT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "a70c8261e10a223b7563f5eda0322d7f340608a317b3462521f59c509c44bd1c",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/11_CHALLENGE_005_B_REPEAT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2329,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/12_CHALLENGE_005_C_CHANGED_MUSIC_SEED.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "24050c0d89e9e97e81250a8c37b65c9000013ad25c69a55d2f9c754568956e9d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/12_CHALLENGE_005_C_CHANGED_MUSIC_SEED.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2332,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/13_CHALLENGE_006_A.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "4d99870a73182339e11a92653cbe3444147671194ad78f493868d81835dc1b84",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/13_CHALLENGE_006_A.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2332,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/14_CHALLENGE_006_B_REPEAT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "07867e58ba9558ca62e4c79d0a5582ee00790b7721857350e0552da82e256f5e",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/14_CHALLENGE_006_B_REPEAT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2332,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/15_CHALLENGE_006_C_CHANGED_MUSIC_SEED.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "29bc7c7cbe26bfb6fda7769c37163b0b243f2d4720a0b6d186584c2a44467560",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/15_CHALLENGE_006_C_CHANGED_MUSIC_SEED.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2334,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/16_CHALLENGE_007_A.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "f39b8d4fa7c42563d7ac6aefb251e7e35bbf2f150243163d1e15307346a9e070",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/16_CHALLENGE_007_A.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2334,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/17_CHALLENGE_007_B_REPEAT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "ff39f04ee62f96445ce65a44ae52025c021befe098815d215e1e8793ec5aab0b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/17_CHALLENGE_007_B_REPEAT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2334,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/18_CHALLENGE_007_C_CHANGED_MUSIC_SEED.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "23d00eb0e6810aadc99d5632e1b685fb73f6dde1bd30ca7341408600c043bf41",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/18_CHALLENGE_007_C_CHANGED_MUSIC_SEED.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1099,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/00_GODOT_EDITOR_IMPORT.stdout.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "687eaf6de0a7db7e445f30ffe6f496ea0c0283b3e16a0fcc8244c19d4de3c4af",
+        "status": "PASS"
+      },
+      {
+        "bytes": 0,
+        "path": "artifacts/tests/c11e/e6_challenge_runtime_readback/E6CHALLENGERB_20261126T162227Z_8A803EE5/00_GODOT_EDITOR_IMPORT.stderr.log",
+        "role": "G2_RUNTIME_LOG",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "PASS"
+      }
+    ]
+  },
+  "fixture_consumption_adjudication": {
+    "exact_bound_envelope_hash_matches": 18,
+    "header_footer_owner_frame_counters_reconciled": 18,
+    "human_visual_acceptance": false,
+    "runtime_probes": 18,
+    "status": "PASS_TEST_ONLY_BOUND_ENVELOPE_AND_REGION_OWNER_COUNTER_RECONCILIATION_NO_VIEWPORT_PIXEL_OR_HUMAN_VISUAL_ACCEPTANCE",
+    "viewport_pixel_hashes": 0
+  },
+  "governance": {
+    "audio_generated": false,
+    "batch_id_consumed": false,
+    "d4_8_v2": "BLOCKED_IMMUTABLE",
+    "dispatch": false,
+    "e6_accepted": "0/18",
+    "ffmpeg": false,
+    "ffprobe": false,
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "godot_invoked_by_this_run": false,
+    "matrix_v4": "CANDIDATE_NOT_FROZEN",
+    "media_created": false,
+    "mux": false,
+    "release_authority": "NONE",
+    "renderer": "OFF"
+  },
+  "manifest": {
+    "bytes": 57291,
+    "path": "CHALLENGE_SIX_ROW_BINDING_MANIFEST_V1.json",
+    "sha256": "4391777cb0c0e66c4f47a940f274e45f1651c94f97baf609fc3a3d6da9ccf5c0",
+    "sidecar_sha256": "a28219ffc39f97b7bd7d7eddde2182257f014b8cb36a0883f6d3cdb1e42b092f"
+  },
+  "music_boundary": {
+    "audio_generated": false,
+    "audio_playback_or_listening": false,
+    "challenge_profile_id": "challenge_8bit_v1",
+    "e1_duration_seconds": null,
+    "e1_tempo_bpm": null,
+    "music_engine_invoked": false,
+    "music_seed_A_B_REPEAT": 840001,
+    "music_seed_C_CHANGED": 840002,
+    "music_seed_values_are_metadata_only": true
+  },
+  "rows": [
+    {
+      "canonical_definition": {
+        "bytes": 1085,
+        "path": "challenges/CHALLENGE_001.json",
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea"
+      },
+      "editorial_fixture": {
+        "call_to_action": "PROBAR DESAFÍO",
+        "fixture_id": "E6_EDITORIAL_CHALLENGE_V1",
+        "subtitle": "RITMO Y PRECISIÓN EN PRUEBA",
+        "title": "E6 · DESAFÍO EN PRUEBA"
+      },
+      "gameplay_seed": 193847,
+      "matrix_row_identity_sha256": "dee7d8938e20b214f067dbc84dd71568fa586660bd3800fed08d2cb45233e02c",
+      "matrix_scenario_id": "E6-CH-01",
+      "nested_probes": [
+        {
+          "bound_e1_intent_hash": "47f34c347c521ec9b41ead6d5ac48ce2100ec34b357f3bcd9276818f10b09106",
+          "e6_bound_envelope": {
+            "bytes": 14629,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle"
+            ],
+            "visible_fields": [
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 540,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "9b1c1a7b2a27c84957f5c6bca6765ba37e086c496d11ac71a41b7b8bed8b8cf6"
+          },
+          "gameplay_seed": 193847,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "05b05727c6ea5e78197f32d2a550b299d2f0c6db7456d20d0265575fb5f7b506",
+            "e1_intent_sha256": "f845c046e11394ae1388582bc03d8a9c92e9e77a4c3f259a779eaaedda4ab825",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_A_D_ENVELOPE.json",
+            "sha256": "85cc987332ead05b9cccbe8fc24a0150976eb2e71b5bd9170a1fc0d304ef7d05"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_A_E1_INTENT.json",
+            "sha256": "2759ffdccddc4fde0144f43d1ef586e509aaa3728195dd2ee72be600b2b36232"
+          },
+          "target_id": "E6-CH-001::A",
+          "variant": "A"
+        },
+        {
+          "bound_e1_intent_hash": "556e65777a43e2907dabd5d3b8bd4c8bbb5f9f3e4e00fd438104c05f224e543d",
+          "e6_bound_envelope": {
+            "bytes": 14650,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "a0945682a3610a4c48827babf942d489a5adea87bb9580490a259738c2b18d8e"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle"
+            ],
+            "visible_fields": [
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 540,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "d3374b6a86c8438d66364d32b098918ba86a0fa8c83586834f8b3a0276dc22fe"
+          },
+          "gameplay_seed": 193847,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "006b72b280bd1f5535d16340d2cfa20b73b37af2dca4a177dbe4d3d291689a82",
+            "e1_intent_sha256": "525d2d86b839ce9da10334e121f3b0f6ae5a745bde4c0d066f34721f5ac0b733",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_B_REPEAT_D_ENVELOPE.json",
+            "sha256": "14ef6a71299c91c1b18b30aaea9b140d71ad3d5500fc9a684f6f6cbec7b7e104"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_B_REPEAT_E1_INTENT.json",
+            "sha256": "0b69449427bcd58d74f01b830a4fbb7bb34d08a5aa3b595998ea84aa9538751c"
+          },
+          "target_id": "E6-CH-001::B_REPEAT",
+          "variant": "B_REPEAT"
+        },
+        {
+          "bound_e1_intent_hash": "6e8a7c79c7634af109e3af8296ac70074b0597ff5e85da43ddd4c518c93f61de",
+          "e6_bound_envelope": {
+            "bytes": 14686,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "7c403082681099be1b63d01973511ea7f79f7e8d15d89115a3b0c555a56028e3"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle"
+            ],
+            "visible_fields": [
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 540,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "cdbf3e25875094ceb7dbae32ad8227b84ccc758a3b76b93ed5eea63035ca65dd"
+          },
+          "gameplay_seed": 193847,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "84db9e6f0bc8d96cc41cc8cffbdedf3f5b5c8308757c048886f43053a8768cbe",
+            "e1_intent_sha256": "f829b901a89624d5ffabf8e6b49c2acd1cdb2686fe7c8a146de5ad979111dc33",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840002,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+            "sha256": "ce64ddef0e74b418fe2cfbb3f1061d2641d8eb89f7552984dbe8528803fa8cc5"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+            "sha256": "5ce34e7185eab94b2588ca84d4dfcefba07f4695e1c2b828453c89e586ee7c3f"
+          },
+          "target_id": "E6-CH-001::C_CHANGED_MUSIC_SEED",
+          "variant": "C_CHANGED_MUSIC_SEED"
+        }
+      ],
+      "reuse_disposition": "FRESH_REQUIRED",
+      "row_id": "E6-CH-001",
+      "selector": "CHALLENGE_001",
+      "source_timebase": {
+        "duration_seconds": 9.0,
+        "fps": 60,
+        "frames": 540
+      },
+      "visual_source_slot": {
+        "semantics": "LOGICAL_SOURCE_SLOT_ONLY_NO_CAPTURE_NO_PIXEL_MEDIA",
+        "shared_by_variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ],
+        "slot_id": "E6-CH-001::VISUAL_SOURCE"
+      }
+    },
+    {
+      "canonical_definition": {
+        "bytes": 1218,
+        "path": "challenges/CHALLENGE_002.json",
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160"
+      },
+      "editorial_fixture": {
+        "call_to_action": "PROBAR DESAFÍO",
+        "fixture_id": "E6_EDITORIAL_CHALLENGE_V1",
+        "subtitle": "RITMO Y PRECISIÓN EN PRUEBA",
+        "title": "E6 · DESAFÍO EN PRUEBA"
+      },
+      "gameplay_seed": 987654,
+      "matrix_row_identity_sha256": "2d2990c1eef3a5fd860309b91a3d60ca085a7f2ef5b5e5fe84dd4c19d506d7cf",
+      "matrix_scenario_id": "E6-CH-02",
+      "nested_probes": [
+        {
+          "bound_e1_intent_hash": "589fbbacee610237cdde5ad8d2cc818f87a1ddc05b95bf626c9d07c5b6c57063",
+          "e6_bound_envelope": {
+            "bytes": 14707,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "2c477978f7edaf77cded373aedf4cf3f7ad74eb93740dd894d61287bfc69602b"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "call_to_action"
+            ],
+            "visible_fields": [
+              "title",
+              "subtitle"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 600,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "a91874b79c6588399d32010390bca29a642fde7b2a040684aefb10fcfb53ff3b"
+          },
+          "gameplay_seed": 987654,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "db7941ba0f2fba63ec499e768df2e1df7afc04fbcca744286b1f36cfade86261",
+            "e1_intent_sha256": "98d4dc3a7c90f9196e7b82ecf734604e6606be15fcfac14dbf8198c06abaa7da",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_A_D_ENVELOPE.json",
+            "sha256": "4a508a13a2b76cda85103c836c346f46c224086d9201fc1043e88e44b23a756f"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_A_E1_INTENT.json",
+            "sha256": "c48ce5fb5d8e7e565eed99a3fda0d381b7a10978a8cf87d051e5a765a27afdea"
+          },
+          "target_id": "E6-CH-002::A",
+          "variant": "A"
+        },
+        {
+          "bound_e1_intent_hash": "6b96878906b7eeb5b862c0896f0bdba9648d4db53bbb05c3fe2408e0aa09f3e2",
+          "e6_bound_envelope": {
+            "bytes": 14728,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "80195369e9de754eb4cfe916ea3f1af138af743ba67f63d33197c3f9d66f3d0b"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "call_to_action"
+            ],
+            "visible_fields": [
+              "title",
+              "subtitle"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 600,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "9e2aa2672e61910d6102ae498bedf0ce0dd73cb286a891e00a9d319ef67adaf0"
+          },
+          "gameplay_seed": 987654,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "4f09fa4f4de4aa6f4951e7bc59484b9d053acdcfc97b74928f7708b1ea783336",
+            "e1_intent_sha256": "8ecff39bceb3f7079b06d76aeee3b9960bff2ffb74389687a04be679eb76461d",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_B_REPEAT_D_ENVELOPE.json",
+            "sha256": "eae719119c912e103a8a98f94434d8816946944ee892f290a28112146de03ae5"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_B_REPEAT_E1_INTENT.json",
+            "sha256": "0cdeed906de2817a517b734b51ce060102fac215e6c2ed9d5b216e227978aa1b"
+          },
+          "target_id": "E6-CH-002::B_REPEAT",
+          "variant": "B_REPEAT"
+        },
+        {
+          "bound_e1_intent_hash": "e7059fcd8d2e654574deb9d4fdf0e44cfa6f0a3827f68b98ba4acf36a953ce2e",
+          "e6_bound_envelope": {
+            "bytes": 14764,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "call_to_action"
+            ],
+            "visible_fields": [
+              "title",
+              "subtitle"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 600,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "21062a496b0782b886e2b941add1b1a582c4ccf74f9f12f9c61ead94c64616b7"
+          },
+          "gameplay_seed": 987654,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "9221408153ddc83c479cdeb98fdb17b4e356ec4d3ebec8c014fbf6575c7e9ee1",
+            "e1_intent_sha256": "98faefa61df6c29b5450966d5637f37bc5eda529cd4f35443a8322f209d794dc",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840002,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+            "sha256": "c276436ba5ca9db2a9c8af180177a6563d4a9af1016305dd1b793674dc3fb6e5"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+            "sha256": "fab30eb40ce93f0470ae96879c87b631c9e15b614e455e9421940ffbab312ccd"
+          },
+          "target_id": "E6-CH-002::C_CHANGED_MUSIC_SEED",
+          "variant": "C_CHANGED_MUSIC_SEED"
+        }
+      ],
+      "reuse_disposition": "FRESH_REQUIRED",
+      "row_id": "E6-CH-002",
+      "selector": "CHALLENGE_002",
+      "source_timebase": {
+        "duration_seconds": 10.0,
+        "fps": 60,
+        "frames": 600
+      },
+      "visual_source_slot": {
+        "semantics": "LOGICAL_SOURCE_SLOT_ONLY_NO_CAPTURE_NO_PIXEL_MEDIA",
+        "shared_by_variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ],
+        "slot_id": "E6-CH-002::VISUAL_SOURCE"
+      }
+    },
+    {
+      "canonical_definition": {
+        "bytes": 1543,
+        "path": "challenges/CHALLENGE_004.json",
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71"
+      },
+      "editorial_fixture": {
+        "call_to_action": "PROBAR DESAFÍO",
+        "fixture_id": "E6_EDITORIAL_CHALLENGE_V1",
+        "subtitle": "RITMO Y PRECISIÓN EN PRUEBA",
+        "title": "E6 · DESAFÍO EN PRUEBA"
+      },
+      "gameplay_seed": 314159,
+      "matrix_row_identity_sha256": "3ee0832c64dcd03ce83100510ac4387d111406fd70991a8c355eec4e1187d677",
+      "matrix_scenario_id": "E6-CH-04",
+      "nested_probes": [
+        {
+          "bound_e1_intent_hash": "e55854d8a0fda4c07c09ab36edffe89230142973001f78e1d5547473bd5d5525",
+          "e6_bound_envelope": {
+            "bytes": 14746,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "67cd1de1a554afb47144560e6f347233a10717a04533e7ce51f793c29209a0d9"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [],
+            "visible_fields": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 900,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "a5e078583313e73a0d83eda3f73bb0be181db435b25061a9877538a4b66aabc8"
+          },
+          "gameplay_seed": 314159,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "1bdd69e5d502c991a0df791183ba31808fa3cd118754651a9e619c1ed15edc87",
+            "e1_intent_sha256": "f3cb41d435ac472dc0baa019ba75c583c5af7fd49406636dada2f289c2cd0972",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 180
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_A_D_ENVELOPE.json",
+            "sha256": "181c04818e8f5eaa56b61eb24f517121463dea8b69c17d39a1327c5993a2a131"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_A_E1_INTENT.json",
+            "sha256": "4a1a33a540cc5a23a77fb9169521e97e2008936ec388dd55f49295680d277cd4"
+          },
+          "target_id": "E6-CH-004::A",
+          "variant": "A"
+        },
+        {
+          "bound_e1_intent_hash": "dbb03730b2ee2b2335b79fdf5ccdffa5a871b452b788589d1fe566846e4c6a84",
+          "e6_bound_envelope": {
+            "bytes": 14767,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "cdc186e59a7e7c559b38aa52896abf0ccfca9003348c56a623a1c6d3a04bf31e"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [],
+            "visible_fields": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 900,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "193a92585f0a5377d2dce9794c6ec852f4d1c07ae256714c89f47bd3cfa3a0c1"
+          },
+          "gameplay_seed": 314159,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "d3acf4b6f3300ad4967200bbc89ae606501b1ef932f48dcbb1f0b88e2674deae",
+            "e1_intent_sha256": "8b3f238d1a474a7f44c3f46274ddd51c79b978bb3a1edb3e3ccc3448461bfcf0",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 180
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_B_REPEAT_D_ENVELOPE.json",
+            "sha256": "60f455f93c83ea1be6038f7062036caf656ec216dee186ff85ef1343e5eec6b1"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_B_REPEAT_E1_INTENT.json",
+            "sha256": "b3ebe6981c8d26c16f1821a79d3a255392b3e2abc958bf1e3e248f276f86cc90"
+          },
+          "target_id": "E6-CH-004::B_REPEAT",
+          "variant": "B_REPEAT"
+        },
+        {
+          "bound_e1_intent_hash": "f3fb99657557fb3f6a0685eca8d9da739a172094d89d5ae85d26f44f09855497",
+          "e6_bound_envelope": {
+            "bytes": 14803,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "2fbbdd83a9f5f7ba9f47422cd82313a5cca39aacba7f7dc63148c35e3daa3e28"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [],
+            "visible_fields": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 900,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "c9c65be594e01586357bb86c4cf543b1b2966bab19a71da2f007c0ca0fe71704"
+          },
+          "gameplay_seed": 314159,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "c556d73e8e50bb30cd72c7cbe2a1c37b4a8a4af67e2af63f548abf08affb2700",
+            "e1_intent_sha256": "56a6c1f10bcac7345c8a66df9cfb2dc324d9d515604953e83697e5fcac747de2",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840002,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 180
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+            "sha256": "42ce4373a9c8e4428abfc3bbc76df63fbbf2113a4361b00d698c973dbded8802"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+            "sha256": "73c6d22cd7798a39eb472b5ada82ac42adbff9c18347c41db7a4aea935069e80"
+          },
+          "target_id": "E6-CH-004::C_CHANGED_MUSIC_SEED",
+          "variant": "C_CHANGED_MUSIC_SEED"
+        }
+      ],
+      "reuse_disposition": "REUSE_CONDITIONAL_ANCHOR_ONLY",
+      "row_id": "E6-CH-004",
+      "selector": "CHALLENGE_004",
+      "source_timebase": {
+        "duration_seconds": 15.0,
+        "fps": 60,
+        "frames": 900
+      },
+      "visual_source_slot": {
+        "semantics": "LOGICAL_SOURCE_SLOT_ONLY_NO_CAPTURE_NO_PIXEL_MEDIA",
+        "shared_by_variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ],
+        "slot_id": "E6-CH-004::VISUAL_SOURCE"
+      }
+    },
+    {
+      "canonical_definition": {
+        "bytes": 917,
+        "path": "challenges/CHALLENGE_005.json",
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30"
+      },
+      "editorial_fixture": {
+        "call_to_action": "PROBAR DESAFÍO",
+        "fixture_id": "E6_EDITORIAL_CHALLENGE_V1",
+        "subtitle": "RITMO Y PRECISIÓN EN PRUEBA",
+        "title": "E6 · DESAFÍO EN PRUEBA"
+      },
+      "gameplay_seed": 998877,
+      "matrix_row_identity_sha256": "3223913c9e599e8553e69fc4a439d1e33862e4dddc6edf60cf868b9d99de01ee",
+      "matrix_scenario_id": "E6-CH-05",
+      "nested_probes": [
+        {
+          "bound_e1_intent_hash": "73782a573cefa04ad97433740595362abfd63ed3cee51834ab6087be94a2f89d",
+          "e6_bound_envelope": {
+            "bytes": 14595,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ],
+            "visible_fields": []
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 420,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "db397ebc4a20cf973933e79aa37f87189940e608563bfd3fc8740c12430c6614"
+          },
+          "gameplay_seed": 998877,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "0378ff82e6dafdd8bfec1955b2fc1b9681d29044e7ec026d1770d1192ad5a753",
+            "e1_intent_sha256": "ccfcd691cfd1a81e68e86fbb75f07db7a037f3472d691d31ce8250d35551286a",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_A_D_ENVELOPE.json",
+            "sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_A_E1_INTENT.json",
+            "sha256": "6e27835f4ecef733c137ac58faf7b0005ea5c25b3e07d70a0515d979b4e02f9f"
+          },
+          "target_id": "E6-CH-005::A",
+          "variant": "A"
+        },
+        {
+          "bound_e1_intent_hash": "cec32e99f02fb68b0b6351de83022dd45337d44ca206f47478208b48df37b41a",
+          "e6_bound_envelope": {
+            "bytes": 14616,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ],
+            "visible_fields": []
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 420,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "a70c8261e10a223b7563f5eda0322d7f340608a317b3462521f59c509c44bd1c"
+          },
+          "gameplay_seed": 998877,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "bf997b59adff8af5127df3e3950d4f995a011f228031f425fc94ddf9fbb70920",
+            "e1_intent_sha256": "9ce9b4b47a000c8c6f0e02af77b213365d359e19b20405d041031e6f5734b58a",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_B_REPEAT_D_ENVELOPE.json",
+            "sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_B_REPEAT_E1_INTENT.json",
+            "sha256": "5d31d81dbbbbb0e5bd24857e79a8158cddcbfa29386395e3f6cf9ab56c52fa19"
+          },
+          "target_id": "E6-CH-005::B_REPEAT",
+          "variant": "B_REPEAT"
+        },
+        {
+          "bound_e1_intent_hash": "bb30f74b0c1ce57ba83cbf34980a75fe9a26aa0f34495912872d620f2f9681e1",
+          "e6_bound_envelope": {
+            "bytes": 14652,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ],
+            "visible_fields": []
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 420,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "24050c0d89e9e97e81250a8c37b65c9000013ad25c69a55d2f9c754568956e9d"
+          },
+          "gameplay_seed": 998877,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "399ba3488fd8b0e8d61fbd606e8c232962099604f068860e475fe9713c1dd2e4",
+            "e1_intent_sha256": "da8ecadfdb5ac7dab64661febc71cc989ba691501483cdba11684d7480dbccd2",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840002,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+            "sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+            "sha256": "1d1bd1a6063d93116d9d3109f5d1350b5ee62c685faa845b4e8b72b4e72cb100"
+          },
+          "target_id": "E6-CH-005::C_CHANGED_MUSIC_SEED",
+          "variant": "C_CHANGED_MUSIC_SEED"
+        }
+      ],
+      "reuse_disposition": "FRESH_REQUIRED",
+      "row_id": "E6-CH-005",
+      "selector": "CHALLENGE_005",
+      "source_timebase": {
+        "duration_seconds": 7.0,
+        "fps": 60,
+        "frames": 420
+      },
+      "visual_source_slot": {
+        "semantics": "LOGICAL_SOURCE_SLOT_ONLY_NO_CAPTURE_NO_PIXEL_MEDIA",
+        "shared_by_variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ],
+        "slot_id": "E6-CH-005::VISUAL_SOURCE"
+      }
+    },
+    {
+      "canonical_definition": {
+        "bytes": 1097,
+        "path": "challenges/CHALLENGE_006.json",
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694"
+      },
+      "editorial_fixture": {
+        "call_to_action": "PROBAR DESAFÍO",
+        "fixture_id": "E6_EDITORIAL_CHALLENGE_V1",
+        "subtitle": "RITMO Y PRECISIÓN EN PRUEBA",
+        "title": "E6 · DESAFÍO EN PRUEBA"
+      },
+      "gameplay_seed": 884422,
+      "matrix_row_identity_sha256": "f711f7363b8d6667b73701401a2484ffc354aeb266891176c044c6381730fd0a",
+      "matrix_scenario_id": "E6-CH-06",
+      "nested_probes": [
+        {
+          "bound_e1_intent_hash": "7198529268772ca9c2af53a6de40396900da50b2c56a5506dc68437a09f6711d",
+          "e6_bound_envelope": {
+            "bytes": 14634,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "9486eb8e47298260fe8bc15d20567162dc8cb73a9331173e394a8ce0007445da"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle"
+            ],
+            "visible_fields": [
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 540,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "4d99870a73182339e11a92653cbe3444147671194ad78f493868d81835dc1b84"
+          },
+          "gameplay_seed": 884422,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "ef1781573d4f6a6737ffb6ae3c0c4da724ae821c1043ff29c9dc89071acd53da",
+            "e1_intent_sha256": "4cf4c051211291b4594d8cd728ed1ad7783b38bd44818e09109e0b68b2ce0bf4",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_A_D_ENVELOPE.json",
+            "sha256": "2f0a996f65d0d55c703d551e2897a8d740cd17375c36b9c7d4aef4d341b9fc01"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_A_E1_INTENT.json",
+            "sha256": "b5b70968c64fd9c4badc6bd5a39e4252cf313c69c6b5edebb6507aabca77f1e6"
+          },
+          "target_id": "E6-CH-006::A",
+          "variant": "A"
+        },
+        {
+          "bound_e1_intent_hash": "c4f8df6be89bf323c1350e28e3146336615e7e0041f1ee071397c66764b16171",
+          "e6_bound_envelope": {
+            "bytes": 14655,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "658bd88069974dd1b5c86a381df9996f3d570622986f637eac7ff9a0b8f6db0b"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle"
+            ],
+            "visible_fields": [
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 540,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "07867e58ba9558ca62e4c79d0a5582ee00790b7721857350e0552da82e256f5e"
+          },
+          "gameplay_seed": 884422,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "094be05578415368da3f1afd6be0c7bcbd041802ee15134db628d658df4bfd2f",
+            "e1_intent_sha256": "6e6c2d55a5e8c634ab240a885247c215af79838648471fd9796c556154b1356c",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_B_REPEAT_D_ENVELOPE.json",
+            "sha256": "80f91904e78959162a5700b4a19510ee230e3ca8e074e89d7a77441186ecaace"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_B_REPEAT_E1_INTENT.json",
+            "sha256": "160e45772eb68e1166caf9d254d28e784eb02eeab60620256ac9a5cb74ba6b17"
+          },
+          "target_id": "E6-CH-006::B_REPEAT",
+          "variant": "B_REPEAT"
+        },
+        {
+          "bound_e1_intent_hash": "c11070222263c56ba3e122a514276daf84d58c3a3c40f86257438db428f33d2c",
+          "e6_bound_envelope": {
+            "bytes": 14691,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "b26b7329d4a94f2a365e0d65984da4371068b58d194ccd0f84388fefb7dba366"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "title",
+              "subtitle"
+            ],
+            "visible_fields": [
+              "call_to_action"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 120,
+            "frames_seen": 540,
+            "header_d_owner_frames": 0,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "29bc7c7cbe26bfb6fda7769c37163b0b243f2d4720a0b6d186584c2a44467560"
+          },
+          "gameplay_seed": 884422,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "a4d54e56689a08e6ad43ad3b7a33a938a4ddabe4c7ea0ead40cb8b81f04297fa",
+            "e1_intent_sha256": "407a95efc5aacb476f04100211f89066c114af5f3596b02de391d43c68f68504",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840002,
+          "phase_frame_counts": {
+            "CTA": 120,
+            "GAME": 420,
+            "HOOK": 0,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+            "sha256": "ae2de70f0f65d0a02b7b21251ed30e27e09a0f4e9b407344ad89b60b4a75601f"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+            "sha256": "7e84e89d7916ac8d5641a1ed7d51a30ad52fa807f83d316f03ac0f10fc63299c"
+          },
+          "target_id": "E6-CH-006::C_CHANGED_MUSIC_SEED",
+          "variant": "C_CHANGED_MUSIC_SEED"
+        }
+      ],
+      "reuse_disposition": "FRESH_REQUIRED",
+      "row_id": "E6-CH-006",
+      "selector": "CHALLENGE_006",
+      "source_timebase": {
+        "duration_seconds": 9.0,
+        "fps": 60,
+        "frames": 540
+      },
+      "visual_source_slot": {
+        "semantics": "LOGICAL_SOURCE_SLOT_ONLY_NO_CAPTURE_NO_PIXEL_MEDIA",
+        "shared_by_variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ],
+        "slot_id": "E6-CH-006::VISUAL_SOURCE"
+      }
+    },
+    {
+      "canonical_definition": {
+        "bytes": 1388,
+        "path": "challenges/CHALLENGE_007.json",
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61"
+      },
+      "editorial_fixture": {
+        "call_to_action": "PROBAR DESAFÍO",
+        "fixture_id": "E6_EDITORIAL_CHALLENGE_V1",
+        "subtitle": "RITMO Y PRECISIÓN EN PRUEBA",
+        "title": "E6 · DESAFÍO EN PRUEBA"
+      },
+      "gameplay_seed": 7770001,
+      "matrix_row_identity_sha256": "3b56e2aeea45516e13cc773e9fcb28d8db06121dade95ac26f52bc531f34212c",
+      "matrix_scenario_id": "E6-CH-07",
+      "nested_probes": [
+        {
+          "bound_e1_intent_hash": "b2fb7b2d999c640f57f42a5e1e6d53a92535c4133005cd9afe4dd5426c8eb6d3",
+          "e6_bound_envelope": {
+            "bytes": 14708,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "f5b11c166a0af8f8171fe4a81c17a4cbb699dba699d7f382b8b786c89ff9e82e"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "call_to_action"
+            ],
+            "visible_fields": [
+              "title",
+              "subtitle"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 600,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "f39b8d4fa7c42563d7ac6aefb251e7e35bbf2f150243163d1e15307346a9e070"
+          },
+          "gameplay_seed": 7770001,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "3d53eeda801c60c13e42967f8aa3a7b3914e2e7a5c8056e48b94cdd3c1e447b4",
+            "e1_intent_sha256": "f653166a6f43949edcd8e00e60bfe39910359e62c122d3b45d63b4786f82d01c",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_A_D_ENVELOPE.json",
+            "sha256": "fc535cd177d00db43378a8bf38222a76d0d0ec93831f542a386b512313b95c24"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_A_E1_INTENT.json",
+            "sha256": "1fe4da32a4fff7dfe1d745704e984defac575bed34805c915e8170442ca48e6b"
+          },
+          "target_id": "E6-CH-007::A",
+          "variant": "A"
+        },
+        {
+          "bound_e1_intent_hash": "01b27d9d66b5d568f3a8ce132b11cd9192a220acbc698e44e930f7070798d136",
+          "e6_bound_envelope": {
+            "bytes": 14729,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "a275462646d4a326ed1774a650affe9dc6e21fc0fd9a184060aaf31580ee9ea8"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "call_to_action"
+            ],
+            "visible_fields": [
+              "title",
+              "subtitle"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 600,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "ff39f04ee62f96445ce65a44ae52025c021befe098815d215e1e8793ec5aab0b"
+          },
+          "gameplay_seed": 7770001,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "0d0591fb226db01b80aac95572084535e1f9ec0426813204a51dcd0c6a0457d7",
+            "e1_intent_sha256": "834b17956951d60c9410983e9f6c1e4cb46ac4f3d9357955e5d98032d3a97b34",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840001,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_B_REPEAT_D_ENVELOPE.json",
+            "sha256": "dbd62d6c2dfb1a295e1bb1d03bc8f298949dbd7a1c8b815850131b1c0e85201c"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_B_REPEAT_E1_INTENT.json",
+            "sha256": "4c2241919d600ef2bc2e63a7097542b4bf218a7a67ff1d569a20fc1c040040d2"
+          },
+          "target_id": "E6-CH-007::B_REPEAT",
+          "variant": "B_REPEAT"
+        },
+        {
+          "bound_e1_intent_hash": "fb68247dad2a4d42183d4661daddf9cf387471a41f42651b6f1d96aa928be045",
+          "e6_bound_envelope": {
+            "bytes": 14765,
+            "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+            "sha256": "b7db5bd742479bf11ae5c8d55254ea29e47928ec653945c3120ec114412d4de4"
+          },
+          "editorial": {
+            "suppressed_zero_window_fields": [
+              "call_to_action"
+            ],
+            "visible_fields": [
+              "title",
+              "subtitle"
+            ]
+          },
+          "engine_request": {
+            "duration_seconds": null,
+            "engine_invoked": false,
+            "music_profile_id": "challenge_8bit_v1",
+            "status": "PLANNED_NOT_RENDERED",
+            "tempo_bpm": null
+          },
+          "g2_runtime": {
+            "footer_d_owner_frames": 0,
+            "frames_seen": 600,
+            "header_d_owner_frames": 180,
+            "run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+            "status": "PASS_TEST_ONLY",
+            "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout_sha256": "23d00eb0e6810aadc99d5632e1b685fb73f6dde1bd30ca7341408600c043bf41"
+          },
+          "gameplay_seed": 7770001,
+          "matrix_historical_static_references": {
+            "d_envelope_sha256": "450850d0585475c83aa383cc4ac39cd4c9c80e98272de217ec3287c34c8e75fc",
+            "e1_intent_sha256": "2a2d88b0ab6ed14c3a82cfc1a806198356f6d47099994e7f41d1ac372fcefde6",
+            "relationship": "SEPARATE_HISTORICAL_LINEAGE_NOT_EQUAL_TO_CURRENT_BINDING_SOURCE_INPUTS"
+          },
+          "music_seed_metadata_only": 840002,
+          "phase_frame_counts": {
+            "CTA": 0,
+            "GAME": 420,
+            "HOOK": 180,
+            "REVEAL": 0
+          },
+          "source_d_envelope": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_D_ENVELOPE.json",
+            "sha256": "89c8985057ce6ab3f59d1f7c2daaa5edfd54529f2bea1017bf6d128be98e67a6"
+          },
+          "source_intent": {
+            "path": "artifacts/tests/c11e/e6_challenge_prepare_only_orchestrator/E6CHPREP_20261118T202841Z_37C6AE0E/intents/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E1_INTENT.json",
+            "sha256": "93cef0a18e952950dc8dd672523b5c0088629ed43c4ccba05eac07f1264301ae"
+          },
+          "target_id": "E6-CH-007::C_CHANGED_MUSIC_SEED",
+          "variant": "C_CHANGED_MUSIC_SEED"
+        }
+      ],
+      "reuse_disposition": "FRESH_REQUIRED",
+      "row_id": "E6-CH-007",
+      "selector": "CHALLENGE_007",
+      "source_timebase": {
+        "duration_seconds": 10.0,
+        "fps": 60,
+        "frames": 600
+      },
+      "visual_source_slot": {
+        "semantics": "LOGICAL_SOURCE_SLOT_ONLY_NO_CAPTURE_NO_PIXEL_MEDIA",
+        "shared_by_variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ],
+        "slot_id": "E6-CH-007::VISUAL_SOURCE"
+      }
+    }
+  ],
+  "run_id": "CHALLE6ROWBIND_20261201T230115Z_BAE38A63",
+  "schema": "C11E-E6-CHALLENGE-SIX-ROW-BINDING-REPORT-V1",
+  "source_baseline": {
+    "binding_manifest_sha256": "1e0cf76c7664d3224678f887b9915afad21ce27eef71e4e73e16a4e6a54e8ff3",
+    "binding_receipt_sha256": "ef0e2b7b6c3efdbb6a715730b783da79c0c13f5ca9df34e00e2ce6cbfcbc6b83",
+    "binding_run_id": "E6CHEDITORIALBIND_20261119T074340Z_361029B4",
+    "g2_receipt_sha256": "cb4553fab3c37dfb98c4f485fe3125e8582c5b7b820082aea34e4ddaed768a94",
+    "g2_report_sha256": "010304359ad609f73142c773c9cc8e9bf3e6ec6f820e723dec1947e5a9916bd5",
+    "g2_run_id": "E6CHALLENGERB_20261126T162227Z_8A803EE5",
+    "g2_run_repeated": false,
+    "matrix_identity_sha256": "ea7d8d33396e8953f1dc9e8cf8de32cddadad07c1097f3e5dfc5358fe006cfaa",
+    "matrix_v4_candidate_sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7"
+  },
+  "status": "PASS_SIX_CHALLENGE_ROWS_18_CURRENT_BINDINGS_RECONCILED_PREPARE_ONLY_TEST_ONLY"
+}
