@@ -1,0 +1,96 @@
+{
+  "editorial_values": "READ_ONLY_FROM_E6_BOUND_ENVELOPES; NOT_HARDCODED_IN_THIS_REGISTER",
+  "execution": {
+    "audio": 0,
+    "godot": 0,
+    "image_files": 0,
+    "media": 0,
+    "pixel_capture": 0,
+    "release_authority": "NONE",
+    "renderer": 0
+  },
+  "field_contract": [
+    {
+      "disposition": "ENVELOPE_VALUE_AND_HALF_OPEN_RANGE_DRIVEN",
+      "field": "title",
+      "region": "HEADER",
+      "source_phase_windows": [
+        "HOOK"
+      ]
+    },
+    {
+      "disposition": "ENVELOPE_VALUE_AND_HALF_OPEN_RANGE_DRIVEN",
+      "field": "subtitle",
+      "region": "HEADER",
+      "source_phase_windows": [
+        "HOOK"
+      ]
+    },
+    {
+      "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+      "field": "player_name",
+      "region": "CHALLENGE_OVERLAY",
+      "source_phase_windows": [
+        "HOOK",
+        "GAME"
+      ]
+    },
+    {
+      "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+      "field": "challenge_label",
+      "region": "CHALLENGE_OVERLAY",
+      "source_phase_windows": [
+        "HOOK",
+        "GAME"
+      ]
+    },
+    {
+      "disposition": "ENVELOPE_VALUE_AND_HALF_OPEN_RANGE_DRIVEN",
+      "field": "call_to_action",
+      "region": "FOOTER",
+      "source_phase_windows": [
+        "CTA"
+      ]
+    },
+    {
+      "disposition": "METADATA_ONLY_NOT_DRAWN",
+      "field": "language",
+      "region": "METADATA",
+      "source_phase_windows": []
+    }
+  ],
+  "rules": {
+    "a_b_c_visual_projection": "EXPECTED_IDENTICAL_WHILE_AUDIO_IS_BYPASSED",
+    "all_intervals": "HALF_OPEN_START_INCLUSIVE_END_EXCLUSIVE",
+    "call_to_action": "FOOTER_ONLY_WHEN_ENVELOPE_CTA_RANGE_ACTIVE",
+    "language": "NEVER_DRAW",
+    "native_cta_owner": "D_C11C_SHARED_FOOTER_WHEN_CTA_PHASE_ELSE_C_CHALLENGE_PRESENTATION_UI; MUST_BE_READ_FROM_RUNTIME_COUNTERS",
+    "player_name_challenge_label": "NEVER_DRAW_WHILE_GEOMETRY_BLOCKED",
+    "title_subtitle": "HEADER_ONLY_WHEN_ENVELOPE_HOOK_RANGE_ACTIVE",
+    "zero_width_or_empty_value": "SUPPRESS_EXACTLY; NO_FALLBACK_TO_GAME_OR_REVEAL"
+  },
+  "sample_contract": {
+    "existing_descriptors": 117,
+    "future_pre_d_and_post_d_images": 234,
+    "sample_frame_pixels_existing": 0
+  },
+  "schema": "C11E-E6-CHALLENGE-EDITORIAL-PIXEL-ASSERTION-MATRIX-V1",
+  "selectors": [
+    "CHALLENGE_001",
+    "CHALLENGE_002",
+    "CHALLENGE_004",
+    "CHALLENGE_005",
+    "CHALLENGE_006",
+    "CHALLENGE_007"
+  ],
+  "status": "FIXTURE_AND_ENVELOPE_ASSERTIONS_STATIC_PIXEL_CAPTURE_PENDING",
+  "upstream_visual_consumer_contract": {
+    "run_id": "CHALLESIXVISCONTRACT_20261202T102621Z_3C23022A",
+    "sha256": "f228aa7d9f484a594143f10c625699d58c1d1cc07eef6ed64a1712edc41e49ff"
+  },
+  "variants": [
+    "A",
+    "B_REPEAT",
+    "C_CHANGED_MUSIC_SEED"
+  ]
+}

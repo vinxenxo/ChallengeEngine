@@ -1,0 +1,47 @@
+{
+  "schema": "C11E-SMOKE18-CHALLENGE-VISUAL-CONSUMER-DIRECT-INSTALL-CONTRACT-V1_5_2",
+  "package_id": "C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_CONTRACT_OVERLAY_V1_5_2_20261202",
+  "active_project_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "target_profile": "ACTIVE_CHECKOUT_DIRECT",
+  "operation": "ADD_ONLY",
+  "payload_destinations": 16,
+  "protected_source_pins": 24,
+  "max_path_chars": 220,
+  "checkout_clone_allowed": false,
+  "full_checkout_copy_allowed": false,
+  "staged_checkout_allowed": false,
+  "robocopy_allowed": false,
+  "manual_zip_extraction_into_checkout_allowed": false,
+  "direct_preflight": {
+    "required_payload_destinations": 16,
+    "required_protected_source_pins": 24,
+    "receipt_dir_must_be_outside_active_checkout": true,
+    "writes_project_checkout": false,
+    "writes_only_external_receipt": true,
+    "schema": "C11E-ACTIVE-INSTALL-DIRECT-PREFLIGHT-RECEIPT-V1"
+  },
+  "verify": "READ_ONLY; native Windows PowerShell 5.1 AST and live source/destination checks; external receipt only",
+  "apply": "ADD_ONLY to 16 new destinations after exact preflight receipt SHA, exact active root and approval token",
+  "rollback": "remove only postimages listed in the exact install receipt when current SHA matches",
+  "approval_prefix": "AUTHORIZE_C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_DIRECT_ACTIVE_ADD_ONLY_V1_5_2",
+  "rollback_approval_prefix": "AUTHORIZE_C11E_SMOKE18_CHALLENGE_VISUAL_CONSUMER_DIRECT_ACTIVE_ROLLBACK_V1_5_2",
+  "source_pin_count": 24,
+  "payload_count": 16,
+  "helper_destination": "tools/c11d/d9/c11e_e6_challenge_six_selector_visual_consumer_contract_prepare_only_v1_0_2.py",
+  "helper_mode": "PREPARE_ONLY_JSON_NO_MEDIA",
+  "output_root": "artifacts/tests/c11e/e6_challenge_six_selector_visual_consumer_contract_prepare_only_v1_0_2",
+  "global_governance": {
+    "e6_accepted": "0/18",
+    "matrix_v4": "CANDIDATE_NOT_FROZEN",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "source_lineage_contract": {
+    "content_files": 36,
+    "sidecar_checks": 36,
+    "total_check_records": 72,
+    "sidecars_counted_as_content": false
+  }
+}

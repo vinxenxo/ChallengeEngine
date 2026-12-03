@@ -1,0 +1,58 @@
+# C11-D → C11-E Smoke18 full-family roadmap — V178 — 2026-12-02
+
+## Objective and governance
+
+Close Smoke18 as exactly 18 audiovisual top-level rows: six Challenge, six Visual Loop and six Visual Drill. CLI-first remains mandatory; replacement GUI is deferred until Smoke18, Matrix101, E8 acceptance/freeze and separately approved cutover.
+
+Global state remains `E6_ACCEPTED=0/18`; Matrix V4 `CANDIDATE_NOT_FROZEN`; `G3b=NOT_COMPLETE`; `G4=BLOCKED`; `G5=NOT_AUTHORIZED`; `release_authority=NONE`.
+
+## New incident: V1.7.1 helper argument-order defect
+
+V1.7.1 direct installation itself passed: 18/18 ADD_ONLY payloads, exact postimages 18/18, protected source pins 24/24, with no checkout clone/staging/copy. The external install audit also passed. Its 31/31 unit tests passed.
+
+The V1.7.1 PREPARE_ONLY helper then exited 2 before creating its internal marker or any plan/report/receipt. The reported `SOURCE_BYTES_MISMATCH` was a helper call-site defect, not evidence that D1.1 had drifted. Both `ROUTE_PINS` and `EXECUTION_ROUTE_PINS` are declared as `(relative_path, expected_bytes, expected_sha256)`, while `verify_file` accepts `(root, relative_path, expected_sha256, expected_bytes)`. Three code paths supplied those fields in the wrong order. The exact error rendered the real file size `2260` next to the 64-character SHA string as the supposed expected byte count.
+
+The V1.7.2 helper live route-source verification and subsequent read-only recovery audit rehashed 16/16 current route-specific source files successfully. The earlier snapshot cross-check covered only its available entries and is not treated as a substitute for that live verification. D1.1 is still 2,260 bytes / SHA-256 `7060e72c6b32c31a3f1eb9f7bd242e9dbb3c792aecc2728f67ee86403af06e84`. Do not edit or relax D1.1 or any source pin. The V1.7.1 helper external one-shot guard is consumed; do not rerun it. The failure occurred before the helper's first project write.
+
+## V1.7.2 surgical correction
+
+V1.7.2 introduces a single `verify_source_pin_group()` adapter for the declared tuple order and `verify_route_source_pins()` for both groups. The same canonical path is used during initial validation and post-write rehash. Two regression tests assert exact SHA/byte argument order across both groups and prove size/SHA drift still fails closed. All other route logic, 24 protected pins, upstream V1.6.0 evidence, policy proposal semantics, mapping values, geometry unknowns and governance remain unchanged.
+
+V1.7.2's 33 tests passed in the active checkout; direct Verify/Apply added 18/18 payloads and rehashed 18 postimages plus 24 protected pins. Its helper exited 0 but wrote to output root V1 while the runner expected V2. The operator's recovery audit revalidated the existing plan/report/receipt and sidecars/links, 16/16 source evidence, 18 future consumer instances and 117 samples. Both V1.7.2 one-shot guards are consumed; do not rerun or move the V1 outputs. V1.7.3 was packaged to correct the helper output root to V2, but its direct Verify stopped before Apply on one existing documentation-path collision. V1.7.4 preserves that V2 file and assigns the new design payload a V3 filename.
+
+## Challenge route remains static-only
+
+- D1.1: nine mapping rows; selected six video/presentation/assets recovered, native timing and logical geometry UNKNOWN.
+- D1.7: nine unique mappings; selected six reference `instagram_reels_v1` at 540×960 with 720×1280 delivery; timing, geometry, copy, typography, safe areas, CTA geometry and asset-fit remain UNKNOWN.
+- D1.5 defines only Header (0,0,540,144), Body (0,144,540,672) and Footer (0,816,540,144). It does not define safe-area insets, CTA geometry, typography or asset crop/fit.
+- D renderer checkpoints remain 14/14 review-chain parity, 0/14 visual payload consumption and 0/5 approved Challenge D9.9 visibility windows.
+- Current consumer remains pinned to CHALLENGE_004-only E4A policy. E4A pixel runner is CH004-only. No six-selector MovieWriter coordinator or approved visual-only capture route is established.
+- `GeneradorMaestro.gd` validate-only remains frame-suppressed after its disabled audio-hook call; the non-validate route remains unsuitable as an unguarded visual-only path.
+
+A V1.7.2 pass can establish only static route evidence and the future 6-selector / 18-envelope proposal. It cannot authorize Godot, QImage, pixel capture or media.
+
+## Next order
+
+1. Complete V1.7.4 with its native PowerShell 5.1 AST runner: verify the V1.7.2 recovery receipt and V1.7.3 destination-scan report/sidecars; rehash ZIP/installer members; independently require 24 exact protected pins and 18 absent/addable destinations after the V3 document path correction; only then perform direct ADD_ONLY Apply and audit plan/receipt links, 18 postimages and 24 pins.
+2. Run the unchanged V3 helper/test package from V1.7.3 (36 tests) under fresh V1.7.4 one-shot guards, then execute helper V3 once. Its output root and V2 marker must both be under `artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2`; its run ID begins `CHVISROUTEPREP3_`. Preserve the historical V1.7.2 V1 output and marker. Never rerun a consumed guard.
+3. If static reconciliation passes, design the D-owned successor consumer/coordinator and resolve actual D9.9 editorial-window and geometry decisions. Keep runtime held until exact executable, argv, capture/output allowlist, timeouts, failure behavior and separate operator authority are defined.
+4. Resolve Challenge BPM/duration before D3 generation; prepare Drill existing-source sync route without mux; obtain Loop branch/colorimetry/resampler decisions.
+5. Reconcile all 18 row predicates, then G3b/Matrix V4. G4/G5 remain separate.
+
+No Godot, QImage runtime, D3 generation, FFmpeg/FFprobe, mux, encode, generated media, BatchId, dispatch or release authority is authorized by this roadmap.
+
+
+## V1.7.2 outcome, V1.7.3 preflight block and V1.7.4 correction
+
+V1.7.2 direct active-checkout Verify and Apply passed: 18/18 new ADD_ONLY payloads, 18/18 postimages and 24/24 protected pins; no clone, stage or checkout copy. Its 33/33 tests passed. The helper exited 0, created the static evidence, and consumed its own one-shot guard. The post-run runner rejected the output path because the helper's `OUTPUT_REL` was V1 while the installer/runner contract expected V2. The operator's read-only recovery audit reconciled the plan/report/receipt (3/3 hashes, sidecars and links), 16/16 route source evidence, 18 future consumer instances and 117 samples. Recovery audit SHA-256 `7c9429c8e4b5085a832b0c891c4c5ed89eefc1055d1c6629f8f27430e86a0684`; sidecar file SHA-256 `feacdacfa3127e2f4c533ef32e8e81b8377a1b9a714a6cfabad8082ccb011754`. V1.7.2 guards are consumed. Do not rerun V1.7.2 tests/helper or alter/move the V1 outputs.
+
+V1.7.3 adds a new helper/test/policy/doc set under version-unique paths. It corrects only the new helper `OUTPUT_REL` to `artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2`, uses the V2 marker under that path, and uses `CHVISROUTEPREP3_` run IDs. It adds three regressions and expects 36 tests. Its runner verifies the V1.7.2 recovery receipt, preserves the old V1 marker hash, and requires the new V2 root absent before the new one-shot helper. No D1.1/D1.5/D1.7 source changes, geometry decisions, field-window decisions or policy approvals occur.
+
+The next engineering milestone remains static Challenge route reconciliation, followed by design of a D-owned successor visual consumer/coordinator and separate operator decisions for geometry/field windows. Challenge fresh A/V still required for CH001/002/005/006/007; CH004 reuse remains conditional. Loop still waits for explicit branch, colorimetry and resampler inputs. Drill source reuse stands. All 18 row gates remain to be reconciled before G3b/Matrix V4. No runtime or media authorization.
+
+
+## V1.7.3 destination collision and V1.7.4 resolution
+
+V1.7.3 reached runner AST PASS, archive/installer/sidecar PASS, 19/19 archive-member rehash, 18 payloads and 24 manifest pins PASS. The installer Verify process exited 1 before Apply. The read-only full destination scan on the active checkout independently confirmed 19/19 archive members and 24/24 protected pins, with 17 absent destinations and one `COLLISION_DIFFERENT_CONTENT` at `docs/current/e/smoke18/20261202/C11E_CHALLENGE_PIXEL_LAYOUT_GATE_DESIGN_20261202_V2.md`. Expected payload: 8,321 bytes / `07fb69074c876103acbd4a64e3fb374d41048f21fb05cdb457a58b947f60f0a0`; actual file: 3,583 bytes / `7a0ea16c9e2e266bfee8ee6159a670a5794f8e45b6331f355450b8043ec0982d`. No checkout mutation, Apply, tests, helper or V1.7.3 guards occurred. Destination-scan run `CHVIS173DESTSCAN_20261203T035809Z_4A85BD5F`; report SHA-256 `723682c55cf08f6e8e84ab4e252be77bffce70a75d6a93a5b445fba3958edeb6`; sidecar file SHA-256 `2f0761a3ea4516c9565ece8ef7acca8979325f0415ea4c1b42f0500e35fbf27a`.
+
+V1.7.4 retains the existing V2 file untouched and changes the new design destination to `C11E_CHALLENGE_PIXEL_LAYOUT_GATE_DESIGN_20261202_V3.md`. The runner verifies the blocked V1.7.3 scan as historical evidence, then calls the unmodified direct installer Verify, which must independently return 18/18 absent/addable and 24/24 pins. The package does not assume the previous scan remains current.

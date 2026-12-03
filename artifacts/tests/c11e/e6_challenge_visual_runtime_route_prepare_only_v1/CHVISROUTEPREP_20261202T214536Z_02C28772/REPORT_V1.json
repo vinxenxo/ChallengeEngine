@@ -1,0 +1,592 @@
+{
+  "counts": {
+    "d1_1_d1_7_route_document_files_rehashed": 8,
+    "d1_1_mapping_rows": 9,
+    "d1_7_mapping_rows": 9,
+    "d_renderer_audit_findings": 14,
+    "future_consumer_instances": 18,
+    "nested_probes": 18,
+    "route_specific_source_files_rehashed": 16,
+    "sample_frame_descriptors": 117,
+    "selected_mapping_rows": 6,
+    "selected_rows": 6
+  },
+  "execution": {
+    "audio": 0,
+    "batch_id": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "media_files": 0,
+    "mux": 0,
+    "pixel_capture": 0,
+    "qimage": 0,
+    "renderer": 0,
+    "runtime_authorized": false
+  },
+  "findings": {
+    "d1_1": {
+      "rows": [
+        {
+          "assets": "RECOVERED",
+          "delivery_profile": "RECOVERED",
+          "logical_geometry": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_PRESENTATION_COORDINATES",
+          "native_timing": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_SOURCE_VIDEO",
+          "selector": "CHALLENGE_001",
+          "source_presentation": "RECOVERED",
+          "source_video": "RECOVERED",
+          "status": "PASS_MAPPING_EVIDENCE_ONLY_NOT_RUNTIME_INPUT"
+        },
+        {
+          "assets": "RECOVERED",
+          "delivery_profile": "RECOVERED",
+          "logical_geometry": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_PRESENTATION_COORDINATES",
+          "native_timing": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_SOURCE_VIDEO",
+          "selector": "CHALLENGE_002",
+          "source_presentation": "RECOVERED",
+          "source_video": "RECOVERED",
+          "status": "PASS_MAPPING_EVIDENCE_ONLY_NOT_RUNTIME_INPUT"
+        },
+        {
+          "assets": "RECOVERED",
+          "delivery_profile": "RECOVERED",
+          "logical_geometry": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_PRESENTATION_COORDINATES",
+          "native_timing": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_SOURCE_VIDEO",
+          "selector": "CHALLENGE_004",
+          "source_presentation": "RECOVERED",
+          "source_video": "RECOVERED",
+          "status": "PASS_MAPPING_EVIDENCE_ONLY_NOT_RUNTIME_INPUT"
+        },
+        {
+          "assets": "RECOVERED",
+          "delivery_profile": "UNKNOWN",
+          "logical_geometry": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_PRESENTATION_COORDINATES",
+          "native_timing": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_SOURCE_VIDEO",
+          "selector": "CHALLENGE_005",
+          "source_presentation": "RECOVERED",
+          "source_video": "RECOVERED",
+          "status": "PASS_MAPPING_EVIDENCE_ONLY_NOT_RUNTIME_INPUT"
+        },
+        {
+          "assets": "RECOVERED",
+          "delivery_profile": "UNKNOWN",
+          "logical_geometry": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_PRESENTATION_COORDINATES",
+          "native_timing": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_SOURCE_VIDEO",
+          "selector": "CHALLENGE_006",
+          "source_presentation": "RECOVERED",
+          "source_video": "RECOVERED",
+          "status": "PASS_MAPPING_EVIDENCE_ONLY_NOT_RUNTIME_INPUT"
+        },
+        {
+          "assets": "RECOVERED",
+          "delivery_profile": "UNKNOWN",
+          "logical_geometry": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_PRESENTATION_COORDINATES",
+          "native_timing": "UNKNOWN_NOT_PROMOTED_FROM_HISTORICAL_SOURCE_VIDEO",
+          "selector": "CHALLENGE_007",
+          "source_presentation": "RECOVERED",
+          "source_video": "RECOVERED",
+          "status": "PASS_MAPPING_EVIDENCE_ONLY_NOT_RUNTIME_INPUT"
+        }
+      ],
+      "selected_mappings": 6,
+      "total_d1_1_mappings": 9
+    },
+    "d1_7": {
+      "rows": [
+        {
+          "asset_fit": "UNKNOWN",
+          "challenge_override_allowed": false,
+          "cta_geometry": "UNKNOWN",
+          "editorial_copy": "UNKNOWN",
+          "geometry": "UNKNOWN",
+          "layout_profile": "instagram_reels_v1",
+          "safe_areas": "UNKNOWN",
+          "selector": "CHALLENGE_001",
+          "status": "PASS_MAPPING_ONLY_NOT_RENDERER_INPUT",
+          "timing": "UNKNOWN",
+          "typography": "UNKNOWN"
+        },
+        {
+          "asset_fit": "UNKNOWN",
+          "challenge_override_allowed": false,
+          "cta_geometry": "UNKNOWN",
+          "editorial_copy": "UNKNOWN",
+          "geometry": "UNKNOWN",
+          "layout_profile": "instagram_reels_v1",
+          "safe_areas": "UNKNOWN",
+          "selector": "CHALLENGE_002",
+          "status": "PASS_MAPPING_ONLY_NOT_RENDERER_INPUT",
+          "timing": "UNKNOWN",
+          "typography": "UNKNOWN"
+        },
+        {
+          "asset_fit": "UNKNOWN",
+          "challenge_override_allowed": false,
+          "cta_geometry": "UNKNOWN",
+          "editorial_copy": "UNKNOWN",
+          "geometry": "UNKNOWN",
+          "layout_profile": "instagram_reels_v1",
+          "safe_areas": "UNKNOWN",
+          "selector": "CHALLENGE_004",
+          "status": "PASS_MAPPING_ONLY_NOT_RENDERER_INPUT",
+          "timing": "UNKNOWN",
+          "typography": "UNKNOWN"
+        },
+        {
+          "asset_fit": "UNKNOWN",
+          "challenge_override_allowed": false,
+          "cta_geometry": "UNKNOWN",
+          "editorial_copy": "UNKNOWN",
+          "geometry": "UNKNOWN",
+          "layout_profile": "instagram_reels_v1",
+          "safe_areas": "UNKNOWN",
+          "selector": "CHALLENGE_005",
+          "status": "PASS_MAPPING_ONLY_NOT_RENDERER_INPUT",
+          "timing": "UNKNOWN",
+          "typography": "UNKNOWN"
+        },
+        {
+          "asset_fit": "UNKNOWN",
+          "challenge_override_allowed": false,
+          "cta_geometry": "UNKNOWN",
+          "editorial_copy": "UNKNOWN",
+          "geometry": "UNKNOWN",
+          "layout_profile": "instagram_reels_v1",
+          "safe_areas": "UNKNOWN",
+          "selector": "CHALLENGE_006",
+          "status": "PASS_MAPPING_ONLY_NOT_RENDERER_INPUT",
+          "timing": "UNKNOWN",
+          "typography": "UNKNOWN"
+        },
+        {
+          "asset_fit": "UNKNOWN",
+          "challenge_override_allowed": false,
+          "cta_geometry": "UNKNOWN",
+          "editorial_copy": "UNKNOWN",
+          "geometry": "UNKNOWN",
+          "layout_profile": "instagram_reels_v1",
+          "safe_areas": "UNKNOWN",
+          "selector": "CHALLENGE_007",
+          "status": "PASS_MAPPING_ONLY_NOT_RENDERER_INPUT",
+          "timing": "UNKNOWN",
+          "typography": "UNKNOWN"
+        }
+      ],
+      "selected_mappings": 6,
+      "total_d1_7_mappings": 9
+    },
+    "d9_movie_maker_inventory": {
+      "movie_maker_invocation_candidates": [],
+      "token_reference_files": [
+        {
+          "bytes": 28143,
+          "classification": "FORBIDDEN_TOKEN_REFERENCE_ONLY",
+          "invocation_lines": [],
+          "path": "tools/c11d/d9/APPROVE_C11E_E6_CHALLENGE_RUNTIME_READBACK_V1.ps1",
+          "sha256": "66fda235e44cb1a89b695628307ac0ceb71e39b4b149012dc95b7ae4ed4c4dca",
+          "token_reference_lines": [
+            {
+              "line": 175,
+              "text": "foreach ($ForbiddenToken in @('--write-movie','--audio-output','--movie','--path-to-movie','--render')) { if (@($Inv.argv | Where-Object { ([string]$_).Contains($ForbiddenToken) }).Count -gt 0) { throw ('FORBIDDEN_RUNTIME_ARGV_TOKEN:' + $Fo"
+            }
+          ]
+        },
+        {
+          "bytes": 51563,
+          "classification": "FORBIDDEN_TOKEN_REFERENCE_ONLY",
+          "invocation_lines": [],
+          "path": "tools/c11d/d9/c11e_e6_challenge_drill_next_gate_prepare_v1.py",
+          "sha256": "e253893506e8dcd62fb90a6372622d8d261b0a3a25d4fb4bd5e0e505c1342843",
+          "token_reference_lines": [
+            {
+              "line": 455,
+              "text": "\"prohibited_argv_tokens\": [\"--write-movie\", \"--audio-output\", \"--path-to-movie\", \"--movie\", \"--render\"],"
+            },
+            {
+              "line": 562,
+              "text": "\"prohibited\": [\"Godot MovieWriter\", \"--write-movie\", \"--audio-output\", \"D3/D3.3 music pipeline\", \"FFmpeg\", \"FFprobe\", \"audio generation\", \"mux\", \"media files\", \"production dispatch\", \"BatchId reservation\", \"Smoke18 acceptance\", \"release aut"
+            },
+            {
+              "line": 581,
+              "text": "\"prohibited_argv_tokens\": [\"--write-movie\", \"--audio-output\", \"--movie\", \"--path-to-movie\", \"--render\"],"
+            }
+          ]
+        },
+        {
+          "bytes": 34315,
+          "classification": "FORBIDDEN_TOKEN_REFERENCE_ONLY",
+          "invocation_lines": [],
+          "path": "tools/c11d/d9/c11e_e6_challenge_runtime_readback_execute_v1.py",
+          "sha256": "f61c5cc5d12461c9b9cc60d6b189b953bfcf18f347d09b80c191cd34fca31917",
+          "token_reference_lines": [
+            {
+              "line": 219,
+              "text": "for token in (\"--write-movie\", \"--audio-output\", \"--movie\", \"--path-to-movie\", \"--render\"):"
+            },
+            {
+              "line": 381,
+              "text": "forbidden = (\"--write-movie\", \"--audio-output\", \"--movie\", \"--path-to-movie\", \"--render\")"
+            }
+          ]
+        }
+      ]
+    },
+    "field_policy": {
+      "editorial_fields": {
+        "call_to_action": {
+          "proposed_semantic_region": "FOOTER",
+          "region_status": "PROPOSAL_NOT_APPROVED_RENDERER_INPUT",
+          "visibility_window": "UNDECLARED_D9_9_CHALLENGE_POLICY_REQUIRED"
+        },
+        "challenge_label": {
+          "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+          "region": null
+        },
+        "language": {
+          "disposition": "METADATA_ONLY_NOT_DRAWN",
+          "region": "METADATA"
+        },
+        "player_name": {
+          "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+          "region": null
+        },
+        "subtitle": {
+          "proposed_semantic_region": "HEADER",
+          "region_status": "PROPOSAL_NOT_APPROVED_RENDERER_INPUT",
+          "visibility_window": "UNDECLARED_D9_9_CHALLENGE_POLICY_REQUIRED"
+        },
+        "title": {
+          "proposed_semantic_region": "HEADER",
+          "region_status": "PROPOSAL_NOT_APPROVED_RENDERER_INPUT",
+          "visibility_window": "UNDECLARED_D9_9_CHALLENGE_POLICY_REQUIRED"
+        }
+      },
+      "execution": {
+        "audio": false,
+        "batch_id": false,
+        "dispatch": false,
+        "encode": false,
+        "ffmpeg": false,
+        "ffprobe": false,
+        "godot": false,
+        "media_files": false,
+        "mux": false,
+        "pixel_capture": false,
+        "qimage": false,
+        "renderer": false,
+        "runtime_authorized": false
+      },
+      "governance": {
+        "e6_accepted": "0/18",
+        "g3b": "NOT_COMPLETE",
+        "g4": "BLOCKED",
+        "g5": "NOT_AUTHORIZED",
+        "release_authority": "NONE"
+      },
+      "layout_authority": {
+        "asset_fit_crop": "UNKNOWN_NO_RULE_INVENTED",
+        "cta_geometry": "UNKNOWN_NO_GEOMETRY_INVENTED",
+        "delivery_canvas": [
+          720,
+          1280
+        ],
+        "delivery_relation": "POST_CAPTURE_TRANSFORM_FROM_LOGICAL_CANVAS",
+        "generic_typography": "UNKNOWN_NO_GENERIC_CONSTRAINT_INVENTED",
+        "logical_source_canvas": [
+          540,
+          960
+        ],
+        "master_output_canvas": [
+          1080,
+          1920
+        ],
+        "master_transform": "NOT_RUNTIME_VERIFIED_DO_NOT_APPLY_AS_PIXEL_TRANSFORM",
+        "profile_id": "instagram_reels_v1",
+        "regions": {
+          "body": [
+            0,
+            144,
+            540,
+            672
+          ],
+          "footer": [
+            0,
+            816,
+            540,
+            144
+          ],
+          "header": [
+            0,
+            0,
+            540,
+            144
+          ]
+        },
+        "safe_area": "UNKNOWN_NO_INSET_OR_PADDING_INVENTED"
+      },
+      "legacy_route": {
+        "approved_policy": "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+        "approved_policy_sha256": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5",
+        "approved_scope": "CHALLENGE_004_ONLY",
+        "consumer": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "reuse_for_six_selectors": false
+      },
+      "namespace_rule": "D9.9 universal fields title/subtitle/call_to_action/player_name/challenge_label are NOT aliases for Challenge phase keys hook/reveal/cta. Preserve raw envelope fields and their provenance; do not invent display windows.",
+      "renderer_gap": {
+        "canonical_to_review_chain_parity": "14/14",
+        "challenge_universal_fields_with_approved_windows": 0,
+        "evaluated_visibility_windows": 0,
+        "visual_payload_consumption": "0/14"
+      },
+      "required_successor_work": [
+        "D-owned successor consumer must accept a new exact policy hash without modifying the current pinned E4A consumer.",
+        "D-owned sequential orchestrator must bind one canonical selector and one exact D envelope per runtime process; 18 instances, max concurrency 1.",
+        "A proven visual-only pixel capture path must exist; validate-only calls the audio hook in disabled mode and exits before frame processing, while non-validate-only uses an audio/export-capable route.",
+        "Exact Godot executable path/version/SHA, project args, output allowlist, timeout/process limits, stop-on-first-failure and receipt schema must be fixed in a future manifest.",
+        "Explicitly resolve whether player_name/challenge_label remain omitted or gain approved geometry; no implicit draw."
+      ],
+      "schema": "C11E-E6-CHALLENGE-VISUAL-RUNTIME-ROUTE-POLICY-PROPOSAL-V1",
+      "schema_version": "1.0",
+      "scope": {
+        "family": "CHALLENGE",
+        "nested_probe_consumers": 18,
+        "selectors": [
+          "CHALLENGE_001",
+          "CHALLENGE_002",
+          "CHALLENGE_004",
+          "CHALLENGE_005",
+          "CHALLENGE_006",
+          "CHALLENGE_007"
+        ],
+        "top_level_rows": 6,
+        "variants": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      },
+      "status": "DRAFT_NOT_APPROVED_NOT_EXECUTABLE"
+    },
+    "route": {
+      "actual_d9_9_visual_payload_consumption": "0/14_CONFIRMED_BY_PINNED_D_RENDERER_AUDIT",
+      "adapter_rejects_other_visual_fields": true,
+      "adapter_supported_branch_fields": [
+        "title",
+        "subtitle",
+        "call_to_action"
+      ],
+      "challenge_label_geometry": "BLOCKED_NOT_DRAWN",
+      "consumer_editorial_seed": 314159,
+      "consumer_expected_windows": {
+        "call_to_action": [
+          "CTA"
+        ],
+        "challenge_label": [
+          "HOOK",
+          "GAME"
+        ],
+        "player_name": [
+          "HOOK",
+          "GAME"
+        ],
+        "subtitle": [
+          "HOOK"
+        ],
+        "title": [
+          "HOOK"
+        ]
+      },
+      "consumer_identity": "GENERIC_CHALLENGE_IDENTITY_AND_NATIVE_TIMEBASE_CHECKS_PRESENT",
+      "consumer_policy": "LEGACY_E4A_CHALLENGE_004_POLICY_HASH_HARD_PINNED",
+      "d9_movie_maker_invocation_candidates": [],
+      "d9_six_selector_movie_orchestrator": "NOT_FOUND",
+      "editorial_visibility_windows": "CHALLENGE_UNIVERSAL_FIELDS_0_OF_5_APPROVED; ZERO_EVALUATED",
+      "existing_entrypoint": "Main.tscn -> GeneradorMaestro.gd",
+      "g2_runtime_readback": "EXISTING_18_PROBE_ONE_SHOT_ALREADY_CONSUMED_NO_REPEAT; NOT_PIXEL_CAPTURE",
+      "generator_consumes_d_after_native_bind_in_four_phases": true,
+      "generator_optional_envelope_argument": true,
+      "language": "METADATA_ONLY",
+      "legacy_pixel_backend": "EXISTS_E4A_CHALLENGE_004_ONLY",
+      "non_validate_only_audio_hook": "PRESENT; MUST_NOT_BE_USED_AS_UNGUARDED_VISUAL_ONLY_ROUTE",
+      "player_name_geometry": "BLOCKED_NOT_DRAWN",
+      "renderer_field_gap": {
+        "canonical_to_review_chain_parity": "14/14",
+        "challenge_d9_9_universal_fields_with_approved_windows": 0,
+        "challenge_d9_9_universal_visual_fields": 5,
+        "evaluated_visibility_windows": 0,
+        "loop_drill_window_rules": "PROPOSALS_NOT_EVALUATED",
+        "phase_namespace": "hook/reveal/cta_NOT_ALIASES_FOR_title/subtitle/call_to_action",
+        "semantic_regions": "PROPOSALS_ONLY_NOT_APPROVED_RENDERER_INPUT",
+        "status": "PASS_GAP_EVIDENCE_RECONCILED_NOT_RENDERER_READY",
+        "visual_field_payload_members_confirmed": 0,
+        "visual_payload_consumption": "0/14"
+      },
+      "runtime_route_status": "BLOCKED_E4A_CH004_ONLY_PIXEL_SCOPE_NO_APPROVED_SIX_SELECTOR_FIELD_WINDOWS_OR_PIXEL_COORDINATOR",
+      "six_selector_pixel_backend": "NOT_PROVEN_NOT_FOUND",
+      "validate_only_behavior": "CALLS_AUDIO_EXPORT_HOOK_WHICH_RETURNS_AUDIO_DISABLED_WHEN_VALIDATE_ONLY_TRUE; THEN_EXITS_BEFORE_FRAME_PROCESSING; NOT_PIXEL_CAPTURE"
+    }
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "plan": {
+    "bytes": 109995,
+    "path": "CHALLENGE_VISUAL_RUNTIME_ROUTE_PLAN_V1.json",
+    "sha256": "ef9a2ea303037253e7d8a2da013e37abf819539d6b102e752fe09e59e114f259",
+    "sidecar_sha256": "0ffd10b35b99cf93c3f139af76b07ad517a7f0849cb6f89c71f304abfc219dd4"
+  },
+  "route_disposition": {
+    "reason": "BLOCKED_E4A_CH004_ONLY_PIXEL_SCOPE_NO_APPROVED_SIX_SELECTOR_FIELD_WINDOWS_OR_PIXEL_COORDINATOR",
+    "runtime_route": "BLOCKED_NOT_EXECUTABLE",
+    "static_route_audit": "PASS"
+  },
+  "run_id": "CHVISROUTEPREP_20261202T214536Z_02C28772",
+  "schema": "C11E-E6-CHALLENGE-VISUAL-RUNTIME-ROUTE-REPORT-V1",
+  "source_evidence": {
+    "execution_sources": [
+      {
+        "bytes": 39767,
+        "path": "GeneradorMaestro.gd",
+        "sha256": "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1086,
+        "path": "Main.tscn",
+        "sha256": "5271714b9a5c31aeda1d7347347f1429ca37a48c081e59e6ec42383626731de7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 868,
+        "path": "project.godot",
+        "sha256": "d20b0f275c58a34881420705bb1990564d719427c550478c434345ced72805d3",
+        "status": "PASS"
+      },
+      {
+        "bytes": 26627,
+        "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14167,
+        "path": "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+        "sha256": "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846",
+        "status": "PASS"
+      },
+      {
+        "bytes": 8837,
+        "path": "core/presentation/PresentationProfile.gd",
+        "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19047,
+        "path": "core/presentation/C11CVisualEditorialLayer.gd",
+        "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 21702,
+        "path": "tools/c11d/d9/c11e_e4a_challenge_pixel_review.py",
+        "sha256": "939a12f369df9eaa0dbaf5b06b0635a0d4dc906e14fd7d5bdf9c12b3ec2b97a0",
+        "status": "PASS"
+      }
+    ],
+    "route_sources": [
+      {
+        "bytes": 2260,
+        "path": "docs/current/d/D1.1_CHALLENGE_VISUAL_EDITORIAL_MAPPING_V1.0.md",
+        "sha256": "7060e72c6b32c31a3f1eb9f7bd242e9dbb3c792aecc2728f67ee86403af06e84",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1797,
+        "path": "docs/current/d/D1.7_CHALLENGE_VISUAL_EDITORIAL_DECLARATIVE_MAPPING.md",
+        "sha256": "283a659af9c9d8c482355ef77fedd0ccc7bfc7461b60b867ecc1a9ac3a60950a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 44857,
+        "path": "artifacts/tests/c11d_d1/d1_1_visual_editorial_mapping.json",
+        "sha256": "667ea84a5e26dd2d218ec18c75d217e3dedaac0370ea47120673c494d81723c6",
+        "status": "PASS"
+      },
+      {
+        "bytes": 48247,
+        "path": "artifacts/tests/c11d_d1/d1_7_challenge_mapping/d1_7_challenge_visual_editorial_mapping.json",
+        "sha256": "c78fe0d5f06387a6297a1dc8cf6f464b0df945968e2c81b328701f4e9a0e0b66",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2193,
+        "path": "artifacts/tests/c11d_d1/d1_5_layout_profile_instagram_reels_v1.json",
+        "sha256": "8d63102432cdac3c85ef2f04c4e3b87fae7c185a92434b329a996b5d748ab7fa",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5560,
+        "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_CONSUMPTION_AUDIT_CHECKPOINT_V1.md",
+        "sha256": "a4b540dce0797cf47bb3b6bc9405a9aedf792bfbb60ea8149322eecaac60a489",
+        "status": "PASS"
+      },
+      {
+        "bytes": 4606,
+        "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_ROUTING_VISIBILITY_RECONCILIATION_CHECKPOINT_V1.md",
+        "sha256": "db2ed4a6565315e1446bec153b34bbe2fc6fc28e8083ecbee22e0dc5856312c3",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3766,
+        "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_WINDOW_PROPOSAL_CHECKPOINT_V1.md",
+        "sha256": "0eff10de60f321dfb4d831da660016c457261379db1f52b7da3fc0df909260fd",
+        "status": "PASS"
+      }
+    ],
+    "upstream_v160_records": [
+      {
+        "bytes": 129963,
+        "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1/CHALLENGE_PIXEL_LAYOUT_PLAN_V1.json",
+        "sha256": "471a19b7756ad995e5a67f3d9fdc6cba5854cb7836f977300ef05fe597f7dd0a",
+        "status": "PASS"
+      },
+      {
+        "expected_content_sha256": "471a19b7756ad995e5a67f3d9fdc6cba5854cb7836f977300ef05fe597f7dd0a",
+        "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1/CHALLENGE_PIXEL_LAYOUT_PLAN_V1.json.sha256",
+        "sha256": "2a12be20626d038ff2c4cde4042b86b7217cc0e80699795d9d0377ba74cc4ba4",
+        "status": "PASS"
+      },
+      {
+        "bytes": 15318,
+        "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1/REPORT_V1.json",
+        "sha256": "7564a0406bd523e15ce30dcc20621200a4ccb2c15239182b33ae25c7bc889e3f",
+        "status": "PASS"
+      },
+      {
+        "expected_content_sha256": "7564a0406bd523e15ce30dcc20621200a4ccb2c15239182b33ae25c7bc889e3f",
+        "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1/REPORT_V1.json.sha256",
+        "sha256": "4dad0eded91f078bac0605284edb5c40ec5a044dff4903f13ed8d9a7bb47d443",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2026,
+        "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1/RECEIPT_V1.json",
+        "sha256": "fc6e4c08bf9857874c81f83eb3890a40eb40d58f5769ec5597b73d45a9e20026",
+        "status": "PASS"
+      },
+      {
+        "expected_content_sha256": "fc6e4c08bf9857874c81f83eb3890a40eb40d58f5769ec5597b73d45a9e20026",
+        "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1/RECEIPT_V1.json.sha256",
+        "sha256": "e8c9cb7cae0291f37f9bf1b6b30977212999670fc687f0f30b556876f6ca05ff",
+        "status": "PASS"
+      }
+    ]
+  },
+  "status": "PASS_STATIC_ROUTE_GAP_RECONCILED_EXECUTION_HELD"
+}

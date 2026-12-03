@@ -1,0 +1,96 @@
+{
+  "audio": 0,
+  "canonical_config_path": "challenges/CHALLENGE_001.json",
+  "canonical_config_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+  "canonical_config_sidecar_path": null,
+  "canonical_config_sidecar_sha256": null,
+  "capture_count": 12,
+  "capture_pair_order": [
+    "NATIVE_PRE_D",
+    "COMPOSED_POST_D"
+  ],
+  "d3": 0,
+  "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+  "envelope_sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802",
+  "envelope_sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+  "envelope_sidecar_sha256": "6cb484a6e6ca51f3e801e74695833e807aade72c54f01ba4a9ac9d7018a26d2b",
+  "media": 0,
+  "music_seed_metadata_only": 840001,
+  "ordinal": 1,
+  "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v1/CHVIS190PREP_20261203T225426Z_B4ACAF4C/001_CHALLENGE_001_A",
+  "plan_binding_sha256": "32c183e700ee1822a668d93eaa85094a7074e163c698fe7e07e6a0b330013a53",
+  "release_authority": "NONE",
+  "row_id": "E6-CH-001",
+  "run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+  "sample_assertions": [
+    {
+      "footer_active": false,
+      "header_active": false,
+      "native_cta_owner": "C_CHALLENGE_PRESENTATION_UI",
+      "phase": "GAME",
+      "source_frame": 0,
+      "visible_fields": []
+    },
+    {
+      "footer_active": false,
+      "header_active": false,
+      "native_cta_owner": "C_CHALLENGE_PRESENTATION_UI",
+      "phase": "GAME",
+      "source_frame": 209,
+      "visible_fields": []
+    },
+    {
+      "footer_active": false,
+      "header_active": false,
+      "native_cta_owner": "C_CHALLENGE_PRESENTATION_UI",
+      "phase": "GAME",
+      "source_frame": 419,
+      "visible_fields": []
+    },
+    {
+      "footer_active": true,
+      "header_active": false,
+      "native_cta_owner": "D_C11C_SHARED_FOOTER",
+      "phase": "CTA",
+      "source_frame": 420,
+      "visible_fields": [
+        "call_to_action"
+      ]
+    },
+    {
+      "footer_active": true,
+      "header_active": false,
+      "native_cta_owner": "D_C11C_SHARED_FOOTER",
+      "phase": "CTA",
+      "source_frame": 479,
+      "visible_fields": [
+        "call_to_action"
+      ]
+    },
+    {
+      "footer_active": true,
+      "header_active": false,
+      "native_cta_owner": "D_C11C_SHARED_FOOTER",
+      "phase": "CTA",
+      "source_frame": 539,
+      "visible_fields": [
+        "call_to_action"
+      ]
+    }
+  ],
+  "sample_count": 6,
+  "sample_frames": [
+    0,
+    209,
+    419,
+    420,
+    479,
+    539
+  ],
+  "schema": "C11E-CHVIS190-INVOCATION-V1",
+  "selector": "CHALLENGE_001",
+  "status": "PREPARED_NOT_EXECUTED",
+  "target_id": "E6-CH-001::A",
+  "variant": "A",
+  "visual_projection_sha256": "2856d7fe86595d2409bfe3e01e7537086db195d06b1c0431217e065b0aa751a0"
+}

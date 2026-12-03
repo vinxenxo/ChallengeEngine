@@ -1,0 +1,11 @@
+# C11-E Challenge visual runtime route ADD_ONLY collision correction overlay V1.7.4 — 2026-12-03
+
+This package follows the V1.7.3 read-only destination scan. V1.7.3 passed its ZIP integrity, member rehash, 24 protected-pin checks and PS5.1 AST, but installer Verify stopped before Apply because one destination already existed with different content. The scan recorded 17/18 destinations absent and exactly one collision: the active `C11E_CHALLENGE_PIXEL_LAYOUT_GATE_DESIGN_20261202_V2.md` is 3,583 bytes / SHA-256 `7a0ea16c9e2e266bfee8ee6159a670a5794f8e45b6331f355450b8043ec0982d`, while V1.7.3's separate design content was 8,321 bytes / SHA-256 `07fb69074c876103acbd4a64e3fb374d41048f21fb05cdb457a58b947f60f0a0`. The existing file is preserved.
+
+V1.7.4 is the surgical correction: it carries forward the 8,321-byte V1.7.3 design payload with this correction appendix under the new `C11E_CHALLENGE_PIXEL_LAYOUT_GATE_DESIGN_20261202_V3.md` path. All other 17 destination paths remain as the audited V1.7.3 manifest paths. The new runner verifies the exact V1.7.3 collision-audit report and sidecar, automatically resolves package inputs from nested Downloads folders, then requires a fresh native direct Verify to find all 18 destinations absent/addable and all 24 protected pins exact. It will not treat the earlier 17/1 result as permission to bypass preflight.
+
+The helper V3, test module V3, policy proposal, route findings and 36 regression tests are unchanged from the uninstalled V1.7.3 package. V1.7.3 failed before Apply, tests, helper or one-shot guard creation. V1.7.4 creates its own fresh external one-shot guards and invokes the tests/helper only after successful direct Apply/postimage and pin audit.
+
+No file is overwritten, replaced, deleted, moved or extracted over the active checkout. Installer operation is direct `ADD_ONLY`; no clone, staging, mirror, full checkout copy, Robocopy or Git checks.
+
+The helper remains `PREPARE_ONLY`: no Godot, QImage, pixel capture, renderer, FFmpeg/FFprobe, audio, mux, encode, media files, dispatch or release authority. `E6_ACCEPTED=0/18`, Matrix V4 `CANDIDATE_NOT_FROZEN`, G3b incomplete, G4 blocked, G5 not authorized and `release_authority=NONE` remain in force.

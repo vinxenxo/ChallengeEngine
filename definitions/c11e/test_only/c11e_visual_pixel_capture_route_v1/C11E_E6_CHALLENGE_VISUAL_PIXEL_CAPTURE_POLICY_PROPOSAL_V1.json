@@ -1,0 +1,111 @@
+{
+  "schema": "C11E-E6-CHALLENGE-VISUAL-PIXEL-CAPTURE-POLICY-PROPOSAL-V1",
+  "schema_version": "1.0",
+  "status": "TEST_ONLY_CANDIDATE_REQUIRES_SEPARATE_RUNTIME_AUTHORIZATION",
+  "scope": {
+    "family": "CHALLENGE",
+    "selectors": ["CHALLENGE_001", "CHALLENGE_002", "CHALLENGE_004", "CHALLENGE_005", "CHALLENGE_006", "CHALLENGE_007"],
+    "top_level_rows": 6,
+    "nested_probes": 18,
+    "process_count": 18,
+    "max_concurrency": 1,
+    "sample_frame_descriptors": 117,
+    "native_composed_capture_pairs": 117,
+    "png_captures": 234
+  },
+  "integration": {
+    "scene": "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureMain.tscn",
+    "base_scene": "res://Main.tscn",
+    "base_script": "res://GeneradorMaestro.gd",
+    "base_script_mutated": false,
+    "controller": "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureController.gd",
+    "consumer": "res://tools/c11d/e6/C11EChallengeVisualPixelSeamConsumer.gd",
+    "overrides": [
+      "_configure_c11e_live_editorial_consumer",
+      "_apply_c11e_live_editorial_after_native_bind",
+      "_process_audio_export_pipeline"
+    ],
+    "parent_process_reused_via_super": true,
+    "headless": false,
+    "validate_only": false
+  },
+  "capture_protocol": {
+    "per_sample_order": ["NATIVE_PRE_D", "COMPOSED_POST_D"],
+    "native_capture_signal": "RenderingServer.frame_post_draw",
+    "d_apply_boundary": "after NATIVE_PRE_D readback, using the saved native render model and same source_frame",
+    "composed_capture_signal": "RenderingServer.frame_post_draw on the next draw cycle",
+    "process_pause": "controller suppresses one _process cycle between native and composed captures; base timeline has already advanced once but visual nodes remain at the sampled native frame",
+    "readback": "get_viewport().get_texture().get_image() after frame_post_draw",
+    "source_canvas": {"width": 540, "height": 960},
+    "body_region": {"x": 0, "y": 144, "width": 540, "height": 672},
+    "header_region": {"x": 0, "y": 0, "width": 540, "height": 144},
+    "footer_region": {"x": 0, "y": 816, "width": 540, "height": 144},
+    "required_assertions": [
+      "ROOT_VIEWPORT_DIMENSIONS_540X960",
+      "IMAGE_FORMAT_AND_BYTE_LENGTH_OBSERVED_PER_INVOCATION",
+      "BODY_PIXEL_SHA256_IDENTICAL_PRE_D_VS_POST_D",
+      "RESERVED_HEADER_FOOTER_EDGE_SAMPLES_OPAQUE_BLACK_POST_D",
+      "TITLE_SUBTITLE_HEADER_ONLY_BY_ENVELOPE_HALF_OPEN_SOURCE_RANGES",
+      "CTA_FOOTER_ONLY_BY_ENVELOPE_HALF_OPEN_SOURCE_RANGES",
+      "INACTIVE_TEXT_AND_RULES_HIDDEN_NO_STALE_VALUE",
+      "PLAYER_NAME_AND_CHALLENGE_LABEL_NOT_DRAWN_WHILE_GEOMETRY_BLOCKED",
+      "LANGUAGE_METADATA_ONLY_NOT_DRAWN",
+      "NATIVE_CTA_OWNER_COUNTS_FROM_CONSUMER_RUNTIME_SUMMARY",
+      "A_B_C_PIXEL_IDENTITY_WHEN_AUDIO_IS_BYPASSED"
+    ]
+  },
+  "editorial_authority": {
+    "field_visibility_source": "EXACT_E6_ENVELOPE_FIELD_RANGES_FIXTURE_BOUND_TEST_ONLY",
+    "universal_d9_9_production_policy": "NOT_APPROVED",
+    "envelope_policy_sha256": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5",
+    "layout_contract_sha256": "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461",
+    "player_name": "BLOCKED_NOT_DRAWN",
+    "challenge_label": "BLOCKED_NOT_DRAWN",
+    "language": "METADATA_ONLY_NOT_DRAWN",
+    "zero_width_or_empty": "SUPPRESS_EXACTLY_NO_PHASE_FALLBACK"
+  },
+  "layout_authority": {
+    "header_body_footer_topology": "SOURCE_DEFINED_D1_5",
+    "safe_area_insets": "UNKNOWN_DO_NOT_INFER",
+    "cta_geometry": "UNKNOWN_DO_NOT_INVENT",
+    "generic_typography": "UNKNOWN_BEYOND_OBSERVED_C11C_LAYER",
+    "asset_fit_crop": "UNKNOWN",
+    "delivery_transform_720x1280": "POST_CAPTURE_RELATION_NOT_MEASURED",
+    "master_transform_1080x1920": "NOT_RUNTIME_VERIFIED_DO_NOT_APPLY"
+  },
+  "music_boundary": {
+    "engine": "D3_V5",
+    "profile": "challenge_8bit_v1",
+    "tempo_bpm": null,
+    "duration_seconds": null,
+    "engine_invoked": false,
+    "audio_created": false,
+    "operator_decisions_pending": ["TEMPO_BPM", "MUSIC_DURATION_POLICY"]
+  },
+  "execution_authority": {
+    "runtime_authorized": false,
+    "separate_one_shot_operator_authorization_required": true,
+    "godot_executable_path_and_sha256": "MUST_BE_LIVE_PINNED",
+    "godot_version": "MUST_BE_LIVE_PINNED",
+    "process_timeout_seconds": 180,
+    "timeout_status": "PROPOSED_TEST_ONLY_DEFAULT_REQUIRES_OPERATOR_REVIEW",
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "audio": 0,
+    "d3": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "mux": 0,
+    "encode": 0,
+    "media_production": 0,
+    "dispatch": 0,
+    "release_authority": "NONE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED"
+  },
+  "output_allowlist": {
+    "root": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v1",
+    "per_invocation": ["*.png", "INVOCATION_RESULT_V1.json"],
+    "expected_png_files": 234,
+    "no_other_project_paths_writable": true
+  }
+}

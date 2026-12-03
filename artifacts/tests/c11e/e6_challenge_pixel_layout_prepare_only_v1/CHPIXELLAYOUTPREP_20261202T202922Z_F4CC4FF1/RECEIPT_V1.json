@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "additional_layout_dependencies_rehashed": 3,
+    "canonical_definitions_rehashed": 6,
+    "envelope_content_files_rehashed": 18,
+    "envelope_lineage_total_checks": 36,
+    "envelope_sidecars_checked": 18,
+    "layout_source_files_rehashed": 27,
+    "probe_descriptors": 18,
+    "protected_pins_rehashed": 24,
+    "rows": 6,
+    "sample_frame_descriptors": 117,
+    "source_slots": 6
+  },
+  "execution_boundary": {
+    "audio": 0,
+    "batch_id": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "human_visual_acceptance": false,
+    "media_files": 0,
+    "mux": 0,
+    "pixel_capture": 0,
+    "qimage": 0,
+    "renderer": 0
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "marker": {
+    "path": "artifacts/tests/c11e/e6_challenge_pixel_layout_prepare_only_v1/PREPARE_ONLY_CONSUMPTION_MARKER_V1.json",
+    "sha256": "cce0d15c8e526d5ac58a45713bef12a228412a2d7fc1c7d0968f6898a79adeaa",
+    "status": "CREATED_FOR_PREPARE_ONLY_SINGLE_RUN; NOT_RUNTIME_AUTHORIZATION"
+  },
+  "plan": {
+    "bytes": 129963,
+    "path": "CHALLENGE_PIXEL_LAYOUT_PLAN_V1.json",
+    "sha256": "471a19b7756ad995e5a67f3d9fdc6cba5854cb7836f977300ef05fe597f7dd0a",
+    "sidecar_sha256": "2a12be20626d038ff2c4cde4042b86b7217cc0e80699795d9d0377ba74cc4ba4"
+  },
+  "policy_proposal_sha256": "313dc319e374a2a06c7c2491e7c9035e69dd20243753f0096802d2fba3bfebf4",
+  "report": {
+    "bytes": 15318,
+    "path": "REPORT_V1.json",
+    "sha256": "7564a0406bd523e15ce30dcc20621200a4ccb2c15239182b33ae25c7bc889e3f",
+    "sidecar_sha256": "4dad0eded91f078bac0605284edb5c40ec5a044dff4903f13ed8d9a7bb47d443"
+  },
+  "run_id": "CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1",
+  "schema": "C11E-E6-CHALLENGE-PIXEL-LAYOUT-PREPARE-ONLY-RECEIPT-V1",
+  "status": "PASS_PREPARE_ONLY_GEOMETRY_RECONCILED_NOT_RENDERED_TEST_ONLY",
+  "upstream_contract_sha256": "f228aa7d9f484a594143f10c625699d58c1d1cc07eef6ed64a1712edc41e49ff"
+}

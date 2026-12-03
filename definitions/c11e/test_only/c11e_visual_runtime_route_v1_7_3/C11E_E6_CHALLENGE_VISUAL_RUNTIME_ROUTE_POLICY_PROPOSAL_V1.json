@@ -1,0 +1,136 @@
+{
+  "editorial_fields": {
+    "call_to_action": {
+      "proposed_semantic_region": "FOOTER",
+      "region_status": "PROPOSAL_NOT_APPROVED_RENDERER_INPUT",
+      "visibility_window": "UNDECLARED_D9_9_CHALLENGE_POLICY_REQUIRED"
+    },
+    "challenge_label": {
+      "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+      "region": null
+    },
+    "language": {
+      "disposition": "METADATA_ONLY_NOT_DRAWN",
+      "region": "METADATA"
+    },
+    "player_name": {
+      "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+      "region": null
+    },
+    "subtitle": {
+      "proposed_semantic_region": "HEADER",
+      "region_status": "PROPOSAL_NOT_APPROVED_RENDERER_INPUT",
+      "visibility_window": "UNDECLARED_D9_9_CHALLENGE_POLICY_REQUIRED"
+    },
+    "title": {
+      "proposed_semantic_region": "HEADER",
+      "region_status": "PROPOSAL_NOT_APPROVED_RENDERER_INPUT",
+      "visibility_window": "UNDECLARED_D9_9_CHALLENGE_POLICY_REQUIRED"
+    }
+  },
+  "execution": {
+    "audio": false,
+    "batch_id": false,
+    "dispatch": false,
+    "encode": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "godot": false,
+    "media_files": false,
+    "mux": false,
+    "pixel_capture": false,
+    "qimage": false,
+    "renderer": false,
+    "runtime_authorized": false
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "layout_authority": {
+    "asset_fit_crop": "UNKNOWN_NO_RULE_INVENTED",
+    "cta_geometry": "UNKNOWN_NO_GEOMETRY_INVENTED",
+    "delivery_canvas": [
+      720,
+      1280
+    ],
+    "delivery_relation": "POST_CAPTURE_TRANSFORM_FROM_LOGICAL_CANVAS",
+    "generic_typography": "UNKNOWN_NO_GENERIC_CONSTRAINT_INVENTED",
+    "logical_source_canvas": [
+      540,
+      960
+    ],
+    "master_output_canvas": [
+      1080,
+      1920
+    ],
+    "master_transform": "NOT_RUNTIME_VERIFIED_DO_NOT_APPLY_AS_PIXEL_TRANSFORM",
+    "profile_id": "instagram_reels_v1",
+    "regions": {
+      "body": [
+        0,
+        144,
+        540,
+        672
+      ],
+      "footer": [
+        0,
+        816,
+        540,
+        144
+      ],
+      "header": [
+        0,
+        0,
+        540,
+        144
+      ]
+    },
+    "safe_area": "UNKNOWN_NO_INSET_OR_PADDING_INVENTED"
+  },
+  "legacy_route": {
+    "approved_policy": "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+    "approved_policy_sha256": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5",
+    "approved_scope": "CHALLENGE_004_ONLY",
+    "consumer": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+    "reuse_for_six_selectors": false
+  },
+  "namespace_rule": "D9.9 universal fields title/subtitle/call_to_action/player_name/challenge_label are NOT aliases for Challenge phase keys hook/reveal/cta. Preserve raw envelope fields and their provenance; do not invent display windows.",
+  "renderer_gap": {
+    "canonical_to_review_chain_parity": "14/14",
+    "challenge_universal_fields_with_approved_windows": 0,
+    "evaluated_visibility_windows": 0,
+    "visual_payload_consumption": "0/14"
+  },
+  "required_successor_work": [
+    "D-owned successor consumer must accept a new exact policy hash without modifying the current pinned E4A consumer.",
+    "D-owned sequential orchestrator must bind one canonical selector and one exact D envelope per runtime process; 18 instances, max concurrency 1.",
+    "A proven visual-only pixel capture path must exist; validate-only calls the audio hook in disabled mode and exits before frame processing, while non-validate-only uses an audio/export-capable route.",
+    "Exact Godot executable path/version/SHA, project args, output allowlist, timeout/process limits, stop-on-first-failure and receipt schema must be fixed in a future manifest.",
+    "Explicitly resolve whether player_name/challenge_label remain omitted or gain approved geometry; no implicit draw."
+  ],
+  "schema": "C11E-E6-CHALLENGE-VISUAL-RUNTIME-ROUTE-POLICY-PROPOSAL-V1",
+  "schema_version": "1.0",
+  "scope": {
+    "family": "CHALLENGE",
+    "nested_probe_consumers": 18,
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "top_level_rows": 6,
+    "variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ]
+  },
+  "status": "DRAFT_NOT_APPROVED_NOT_EXECUTABLE"
+}

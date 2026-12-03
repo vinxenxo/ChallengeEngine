@@ -1,0 +1,39 @@
+# Challenge visual runtime route design — V3 — 2026-12-02
+
+## Purpose and current defect
+
+V1.7.2's active direct installation and its read-only postimage audit passed, and its 33/33 active-checkout unit tests passed. Its helper process returned exit 0 and generated a complete static plan/report/receipt plus marker. A post-run runner assertion then failed because the helper wrote to output root V1 while the package contract and runner expected output root V2.
+
+The defect is a single path declaration in the V1.7.2 helper: `OUTPUT_REL` pointed to `artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v1`. The marker filename/schema was already V2 and therefore appeared inside the V1 folder. The recovery audit verified the existing V1 outputs and their sidecars/links without rerunning the helper. It did not move or rewrite them.
+
+## V1.7.2 incident evidence
+
+- Direct active-checkout Verify: PASS_READ_ONLY, 24/24 pins, 18/18 absent destinations.
+- Direct active-checkout Apply: 18/18 ADD_ONLY additions; exact postimages 18/18; protected pins 24/24; no clone, staging or checkout copy.
+- Unit tests: 33/33 PASS; external test guard consumed.
+- Helper process: exit 0; external helper guard consumed.
+- Helper run id: `CHVISROUTEPREP2_20261202T222146Z_319A6F35`.
+- Read-only recovery audit: `PASS_EXISTING_OUTPUTS_RECONCILED_NO_RERUN`; audit SHA-256 `7c9429c8e4b5085a832b0c891c4c5ed89eefc1055d1c6629f8f27430e86a0684`; sidecar file SHA-256 `feacdacfa3127e2f4c533ef32e8e81b8377a1b9a714a6cfabad8082ccb011754`.
+- The audit confirms V1 helper output versus V2 runner expectation, 3/3 plan/report/receipt hashes, sidecars and links, 16/16 source evidence, 18 future consumer instances and 117 sample descriptors.
+- Never rerun V1.7.2 tests/helper or regenerate its V1 output. Its guards are consumed; the old output is retained as historical evidence.
+
+## V1.7.3 output-root correction package (blocked before Apply)
+
+V1.7.3 adds a new helper and new test module at version-unique ADD_ONLY paths. The new helper sets `OUTPUT_REL` to `artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2`, uses `PREPARE_ONLY_CONSUMPTION_MARKER_V2.json` below that exact root, and emits a distinct `CHVISROUTEPREP3_` run id. The policy proposal remains semantically unchanged but is copied to a new version-unique path. Existing 16 route pins, 24 protected pins, upstream V1.6.0 links, selectors, envelope mapping and all route findings remain unchanged.
+
+Three new regressions prove: (1) output root is exactly V2 and not V1; (2) marker name/path and run-id namespace match the V2 contract; and (3) the D9 scanner ignores the new helper's own token reference. Total suite: 36 tests.
+
+The V1.7.3 runner rehashes the V1.7.2 recovery audit receipt before install, preserves the old V1 marker hash, requires the V2 output root absent before its helper stage, then verifies every newly emitted plan/report/receipt, sidecar and marker link under V2. It creates fresh V1.7.3-specific one-shot guards. A consumed guard is never repeated.
+
+## Unchanged route findings and authority
+
+The V1.6.0 geometry evidence, D1.1/D1.5/D1.7 mappings, D renderer audit (14/14 review-chain parity, 0/14 visual payload consumption), zero approved universal-field windows (0/5), CH004-only E4A consumer/pixel backend, and absence of an executable six-selector visual-only runner remain unchanged. The static route remains `BLOCKED_NOT_EXECUTABLE`.
+
+No Godot, QImage, pixel capture, renderer, D3 generation, FFmpeg/FFprobe, audio, mux, encode, media, BatchId, dispatch or release operation is authorized. `release_authority=NONE`, G4 remains BLOCKED, G5 remains NOT_AUTHORIZED, and E6 acceptance remains 0/18.
+
+
+## V1.7.3 destination collision and V1.7.4 ADD_ONLY resolution
+
+V1.7.3's native PS5.1 runner passed AST, archive/installer sidecars, 19/19 member rehash and manifest cardinalities. Direct installer Verify exited 1 before Apply because the V2 pixel-layout design destination already existed with different content. A subsequent read-only full scan proved 19/19 archive members and 24/24 pins, 17 absent destinations and the single collision described in the pixel-layout V3 design document. No checkout mutation, tests, helper or V1.7.3 guards occurred.
+
+V1.7.4 changes only the new pixel-layout document destination from V2 to V3 while preserving the active 3,583-byte V2 file. The V3 design preserves the 8,321-byte V1.7.3 content and appends the V1.7.4 disposition. The V1.7.4 runner binds the exact collision-scan report and relies on a fresh installer Verify for all 18 destinations and 24 pins. The helper V3 and its 36 tests remain byte-identical to the uninstalled V1.7.3 payload.

@@ -1,0 +1,92 @@
+{
+  "$id": "C11E-E6-CHALLENGE-SAMPLE-FRAME-DESCRIPTOR-V2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "expected_editorial_state": {
+      "additionalProperties": false,
+      "properties": {
+        "footer_active": {
+          "type": "boolean"
+        },
+        "header_active": {
+          "type": "boolean"
+        },
+        "inactive_region_text_and_rule": {
+          "const": "HIDDEN"
+        },
+        "native_cta_owner": {
+          "enum": [
+            "D_C11C_SHARED_FOOTER",
+            "C_CHALLENGE_PRESENTATION_UI"
+          ]
+        },
+        "reserved_footer_background": {
+          "const": "OPAQUE_BLACK"
+        },
+        "reserved_header_background": {
+          "const": "OPAQUE_BLACK"
+        },
+        "visible_fields": {
+          "items": {
+            "enum": [
+              "title",
+              "subtitle",
+              "call_to_action"
+            ]
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "visible_fields",
+        "header_active",
+        "footer_active",
+        "native_cta_owner",
+        "reserved_header_background",
+        "reserved_footer_background",
+        "inactive_region_text_and_rule"
+      ],
+      "type": "object"
+    },
+    "expected_phase": {
+      "enum": [
+        "HOOK",
+        "GAME",
+        "REVEAL",
+        "CTA",
+        "OUTSIDE_PHASE_RANGE"
+      ]
+    },
+    "reasons": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "source_frame": {
+      "minimum": 0,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "source_frame",
+    "expected_phase",
+    "reasons",
+    "expected_editorial_state"
+  ],
+  "title": "Challenge sample-frame descriptor V2 — drawable editorial display fields only",
+  "type": "object",
+  "schema_version": "V3",
+  "lineage_reconciliation": {
+    "source_content_files": 36,
+    "sidecar_checks": 36,
+    "total_rehash_records": 72,
+    "content_identity": "UNIQUE_PATH_AND_SHA256",
+    "sidecar_identity": "ONE_SIDECAR_PER_CONTENT_PATH_AND_EXPECTED_CONTENT_SHA256_MATCH",
+    "sidecar_files_are_not_counted_as_source_content": true
+  },
+  "revision": "V1.5.2 distinguishes source content records from sidecar checks; no changes to sampling or editorial rules."
+}

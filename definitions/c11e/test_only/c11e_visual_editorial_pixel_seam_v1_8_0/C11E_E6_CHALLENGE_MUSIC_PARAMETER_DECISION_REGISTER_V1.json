@@ -1,0 +1,137 @@
+{
+  "determinism_contract": {
+    "A_B_REPEAT_SAME_MUSIC_SEED": true,
+    "C_CHANGED_MUSIC_SEED_DIFFERS": true,
+    "gameplay_seed_shared_across_triplet": true,
+    "music_seeds_metadata_only_until_parameter_and_runtime_authority": true
+  },
+  "engine": "D3_V5",
+  "execution": {
+    "audio_created": false,
+    "d3_invoked": false,
+    "encode": false,
+    "media": false,
+    "mux": false,
+    "playback": false,
+    "release_authority": "NONE"
+  },
+  "profile": "challenge_8bit_v1",
+  "prohibited_inference": [
+    "DO_NOT_INFER_BPM_FROM_PROFILE_NAME",
+    "DO_NOT_COPY_CH004_BPM_OR_DURATION_AS_DEFAULT",
+    "DO_NOT_SET_MUSIC_DURATION_EQUAL_TO_SOURCE_DURATION_WITHOUT_OPERATOR_DECISION"
+  ],
+  "required_operator_decisions": [
+    "TEMPO_BPM",
+    "MUSIC_DURATION_POLICY_SOURCE_DURATION_OR_OTHER",
+    "EXPLICIT_D3_TEST_ONLY_EXECUTION_AUTHORIZATION"
+  ],
+  "rows": [
+    {
+      "audio_generated": false,
+      "duration_policy": "PENDING_OPERATOR_DECISION; SOURCE_DURATION_IS_REFERENCE_ONLY_NOT_MUSIC_DURATION",
+      "engine_invoked": false,
+      "gameplay_seed": 193847,
+      "music_duration_seconds": null,
+      "music_seed_by_variant": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002
+      },
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_001",
+      "source_duration_seconds": 9.0,
+      "source_frames": 540,
+      "tempo_bpm": null
+    },
+    {
+      "audio_generated": false,
+      "duration_policy": "PENDING_OPERATOR_DECISION; SOURCE_DURATION_IS_REFERENCE_ONLY_NOT_MUSIC_DURATION",
+      "engine_invoked": false,
+      "gameplay_seed": 987654,
+      "music_duration_seconds": null,
+      "music_seed_by_variant": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002
+      },
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_002",
+      "source_duration_seconds": 10.0,
+      "source_frames": 600,
+      "tempo_bpm": null
+    },
+    {
+      "audio_generated": false,
+      "duration_policy": "PENDING_OPERATOR_DECISION; SOURCE_DURATION_IS_REFERENCE_ONLY_NOT_MUSIC_DURATION",
+      "engine_invoked": false,
+      "gameplay_seed": 314159,
+      "music_duration_seconds": null,
+      "music_seed_by_variant": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002
+      },
+      "reuse_disposition": "REUSE_CONDITIONAL_ANCHOR_ONLY",
+      "selector": "CHALLENGE_004",
+      "source_duration_seconds": 15.0,
+      "source_frames": 900,
+      "tempo_bpm": null
+    },
+    {
+      "audio_generated": false,
+      "duration_policy": "PENDING_OPERATOR_DECISION; SOURCE_DURATION_IS_REFERENCE_ONLY_NOT_MUSIC_DURATION",
+      "engine_invoked": false,
+      "gameplay_seed": 998877,
+      "music_duration_seconds": null,
+      "music_seed_by_variant": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002
+      },
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_005",
+      "source_duration_seconds": 7.0,
+      "source_frames": 420,
+      "tempo_bpm": null
+    },
+    {
+      "audio_generated": false,
+      "duration_policy": "PENDING_OPERATOR_DECISION; SOURCE_DURATION_IS_REFERENCE_ONLY_NOT_MUSIC_DURATION",
+      "engine_invoked": false,
+      "gameplay_seed": 884422,
+      "music_duration_seconds": null,
+      "music_seed_by_variant": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002
+      },
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_006",
+      "source_duration_seconds": 9.0,
+      "source_frames": 540,
+      "tempo_bpm": null
+    },
+    {
+      "audio_generated": false,
+      "duration_policy": "PENDING_OPERATOR_DECISION; SOURCE_DURATION_IS_REFERENCE_ONLY_NOT_MUSIC_DURATION",
+      "engine_invoked": false,
+      "gameplay_seed": 7770001,
+      "music_duration_seconds": null,
+      "music_seed_by_variant": {
+        "A": 840001,
+        "B_REPEAT": 840001,
+        "C_CHANGED_MUSIC_SEED": 840002
+      },
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_007",
+      "source_duration_seconds": 10.0,
+      "source_frames": 600,
+      "tempo_bpm": null
+    }
+  ],
+  "schema": "C11E-E6-CHALLENGE-MUSIC-PARAMETER-DECISION-REGISTER-V1",
+  "schema_version": "1.0",
+  "source_fps": 60,
+  "status": "PARAMETERS_PENDING_OPERATOR_DECISION_NOT_GENERATED"
+}

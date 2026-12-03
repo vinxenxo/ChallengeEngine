@@ -1,0 +1,82 @@
+{
+  "asset_fit_crop": "UNKNOWN",
+  "capture_measurements_required": [
+    "ROOT_VIEWPORT_PIXEL_DIMENSIONS",
+    "PRE_D_BODY_PIXEL_HASH",
+    "POST_D_BODY_PIXEL_HASH",
+    "HEADER_FOOTER_OPAQUE_BLACK_BOUNDS",
+    "TEXT_VISIBLE_BOUNDS_AND_CLIP",
+    "TEXT_LINE_COUNT_AND_BASELINE",
+    "CTA_FOOTER_BOUNDS",
+    "SAFE_AREA_OCCUPANCY",
+    "DELIVERY_TRANSFORM",
+    "MASTER_TRANSFORM"
+  ],
+  "cta_geometry": "UNKNOWN_DO_NOT_INVENT",
+  "delivery_canvas": {
+    "height": 1280,
+    "relation": "POST_CAPTURE_TRANSFORM_NOT_MEASURED_BY_THIS_HELPER",
+    "width": 720
+  },
+  "generic_typography": "UNKNOWN_BEYOND_OBSERVED_C11C_IMPLEMENTATION",
+  "layout_decisions": {
+    "challenge_label_geometry": "BLOCKED_NOT_DRAWN",
+    "cta_geometry": "UNRESOLVED_NOT_INFERRED",
+    "delivery_transform": "NOT_MEASURED",
+    "font_families_and_final_scale": "RENDERED_MEASUREMENT_PENDING",
+    "header_body_footer_topology": "SOURCE_DEFINED",
+    "master_transform": "NOT_MEASURED",
+    "player_name_geometry": "BLOCKED_NOT_DRAWN",
+    "safe_area_insets": "UNRESOLVED_NOT_INFERRED"
+  },
+  "master_canvas": {
+    "height": 1920,
+    "transform_status": "NOT_RUNTIME_VERIFIED_DO_NOT_APPLY",
+    "width": 1080
+  },
+  "measurement_boundary": "STATIC_REGISTER_ONLY_NO_RENDER_OR_PIXEL_READBACK",
+  "observed_c11c_layer_metrics": {
+    "content_width": 468,
+    "content_x": 36,
+    "footer_font_size": 16,
+    "footer_min_font_size": 12,
+    "footer_separator_y": 14,
+    "footer_text_height": 110,
+    "footer_text_y": 34,
+    "header_font_size": 29,
+    "header_min_font_size": 17,
+    "header_separator_y": 140,
+    "header_text_height": 120,
+    "header_text_y": 0,
+    "status": "CODE_OBSERVED_NOT_NEW_POLICY_AUTHORITY"
+  },
+  "regions": {
+    "body": {
+      "height": 672,
+      "width": 540,
+      "x": 0,
+      "y": 144
+    },
+    "footer": {
+      "height": 144,
+      "width": 540,
+      "x": 0,
+      "y": 816
+    },
+    "header": {
+      "height": 144,
+      "width": 540,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "runtime_pixel_measurements": 0,
+  "safe_area": "UNKNOWN_DO_NOT_INFER_OR_INHERIT_DEFAULTS_AS_POLICY",
+  "schema": "C11E-E6-CHALLENGE-LAYOUT-MEASUREMENT-REGISTER-V1",
+  "source_canvas": {
+    "authority": "PROJECT_AND_D1_5_SOURCE_CONTRACT",
+    "height": 960,
+    "width": 540
+  },
+  "status": "SOURCE_GEOMETRY_KNOWN_RENDER_MEASUREMENT_PENDING"
+}

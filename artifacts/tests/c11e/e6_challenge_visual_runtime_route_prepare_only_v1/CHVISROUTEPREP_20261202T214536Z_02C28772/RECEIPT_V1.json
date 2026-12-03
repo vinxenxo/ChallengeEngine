@@ -1,0 +1,46 @@
+{
+  "execution": {
+    "audio": 0,
+    "batch_id": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "media_files": 0,
+    "mux": 0,
+    "pixel_capture": 0,
+    "qimage": 0,
+    "renderer": 0,
+    "runtime_authorized": false
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "marker": {
+    "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v1/PREPARE_ONLY_CONSUMPTION_MARKER_V1.json",
+    "sha256": "683356143f59667469100a43453233bf43dd546b81a8516d3557e3bf95501ce3",
+    "status": "CREATED_PREPARE_ONLY_NOT_RUNTIME_AUTHORIZATION"
+  },
+  "plan": {
+    "bytes": 109995,
+    "path": "CHALLENGE_VISUAL_RUNTIME_ROUTE_PLAN_V1.json",
+    "sha256": "ef9a2ea303037253e7d8a2da013e37abf819539d6b102e752fe09e59e114f259",
+    "sidecar_sha256": "0ffd10b35b99cf93c3f139af76b07ad517a7f0849cb6f89c71f304abfc219dd4"
+  },
+  "policy_proposal_sha256": "a810d4eec58b56e4afc40bd2de8e5991a9d6c88aa507efe98762c4dc36d17eb9",
+  "report": {
+    "bytes": 23357,
+    "path": "REPORT_V1.json",
+    "sha256": "8d382487079088edc3ac5900ef3aaab6135d64034095aa7de46f51ba0ecc1e8d",
+    "sidecar_sha256": "dc0ac7100fc28f69c627b2ffaeec70bca8e7de0dfcc8287c946a421592eeb6c2"
+  },
+  "run_id": "CHVISROUTEPREP_20261202T214536Z_02C28772",
+  "schema": "C11E-E6-CHALLENGE-VISUAL-RUNTIME-ROUTE-RECEIPT-V1",
+  "status": "PASS_STATIC_ROUTE_GAP_RECONCILED_EXECUTION_HELD",
+  "upstream_chpix160_run": "CHPIXELLAYOUTPREP_20261202T202922Z_F4CC4FF1"
+}

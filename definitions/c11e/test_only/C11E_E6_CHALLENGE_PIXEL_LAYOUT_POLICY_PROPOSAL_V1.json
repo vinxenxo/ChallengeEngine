@@ -1,0 +1,195 @@
+{
+  "authorization": {
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "operator_approval": "NOT_YET_GRANTED_FOR_THIS_POLICY_HASH",
+    "release_authority": "NONE",
+    "runtime_authorized": false
+  },
+  "basis": {
+    "geometry_source": "live_rehashed_C11CVisualEditorialLayer_and_PresentationProfile",
+    "legacy_e4a_policy_path": "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+    "legacy_e4a_policy_scope": "CHALLENGE_004_ONLY_NOT_A_SIX_SELECTOR_APPROVAL",
+    "v152_contract_sha256": "f228aa7d9f484a594143f10c625699d58c1d1cc07eef6ed64a1712edc41e49ff"
+  },
+  "created_date": "2026-12-02",
+  "field_policy_proposal": [
+    {
+      "disposition": "ALLOW_ONLY_WHEN_E6_ENVELOPE_READY_AND_HOOK_WINDOW_NONEMPTY",
+      "field": "title",
+      "phase_windows": [
+        "HOOK"
+      ],
+      "region": "HEADER"
+    },
+    {
+      "disposition": "ALLOW_ONLY_WHEN_E6_ENVELOPE_READY_AND_HOOK_WINDOW_NONEMPTY",
+      "field": "subtitle",
+      "phase_windows": [
+        "HOOK"
+      ],
+      "region": "HEADER"
+    },
+    {
+      "disposition": "ALLOW_ONLY_WHEN_E6_ENVELOPE_READY_AND_CTA_WINDOW_NONEMPTY",
+      "field": "call_to_action",
+      "phase_windows": [
+        "CTA"
+      ],
+      "region": "FOOTER"
+    },
+    {
+      "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+      "field": "player_name",
+      "phase_windows": [
+        "HOOK",
+        "GAME"
+      ],
+      "region": "CHALLENGE_OVERLAY"
+    },
+    {
+      "disposition": "BLOCKED_GEOMETRY_UNRESOLVED_NOT_DRAWN",
+      "field": "challenge_label",
+      "phase_windows": [
+        "HOOK",
+        "GAME"
+      ],
+      "region": "CHALLENGE_OVERLAY"
+    },
+    {
+      "disposition": "METADATA_ONLY_NOT_DRAWN",
+      "field": "language",
+      "phase_windows": [],
+      "region": "METADATA"
+    }
+  ],
+  "layout_geometry_proposal": {
+    "c11c_editorial_layer": {
+      "content_width": 468.0,
+      "content_x": 36.0,
+      "e6_d_reserved_band_alpha": 1.0,
+      "e6_d_reserved_band_background": "#000000",
+      "fallback_c11c_section_background": "#05070B",
+      "footer_background": {
+        "height": 144,
+        "width": 540,
+        "x": 0,
+        "y": 816.0
+      },
+      "footer_label": {
+        "clip_text": true,
+        "font_path": "assets/fonts/NotoSansMono-Regular.ttf",
+        "font_size_minimum": 12,
+        "font_size_nominal": 16,
+        "height": 110.0,
+        "horizontal_alignment": "CENTER",
+        "vertical_alignment": "TOP",
+        "width": 540,
+        "wrap_max_width": 508,
+        "x": 0,
+        "y": 850.0
+      },
+      "footer_rule": {
+        "height": 1,
+        "width": 468.0,
+        "x": 36.0,
+        "y": 830.0
+      },
+      "header_background": {
+        "height": 144,
+        "width": 540,
+        "x": 0,
+        "y": 0
+      },
+      "header_label": {
+        "clip_text": true,
+        "font_path": "assets/fonts/Inter-Bold.otf",
+        "font_size_minimum": 17,
+        "font_size_nominal": 29,
+        "height": 120.0,
+        "horizontal_alignment": "CENTER",
+        "vertical_alignment": "BOTTOM",
+        "width": 540,
+        "x": 0,
+        "y": 0.0
+      },
+      "header_max_width": 468.0,
+      "header_rule": {
+        "height": 1,
+        "width": 468.0,
+        "x": 36.0,
+        "y": 140.0
+      }
+    },
+    "coordinate_authority": "LOGICAL_SOURCE_CANVAS_FROM_PRESENTATIONPROFILE_AND_C11C_LAYER",
+    "evidence_scope": "SOURCE_RECONCILED_LOGICAL_GEOMETRY_ONLY_NOT_VIEWPORT_PIXELS",
+    "logical_source_canvas": {
+      "height": 960,
+      "units": "GODOT_LOGICAL_COORDINATES",
+      "width": 540
+    },
+    "master_output_canvas": {
+      "height": 1920,
+      "units": "TARGET_OUTPUT_COORDINATES",
+      "width": 1080
+    },
+    "nominal_dimension_ratio": {
+      "runtime_transform_status": "NOT_VERIFIED_DO_NOT_APPLY_AS_PIXEL_TRANSFORM",
+      "x": 2.0,
+      "y": 2.0
+    },
+    "profile": {
+      "default_id": "social_default_v1",
+      "footer_ratio": 0.15,
+      "header_ratio": 0.15
+    },
+    "regions": {
+      "body": {
+        "height": 672,
+        "width": 540,
+        "x": 0,
+        "y": 144
+      },
+      "footer": {
+        "height": 144,
+        "width": 540,
+        "x": 0,
+        "y": 816
+      },
+      "header": {
+        "height": 144,
+        "width": 540,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "runtime_capture": {
+    "backend": "UNKNOWN_NOT_PROVEN",
+    "godot_headless_viewport_capture": "NOT_PROVEN",
+    "human_visual_acceptance": "PENDING",
+    "pixel_capture": "NOT_EXECUTED",
+    "pixel_format_stride_identity": "NOT_MEASURED",
+    "separate_exact_one_shot_authorization_required": true
+  },
+  "schema": "C11E-E6-CHALLENGE-SIX-SELECTOR-PIXEL-LAYOUT-POLICY-PROPOSAL-V1",
+  "schema_version": "1.0",
+  "scope": {
+    "content_type": "CHALLENGE",
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "smoke18_family": "E6-CHALLENGE-6-ROWS",
+    "variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ]
+  },
+  "status": "DRAFT_NOT_APPROVED_NOT_EXECUTABLE"
+}

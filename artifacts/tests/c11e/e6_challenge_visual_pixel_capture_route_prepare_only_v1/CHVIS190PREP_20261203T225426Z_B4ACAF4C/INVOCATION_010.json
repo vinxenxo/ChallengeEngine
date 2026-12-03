@@ -1,0 +1,63 @@
+{
+  "audio": 0,
+  "canonical_config_path": "challenges/CHALLENGE_005.json",
+  "canonical_config_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+  "canonical_config_sidecar_path": null,
+  "canonical_config_sidecar_sha256": null,
+  "capture_count": 6,
+  "capture_pair_order": [
+    "NATIVE_PRE_D",
+    "COMPOSED_POST_D"
+  ],
+  "d3": 0,
+  "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json",
+  "envelope_sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3",
+  "envelope_sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+  "envelope_sidecar_sha256": "3458b0c6c5a8a9ec4dd2ee6c228db2de3580c6fd659cb952cd324abfd6e19eb2",
+  "media": 0,
+  "music_seed_metadata_only": 840001,
+  "ordinal": 10,
+  "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v1/CHVIS190PREP_20261203T225426Z_B4ACAF4C/010_CHALLENGE_005_A",
+  "plan_binding_sha256": "32c183e700ee1822a668d93eaa85094a7074e163c698fe7e07e6a0b330013a53",
+  "release_authority": "NONE",
+  "row_id": "E6-CH-005",
+  "run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+  "sample_assertions": [
+    {
+      "footer_active": false,
+      "header_active": false,
+      "native_cta_owner": "C_CHALLENGE_PRESENTATION_UI",
+      "phase": "GAME",
+      "source_frame": 0,
+      "visible_fields": []
+    },
+    {
+      "footer_active": false,
+      "header_active": false,
+      "native_cta_owner": "C_CHALLENGE_PRESENTATION_UI",
+      "phase": "GAME",
+      "source_frame": 209,
+      "visible_fields": []
+    },
+    {
+      "footer_active": false,
+      "header_active": false,
+      "native_cta_owner": "C_CHALLENGE_PRESENTATION_UI",
+      "phase": "GAME",
+      "source_frame": 419,
+      "visible_fields": []
+    }
+  ],
+  "sample_count": 3,
+  "sample_frames": [
+    0,
+    209,
+    419
+  ],
+  "schema": "C11E-CHVIS190-INVOCATION-V1",
+  "selector": "CHALLENGE_005",
+  "status": "PREPARED_NOT_EXECUTED",
+  "target_id": "E6-CH-005::A",
+  "variant": "A",
+  "visual_projection_sha256": "2827e9421d4146ff7acb62daeca912aaf0d6e16f0abc2326072edd226c07e585"
+}

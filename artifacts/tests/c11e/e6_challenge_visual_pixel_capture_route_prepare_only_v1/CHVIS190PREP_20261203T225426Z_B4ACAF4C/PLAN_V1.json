@@ -1,0 +1,693 @@
+{
+  "authorization_request_paths": [
+    "AUTHORIZATION_REQUEST_001.json",
+    "AUTHORIZATION_REQUEST_002.json",
+    "AUTHORIZATION_REQUEST_003.json",
+    "AUTHORIZATION_REQUEST_004.json",
+    "AUTHORIZATION_REQUEST_005.json",
+    "AUTHORIZATION_REQUEST_006.json",
+    "AUTHORIZATION_REQUEST_007.json",
+    "AUTHORIZATION_REQUEST_008.json",
+    "AUTHORIZATION_REQUEST_009.json",
+    "AUTHORIZATION_REQUEST_010.json",
+    "AUTHORIZATION_REQUEST_011.json",
+    "AUTHORIZATION_REQUEST_012.json",
+    "AUTHORIZATION_REQUEST_013.json",
+    "AUTHORIZATION_REQUEST_014.json",
+    "AUTHORIZATION_REQUEST_015.json",
+    "AUTHORIZATION_REQUEST_016.json",
+    "AUTHORIZATION_REQUEST_017.json",
+    "AUTHORIZATION_REQUEST_018.json"
+  ],
+  "capture_protocol": {
+    "assertions": [
+      "BODY_PIXELS_IDENTICAL_PRE_D_VS_POST_D",
+      "HEADER_FOOTER_EDGE_SAMPLES_OPAQUE_BLACK",
+      "EXACT_HALF_OPEN_ENVELOPE_VISIBILITY",
+      "PLAYER_NAME_CHALLENGE_LABEL_NOT_DRAWN",
+      "LANGUAGE_METADATA_ONLY",
+      "NATIVE_CTA_OWNER_MEASURED"
+    ],
+    "body_region": {
+      "height": 672,
+      "width": 540,
+      "x": 0,
+      "y": 144
+    },
+    "footer_region": {
+      "height": 144,
+      "width": 540,
+      "x": 0,
+      "y": 816
+    },
+    "header_region": {
+      "height": 144,
+      "width": 540,
+      "x": 0,
+      "y": 0
+    },
+    "order": [
+      "NATIVE_PRE_D",
+      "COMPOSED_POST_D"
+    ],
+    "process_pause_between_captures": 1,
+    "readback": "ViewportTexture.get_image",
+    "signal": "RenderingServer.frame_post_draw",
+    "source_canvas": {
+      "height": 960,
+      "width": 540
+    }
+  },
+  "created_utc": "2026-12-03T22:54:26.124295+00:00",
+  "editorial_boundary": {
+    "call_to_action": "FOOTER_CTA_HALF_OPEN_FROM_EXACT_ENVELOPE",
+    "challenge_label": "BLOCKED_NOT_DRAWN",
+    "d9_9_production_policy": "NOT_APPROVED",
+    "empty_zero_width": "SUPPRESS_NO_FALLBACK",
+    "language": "METADATA_ONLY_NOT_DRAWN",
+    "player_name": "BLOCKED_NOT_DRAWN",
+    "title_subtitle": "HEADER_HOOK_HALF_OPEN_FROM_EXACT_ENVELOPE"
+  },
+  "execution": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "media": 0,
+    "mux": 0,
+    "pixels": 0,
+    "png": 0,
+    "renderer": 0,
+    "runtime_authorized": false
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "integration": {
+    "base_scene": "res://Main.tscn",
+    "base_script": "res://GeneradorMaestro.gd",
+    "base_script_mutated": false,
+    "consumer": "res://tools/c11d/e6/C11EChallengeVisualPixelSeamConsumer.gd",
+    "controller": "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureController.gd",
+    "legacy_e4a_scope_preserved": "CHALLENGE_004_ONLY",
+    "overrides": [
+      "_configure_c11e_live_editorial_consumer",
+      "_apply_c11e_live_editorial_after_native_bind",
+      "_process_audio_export_pipeline"
+    ],
+    "scene": "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureMain.tscn"
+  },
+  "invocation_descriptor_paths": [
+    "INVOCATION_001.json",
+    "INVOCATION_002.json",
+    "INVOCATION_003.json",
+    "INVOCATION_004.json",
+    "INVOCATION_005.json",
+    "INVOCATION_006.json",
+    "INVOCATION_007.json",
+    "INVOCATION_008.json",
+    "INVOCATION_009.json",
+    "INVOCATION_010.json",
+    "INVOCATION_011.json",
+    "INVOCATION_012.json",
+    "INVOCATION_013.json",
+    "INVOCATION_014.json",
+    "INVOCATION_015.json",
+    "INVOCATION_016.json",
+    "INVOCATION_017.json",
+    "INVOCATION_018.json"
+  ],
+  "invocation_descriptors": [
+    {
+      "bytes": 3055,
+      "ordinal": 1,
+      "path": "INVOCATION_001.json",
+      "selector": "CHALLENGE_001",
+      "sha256": "16d4a8ad48d1c9e0cf6358d09f00ff97cbc1365547d3eda88a6ff2d3f597da3a",
+      "sidecar_sha256": "94938732c9ae5247c748ac9099fbe550b735b9dfa2c4eaf140bfbc6c6b8c8fb0",
+      "variant": "A"
+    },
+    {
+      "bytes": 3090,
+      "ordinal": 2,
+      "path": "INVOCATION_002.json",
+      "selector": "CHALLENGE_001",
+      "sha256": "df57f9bdd34d2cc7729a17932b59e3e9c459b9b96351dac23b435a0699b48e44",
+      "sidecar_sha256": "fc55231c5f0d167270a68dd06a61c2c580401ec480ffba628e016ca7c2e66e88",
+      "variant": "B_REPEAT"
+    },
+    {
+      "bytes": 3150,
+      "ordinal": 3,
+      "path": "INVOCATION_003.json",
+      "selector": "CHALLENGE_001",
+      "sha256": "5f4d518b5bf172236313fd8f2ff5bfcaff2135d87341481110daf9f170aff0af",
+      "sidecar_sha256": "94ea79c2bd7777e5db0a3e2a8288989474e41a166c88637831f17e1010b001bc",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    },
+    {
+      "bytes": 3110,
+      "ordinal": 4,
+      "path": "INVOCATION_004.json",
+      "selector": "CHALLENGE_002",
+      "sha256": "9326a5b1d9ba0e13ff8fdec69734872914ca4bac2224cb5a72304571e7852722",
+      "sidecar_sha256": "472f301e025ddf7ffa4a48f7c6b3f9bd1839432401f2655a26595bf1ea4c8368",
+      "variant": "A"
+    },
+    {
+      "bytes": 3145,
+      "ordinal": 5,
+      "path": "INVOCATION_005.json",
+      "selector": "CHALLENGE_002",
+      "sha256": "1a4e6c963749a3f233eec2b70514fe7f9befea36cc6283775d3f003dd386c2ea",
+      "sidecar_sha256": "b101d31de975616125ceeebb08c270147de80f085e6993a18f0fcd08e0596616",
+      "variant": "B_REPEAT"
+    },
+    {
+      "bytes": 3205,
+      "ordinal": 6,
+      "path": "INVOCATION_006.json",
+      "selector": "CHALLENGE_002",
+      "sha256": "5e7fd0ec1815bbe0ac7c129be4d485218cd4eb17f250a3b390c287474602d097",
+      "sidecar_sha256": "4a90195e541109ddc4ea0cb99fa947a6a45c8aef6c121262cc29bf636a6eb07e",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    },
+    {
+      "bytes": 4482,
+      "ordinal": 7,
+      "path": "INVOCATION_007.json",
+      "selector": "CHALLENGE_004",
+      "sha256": "a7aa19d385088b56c6f823406a6e90b2755b62e58be08eb54b69b250bb6ba735",
+      "sidecar_sha256": "f5f565753a0fdde728caf43997bdf667198f63cf13a27fd6296110adb17bea4d",
+      "variant": "A"
+    },
+    {
+      "bytes": 4517,
+      "ordinal": 8,
+      "path": "INVOCATION_008.json",
+      "selector": "CHALLENGE_004",
+      "sha256": "5e7d46d11fb8b6b6b68811818ffcf86a1f7277563a8911aa0f3d96ede677a456",
+      "sidecar_sha256": "88dc704b3e818e47de47e4aa240738dacb06aa3c602a4903b36a41f444102ccb",
+      "variant": "B_REPEAT"
+    },
+    {
+      "bytes": 4577,
+      "ordinal": 9,
+      "path": "INVOCATION_009.json",
+      "selector": "CHALLENGE_004",
+      "sha256": "f8806860cacde5a96462c53741685581b6a854864d8c055be23d80faadd8984f",
+      "sidecar_sha256": "d9fe05b0822696438c627ac6dae144fcd7028afb0bced5bf062d75f8446667f4",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    },
+    {
+      "bytes": 2338,
+      "ordinal": 10,
+      "path": "INVOCATION_010.json",
+      "selector": "CHALLENGE_005",
+      "sha256": "5955fc8e3c5650055fee7ee5019a9ae23585f9b4ffb8409baf0b6c5790bb23f5",
+      "sidecar_sha256": "2a8375df449d21e292a9e0213cc3e55feeb4de030b48144374ab0dce90c34038",
+      "variant": "A"
+    },
+    {
+      "bytes": 2373,
+      "ordinal": 11,
+      "path": "INVOCATION_011.json",
+      "selector": "CHALLENGE_005",
+      "sha256": "850784a8309ac9d068f3713520a8ce6105244682bd75361d8b1175723886916f",
+      "sidecar_sha256": "25baa07eb40a5f9b752e5ae1c90077ac83b0d309752e69379dbc28a949c3f7bc",
+      "variant": "B_REPEAT"
+    },
+    {
+      "bytes": 2433,
+      "ordinal": 12,
+      "path": "INVOCATION_012.json",
+      "selector": "CHALLENGE_005",
+      "sha256": "4f6af65545418eddbe1e530b588d289fa22933e10d9c1f608ecb77b8663a30d4",
+      "sidecar_sha256": "f36245c1caa8ffcce55da48b22e28f8f71a1a63909c078336555b9b848f53377",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    },
+    {
+      "bytes": 3056,
+      "ordinal": 13,
+      "path": "INVOCATION_013.json",
+      "selector": "CHALLENGE_006",
+      "sha256": "cf360fdfdbd3a3b9c7e642ae2edfdad6035f1cd02b99ed144167017cf2966989",
+      "sidecar_sha256": "56d8d3c72324b8328f5b26bb6268ccd10e93616fb8c2be9a6ac9e81e713b1acd",
+      "variant": "A"
+    },
+    {
+      "bytes": 3091,
+      "ordinal": 14,
+      "path": "INVOCATION_014.json",
+      "selector": "CHALLENGE_006",
+      "sha256": "614935e7b0c0a9d0bb7155ee575d82401dae7e33ddfa2dbdd416b27e4800c0c5",
+      "sidecar_sha256": "17d8c49a06395e0144f4aa34b0282db9da96121f949fca6384cfd139bdf7e784",
+      "variant": "B_REPEAT"
+    },
+    {
+      "bytes": 3151,
+      "ordinal": 15,
+      "path": "INVOCATION_015.json",
+      "selector": "CHALLENGE_006",
+      "sha256": "0bc953a1d8014d37e1e2d270ae852ea3cc60a3dbe88232193f6984b8a486c64b",
+      "sidecar_sha256": "04ab0e97085b3a433ee26c26134d41d643f2c58eeb7eaebab8ebff88548b4c78",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    },
+    {
+      "bytes": 3111,
+      "ordinal": 16,
+      "path": "INVOCATION_016.json",
+      "selector": "CHALLENGE_007",
+      "sha256": "3d6d083084f5143ba700b3b54bfab8d7c12edba3c3dbf6eddf06f8dabbb55c5c",
+      "sidecar_sha256": "5bbc9637599831809db7c7c6e1d878f50287126940e6e6fc8b0a778931e5fbee",
+      "variant": "A"
+    },
+    {
+      "bytes": 3146,
+      "ordinal": 17,
+      "path": "INVOCATION_017.json",
+      "selector": "CHALLENGE_007",
+      "sha256": "be4ffb7fdbddd933f7f90043330c233cd887fe0e5e2c0e943a2185991a3c57b2",
+      "sidecar_sha256": "ac17a59d04264179dcc8f9bdbc7b88fa68f9e12411fd39eb8f37790d419ec8ac",
+      "variant": "B_REPEAT"
+    },
+    {
+      "bytes": 3206,
+      "ordinal": 18,
+      "path": "INVOCATION_018.json",
+      "selector": "CHALLENGE_007",
+      "sha256": "92301231fd8d01b1a4f5259a5f2e61d0d441fab53b969c84253da93acbb8fe47",
+      "sidecar_sha256": "2a18fb026b0b575d75c3b54e670743eccde9d2769b974a9d82f642624019632b",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    }
+  ],
+  "layout_boundary": {
+    "asset_fit_crop": "UNKNOWN",
+    "body": {
+      "height": 672,
+      "width": 540,
+      "x": 0,
+      "y": 144
+    },
+    "cta_geometry": "UNKNOWN",
+    "delivery_720x1280": "POST_CAPTURE_RELATION_NOT_MEASURED",
+    "footer": {
+      "height": 144,
+      "width": 540,
+      "x": 0,
+      "y": 816
+    },
+    "header": {
+      "height": 144,
+      "width": 540,
+      "x": 0,
+      "y": 0
+    },
+    "logical_canvas": {
+      "height": 960,
+      "width": 540
+    },
+    "master_1080x1920": "NOT_VERIFIED_DO_NOT_APPLY",
+    "safe_area": "UNKNOWN",
+    "typography": "OBSERVED_C11C_METRICS_NOT_NEW_POLICY"
+  },
+  "music_boundary": {
+    "audio_created": false,
+    "duration_policy": null,
+    "engine": "D3_V5",
+    "engine_invoked": false,
+    "operator_decisions_pending": [
+      "TEMPO_BPM",
+      "MUSIC_DURATION_POLICY"
+    ],
+    "profile": "challenge_8bit_v1",
+    "tempo_bpm": null
+  },
+  "plan_binding_sha256": "32c183e700ee1822a668d93eaa85094a7074e163c698fe7e07e6a0b330013a53",
+  "policy": {
+    "bytes": 4878,
+    "path": "definitions/c11e/test_only/c11e_visual_pixel_capture_route_v1/C11E_E6_CHALLENGE_VISUAL_PIXEL_CAPTURE_POLICY_PROPOSAL_V1.json",
+    "sha256": "d68a4aecf36eb1f4c353d4c825287d0ca23578d24833e35bc966a59faaaeceae"
+  },
+  "run_directory": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v1/CHVIS190PREP_20261203T225426Z_B4ACAF4C",
+  "run_id": "CHVIS190PREP_20261203T225426Z_B4ACAF4C",
+  "runtime_authority": {
+    "exact_argv": "MUST_BE_REVIEWED_AND_BOUND_PER_INVOCATION",
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "godot_executable_sha256": null,
+    "godot_path": null,
+    "godot_version": null,
+    "max_concurrency": 1,
+    "process_count": 18,
+    "runtime_authorized": false,
+    "status": "HELD_REQUIRES_SEPARATE_ONE_SHOT_OPERATOR_AUTHORIZATION",
+    "timeout_seconds": 180,
+    "timeout_status": "PROPOSED_DEFAULT_NOT_APPROVED"
+  },
+  "schema": "C11E-CHVIS190-PREPARE-ONLY-PLAN-V1",
+  "scope": {
+    "capture_pairs": 117,
+    "invocation_processes": 18,
+    "max_concurrency": 1,
+    "nested_probes": 18,
+    "png_images": 234,
+    "rows": 6,
+    "sample_frame_descriptors": 117
+  },
+  "selectors": [
+    "CHALLENGE_001",
+    "CHALLENGE_002",
+    "CHALLENGE_004",
+    "CHALLENGE_005",
+    "CHALLENGE_006",
+    "CHALLENGE_007"
+  ],
+  "source_evidence": {
+    "counts": {
+      "protected": 24,
+      "route": 16
+    },
+    "protected_pins": [
+      {
+        "bytes": 796318,
+        "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+        "status": "PASS"
+      },
+      {
+        "bytes": 12996,
+        "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+        "status": "PASS"
+      },
+      {
+        "bytes": 4181,
+        "path": "AGENTS.md",
+        "sha256": "3aec34fc0c19f985fff059900811e273d0bcd83563ec6ca71c07cf30f35970b5",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2176,
+        "path": ".continue/rules/CONTINUE.md",
+        "sha256": "09d2433f64079f0db5f2d23d2f87377bd27384d4abbee7bb0d4f29ec2b911728",
+        "status": "PASS"
+      },
+      {
+        "bytes": 26627,
+        "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5256,
+        "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+        "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2818,
+        "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+        "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+        "status": "PASS"
+      },
+      {
+        "bytes": 8128,
+        "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+        "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "status": "PASS"
+      },
+      {
+        "bytes": 151984,
+        "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+        "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1943,
+        "path": "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+        "sha256": "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3313,
+        "path": "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+        "sha256": "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14167,
+        "path": "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+        "sha256": "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19047,
+        "path": "core/presentation/C11CVisualEditorialLayer.gd",
+        "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2211,
+        "path": "core/presentation/C11CVisualTypography.gd",
+        "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633",
+        "status": "PASS"
+      },
+      {
+        "bytes": 9631,
+        "path": "tools/prototypes/c11c_common/C11CHeaderAnimatorV2.gd",
+        "sha256": "44c4a9a11c334e6e84fcc1413667accac175781787866c3d6b894beeba3ea255",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2087,
+        "path": "core/presentation/UnifiedSocialFrame.gd",
+        "sha256": "d80c07103f56a2abfe34be60547285e61b0d03b50a5ed93c3c72d4241f6585ba",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1471,
+        "path": "core/presentation/UnifiedSocialFrame.tscn",
+        "sha256": "a89051019ab78bc35757acaa8b46a3b62526432bfa86582f07a66187e80e1b4b",
+        "status": "PASS"
+      },
+      {
+        "bytes": 384,
+        "path": "core/timeline/VideoTimeline.gd",
+        "sha256": "0887364e8ca682e729908cef337c5d7877343d9b85e27954312ca1d104450114",
+        "status": "PASS"
+      },
+      {
+        "bytes": 39767,
+        "path": "GeneradorMaestro.gd",
+        "sha256": "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1086,
+        "path": "Main.tscn",
+        "sha256": "5271714b9a5c31aeda1d7347347f1429ca37a48c081e59e6ec42383626731de7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 868,
+        "path": "project.godot",
+        "sha256": "d20b0f275c58a34881420705bb1990564d719427c550478c434345ced72805d3",
+        "status": "PASS"
+      },
+      {
+        "bytes": 4200,
+        "path": "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+        "sha256": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2907,
+        "path": "docs/current/d/D1.5_PLATFORM_LAYOUT_TEMPLATE_CONTRACT.md",
+        "sha256": "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461",
+        "status": "PASS"
+      },
+      {
+        "bytes": 55517,
+        "path": "tools/c11d/d9/c11e_e6_challenge_six_row_binding_prepare_only_v2.py",
+        "sha256": "9e14bf0deb065ae94537ce1814c992d28ad61277790d7422e1318bed63108128",
+        "status": "PASS"
+      }
+    ],
+    "route_pins": [
+      {
+        "bytes": 2260,
+        "path": "docs/current/d/D1.1_CHALLENGE_VISUAL_EDITORIAL_MAPPING_V1.0.md",
+        "sha256": "7060e72c6b32c31a3f1eb9f7bd242e9dbb3c792aecc2728f67ee86403af06e84",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1797,
+        "path": "docs/current/d/D1.7_CHALLENGE_VISUAL_EDITORIAL_DECLARATIVE_MAPPING.md",
+        "sha256": "283a659af9c9d8c482355ef77fedd0ccc7bfc7461b60b867ecc1a9ac3a60950a",
+        "status": "PASS"
+      },
+      {
+        "bytes": 44857,
+        "path": "artifacts/tests/c11d_d1/d1_1_visual_editorial_mapping.json",
+        "sha256": "667ea84a5e26dd2d218ec18c75d217e3dedaac0370ea47120673c494d81723c6",
+        "status": "PASS"
+      },
+      {
+        "bytes": 48247,
+        "path": "artifacts/tests/c11d_d1/d1_7_challenge_mapping/d1_7_challenge_visual_editorial_mapping.json",
+        "sha256": "c78fe0d5f06387a6297a1dc8cf6f464b0df945968e2c81b328701f4e9a0e0b66",
+        "status": "PASS"
+      },
+      {
+        "bytes": 2193,
+        "path": "artifacts/tests/c11d_d1/d1_5_layout_profile_instagram_reels_v1.json",
+        "sha256": "8d63102432cdac3c85ef2f04c4e3b87fae7c185a92434b329a996b5d748ab7fa",
+        "status": "PASS"
+      },
+      {
+        "bytes": 5560,
+        "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_CONSUMPTION_AUDIT_CHECKPOINT_V1.md",
+        "sha256": "a4b540dce0797cf47bb3b6bc9405a9aedf792bfbb60ea8149322eecaac60a489",
+        "status": "PASS"
+      },
+      {
+        "bytes": 4606,
+        "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_ROUTING_VISIBILITY_RECONCILIATION_CHECKPOINT_V1.md",
+        "sha256": "db2ed4a6565315e1446bec153b34bbe2fc6fc28e8083ecbee22e0dc5856312c3",
+        "status": "PASS"
+      },
+      {
+        "bytes": 3766,
+        "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_WINDOW_PROPOSAL_CHECKPOINT_V1.md",
+        "sha256": "0eff10de60f321dfb4d831da660016c457261379db1f52b7da3fc0df909260fd",
+        "status": "PASS"
+      },
+      {
+        "bytes": 39767,
+        "path": "GeneradorMaestro.gd",
+        "sha256": "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82",
+        "status": "PASS"
+      },
+      {
+        "bytes": 1086,
+        "path": "Main.tscn",
+        "sha256": "5271714b9a5c31aeda1d7347347f1429ca37a48c081e59e6ec42383626731de7",
+        "status": "PASS"
+      },
+      {
+        "bytes": 868,
+        "path": "project.godot",
+        "sha256": "d20b0f275c58a34881420705bb1990564d719427c550478c434345ced72805d3",
+        "status": "PASS"
+      },
+      {
+        "bytes": 26627,
+        "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc",
+        "status": "PASS"
+      },
+      {
+        "bytes": 14167,
+        "path": "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+        "sha256": "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846",
+        "status": "PASS"
+      },
+      {
+        "bytes": 8837,
+        "path": "core/presentation/PresentationProfile.gd",
+        "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24",
+        "status": "PASS"
+      },
+      {
+        "bytes": 19047,
+        "path": "core/presentation/C11CVisualEditorialLayer.gd",
+        "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d",
+        "status": "PASS"
+      },
+      {
+        "bytes": 21702,
+        "path": "tools/c11d/d9/c11e_e4a_challenge_pixel_review.py",
+        "sha256": "939a12f369df9eaa0dbaf5b06b0635a0d4dc906e14fd7d5bdf9c12b3ec2b97a0",
+        "status": "PASS"
+      }
+    ]
+  },
+  "status": "PASS_D_OWNED_PIXEL_CAPTURE_ROUTE_PREPARE_ONLY_RUNTIME_HELD",
+  "upstream_chvis180": {
+    "marker": {
+      "path": "artifacts/tests/c11e/e6_challenge_visual_editorial_pixel_seam_prepare_only_v1/PREPARE_ONLY_CONSUMPTION_MARKER_V1.json",
+      "sha256": "ce28fc00a07d81c19e04c45dc26222d32dcc46d4b465f54608a5ed9ffb76196a"
+    },
+    "plan": {
+      "bytes": 205828,
+      "path": "C:/Users/vinxe/Projects/ChallengeEngineV01_STATELESS/artifacts/tests/c11e/e6_challenge_visual_editorial_pixel_seam_prepare_only_v1/CHVIS180PREP_20261203T203720Z_AE90D82D/PLAN_V1.json",
+      "sha256": "e02ac6dc5712e9f2497f425cf99b308087e2423600cc558cffa6508aec31dc7d",
+      "sidecar_sha256": "a0a00fe76290263e6f8fa1790f2819f86652f6637c90b4bb89ef34a6378c9d77"
+    },
+    "receipt": {
+      "bytes": 1355,
+      "path": "C:/Users/vinxe/Projects/ChallengeEngineV01_STATELESS/artifacts/tests/c11e/e6_challenge_visual_editorial_pixel_seam_prepare_only_v1/CHVIS180PREP_20261203T203720Z_AE90D82D/RECEIPT_V1.json",
+      "sha256": "d6617eb0081f9540e90e75387c1e8b8cdaf8dd2afcc1d86675bb58cdbb9f4eaf",
+      "sidecar_sha256": "7c5d0998b675c1caaf3fb65f41a9cc8091a4f35de50b7e73d57b09b65b74585c"
+    },
+    "report": {
+      "bytes": 4252,
+      "path": "C:/Users/vinxe/Projects/ChallengeEngineV01_STATELESS/artifacts/tests/c11e/e6_challenge_visual_editorial_pixel_seam_prepare_only_v1/CHVIS180PREP_20261203T203720Z_AE90D82D/REPORT_V1.json",
+      "sha256": "fe272ba004bfb17bd18a4a7a389e3757c2893d905f2384a7ec5ccc398b979792",
+      "sidecar_sha256": "e444f4c020576318273902c560e5569394ff62806bc3c7615ab46021a614bf1b"
+    },
+    "run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D"
+  },
+  "upstream_v174": {
+    "artifacts": {
+      "CHALLENGE_VISUAL_RUNTIME_ROUTE_PLAN_V1.json": {
+        "bytes": 109996,
+        "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/CHVISROUTEPREP3_20261203T041652Z_DC65802E/CHALLENGE_VISUAL_RUNTIME_ROUTE_PLAN_V1.json",
+        "sha256": "1b0c7b266fe06d145b5e2ffe2c3a4b7c6f6f6ebb24eae8e12070b3ded2a1849a",
+        "sidecar_sha256": "caeaa9298e68c3dfd6ef46f152b769274aa248c25bf8ddfcb105d7ebc38f5cb5"
+      },
+      "RECEIPT_V1.json": {
+        "bytes": 1586,
+        "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/CHVISROUTEPREP3_20261203T041652Z_DC65802E/RECEIPT_V1.json",
+        "sha256": "83bafc4cdfae5f95a8638df3c0a655d1567ae5d73c0520546df7f479cdbfbdf4",
+        "sidecar_sha256": "8ddd5c915b52ecd4cfc36f47f71b7130ec34b7486c46296efcb44a759b3fc060"
+      },
+      "REPORT_V1.json": {
+        "bytes": 23358,
+        "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/CHVISROUTEPREP3_20261203T041652Z_DC65802E/REPORT_V1.json",
+        "sha256": "712f257c0032a0f7558662e3cdd2ddd7c76a7d166f1be3282dc34940610025d6",
+        "sidecar_sha256": "927d77afe3ed12dbd971a1d18d59b0a7b4fdc9b2fd91842146fbf2c0b99c3947"
+      }
+    },
+    "counts": {
+      "d1_1_d1_7_route_document_files_rehashed": 8,
+      "d1_1_mapping_rows": 9,
+      "d1_7_mapping_rows": 9,
+      "d_renderer_audit_findings": 14,
+      "future_consumer_instances": 18,
+      "nested_probes": 18,
+      "route_specific_source_files_rehashed": 16,
+      "sample_frame_descriptors": 117,
+      "selected_mapping_rows": 6,
+      "selected_rows": 6
+    },
+    "marker": {
+      "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/PREPARE_ONLY_CONSUMPTION_MARKER_V2.json",
+      "sha256": "6a95e7750718442a00cb7ab165304f2ca5ec044e4b2b181240051411c6ffb162"
+    },
+    "run_id": "CHVISROUTEPREP3_20261203T041652Z_DC65802E",
+    "status": "PASS_STATIC_ROUTE_GAP_RECONCILED_EXECUTION_HELD"
+  },
+  "variants": [
+    "A",
+    "B_REPEAT",
+    "C_CHANGED_MUSIC_SEED"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "counts": {
+    "capture_pairs": 117,
+    "future_image_captures": 234,
+    "future_invocations": 18,
+    "nested_probes": 18,
+    "rows": 6,
+    "sample_frame_descriptors": 117
+  },
+  "execution": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "image_files": 0,
+    "media_files": 0,
+    "mux": 0,
+    "pixel_capture": 0,
+    "renderer": 0,
+    "runtime_authorized": false
+  },
+  "governance": {
+    "e6_accepted": "0/18",
+    "g3b": "NOT_COMPLETE",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "plan": {
+    "bytes": 205828,
+    "path": "PLAN_V1.json",
+    "sha256": "e02ac6dc5712e9f2497f425cf99b308087e2423600cc558cffa6508aec31dc7d",
+    "sidecar_sha256": "a0a00fe76290263e6f8fa1790f2819f86652f6637c90b4bb89ef34a6378c9d77"
+  },
+  "run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+  "schema": "C11E-E6-CHALLENGE-VISUAL-EDITORIAL-PIXEL-SEAM-REPORT-V1",
+  "source_evidence_counts": {
+    "protected_pins": 24,
+    "route_pins": 16
+  },
+  "status": "PASS_STATIC_VISUAL_EDITORIAL_LAYOUT_MUSIC_PLAN_PREPARE_ONLY_RUNTIME_HELD",
+  "upstream": {
+    "v152_contract": {
+      "contract": {
+        "bytes": 506815,
+        "path": "artifacts/tests/c11e/e6_challenge_six_selector_visual_consumer_contract_prepare_only_v1_0_2/CHALLESIXVISCONTRACT_20261202T102621Z_3C23022A/CHALLENGE_SIX_SELECTOR_VISUAL_CONSUMER_CONTRACT_V1.json",
+        "sha256": "f228aa7d9f484a594143f10c625699d58c1d1cc07eef6ed64a1712edc41e49ff"
+      },
+      "receipt": {
+        "bytes": 2263,
+        "path": "artifacts/tests/c11e/e6_challenge_six_selector_visual_consumer_contract_prepare_only_v1_0_2/CHALLESIXVISCONTRACT_20261202T102621Z_3C23022A/RECEIPT_V1.json",
+        "sha256": "498cb4bfcaef05afd01e87a65244ebef8c2a547d23490cef436f23e41bb09419"
+      },
+      "report": {
+        "bytes": 51277,
+        "path": "artifacts/tests/c11e/e6_challenge_six_selector_visual_consumer_contract_prepare_only_v1_0_2/CHALLESIXVISCONTRACT_20261202T102621Z_3C23022A/REPORT_V1.json",
+        "sha256": "002f67a2b442be7501b27fb2f3aa263d0505b33ae3b042ac78890952ef3fea1d"
+      }
+    },
+    "v174": {
+      "artifacts": {
+        "CHALLENGE_VISUAL_RUNTIME_ROUTE_PLAN_V1.json": {
+          "bytes": 109996,
+          "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/CHVISROUTEPREP3_20261203T041652Z_DC65802E/CHALLENGE_VISUAL_RUNTIME_ROUTE_PLAN_V1.json",
+          "sha256": "1b0c7b266fe06d145b5e2ffe2c3a4b7c6f6f6ebb24eae8e12070b3ded2a1849a",
+          "sidecar_sha256": "caeaa9298e68c3dfd6ef46f152b769274aa248c25bf8ddfcb105d7ebc38f5cb5"
+        },
+        "RECEIPT_V1.json": {
+          "bytes": 1586,
+          "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/CHVISROUTEPREP3_20261203T041652Z_DC65802E/RECEIPT_V1.json",
+          "sha256": "83bafc4cdfae5f95a8638df3c0a655d1567ae5d73c0520546df7f479cdbfbdf4",
+          "sidecar_sha256": "8ddd5c915b52ecd4cfc36f47f71b7130ec34b7486c46296efcb44a759b3fc060"
+        },
+        "REPORT_V1.json": {
+          "bytes": 23358,
+          "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/CHVISROUTEPREP3_20261203T041652Z_DC65802E/REPORT_V1.json",
+          "sha256": "712f257c0032a0f7558662e3cdd2ddd7c76a7d166f1be3282dc34940610025d6",
+          "sidecar_sha256": "927d77afe3ed12dbd971a1d18d59b0a7b4fdc9b2fd91842146fbf2c0b99c3947"
+        }
+      },
+      "counts": {
+        "d1_1_d1_7_route_document_files_rehashed": 8,
+        "d1_1_mapping_rows": 9,
+        "d1_7_mapping_rows": 9,
+        "d_renderer_audit_findings": 14,
+        "future_consumer_instances": 18,
+        "nested_probes": 18,
+        "route_specific_source_files_rehashed": 16,
+        "sample_frame_descriptors": 117,
+        "selected_mapping_rows": 6,
+        "selected_rows": 6
+      },
+      "marker": {
+        "path": "artifacts/tests/c11e/e6_challenge_visual_runtime_route_prepare_only_v2/PREPARE_ONLY_CONSUMPTION_MARKER_V2.json",
+        "sha256": "6a95e7750718442a00cb7ab165304f2ca5ec044e4b2b181240051411c6ffb162"
+      },
+      "run_id": "CHVISROUTEPREP3_20261203T041652Z_DC65802E",
+      "status": "PASS_STATIC_ROUTE_GAP_RECONCILED_EXECUTION_HELD"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "capture_proposal": {
+    "audio_hook": "D_OWNED_OVERRIDE_MUST_RETURN_WITHOUT_AUDIO_EXPORT",
+    "audio_output_argument": "FORBIDDEN",
+    "base_script": "res://GeneradorMaestro.gd",
+    "capture_order": [
+      "NATIVE_PRE_D",
+      "COMPOSED_POST_D"
+    ],
+    "compile_parse_probe": "REQUIRED_BEFORE_PIXEL_AUTHORIZATION",
+    "exact_cli_argv": "NOT_YET_APPROVED_OR_EXECUTABLE",
+    "godot_version_and_executable_sha": "MUST_BE_LIVE_PINNED_BEFORE_RUNTIME",
+    "headless": false,
+    "mode": "D_OWNED_SUCCESSOR_CONTROLLER_REQUIRED",
+    "readback_api_proposal": [
+      "RenderingServer.force_draw()",
+      "get_viewport().get_texture().get_image()"
+    ],
+    "scene": "res://Main.tscn",
+    "validate_only": false
+  },
+  "execution": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "image_files": 0,
+    "mux": 0,
+    "pixels": 0,
+    "release_authority": "NONE",
+    "renderer": 0,
+    "runtime_authorized": false
+  },
+  "layout_authority": {
+    "asset_fit_crop": "UNKNOWN",
+    "cta_geometry": "UNKNOWN_DO_NOT_INVENT",
+    "delivery_canvas": {
+      "height": 1280,
+      "relation": "POST_CAPTURE_TRANSFORM_NOT_MEASURED_BY_THIS_HELPER",
+      "width": 720
+    },
+    "generic_typography": "UNKNOWN_BEYOND_OBSERVED_C11C_IMPLEMENTATION",
+    "master_canvas": {
+      "height": 1920,
+      "transform_status": "NOT_RUNTIME_VERIFIED_DO_NOT_APPLY",
+      "width": 1080
+    },
+    "observed_c11c_layer_metrics": {
+      "content_width": 468,
+      "content_x": 36,
+      "footer_font_size": 16,
+      "footer_min_font_size": 12,
+      "footer_separator_y": 14,
+      "footer_text_height": 110,
+      "footer_text_y": 34,
+      "header_font_size": 29,
+      "header_min_font_size": 17,
+      "header_separator_y": 140,
+      "header_text_height": 120,
+      "header_text_y": 0,
+      "status": "CODE_OBSERVED_NOT_NEW_POLICY_AUTHORITY"
+    },
+    "regions": {
+      "body": {
+        "height": 672,
+        "width": 540,
+        "x": 0,
+        "y": 144
+      },
+      "footer": {
+        "height": 144,
+        "width": 540,
+        "x": 0,
+        "y": 816
+      },
+      "header": {
+        "height": 144,
+        "width": 540,
+        "x": 0,
+        "y": 0
+      }
+    },
+    "runtime_pixel_measurements": 0,
+    "safe_area": "UNKNOWN_DO_NOT_INFER_OR_INHERIT_DEFAULTS_AS_POLICY",
+    "schema": "C11E-E6-CHALLENGE-LAYOUT-MEASUREMENT-REGISTER-V1",
+    "source_canvas": {
+      "authority": "PROJECT_AND_D1_5_SOURCE_CONTRACT",
+      "height": 960,
+      "width": 540
+    },
+    "status": "SOURCE_GEOMETRY_KNOWN_RENDER_MEASUREMENT_PENDING"
+  },
+  "music_boundary": {
+    "audio_created": false,
+    "duration_seconds": null,
+    "engine": "D3_V5",
+    "engine_invoked": false,
+    "operator_decisions_required": [
+      "TEMPO_BPM",
+      "MUSIC_DURATION_POLICY_SOURCE_DURATION_OR_OTHER"
+    ],
+    "profile": "challenge_8bit_v1",
+    "tempo_bpm": null
+  },
+  "pixel_assertions": [
+    "ROOT_VIEWPORT_DIMENSIONS_540X960",
+    "IMAGE_FORMAT_AND_BYTE_LENGTH_OBSERVED_AND_PINNED_NOT_INFERRED",
+    "BODY_PIXELS_IDENTICAL_PRE_D_VS_POST_D",
+    "RESERVED_HEADER_FOOTER_OPAQUE_BLACK_POST_D",
+    "TITLE_SUBTITLE_HEADER_ONLY_IN_ENVELOPE_HOOK_RANGES",
+    "CTA_FOOTER_ONLY_IN_ENVELOPE_CTA_RANGES",
+    "INACTIVE_TEXT_AND_RULES_HIDDEN_NO_STALE_VALUE",
+    "PLAYER_NAME_AND_CHALLENGE_LABEL_NOT_DRAWN_WHILE_GEOMETRY_BLOCKED",
+    "LANGUAGE_METADATA_ONLY_NOT_DRAWN",
+    "NATIVE_CTA_OWNER_COUNTS_MEASURED_FROM_RUNTIME_SUMMARY",
+    "A_B_C_PIXEL_IDENTITY_EXPECTED_WHEN_AUDIO_BYPASSED"
+  ],
+  "policy_rules": {
+    "challenge_label": "OMIT_WHILE_GEOMETRY_BLOCKED",
+    "d1_5_layout_sha256": "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461",
+    "envelope_policy_sha_preserved": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5",
+    "language": "METADATA_ONLY",
+    "legacy_e4a_consumer_reuse_for_six_selectors": false,
+    "new_d_owned_policy_hash": "SEPARATE_FROM_E1_ENVELOPE_POLICY_PROVENANCE",
+    "old_e4a_consumer_scope": "CHALLENGE_004_ONLY_PRESERVED",
+    "player_name": "OMIT_WHILE_GEOMETRY_BLOCKED",
+    "visibility_authority": "E6_ENVELOPE_SOURCE_FRAME_RANGES_FIXTURE_ONLY_NOT_PRODUCTION_POLICY"
+  },
+  "schema": "C11E-E6-CHALLENGE-VISUAL-EDITORIAL-PIXEL-SEAM-POLICY-PROPOSAL-V1",
+  "schema_version": "1.0",
+  "scope": {
+    "family": "CHALLENGE",
+    "image_captures": 234,
+    "max_concurrency": 1,
+    "native_composed_capture_pairs": 117,
+    "nested_probes": 18,
+    "processes": 18,
+    "sample_descriptors": 117,
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "top_level_rows": 6
+  },
+  "status": "DRAFT_TEST_ONLY_NOT_APPROVED_NOT_EXECUTABLE"
+}
