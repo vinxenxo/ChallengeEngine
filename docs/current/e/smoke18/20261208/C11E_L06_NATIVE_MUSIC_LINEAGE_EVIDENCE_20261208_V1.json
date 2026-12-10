@@ -1,0 +1,42 @@
+{
+  "schema": "C11E-SMOKE18-L06-NATIVE-MUSIC-LINEAGE-EVIDENCE-V1",
+  "status": "PASS_METADATA_LINEAGE_ACTIVE_WAV_REHASH_REQUIRED",
+  "row_id": "E6-L-06",
+  "run_id": "L22_191801_27ABF3",
+  "selector": "geometric_waves/interference_plane",
+  "family_id": "c11c_geometric_waves_v1",
+  "gameplay_seed": 100002,
+  "music_profile_id": "CIRCUIT_PULSE",
+  "music_seed": 500002,
+  "A_B": {
+    "repeats": [
+      "A",
+      "B"
+    ],
+    "native_wav_bytes": 4057244,
+    "native_wav_sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874",
+    "native_pcm_sha256": "235417d1a1a24e6b9d5d40dd1fbb637fd2512d069a47134a545fa21723442e1b",
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "bits_per_sample": 16,
+    "sample_frames": 1014300,
+    "duration_seconds": 23.0,
+    "loop_cycles": 3
+  },
+  "crosslinks": {
+    "loop22_run_manifest_sha256": "170b869b604eae0fdecf770c395e379554ae4ee05bbe579a560180a725fe396f",
+    "loop22_av_report_sha256": "d8f7050f952b7248b24763abde20ce52bf812c3934738f14670a0a3dc0c72068",
+    "loop22_process_receipt_sha256": "37ee99f8ab30eb445c9ca462471152b6fadc850471b8a27f7c59f30714ec2f5d",
+    "source_geometric_authoring_sha256": "bf7992c0629883e794bdbafcb9c008d53ffc79884b781d1d73f2cf5c3bcee067",
+    "source_geometric_manifest_A_sha256": "fd9426662963ebf8d0138f5967f7581c610019654ef14012884eb6378afaa6ee",
+    "source_geometric_manifest_B_sha256": "ef149aa15f49571b07845f95a5422ddabd3435cb14825302a3af434634cec488"
+  },
+  "source_generator": "tools/prototypes/c11c_common/C11CSafeAmbient.py",
+  "exclusions": {
+    "delivery_pcm_is_original_source": false,
+    "historical_mp4_is_visual_input": false,
+    "AAC_extraction": false,
+    "LSEQ_visual_input": "LSEQ_DIRECT_CAPTURE"
+  },
+  "active_checkout_payload_rehash": "REQUIRED_BY_V4_ONE_SHOT"
+}

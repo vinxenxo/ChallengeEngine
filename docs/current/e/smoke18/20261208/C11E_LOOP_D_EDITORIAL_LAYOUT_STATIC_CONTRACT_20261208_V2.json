@@ -1,0 +1,579 @@
+{
+  "schema": "C11E-SMOKE18-LOOP-D-EDITORIAL-LAYOUT-STATIC-CONTRACT-V2",
+  "source_manifest": {
+    "path": "config/LOOP_D_EDITORIAL_LAYOUT_STATIC_MANIFEST_V1.json",
+    "sha256": "38e88d4ece9a6754044b2e5438624ea3b8ef1de21437fdd8168ee8399098ba04",
+    "status": "PASS_STATIC_CANDIDATE_MANIFEST_VALIDATION_ONLY_NOT_RENDERED_NOT_E6_ACCEPTED"
+  },
+  "typography_metrics": {
+    "path": "config/LOOP_D_EDITORIAL_FONT_METRICS_STATIC_V2.json",
+    "sha256": "5c555bcb96f5859dba374d74746e0b976c9db24072f394baa5d98e1ce320a4ea",
+    "status": "PASS_STATIC_GLYPH_COVERAGE_AND_ADVANCE_WIDTH_ONLY_NOT_GODOT_SHAPING_NOT_VISUAL_ACCEPTANCE"
+  },
+  "status": "STATIC_LAYOUT_AND_FONT_METRICS_PASS_NOT_RENDERER_INPUT_NOT_VISUAL_ACCEPTANCE",
+  "rows": [
+    {
+      "composition_plan": {
+        "path": "provenance/verified_smoke18/composition_plan_only/E6_L_01_COMPOSITION_PLAN_V1.json",
+        "run_id": "LOOPDCOMPPPLANONLY_20261207T134709Z_E543BBD8",
+        "sha256": "3339c3fc2171a2085ded4c412bffba588f4c82d033c67704e00f2b75bfaaf3ef",
+        "status": "PLAN_ONLY_COMPOSITION_MAPPING_PREPARED_NOT_RENDERED"
+      },
+      "duration_seconds": 22,
+      "editorial_candidate": {
+        "field_lengths_codepoints": {
+          "call_to_action": 13,
+          "subtitle": 26,
+          "title": 20
+        },
+        "field_ownership_decision": "HOLD_UNCHANGED",
+        "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+        "fixture_id": "E6_EDITORIAL_LOOP_V1",
+        "renderer_visible_fields_bound": false,
+        "status": "TEST_ONLY_COPY_CANDIDATE_NOT_FINAL_ACCEPTANCE",
+        "text_drawing_authorized": false,
+        "values": {
+          "call_to_action": "REPETIR BUCLE",
+          "language": "es",
+          "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+          "title": "E6 · BUCLE EN PRUEBA"
+        }
+      },
+      "fps": 30,
+      "frame_count": 660,
+      "gameplay_seed": 100006,
+      "music_candidate": {
+        "D3_V5_invoked": false,
+        "asset_presence_or_hash_review_in_composition_plan": "NOT_PERFORMED",
+        "audio_generated": false,
+        "audio_generation_authorized": false,
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "lineage_disposition": "SELECTED_R1V_Q5_024454_A_B_CANDIDATES_COVERED_BY_10_WAV_ASSET_AUDIT_V2",
+        "music_seed": 500006,
+        "mux_authorized": false,
+        "profile_id": "ORGANIC_BLOOM",
+        "profile_version": "4.3.0",
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "tempo_bpm_metadata": 48
+      },
+      "row_id": "E6-L-01",
+      "selector": "fractal_bloom/radial_bloom",
+      "source": {
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "consumer_input_role": "SOLE_CANONICAL_D_CONSUMER_INPUT",
+        "historical_composite_feed_back_to_compositor": false,
+        "historical_composite_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/composited/E6-L-01/composited_frames.jsonl",
+        "historical_composite_manifest_sha256": "0601197f9a73263a486d18f0770124a3d8eeb09599108abd1947332c070363dd",
+        "historical_composite_role": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+        "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+        "manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+        "source_payloads_hashed_in_composition_plan": false,
+        "source_payloads_opened_in_composition_plan": false,
+        "source_png_count": 660
+      },
+      "time_base": "1/15360",
+      "visual_execution_boundary": {
+        "QImage": 0,
+        "checkout_writes": 0,
+        "dispatch": 0,
+        "field_ownership": "HOLD_UNCHANGED",
+        "image_decode": 0,
+        "media_created": 0,
+        "mode": "PLAN_ONLY",
+        "pixels_composed": 0,
+        "release_authority": "NONE",
+        "renderer": 0,
+        "renderer_visible_fields_bound": 0,
+        "text_draw": 0
+      }
+    },
+    {
+      "composition_plan": {
+        "path": "provenance/verified_smoke18/composition_plan_only/E6_L_02_COMPOSITION_PLAN_V1.json",
+        "run_id": "LOOPDCOMPPPLANONLY_20261207T134709Z_E543BBD8",
+        "sha256": "29a95835b56dbdf9784b2ab43135ba2b1eb3124e0d70d1c0a2b8e02cb73bc91e",
+        "status": "PLAN_ONLY_COMPOSITION_MAPPING_PREPARED_NOT_RENDERED"
+      },
+      "duration_seconds": 23,
+      "editorial_candidate": {
+        "field_lengths_codepoints": {
+          "call_to_action": 13,
+          "subtitle": 26,
+          "title": 20
+        },
+        "field_ownership_decision": "HOLD_UNCHANGED",
+        "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+        "fixture_id": "E6_EDITORIAL_LOOP_V1",
+        "renderer_visible_fields_bound": false,
+        "status": "TEST_ONLY_COPY_CANDIDATE_NOT_FINAL_ACCEPTANCE",
+        "text_drawing_authorized": false,
+        "values": {
+          "call_to_action": "REPETIR BUCLE",
+          "language": "es",
+          "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+          "title": "E6 · BUCLE EN PRUEBA"
+        }
+      },
+      "fps": 30,
+      "frame_count": 690,
+      "gameplay_seed": 100001,
+      "music_candidate": {
+        "D3_V5_invoked": false,
+        "asset_presence_or_hash_review_in_composition_plan": "NOT_PERFORMED",
+        "audio_generated": false,
+        "audio_generation_authorized": false,
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "lineage_disposition": "SELECTED_R1V_Q5_024454_A_B_CANDIDATES_COVERED_BY_10_WAV_ASSET_AUDIT_V2",
+        "music_seed": 500001,
+        "mux_authorized": false,
+        "profile_id": "CIRCUIT_PULSE",
+        "profile_version": "4.3.0",
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "tempo_bpm_metadata": 76
+      },
+      "row_id": "E6-L-02",
+      "selector": "geometric_waves/harmonic_membrane",
+      "source": {
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "consumer_input_role": "SOLE_CANONICAL_D_CONSUMER_INPUT",
+        "historical_composite_feed_back_to_compositor": false,
+        "historical_composite_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/composited/E6-L-02/composited_frames.jsonl",
+        "historical_composite_manifest_sha256": "6aeb805cb151eb3f3c09babee55ad8f66319751f7ef0f673b87204a161188d39",
+        "historical_composite_role": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+        "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+        "manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f",
+        "source_payloads_hashed_in_composition_plan": false,
+        "source_payloads_opened_in_composition_plan": false,
+        "source_png_count": 690
+      },
+      "time_base": "1/15360",
+      "visual_execution_boundary": {
+        "QImage": 0,
+        "checkout_writes": 0,
+        "dispatch": 0,
+        "field_ownership": "HOLD_UNCHANGED",
+        "image_decode": 0,
+        "media_created": 0,
+        "mode": "PLAN_ONLY",
+        "pixels_composed": 0,
+        "release_authority": "NONE",
+        "renderer": 0,
+        "renderer_visible_fields_bound": 0,
+        "text_draw": 0
+      }
+    },
+    {
+      "composition_plan": {
+        "path": "provenance/verified_smoke18/composition_plan_only/E6_L_03_COMPOSITION_PLAN_V1.json",
+        "run_id": "LOOPDCOMPPPLANONLY_20261207T134709Z_E543BBD8",
+        "sha256": "c57772967c7a23a052a0faaae3791d8078c6f37a578d75ace6ced8c08fff8fa5",
+        "status": "PLAN_ONLY_COMPOSITION_MAPPING_PREPARED_NOT_RENDERED"
+      },
+      "duration_seconds": 22,
+      "editorial_candidate": {
+        "field_lengths_codepoints": {
+          "call_to_action": 13,
+          "subtitle": 26,
+          "title": 20
+        },
+        "field_ownership_decision": "HOLD_UNCHANGED",
+        "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+        "fixture_id": "E6_EDITORIAL_LOOP_V1",
+        "renderer_visible_fields_bound": false,
+        "status": "TEST_ONLY_COPY_CANDIDATE_NOT_FINAL_ACCEPTANCE",
+        "text_drawing_authorized": false,
+        "values": {
+          "call_to_action": "REPETIR BUCLE",
+          "language": "es",
+          "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+          "title": "E6 · BUCLE EN PRUEBA"
+        }
+      },
+      "fps": 30,
+      "frame_count": 660,
+      "gameplay_seed": 100021,
+      "music_candidate": {
+        "D3_V5_invoked": false,
+        "asset_presence_or_hash_review_in_composition_plan": "NOT_PERFORMED",
+        "audio_generated": false,
+        "audio_generation_authorized": false,
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "lineage_disposition": "SELECTED_R1V_Q5_024454_A_B_CANDIDATES_COVERED_BY_10_WAV_ASSET_AUDIT_V2",
+        "music_seed": 500021,
+        "mux_authorized": false,
+        "profile_id": "FLOWING_VECTOR",
+        "profile_version": "4.3.0",
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "tempo_bpm_metadata": 56
+      },
+      "row_id": "E6-L-03",
+      "selector": "invisible_forces/dipole_field",
+      "source": {
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "consumer_input_role": "SOLE_CANONICAL_D_CONSUMER_INPUT",
+        "historical_composite_feed_back_to_compositor": false,
+        "historical_composite_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/composited/E6-L-03/composited_frames.jsonl",
+        "historical_composite_manifest_sha256": "0610a8ca87abab0731ee3c5977b80f9cd265c5bf272c28b6eea21c3b0845e20a",
+        "historical_composite_role": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+        "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+        "manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb",
+        "source_payloads_hashed_in_composition_plan": false,
+        "source_payloads_opened_in_composition_plan": false,
+        "source_png_count": 660
+      },
+      "time_base": "1/15360",
+      "visual_execution_boundary": {
+        "QImage": 0,
+        "checkout_writes": 0,
+        "dispatch": 0,
+        "field_ownership": "HOLD_UNCHANGED",
+        "image_decode": 0,
+        "media_created": 0,
+        "mode": "PLAN_ONLY",
+        "pixels_composed": 0,
+        "release_authority": "NONE",
+        "renderer": 0,
+        "renderer_visible_fields_bound": 0,
+        "text_draw": 0
+      }
+    },
+    {
+      "composition_plan": {
+        "path": "provenance/verified_smoke18/composition_plan_only/E6_L_04_COMPOSITION_PLAN_V1.json",
+        "run_id": "LOOPDCOMPPPLANONLY_20261207T134709Z_E543BBD8",
+        "sha256": "d1e50e21df13e0758d9c7a424f57f4e24b35725e1de438dff50f14e0219bcab2",
+        "status": "PLAN_ONLY_COMPOSITION_MAPPING_PREPARED_NOT_RENDERED"
+      },
+      "duration_seconds": 20,
+      "editorial_candidate": {
+        "field_lengths_codepoints": {
+          "call_to_action": 13,
+          "subtitle": 26,
+          "title": 20
+        },
+        "field_ownership_decision": "HOLD_UNCHANGED",
+        "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+        "fixture_id": "E6_EDITORIAL_LOOP_V1",
+        "renderer_visible_fields_bound": false,
+        "status": "TEST_ONLY_COPY_CANDIDATE_NOT_FINAL_ACCEPTANCE",
+        "text_drawing_authorized": false,
+        "values": {
+          "call_to_action": "REPETIR BUCLE",
+          "language": "es",
+          "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+          "title": "E6 · BUCLE EN PRUEBA"
+        }
+      },
+      "fps": 30,
+      "frame_count": 600,
+      "gameplay_seed": 100016,
+      "music_candidate": {
+        "D3_V5_invoked": false,
+        "asset_presence_or_hash_review_in_composition_plan": "NOT_PERFORMED",
+        "audio_generated": false,
+        "audio_generation_authorized": false,
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "lineage_disposition": "SELECTED_R1V_Q5_024454_A_B_CANDIDATES_COVERED_BY_10_WAV_ASSET_AUDIT_V2",
+        "music_seed": 500016,
+        "mux_authorized": false,
+        "profile_id": "ORGANIC_BLOOM",
+        "profile_version": "4.3.0",
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "tempo_bpm_metadata": 48
+      },
+      "row_id": "E6-L-04",
+      "selector": "living_particles/swarm",
+      "source": {
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "consumer_input_role": "SOLE_CANONICAL_D_CONSUMER_INPUT",
+        "historical_composite_feed_back_to_compositor": false,
+        "historical_composite_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/composited/E6-L-04/composited_frames.jsonl",
+        "historical_composite_manifest_sha256": "6b4d76f4ffcbf0812d8c6cd039df1b0eab7dedcaedcf9e015165ad1be24f659e",
+        "historical_composite_role": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+        "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+        "manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+        "source_payloads_hashed_in_composition_plan": false,
+        "source_payloads_opened_in_composition_plan": false,
+        "source_png_count": 600
+      },
+      "time_base": "1/15360",
+      "visual_execution_boundary": {
+        "QImage": 0,
+        "checkout_writes": 0,
+        "dispatch": 0,
+        "field_ownership": "HOLD_UNCHANGED",
+        "image_decode": 0,
+        "media_created": 0,
+        "mode": "PLAN_ONLY",
+        "pixels_composed": 0,
+        "release_authority": "NONE",
+        "renderer": 0,
+        "renderer_visible_fields_bound": 0,
+        "text_draw": 0
+      }
+    },
+    {
+      "composition_plan": {
+        "path": "provenance/verified_smoke18/composition_plan_only/E6_L_05_COMPOSITION_PLAN_V1.json",
+        "run_id": "LOOPDCOMPPPLANONLY_20261207T134709Z_E543BBD8",
+        "sha256": "06e5b18ae5f4553b16e5ffdec4119313881e282f17d5671cfda1e0bc8d59f6e2",
+        "status": "PLAN_ONLY_COMPOSITION_MAPPING_PREPARED_NOT_RENDERED"
+      },
+      "duration_seconds": 23,
+      "editorial_candidate": {
+        "field_lengths_codepoints": {
+          "call_to_action": 13,
+          "subtitle": 26,
+          "title": 20
+        },
+        "field_ownership_decision": "HOLD_UNCHANGED",
+        "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+        "fixture_id": "E6_EDITORIAL_LOOP_V1",
+        "renderer_visible_fields_bound": false,
+        "status": "TEST_ONLY_COPY_CANDIDATE_NOT_FINAL_ACCEPTANCE",
+        "text_drawing_authorized": false,
+        "values": {
+          "call_to_action": "REPETIR BUCLE",
+          "language": "es",
+          "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+          "title": "E6 · BUCLE EN PRUEBA"
+        }
+      },
+      "fps": 30,
+      "frame_count": 690,
+      "gameplay_seed": 100011,
+      "music_candidate": {
+        "D3_V5_invoked": false,
+        "asset_presence_or_hash_review_in_composition_plan": "NOT_PERFORMED",
+        "audio_generated": false,
+        "audio_generation_authorized": false,
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "lineage_disposition": "SELECTED_R1V_Q5_024454_A_B_CANDIDATES_COVERED_BY_10_WAV_ASSET_AUDIT_V2",
+        "music_seed": 500011,
+        "mux_authorized": false,
+        "profile_id": "ORBITAL_RITUAL",
+        "profile_version": "4.3.0",
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "tempo_bpm_metadata": 44
+      },
+      "row_id": "E6-L-05",
+      "selector": "sacred_symmetry/astrolabe",
+      "source": {
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "consumer_input_role": "SOLE_CANONICAL_D_CONSUMER_INPUT",
+        "historical_composite_feed_back_to_compositor": false,
+        "historical_composite_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/composited/E6-L-05/composited_frames.jsonl",
+        "historical_composite_manifest_sha256": "49d748ed8d3b032586dd7a354a3efdc2f51d1c024935109de684f69f3e20815f",
+        "historical_composite_role": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+        "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+        "manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+        "source_payloads_hashed_in_composition_plan": false,
+        "source_payloads_opened_in_composition_plan": false,
+        "source_png_count": 690
+      },
+      "time_base": "1/15360",
+      "visual_execution_boundary": {
+        "QImage": 0,
+        "checkout_writes": 0,
+        "dispatch": 0,
+        "field_ownership": "HOLD_UNCHANGED",
+        "image_decode": 0,
+        "media_created": 0,
+        "mode": "PLAN_ONLY",
+        "pixels_composed": 0,
+        "release_authority": "NONE",
+        "renderer": 0,
+        "renderer_visible_fields_bound": 0,
+        "text_draw": 0
+      }
+    },
+    {
+      "composition_plan": {
+        "path": "provenance/verified_smoke18/composition_plan_only/E6_L_06_COMPOSITION_PLAN_V1.json",
+        "run_id": "LOOPDCOMPPPLANONLY_20261207T134709Z_E543BBD8",
+        "sha256": "065778b593ab6e8914c9277129423de3ba484ba4df5125702086a916d0339884",
+        "status": "PLAN_ONLY_COMPOSITION_MAPPING_PREPARED_NOT_RENDERED"
+      },
+      "duration_seconds": 23,
+      "editorial_candidate": {
+        "field_lengths_codepoints": {
+          "call_to_action": 13,
+          "subtitle": 26,
+          "title": 20
+        },
+        "field_ownership_decision": "HOLD_UNCHANGED",
+        "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+        "fixture_id": "E6_EDITORIAL_LOOP_V1",
+        "renderer_visible_fields_bound": false,
+        "status": "TEST_ONLY_COPY_CANDIDATE_NOT_FINAL_ACCEPTANCE",
+        "text_drawing_authorized": false,
+        "values": {
+          "call_to_action": "REPETIR BUCLE",
+          "language": "es",
+          "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+          "title": "E6 · BUCLE EN PRUEBA"
+        }
+      },
+      "fps": 30,
+      "frame_count": 690,
+      "gameplay_seed": 100002,
+      "music_candidate": {
+        "D3_V5_invoked": false,
+        "asset_presence_or_hash_review_in_composition_plan": "NOT_PERFORMED",
+        "audio_generated": false,
+        "audio_generation_authorized": false,
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "lineage_disposition": "HISTORICAL_LOOP22_AV_A_B_HUMAN_CLOSEOUT_ACCEPTED; STANDALONE_WAV_PATH_AND_SHA_NOT_LOCATED_IN_REVIEWED_EVIDENCE; LSEQ_DIRECT_CAPTURE_HAS_SOUND_DISABLED",
+        "music_seed": 500002,
+        "mux_authorized": false,
+        "profile_id": "CIRCUIT_PULSE",
+        "profile_version": "4.3.0",
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "tempo_bpm_metadata": 76
+      },
+      "row_id": "E6-L-06",
+      "selector": "geometric_waves/interference_plane",
+      "source": {
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "consumer_input_role": "SOLE_CANONICAL_D_CONSUMER_INPUT",
+        "historical_composite_feed_back_to_compositor": false,
+        "historical_composite_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/composited/E6-L-06/composited_frames.jsonl",
+        "historical_composite_manifest_sha256": "f2b2e0a84bac4b6d5867a1cb5a4edc02dab755348dd17ef06d80bed7e68be9e1",
+        "historical_composite_role": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+        "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+        "manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+        "source_payloads_hashed_in_composition_plan": false,
+        "source_payloads_opened_in_composition_plan": false,
+        "source_png_count": 690
+      },
+      "time_base": "1/15360",
+      "visual_execution_boundary": {
+        "QImage": 0,
+        "checkout_writes": 0,
+        "dispatch": 0,
+        "field_ownership": "HOLD_UNCHANGED",
+        "image_decode": 0,
+        "media_created": 0,
+        "mode": "PLAN_ONLY",
+        "pixels_composed": 0,
+        "release_authority": "NONE",
+        "renderer": 0,
+        "renderer_visible_fields_bound": 0,
+        "text_draw": 0
+      }
+    }
+  ],
+  "canvas": {
+    "aspect_ratio": "9:16",
+    "height": 1280,
+    "width": 720
+  },
+  "source_viewport": {
+    "height": 896,
+    "width": 504,
+    "x": 108,
+    "y": 192
+  },
+  "bands": {
+    "bottom": {
+      "height": 192,
+      "width": 720,
+      "x": 0,
+      "y": 1088
+    },
+    "top": {
+      "height": 192,
+      "width": 720,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "text_boxes_candidate": {
+    "call_to_action": {
+      "font": "NotoSansMono-Regular",
+      "font_size_px": 15,
+      "height": 66,
+      "line_height_px": 22,
+      "max_chars_per_line_conservative": 71,
+      "max_lines": 3,
+      "padding_vertical_px": 0,
+      "region": "BOTTOM_BAND",
+      "width": 648,
+      "x": 36,
+      "y": 1151
+    },
+    "subtitle": {
+      "font": "Inter-Bold",
+      "font_size_px": 15,
+      "height": 92,
+      "line_height_px": 19,
+      "max_chars_per_line_conservative": 41,
+      "max_lines": 4,
+      "padding_vertical_px": 8,
+      "region": "TOP_BAND",
+      "width": 648,
+      "x": 36,
+      "y": 100
+    },
+    "title": {
+      "font": "Inter-Bold",
+      "font_size_px": 15,
+      "height": 92,
+      "line_height_px": 19,
+      "max_chars_per_line_conservative": 41,
+      "max_lines": 4,
+      "padding_vertical_px": 8,
+      "region": "TOP_BAND",
+      "width": 648,
+      "x": 36,
+      "y": 0
+    }
+  },
+  "source_branch": "LSEQ_DIRECT_CAPTURE",
+  "historical_composites": "REFERENCE_ONLY_NEVER_CONSUMER_INPUT",
+  "field_ownership": "HOLD_UNCHANGED",
+  "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+  "renderer_visible_fields_bound": 0,
+  "text_draw_authorized": false,
+  "music_family": "C11C_FAMILY_MUSIC_V4",
+  "music_generation_authorized": false,
+  "mux_authorized": false,
+  "global_invariants": {
+    "D3_V5_invoked": false,
+    "E6_accepted": "0/18",
+    "G3b": "NOT_COMPLETE",
+    "G4": "BLOCKED",
+    "G5": "NOT_AUTHORIZED",
+    "Matrix_V4": "CANDIDATE_NOT_FROZEN",
+    "QImage": 0,
+    "audio_generated": false,
+    "checkout_writes": 0,
+    "dispatch": 0,
+    "field_ownership_decision": "HOLD_UNCHANGED",
+    "field_visibility_window": "NOT_APPROVED_NOT_BOUND",
+    "image_decode": 0,
+    "media_created": 0,
+    "music_generator_family": "C11C_FAMILY_MUSIC_V4",
+    "mux_authorized": false,
+    "pixels_composed": 0,
+    "release_authority": "NONE",
+    "renderer": 0,
+    "renderer_visible_fields_bound": 0,
+    "rows": 6,
+    "text_drawing_authorized": false,
+    "total_duration_seconds": 133,
+    "total_source_frames": 3990
+  },
+  "open_gates": [
+    "D4.8/G4 approval for any renderer field ownership change remains separate and absent.",
+    "Godot runtime shaping/raster proof and final visual review are not supplied by font advance metrics.",
+    "No unified Loop D consumer mapping is admitted for all six concrete grammars.",
+    "Final LSEQ visuals/music sync remains unexecuted and requires separate exact one-shot manifests/authority."
+  ]
+}

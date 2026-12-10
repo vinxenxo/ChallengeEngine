@@ -1,0 +1,45 @@
+{
+  "schema": "C11E-SMOKE18-CURRENT-INPUT-BASELINE-V1",
+  "baseline_snapshot": {
+    "archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261208_162100_262_08cf0d89.zip",
+    "sha256": "f57a254965fcff649ed9362b60142f1d3f23641ca597fd28f91b915beda90b6f",
+    "bytes": 72051380,
+    "source_files_scanned": 44456,
+    "included_files": 29905,
+    "zip_members": 29907,
+    "media_mode": "Representative",
+    "c11e_scoped_mp4_wav_payloads_included": 6,
+    "all_scoped_media_payloads": 0,
+    "scoped_media_hash_inventory_only": 8673,
+    "scoped_media_inventory_count": 8679,
+    "path_limit_skips": 216,
+    "zip_reopen_and_entry_rehash": "PASS",
+    "receipt": "ChallengeEngineV01_STATELESS_AI_WORK_20261208_162100_262_08cf0d89.zip.receipt.json",
+    "sidecar": "ChallengeEngineV01_STATELESS_AI_WORK_20261208_162100_262_08cf0d89.zip.sha256",
+    "snapshot_internal_manifest_sha256": "20338afe154b08299b53570b782f97f877da8c05e541ac55abcab2f1b52a11fc",
+    "snapshot_internal_manifest_bytes": 19918430
+  },
+  "geometric_archive": {
+    "name": "geometric.zip",
+    "sha256": "bf445b3cf0fb50c5dd424b70fe968ab72844d4c8ac4fcdd00f6a1e132cdad694",
+    "bytes": 70156610,
+    "payload_files": 104,
+    "zip_members": 107,
+    "crc": "PASS",
+    "metadata_exact_matches_to_snapshot": 96,
+    "mp4_payloads_missing_from_snapshot": 8
+  },
+  "v3_1_operator_run": {
+    "run_id": "SMOKE18HARDENINGV3_1_20261208T160646Z_5AA630E5",
+    "status": "PASS_CORE_AUDIT_AND_ADD_ONLY_HARNESS_EXTENSION",
+    "install_status": "PASS_ADD_ONLY_COMMITTED",
+    "install_added": 10,
+    "install_receipt_sha256": "32983b5ff5ef5dced2942c4553012f8ed9972bc45e4e366065cfcbf5df6e4c46",
+    "base_harness_manifest_sha256": "71b18845426009eaeb07ad2360b1bd4ecedcb68d86fecd76b0d980bcceefbc0e",
+    "anchors_pre_post": "2/2 PASS",
+    "core_r1v_rows": "5/6",
+    "wav_candidates": "10/10",
+    "ab_pairs": "5/5",
+    "prior_l06_lineage_state": "PENDING_LOOP22_RUN_MANIFEST_LINKAGE_NO_EXPLICIT_SOURCE_WAV_REFERENCE"
+  }
+}
