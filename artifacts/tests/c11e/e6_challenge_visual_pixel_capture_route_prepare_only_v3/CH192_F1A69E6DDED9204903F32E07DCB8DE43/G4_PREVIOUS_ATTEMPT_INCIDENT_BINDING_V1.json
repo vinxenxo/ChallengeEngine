@@ -1,0 +1,219 @@
+{
+  "created_utc": "2026-12-15T20:56:50Z",
+  "first_failure": {
+    "controller_error": "CHVIS190_PRE_RUNTIME_BLOCK=GODOT_VERSION_AUTHORIZATION_MISMATCH",
+    "error": "GODOT_EXIT_NONZERO:1:2",
+    "exit_code": 2,
+    "function": "_load_and_validate_authorization",
+    "line": 174,
+    "ordinal": 1,
+    "phase": "CHALLENGE",
+    "runtime_capture_started": false
+  },
+  "non_effects": {
+    "audio_processed": false,
+    "drill_started": false,
+    "ffmpeg_used": false,
+    "g5_authorized": false,
+    "loop_started": false,
+    "qimage_used": false,
+    "release_authority": "NONE",
+    "wav_mutated": false
+  },
+  "one_shot": {
+    "P14_manifest_sha256": "d798feb6a8a18f5e2f9cf1074d2f7fb28f138ec700e019bd03d55c98e971aa4b",
+    "consumed": true,
+    "reuse_prohibited": true
+  },
+  "operator_observed_log": {
+    "banner": "Godot Engine v4.7.1.stable.mono.official.a13da4feb",
+    "controller_error": "CHVIS190_PRE_RUNTIME_BLOCK=GODOT_VERSION_AUTHORIZATION_MISMATCH",
+    "stack": "_fail_before_runtime -> _load_and_validate_authorization -> _ready",
+    "user_report": "Godot window opened and immediately closed."
+  },
+  "preflight_source_pins": [
+    {
+      "bytes": 796318,
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+    },
+    {
+      "bytes": 12996,
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+    },
+    {
+      "bytes": 26627,
+      "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+      "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc"
+    },
+    {
+      "bytes": 5256,
+      "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+      "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1"
+    },
+    {
+      "bytes": 2818,
+      "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+      "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de"
+    },
+    {
+      "bytes": 8128,
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+      "sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa"
+    },
+    {
+      "bytes": 151984,
+      "path": "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+      "sha256": "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7"
+    },
+    {
+      "bytes": 1943,
+      "path": "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+      "sha256": "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8"
+    },
+    {
+      "bytes": 3313,
+      "path": "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+      "sha256": "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2"
+    },
+    {
+      "bytes": 14167,
+      "path": "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+      "sha256": "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846"
+    },
+    {
+      "bytes": 19047,
+      "path": "core/presentation/C11CVisualEditorialLayer.gd",
+      "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+    },
+    {
+      "bytes": 2211,
+      "path": "core/presentation/C11CVisualTypography.gd",
+      "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+    },
+    {
+      "bytes": 9631,
+      "path": "tools/prototypes/c11c_common/C11CHeaderAnimatorV2.gd",
+      "sha256": "44c4a9a11c334e6e84fcc1413667accac175781787866c3d6b894beeba3ea255"
+    },
+    {
+      "bytes": 2087,
+      "path": "core/presentation/UnifiedSocialFrame.gd",
+      "sha256": "d80c07103f56a2abfe34be60547285e61b0d03b50a5ed93c3c72d4241f6585ba"
+    },
+    {
+      "bytes": 1471,
+      "path": "core/presentation/UnifiedSocialFrame.tscn",
+      "sha256": "a89051019ab78bc35757acaa8b46a3b62526432bfa86582f07a66187e80e1b4b"
+    },
+    {
+      "bytes": 384,
+      "path": "core/timeline/VideoTimeline.gd",
+      "sha256": "0887364e8ca682e729908cef337c5d7877343d9b85e27954312ca1d104450114"
+    },
+    {
+      "bytes": 39767,
+      "path": "GeneradorMaestro.gd",
+      "sha256": "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82"
+    },
+    {
+      "bytes": 1086,
+      "path": "Main.tscn",
+      "sha256": "5271714b9a5c31aeda1d7347347f1429ca37a48c081e59e6ec42383626731de7"
+    },
+    {
+      "bytes": 868,
+      "path": "project.godot",
+      "sha256": "d20b0f275c58a34881420705bb1990564d719427c550478c434345ced72805d3"
+    },
+    {
+      "bytes": 4200,
+      "path": "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+      "sha256": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5"
+    },
+    {
+      "bytes": 2907,
+      "path": "docs/current/d/D1.5_PLATFORM_LAYOUT_TEMPLATE_CONTRACT.md",
+      "sha256": "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461"
+    },
+    {
+      "bytes": 55517,
+      "path": "tools/c11d/d9/c11e_e6_challenge_six_row_binding_prepare_only_v2.py",
+      "sha256": "9e14bf0deb065ae94537ce1814c992d28ad61277790d7422e1318bed63108128"
+    },
+    {
+      "bytes": 2260,
+      "path": "docs/current/d/D1.1_CHALLENGE_VISUAL_EDITORIAL_MAPPING_V1.0.md",
+      "sha256": "7060e72c6b32c31a3f1eb9f7bd242e9dbb3c792aecc2728f67ee86403af06e84"
+    },
+    {
+      "bytes": 1797,
+      "path": "docs/current/d/D1.7_CHALLENGE_VISUAL_EDITORIAL_DECLARATIVE_MAPPING.md",
+      "sha256": "283a659af9c9d8c482355ef77fedd0ccc7bfc7461b60b867ecc1a9ac3a60950a"
+    },
+    {
+      "bytes": 44857,
+      "path": "artifacts/tests/c11d_d1/d1_1_visual_editorial_mapping.json",
+      "sha256": "667ea84a5e26dd2d218ec18c75d217e3dedaac0370ea47120673c494d81723c6"
+    },
+    {
+      "bytes": 48247,
+      "path": "artifacts/tests/c11d_d1/d1_7_challenge_mapping/d1_7_challenge_visual_editorial_mapping.json",
+      "sha256": "c78fe0d5f06387a6297a1dc8cf6f464b0df945968e2c81b328701f4e9a0e0b66"
+    },
+    {
+      "bytes": 2193,
+      "path": "artifacts/tests/c11d_d1/d1_5_layout_profile_instagram_reels_v1.json",
+      "sha256": "8d63102432cdac3c85ef2f04c4e3b87fae7c185a92434b329a996b5d748ab7fa"
+    },
+    {
+      "bytes": 5560,
+      "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_CONSUMPTION_AUDIT_CHECKPOINT_V1.md",
+      "sha256": "a4b540dce0797cf47bb3b6bc9405a9aedf792bfbb60ea8149322eecaac60a489"
+    },
+    {
+      "bytes": 4606,
+      "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_ROUTING_VISIBILITY_RECONCILIATION_CHECKPOINT_V1.md",
+      "sha256": "db2ed4a6565315e1446bec153b34bbe2fc6fc28e8083ecbee22e0dc5856312c3"
+    },
+    {
+      "bytes": 3766,
+      "path": "docs/current/d/D_RENDERER_EDITORIAL_FIELD_WINDOW_PROPOSAL_CHECKPOINT_V1.md",
+      "sha256": "0eff10de60f321dfb4d831da660016c457261379db1f52b7da3fc0df909260fd"
+    },
+    {
+      "bytes": 8837,
+      "path": "core/presentation/PresentationProfile.gd",
+      "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+    },
+    {
+      "bytes": 21702,
+      "path": "tools/c11d/d9/c11e_e4a_challenge_pixel_review.py",
+      "sha256": "939a12f369df9eaa0dbaf5b06b0635a0d4dc906e14fd7d5bdf9c12b3ec2b97a0"
+    }
+  ],
+  "preserved_failure_log": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/PROCESS_LOGS/CHALLENGE/001_INVOCATION_001.log",
+  "preserved_runtime_auth_file": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v2/CHVIS191PREP_20261215T164800Z_8D3F2B1A/AUTHORIZATION_REQUEST_001.json",
+  "previous_g4_run_root": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6",
+  "previous_manifest_sha256": "d798feb6a8a18f5e2f9cf1074d2f7fb28f138ec700e019bd03d55c98e971aa4b",
+  "previous_package_zip_sha256": "5f417ff5fa1874bc6e4342c64948ec954566569efe4c8dc743e2f29f597281b6",
+  "previous_run_id": "CHVIS191PREP_20261215T164800Z_8D3F2B1A",
+  "previous_status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY",
+  "recovery": {
+    "fresh_p13_required": true,
+    "new_p14_required": true,
+    "new_run_directory": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "new_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "new_runtime_output_directory": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43"
+  },
+  "root_cause": {
+    "candidate_godot_version_banner": "4.7.1.stable.mono.official.a13da4feb",
+    "engine_get_version_info_hash": "separate hash field; prefix a13da4feb",
+    "engine_get_version_info_string": "4.7.1.stable.mono.official",
+    "fault": "Compared banner including abbreviated Git hash to Engine.get_version_info().string, which excludes hash.",
+    "remedy": "CHVIS192 checks version_info.string and version_info.hash prefix independently; retains executable path + full SHA256."
+  },
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-SMOKE18-G4-FAILED-ATTEMPT-LINK-V1"
+}

@@ -1,0 +1,9 @@
+# CHVIS192 recovery APPLY V4 — operator index
+
+This version supersedes the failed V1/V2/V3 installer packages with one coherent V4 transaction contract. V1 failed the signed ZIP attribute conversion. V2 preserved those bits but failed its own read-only path-budget calculation at 222 characters because it appended `.tmp` to a long `.sha256` filename. V1, V2 and V3 were not applied to the active checkout; all three attempts stopped in read-only validation before checkout writes.
+
+V4 uses one explicit six-path control-temp map and validates the exact same paths the writer uses. The final package/source-oracle audit passes 30/30; CHVIS192 version identity passes 12/12; Python compile passes 4/4. These are build-host checks, not native PowerShell or active-checkout evidence. Its 122 package postimages are source/plan/controller/scene/P13 candidate set plus the updated continuity documentation and installed-state test. The external installer and ZIP must be kept together in Downloads and verified against their sidecars. V3's 35/35 self-consistent build tests did not independently verify the D4.8 source because both manifest and test used the same wrong 65-character historical field; V4 uses the independently verified 64-character source field and records its provenance.
+
+Run only native Windows PowerShell 5.1 from the active checkout root. `-ValidateOnly` is read-only. Then run Apply pass 1 and pass 2 using the same installer and same ZIP directly on the active checkout, no clone/copy/stage. Stop if a journal exists without committed receipt. After pass 2, run the installed-state test, version test and read-only P13 preflight.
+
+No P13 approval, P14, runtime authorization or G4 execution authority is included. CHVIS191 remains a consumed failed attempt and must never be relaunched. E6 remains 0/18.

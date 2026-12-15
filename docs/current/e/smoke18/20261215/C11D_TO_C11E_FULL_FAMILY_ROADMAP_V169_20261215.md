@@ -1,0 +1,62 @@
+# C11-D → C11-E full-family roadmap — V169 checkpoint
+
+**Date:** 15 December 2026. **Supersedes current working checkpoint V167; historical versions remain unchanged.**
+
+## Strategic order
+
+1. **E6 Smoke18:** complete 18 representative rows (6 Challenge, 6 Loop, 6 Drill), collect visual evidence and complete human review. Current accepted state remains `0/18`. CHVIS191 failed before capture; CHVIS192 is the clean prepare-only successor.
+2. **E7 Matrix101:** expand to 101 rows (54 Challenge + 27 Loop + 20 Drill), retaining frozen Matrix V5 lineage. CH_008/009 remain subject to their existing hold/approval logic. E7 expansion must not leak into E6.
+3. **E8 C→D+E historical regression:** full visual, audio, layout, editorial, GUI and CLI regression against immutable C11-C behavior, independently reviewed and frozen.
+4. **D+E cutover:** separate governance decision after E8 acceptance and release gates. C11-C remains production authority until separately approved.
+
+## E6 state and recovery chain
+
+- Matrix V5 SHA `aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f`; root identity SHA `7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9`.
+- P12 V1.2 active read-only preflight: operator reported 291/291 PASS.
+- D-only semantic V3: installed; 196/196 package members, 84/84 source chain and 17/17 operator tests.
+- CHVIS191: P13 approvals 18/18 and P14 were bound to that attempt. First Challenge invocation exited 2 before capture; same-run retry prohibited. Preserve marker, first runtime authorization and log.
+- CHVIS192 run `CH192_F1A69E6DDED9204903F32E07DCB8DE43`: plan SHA `4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970`, binding `48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3`, controller SHA `6cda6aefb2a47c9491d64789aa3e007de49d7e6fd4126f9d4c7aca26db0e502d`, scene SHA `be9f35033915c5fc6b844cffc028a0003dc5b3ad7479f86b2aefab5f70189516`. Eighteen pending new P13 candidates; no approval/P14/runtime authorization.
+- Controller separates `Engine.get_version_info().string` (`4.7.1.stable.mono.official`) from `.hash` prefix (`a13da4feb`) and retains full executable SHA `8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d`.
+
+## APPLY installer V1/V2/V3 incidents and V4 resolution
+
+- APPLY V1 `-ValidateOnly` failed before writes: signed `ExternalAttributes=-2119958528` overflowed on direct UInt32 conversion.
+- APPLY V2 preserved the 32-bit bit pattern correctly, but its control-path preflight appended `.tmp` to `CHVIS192_APPLY_TRANSACTION_JOURNAL_V1.json.sha256`; the full path was 222 characters, exceeding the 220-character limit. The exception was before `-ValidateOnly` returned and before any directory/file creation. No V2 Apply was run.
+- APPLY V3 stopped at `PROTECTED_ANCHOR_PIN_IDENTITY_INVALID`: the manifest and its test copied the 65-char superseded transcription rather than the canonical 64-char `verified_sha256`. This was a build/test source-selection defect, not live anchor drift; no V3 Apply/write occurred.
+- APPLY V4 is a coherent rebuild, not an in-place patch: it uses the byte-preserving ZIP attribute reader; retains the `0xA000` symlink block; derives one six-entry control-temp map; uses short same-directory names `.c192ctl_001.tmp` through `.c192ctl_004.tmp` for journal/outcome and `.c192_123.tmp`/`.c192_124.tmp` for receipt and sidecar; and checks every final and temporary path against 220 characters before the first write.
+- The V4 post-install audit test validates package archive, receipt, journal, all payload postimages, all 32 live source pins, both immutable anchors and preserved CHVIS191 incident evidence. It is a target-checkout test, not a clone test.
+- Final V4 independent package/source-oracle audit: 30/30 PASS; CHVIS192 version-identity suite rerun against the final V4 source tree: 12/12 PASS; Python compile: 4/4 PASS. Native Windows PowerShell 5.1 AST and target-checkout transaction tests remain pending.
+
+## D+E two-pass discipline — active checkout only
+
+The operator explicitly clarified that both Apply passes run on the actual active checkout, as done in branch C. No clone, full checkout copy or staging checkout.
+
+1. `-ValidateOnly`: read-only target gate; native PS5.1 AST, exact ZIP/manifest/members, 32 source pins, 2 anchors, CHVIS191 incident, ADD_ONLY/reparse/path/collision and temporary-path checks. Zero writes; not counted as a pass.
+2. Pass 1: the exact V4 installer and ZIP run with `-Apply` against the active checkout. Expected 122 payloads, durable precommit journal, receipt and sidecar; status `PASS_INSTALLED_PREPARE_ONLY_RUNTIME_HELD`.
+3. Pass 2: same installer, same ZIP, same checkout and `-Apply` again. Expected `ADD_ONLY_NEW_FILES=0`, `IDENTICAL_FILES_UNCHANGED=122`, status `PASS_ALREADY_INSTALLED_IDENTICAL`. It verifies first-pass receipt+journal and every installed payload; no payload writes.
+4. Run `py -3.13 .\tests\c11e\test_c11e_smoke18_chvis192_apply_installed_state_v1.py` and the existing 12-test version-identity suite. Then run the read-only P13 preflight.
+
+If a journal exists without a committed receipt, preserve the journal/temp/outcome evidence and stop. No same-run retry, no cleanup by hand and no new run-ID substitution to conceal an incomplete transaction.
+
+## E6 visual scope (unchanged)
+
+| Family | Rows | Compositions | Review PNG |
+|---|---:|---:|---:|
+| Challenge | 6 | 117 sample pairs / 234 images | 234 |
+| Loop | 6 | 3,990 | 18 |
+| Drill | 6 | 4,380 | 54 |
+| **Total** | **18** | **8,370** | **306** |
+
+Challenge: 18 A/B_REPEAT/C_CHANGED_MUSIC_SEED invocations, concurrency 1, STOP_FIRST_FAILURE, 180-second timeout. Loop: LSEQ direct source frames via QImage `QImage_SmoothTransformation`, no crop, colorimetry `UNDECLARED`. Drill: existing MP4 via FFmpeg video-only RGB24 stdout/pipe into in-memory QImage. Preserve WAV bytes. No G4 audio, D3, FFprobe, mux, encode, dispatch, G5 or release.
+
+## Next sequence
+
+1. Finish V4 ValidateOnly + active-checkout Apply pass 1 + pass 2 + installed-state test.
+2. Run CHVIS192 P13 read-only preflight, inspect all 18 candidates and obtain fresh explicit 18/18 P13 approvals.
+3. Bind new P13 approvals; independently review the final CHVIS192 G4 runner/manifest; obtain fresh P14 bound to the exact final G4 manifest.
+4. Install and execute G4 once with STOP_FIRST_FAILURE/no retry; human-review all 18 rows.
+5. Close E6, proceed E7 Matrix101 → E8 full historical regression → separate cutover decision.
+
+## Immutable constraints
+
+C11-C freeze manifest SHA `e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953`; D4.8 R1V policy SHA `0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07`. No C11-C mutation, core audio/timeline/RNG/canonical-seed change, Git, clone, full checkout copy or snapshot extraction over checkout. `AGENTS.md` and `.continue/rules/CONTINUE.md` are not continuity requirements/protected anchors.
