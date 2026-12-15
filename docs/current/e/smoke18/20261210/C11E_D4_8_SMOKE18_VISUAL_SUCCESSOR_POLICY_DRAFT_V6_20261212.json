@@ -1,0 +1,307 @@
+{
+  "absolute_prohibitions": {
+    "AAC_extraction": false,
+    "C11C_freeze_or_generator_mutation": false,
+    "D3_audio": false,
+    "audio_decode": false,
+    "audio_generation": false,
+    "audio_mux": false,
+    "audio_playback": false,
+    "batch_id": false,
+    "dispatch": false,
+    "ffmpeg": false,
+    "ffmpeg_outside_drill_g4_decode_only": true,
+    "ffprobe": false,
+    "matrix_v5_overwrite": false,
+    "production": false,
+    "release": false,
+    "same_run_retry": false,
+    "timeline_rng_seed_mutation": false,
+    "video_encode": false
+  },
+  "created_date": "2026-12-12",
+  "drill_g4_method_amendment": {
+    "historical_full_frame_receipt_sha256": "ca2a7fe41b86fa58605072a74dbda2f96569ebb1dd64633b550f971158c75a6c",
+    "historical_full_frame_report_sha256": "4a34fdec60755bac1d6900cbe05796da8563aae902ededf1cff1ba3ba4f1439a",
+    "historical_method_receipt": "DRILLE6FULLFRAME_20261201T213314Z_349D64B4",
+    "not_authorized_by_this_policy_alone": [
+      "G4 one-shot launch",
+      "Challenge individual nested runtime invocations",
+      "G5 audio/mux",
+      "production or release"
+    ],
+    "operator_method_direction": "2026-12-12: use the established Godot and FFmpeg test pipeline; no Media Foundation/Foundation phase.",
+    "scope": "DRILL_ONLY_G4_DECODE_ONLY"
+  },
+  "exception_boundary": {
+    "exception_id": "D4_8_SMOKE18_MATRIX_V5_G4_VISUAL_TEST_ONLY",
+    "families": [
+      "CHALLENGE",
+      "VISUAL_LOOP",
+      "VISUAL_DRILL"
+    ],
+    "gate": "G4_VISUAL_ONLY",
+    "matrix_file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "no_implicit_global_D9_11_approval": true,
+    "no_matrix99": true,
+    "no_other_matrix_or_run": true,
+    "no_production": true,
+    "no_release": true,
+    "no_scope_expansion": true,
+    "purpose": "TEST_ONLY",
+    "rows": 18,
+    "scope": "SMOKE18_ONLY"
+  },
+  "governance": {
+    "E6_ACCEPTED": "0/18",
+    "G3b": "NOT_COMPLETE",
+    "G4": "BLOCKED_PENDING_V6_V2_APPROVAL_COMPOSITOR_AND_FINAL_MANIFEST",
+    "G4_authorized": false,
+    "G5": "NOT_AUTHORIZED",
+    "G5_authorized": false,
+    "Matrix_V5": "IDENTITY_FROZEN; ACTIVE_CHECKOUT_FILE_AND_SIDECAR_PIN_PASS_9_OF_9",
+    "godot_invoked": false,
+    "media_created": false,
+    "policy_approved": false,
+    "qimage_or_pixel_draw_invoked": false,
+    "release_authority": "NONE"
+  },
+  "matrix_identity": {
+    "active_checkout_pin_and_sidecar": "PASS_OPERATOR_REPORTED_9_OF_9_COMBINED_PREFLIGHT_2026-12-12",
+    "bytes": 267793,
+    "canonical_row_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "challenge_nested_invocations": 18,
+    "family_counts": {
+      "challenge": 6,
+      "visual_drill": 6,
+      "visual_loop": 6
+    },
+    "file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "future_change_rule": "Any change creates a new version such as Matrix V6; V5 bytes and identity remain immutable.",
+    "matrix_v4": "IMMUTABLE_RETAINED",
+    "no_rewrite_no_reseed_no_timebase_change": true,
+    "operator_identity_freeze": "APPROVED_AND_FROZEN_BY_OPERATOR_STATEMENT_2026-12-10",
+    "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+    "top_level_rows": 18
+  },
+  "output_contract": {
+    "contract_id": "C11E_SMOKE18_LOOP_DRILL_OUTPUT_CONTRACT_DRAFT_V2_20261212",
+    "path_in_review_package": "contracts/C11E_SMOKE18_LOOP_DRILL_OUTPUT_CONTRACT_V2_20261212.json",
+    "required_before_g4": true,
+    "sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "status": "DRAFT_REQUIRES_EXACT_HASH_OPERATOR_APPROVAL"
+  },
+  "permitted_after_all_authorizations": {
+    "challenge": {
+      "automatic_retries": false,
+      "failure_policy": "STOP_FIRST_FAILURE",
+      "godot_bytes": 179589128,
+      "godot_path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "godot_sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "godot_version": "4.7.1.stable.mono.official.a13da4feb",
+      "headless": false,
+      "max_concurrency": 1,
+      "nested_processes": 18,
+      "png_captures": 234,
+      "runtime_authorizations_currently_granted": 0,
+      "sample_pairs": 117,
+      "scene": "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureMain.tscn",
+      "timeout_operator_approved": true,
+      "timeout_seconds_each": 180
+    },
+    "visual_drill": {
+      "audio_streams": "NO_AUDIO_STREAM_MAPPING_OR_AUDIO_DECODE/PROCESSING/PLAYBACK; VIDEO_STREAM_ONLY",
+      "editorial_mapping_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+      "end_cta": "FULL_NATIVE_C11C_FRAME_PASSTHROUGH; D_OVERLAY_DISABLED",
+      "ffmpeg_g4_allowance": {
+        "audio_subtitle_data_outputs": "DISABLED; NO_AUDIO_DECODE_OR_PROCESSING",
+        "exact_executable_version_sha256_argv": "MUST_BE_PINNED_IN_FINAL_G4_MANIFEST_FROM_ESTABLISHED_RUNNER",
+        "filesystem_media_outputs": false,
+        "invocations": 6,
+        "max_concurrency": 1,
+        "output": "RAWVIDEO_RGB24_STDOUT_PIPE_ONLY",
+        "outside_scope": "FFPROBE; VIDEO_ENCODE; AUDIO_DECODE; AUDIO_PLAYBACK; AUDIO_GENERATION; AAC_EXTRACTION; MUX; DISPATCH; G5; PRODUCTION; RELEASE",
+        "scope": "DRILL_VIDEO_DECODE_ONLY_TO_STDOUT_PIPE",
+        "source_rows": 6,
+        "video_stream_mapping": "EXPLICIT_VIDEO_STREAM_ONLY"
+      },
+      "fps": 30,
+      "frame_acquisition_route": "ESTABLISHED_FFMPEG_CLI_DECODE_ONLY_RGB24_RAWVIDEO_STDOUT_PIPE_TO_IN_MEMORY_QIMAGE",
+      "frame_acquisition_validation": "HISTORICAL_FULL_FRAME_TEST_ONLY_PASS_4380_OF_4380; CURRENT_MATRIX_V5_E6_FIXTURE_CONSUMPTION_STILL_REQUIRED",
+      "game": "ADDITIVE_D_TITLE_SUBTITLE_CTA_OVER_FULL_NATIVE_FRAME; NO_CROP_OR_DESTRUCTIVE_REPLACEMENT",
+      "palette_typography": "EXISTING_R6_CONTRACTS_ONLY",
+      "phase_totals": {
+        "END_CTA": 540,
+        "GAME": 3300,
+        "PRE_ROLL": 540
+      },
+      "pre_roll": "D_TITLE_IN_RESERVED_NATIVE_TITLE_MASK_ONLY; PRESERVE_COUNTDOWN_BODY_FOOTER",
+      "rows": 6,
+      "source": "EXISTING_E4C_NATIVE_MP4_VIDEO_STREAM_ONLY",
+      "total_frames": 4380
+    },
+    "visual_loop": {
+      "bottom_band_height": 192,
+      "canonical_input": "source_frames",
+      "canvas": [
+        720,
+        1280
+      ],
+      "colorimetry": "UNDECLARED_NO_INFERRED_TRANSFORM",
+      "composited_frames": "REFERENCE_ONLY_NOT_SOURCE_OR_FALLBACK",
+      "composition_blocked_until_text_color_source_approved": true,
+      "fps": 30,
+      "historical_mp4": "REFERENCE_ONLY_NOT_SOURCE_OR_FALLBACK",
+      "native_viewport": {
+        "height": 896,
+        "width": 504,
+        "x": 108,
+        "y": 192
+      },
+      "resampler": "QImage_SmoothTransformation",
+      "rows": 6,
+      "source_branch": "LSEQ_DIRECT_CAPTURE_ONLY",
+      "text_color": "UNDECLARED_NO_INFERENCE",
+      "top_band_height": 192,
+      "total_frames": 3990
+    }
+  },
+  "policy_id": "C11E_E6_SMOKE18_VISUAL_SUCCESSOR_POLICY_DRAFT_V6_20261212",
+  "preconditions_before_any_g4_authorization": [
+    {
+      "evidence": "Operator combined active-checkout Matrix V5 + D9.10 preflight 9/9 PASS on 12-Dec; no repeat absent drift.",
+      "id": "P01_MATRIX_FREEZE",
+      "requirement": "V5 freeze is approved; rehash exact V5 bytes and adjacent sidecar in active checkout without rewriting.",
+      "state": "CLOSED_OPERATOR_REPORTED_PASS_9_OF_9"
+    },
+    {
+      "evidence": "PowerShell 5.1 read-only preflight V2: 114/114 PASS; 18 invocation originals and sidecars pass.",
+      "id": "P02_CHALLENGE_DESCRIPTORS",
+      "state": "CLOSED_OPERATOR_REPORTED_PASS_18_OF_18"
+    },
+    {
+      "evidence": "Same 114/114 report: 18 original authorization requests and sidecars pass; all remain pending and runtime_authorized=false.",
+      "id": "P03_CHALLENGE_AUTH_REQUESTS",
+      "state": "CLOSED_OPERATOR_REPORTED_PASS_18_OF_18"
+    },
+    {
+      "evidence": "Same 114/114 report: 12 A/B envelope files and sidecars pass, plus 18 output paths absent; six C envelope pairs retained from earlier operator live PASS evidence.",
+      "id": "P04_CHALLENGE_ENVELOPES_AND_OUTPUT_ABSENCE",
+      "state": "CLOSED_OPERATOR_REPORTED_PASS"
+    },
+    {
+      "evidence": "The same combined 9/9 active-checkout preflight includes five D9.10 source pins; 22/22 suite receipt retained.",
+      "id": "P05_D910_SOURCE_PINS",
+      "requirement": "Reverify the five ADD_ONLY D9.10 source file pins and the 22/22 receipt; do not rerun tests absent source changes.",
+      "state": "CLOSED_OPERATOR_REPORTED_PASS_5_OF_5"
+    },
+    {
+      "id": "P06_D911_RECEIPT",
+      "requirement": "Retain the active-checkout D9.11 33/33 PASS receipt; do not promote its global policy.",
+      "state": "CLOSED_RECEIPT_RETAINED"
+    },
+    {
+      "evidence": "Historical TEST_ONLY run DRILLE6FULLFRAME_20261201T213314Z_349D64B4: 4,380/4,380 QImage frames, phases 540/3300/540; six FFmpeg decode-only invocations; report SHA 4a34fdec60755bac1d6900cbe05796da8563aae902ededf1cff1ba3ba4f1439a; receipt SHA ca2a7fe41b86fa58605072a74dbda2f96569ebb1dd64633b550f971158c75a6c. This predecessor proof validates the established route, not current Matrix V5 E6 fixture acceptance. 12-Dec live native MP4 identity preflight separately PASS 6/6.",
+      "id": "P07_DRILL_FFMPEG_DECODE_ONLY",
+      "requirement": "Use the established C11-E Drill route: FFmpeg CLI decodes only the six pinned native MP4 video streams to RGB24 rawvideo over stdout/pipe for in-memory PySide6/QImage composition. Map video stream only; disable audio, subtitle and data outputs; do not request/decode/play/write audio. One sequential FFmpeg invocation per Drill row, concurrency 1, stop-first-failure, no same-run retry. Pin exact FFmpeg executable/version/SHA and exact argv in final G4 manifest. No FFprobe, FFmpeg encode, AAC extraction, audio processing, mux or output video in G4.",
+      "state": "METHOD_CONFIRMED_BY_OPERATOR; HISTORICAL_FULL_FRAME_QIMAGE_PASS_RETAINED; CURRENT_E6_FIXTURE_CONSUMPTION_PENDING"
+    },
+    {
+      "id": "P08_LOOP_TEXT_COLOR",
+      "requirement": "Obtain the exact approved Loop text color/style from a hash-pinned authoritative source. Do not infer a color; until then do not rasterize Loop D text.",
+      "state": "OPEN_BLOCKING_LOOP_PIXEL_COMPOSITION"
+    },
+    {
+      "id": "P09_PIXEL_COMPOSITOR",
+      "requirement": "Implement a versioned D-only QImage pixel consumer matching the already-approved semantics; test all 12 Loop/Drill row requests, all frame cardinalities, phase mapping, clipping, overlap and source preservation. No pixels before G4 authorization.",
+      "state": "OPEN"
+    },
+    {
+      "id": "P10_OUTPUT_CONTRACT",
+      "requirement": "Approve exact-hash Output Contract V2, which restores only the existing Drill FFmpeg decode-to-pipe route; do not mutate approved V1.",
+      "state": "NEW_V2_EXACT_HASH_APPROVAL_PENDING"
+    },
+    {
+      "id": "P11_POLICY_APPROVAL",
+      "requirement": "Operator separately approves this exact-hash V6 successor; D4.8 V2 and approved V5 predecessor remain immutable.",
+      "state": "NEW_V6_EXACT_HASH_APPROVAL_PENDING"
+    },
+    {
+      "id": "P12_EXECUTION_MANIFEST",
+      "requirement": "Publish final exact G4 one-shot manifest binding Policy V6, Output Contract V2, all source pins, exact Godot/FFmpeg argv and hashes, output roots, receipts and fail-fast behavior.",
+      "state": "OPEN"
+    },
+    {
+      "id": "P13_CHALLENGE_AUTHORIZATIONS",
+      "requirement": "No Challenge process until all 18 original request linkages and the exact individual one-shot authorizations are approved; candidate token values are not authorization.",
+      "state": "0_OF_18_PENDING"
+    },
+    {
+      "id": "P14_G4_ONE_SHOT",
+      "requirement": "Obtain a separate operator approval of the exact one-shot G4 manifest; policy approval alone does not authorize execution.",
+      "state": "NOT_APPROVED"
+    }
+  ],
+  "purpose": "Versioned Smoke18-only G4 visual successor to the exact-hash-approved V5 policy. The sole technical amendment is to restore the already-used and operator-directed Drill FFmpeg decode-only RGB24-to-stdout path. It does not authorize FFmpeg encoding, FFprobe, audio, mux, dispatch, G5, production or release.",
+  "schema": "C11E-E6-SMOKE18-D4-8-VISUAL-SUCCESSOR-POLICY-DRAFT-V6",
+  "schema_version": "1.0",
+  "scoped_g4_ffmpeg_exception": {
+    "allowed_only_for": "DRILL_NATIVE_MP4_VIDEO_DECODE_TO_RGB24_STDOUT_PIPE",
+    "exact_binary_version_sha256_argv": "MUST_BE_EXTRACTED_FROM_THE_ESTABLISHED_RUNNER_AND_PINNED_IN_FINAL_G4_MANIFEST",
+    "input_rows": 6,
+    "invocations": 6,
+    "max_concurrency": 1,
+    "no_media_files_from_decode_stage": true,
+    "not_allowed": [
+      "FFPROBE",
+      "AUDIO_DECODE",
+      "AUDIO_PLAYBACK",
+      "AUDIO_GENERATION",
+      "AAC_EXTRACTION",
+      "VIDEO_ENCODING",
+      "AUDIO_VIDEO_MUX",
+      "DISPATCH",
+      "G5",
+      "PRODUCTION",
+      "RELEASE"
+    ]
+  },
+  "source_inputs": {
+    "challenge_descriptor_v4_sha256": "2eb31bbf03900c697ad1a9c7528950a1e93778c91cb98a78805f3783caa64861",
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "d910_integration_report_v1_sha256": "290a7ebcf7edd2cfa193dd998ac1c50635e8502421ad5eb1db2457fb2d3ed095",
+    "d910_operator_mapping_approval_sha256": "ccd5bf71d23e851021a70edad3b0014a16aa7db517cf1fed6152632c675c5e29",
+    "draft_v4_sha256": "453abf4239769dc5cf7a604466aa1248e00c0ca9f660bc136508a7402c15ebb3",
+    "drill_historical_full_frame_receipt_sha256": "ca2a7fe41b86fa58605072a74dbda2f96569ebb1dd64633b550f971158c75a6c",
+    "drill_historical_full_frame_report_sha256": "4a34fdec60755bac1d6900cbe05796da8563aae902ededf1cff1ba3ba4f1439a",
+    "drill_live_source_hash_preflight": "PASS_6_OF_6_OPERATOR_REPORTED_2026-12-12",
+    "drill_v5_reconciliation_v1_sha256": "db2d8003841c7ab6d00719842570936519df2ddb1065d073bfbe9eb94f52c7d0",
+    "g4_manifest_v1_sha256": "3aa0adcabdc9f07ebbdd86bd8ac45155aea6782370d3241c3905e0c0e3d1861c",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "output_contract_v1_approved_sha256": "c7e1644068d916a2bbf97ea6885eea50814abe9ff4b66fb834961887c9f869de",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "policy_v5_approved_sha256": "28198f9b25bed1c0f092dced8c8c44054a6dcdf0062986fb8ce4096c9127be57"
+  },
+  "status": "DRAFT_FOR_OPERATOR_REVIEW_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+  "successor_relationship": {
+    "amendment_scope": "DRILL_G4_FRAME_ACQUISITION_ONLY",
+    "approved_predecessor": {
+      "disposition": "APPROVED_PREDECESSOR_RETAINED_BYTE_FOR_BYTE",
+      "policy_id": "C11E_E6_SMOKE18_VISUAL_SUCCESSOR_POLICY_DRAFT_V5_20261210",
+      "sha256": "28198f9b25bed1c0f092dced8c8c44054a6dcdf0062986fb8ce4096c9127be57"
+    },
+    "immutable_original": {
+      "disposition": "IMMUTABLE_UNCHANGED",
+      "policy_id": "C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28cdcd59301c8f3208239c07"
+    },
+    "unchanged_predecessor_decisions": [
+      "Matrix V5 identity and 18-row scope",
+      "Challenge Godot 4.7.1 windowed execution semantics and 180-second timeout",
+      "Loop LSEQ source_frames-only branch, QImage_SmoothTransformation, layout and no inferred color/style",
+      "Drill R6 layout/editorial ownership and existing source reuse",
+      "G4 visual-only boundary; no audio, FFprobe, encoding, mux, dispatch or release",
+      "G5 separate one-shot authorization"
+    ]
+  }
+}

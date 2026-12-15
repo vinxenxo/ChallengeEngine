@@ -1,0 +1,61 @@
+{
+  "approvals": [
+    {
+      "approval_context": "User approved the exact Policy V6 and Output Contract V2 hashes in the conversation on 2026-12-12.",
+      "artifact": "Smoke18 Loop/Drill G4 Output Contract V2",
+      "decision": "APPROVED_BY_OPERATOR_EXACT_HASH",
+      "id": "P10",
+      "scope": "Contract document approval only; does not authorize G4, G5, QImage execution, FFmpeg execution, media, mux or release.",
+      "sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a"
+    },
+    {
+      "approval_context": "User approved the exact Policy V6 and Output Contract V2 hashes in the conversation on 2026-12-12.",
+      "artifact": "C11E D4.8 Smoke18 Visual Successor Policy V6",
+      "decision": "APPROVED_BY_OPERATOR_EXACT_HASH",
+      "id": "P11",
+      "scope": "Policy document approval only; does not authorize G4, G5, QImage execution, FFmpeg execution, media, mux or release.",
+      "sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d"
+    }
+  ],
+  "approved_predecessors_retained_unchanged": {
+    "C11C_frozen_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "D4_8_R1V_V2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28cdcd59301c8f3208239c07",
+    "Matrix_V5_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "Matrix_V5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "output_contract_v1_sha256": "c7e1644068d916a2bbf97ea6885eea50814abe9ff4b66fb834961887c9f869de",
+    "policy_v5_sha256": "28198f9b25bed1c0f092dced8c8c44054a6dcdf0062986fb8ce4096c9127be57"
+  },
+  "current_gate_disposition": {
+    "E6_ACCEPTED": "0/18",
+    "G4": "BLOCKED",
+    "G5": "NOT_AUTHORIZED",
+    "P07_DRILL_FFMPEG_DECODE_ONLY": "METHOD_CONFIRMED_HISTORICAL_4380_OF_4380_PASS; CURRENT_V5_FIXTURE_COMPOSITION_PENDING",
+    "P08_LOOP_TEXT_COLOR": "OPEN_BLOCKING_LOOP_PIXEL_COMPOSITION",
+    "P09_D_ONLY_QIMAGE_COMPOSITOR": "OPEN_IMPLEMENTATION_AND_FOCUSED_TESTS_REQUIRED",
+    "P10_OUTPUT_CONTRACT_V2": "APPROVED_EXACT_HASH",
+    "P11_POLICY_V6": "APPROVED_EXACT_HASH",
+    "P12_FINAL_G4_MANIFEST": "OPEN_NOT_YET_PUBLISHED",
+    "P13_CHALLENGE_INDIVIDUAL_AUTHORIZATIONS": "0_OF_18_PENDING",
+    "P14_G4_ONE_SHOT": "NOT_APPROVED",
+    "release_authority": "NONE"
+  },
+  "date": "2026-12-12",
+  "execution_boundary": {
+    "AAC_extraction": false,
+    "C11C_mutation": false,
+    "Challenge_runtime_authorizations_granted": 0,
+    "D4_8_V2_mutation": false,
+    "FFmpeg_video_encode": false,
+    "FFprobe": false,
+    "G4_authorized": false,
+    "G5_authorized": false,
+    "audio_decode_or_playback": false,
+    "audio_generation": false,
+    "dispatch": false,
+    "mux": false,
+    "production": false,
+    "release": false
+  },
+  "purpose": "Bind the operator exact-hash approvals for Policy V6 and Output Contract V2 without mutating either approved JSON document or their approved predecessors.",
+  "schema": "C11E-SMOKE18-APPROVAL-BINDING-RECORD-V2"
+}

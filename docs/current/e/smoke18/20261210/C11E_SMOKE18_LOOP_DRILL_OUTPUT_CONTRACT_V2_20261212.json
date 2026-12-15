@@ -1,0 +1,622 @@
+{
+  "acceptance_requirements": [
+    "All frame-hash JSONL records are contiguous and match the exact expected row frame cardinality.",
+    "Every output frame has one immutable source identity and one composed RGBA8888 pixel hash.",
+    "All review PNG sample dimensions are exactly 720x1280 and their file hashes are recorded.",
+    "Loop uses LSEQ source_frames only, preserves canonical order and QImage_SmoothTransformation, and does not infer a color value.",
+    "Drill uses the established FFmpeg CLI video-only decode-to-RGB24-stdout path, then composes in-memory QImages; exact executable/argv and six input identities are bound in the final G4 manifest.",
+    "Drill PRE_ROLL, GAME and END_CTA frame ownership rules pass source/pixel comparison checks.",
+    "No text is clipped, truncated, ellipsized or outside its approved field window.",
+    "Drill native gameplay occlusion is independently visually cleared per row.",
+    "One ROW_RECEIPT_V1.json exists for each of the 12 Loop/Drill rows and is linked from the global G4 receipt.",
+    "The six Challenge rows retain their existing CHVIS190 234-PNG contract and 18 nested invocation results."
+  ],
+  "approval_requirements": [
+    "Operator explicitly approves this exact Output Contract V2 JSON SHA-256.",
+    "The D4.8 Smoke18 successor Policy V6 is separately approved by its exact JSON SHA-256.",
+    "The established FFmpeg decode-only-to-RGB24-stdout route is hash-pinned by exact executable/version/SHA and argv in the final G4 manifest.",
+    "Loop text color/style is resolved and hash-pinned before Loop pixel composition.",
+    "The D-only QImage pixel compositor implementation is integrated and independently tested.",
+    "The final one-shot G4 manifest binds this exact Output Contract V2 hash, Policy V6 hash, all 18 rows, exact output paths and stop-first-failure behavior.",
+    "All 18 Challenge individual runtime authorization requests are approved and linked to their original immutable requests.",
+    "Operator separately approves the exact one-shot G4 manifest."
+  ],
+  "authority_binding": {
+    "active_checkout_matrix_pin": "PENDING_LIVE_VERIFICATION",
+    "d910_integration_report_sha256": "290a7ebcf7edd2cfa193dd998ac1c50635e8502421ad5eb1db2457fb2d3ed095",
+    "d_only_editorial_mapping_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+    "d_only_editorial_mapping_approval_sha256": "ccd5bf71d23e851021a70edad3b0014a16aa7db517cf1fed6152632c675c5e29",
+    "execution_authorized": false,
+    "g4_manifest_predecessor_sha256": "3aa0adcabdc9f07ebbdd86bd8ac45155aea6782370d3241c3905e0c0e3d1861c",
+    "matrix_v5_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "operator_identity_freeze": "APPROVED_2026-12-10",
+    "output_contract_v1_approved_sha256": "c7e1644068d916a2bbf97ea6885eea50814abe9ff4b66fb834961887c9f869de",
+    "policy_v6_required": true,
+    "policy_v6_sha256": "BOUND_BY_EXTERNAL_APPROVAL_RECORD_NOT_EMBEDDED_TO_AVOID_CIRCULAR_HASH"
+  },
+  "canonical_frame_representation": {
+    "bytes_per_pixel": 4,
+    "bytes_per_row": 2880,
+    "full_sequence_persistence": "Do not persist 8,370 individual full-sequence PNGs. Process every frame in memory, record one raw-pixel SHA-256 per frame in FRAME_HASHES_V1.jsonl, and persist only the deterministic review samples specified below.",
+    "height": 1280,
+    "in_memory_image_type": "QImage",
+    "normalized_pixel_format": "QImage::Format_RGBA8888",
+    "raw_bytes_per_frame": 3686400,
+    "raw_pixel_hash": "SHA-256 over tightly packed row-major RGBA8888 bytes; exclude any QImage row padding; hash exact 720*1280*4 bytes.",
+    "sample_file_format": "PNG",
+    "sample_png_color_metadata": "Do not inject ICC, sRGB, gAMA, cHRM or other inferred color-profile chunks. Preserve source/working pixel values; record source metadata separately.",
+    "sample_png_dimensions": [
+      720,
+      1280
+    ],
+    "sample_png_encoding": "8-bit RGBA truecolor with alpha",
+    "video_encode": "NOT_PART_OF_G4; reserved to separately governed future G5",
+    "width": 720
+  },
+  "contract_id": "C11E_SMOKE18_LOOP_DRILL_OUTPUT_CONTRACT_V2_20261212",
+  "created_date": "2026-12-12",
+  "drill": {
+    "audio_streams": "NO_AUDIO_STREAM_MAPPING_OR_AUDIO_DECODE/PROCESSING/PLAYBACK; VIDEO_STREAM_ONLY",
+    "canonical_source": "Existing E4C native gameplay MP4 video stream only; source identity pinned by file SHA-256 and E4C receipt SHA-256.",
+    "decoder_route": {
+      "allowed_operation": {
+        "audio_subtitle_data_output": "DISABLED",
+        "decode": "VIDEO_STREAM_ONLY",
+        "exact_executable_version_sha256_argv": "PIN_EXACT_VALUES_IN_FINAL_G4_MANIFEST_FROM_THE_ESTABLISHED_RUNNER",
+        "in_memory_consumer": "PYSIDE6_QIMAGE",
+        "max_concurrency": 1,
+        "media_files_written": false,
+        "pixel_output": "RGB24_RAWVIDEO_TO_STDOUT_PIPE",
+        "processes": 6
+      },
+      "candidate": "Established C11-E FFmpeg CLI video-only decode to RGB24 rawvideo stdout/pipe, consumed in memory by the pinned PySide6/QImage compositor.",
+      "expected_fps": "30/1",
+      "expected_frame_geometry": [
+        720,
+        1280
+      ],
+      "expected_row_frame_counts": {
+        "E6-DR-01": 810,
+        "E6-DR-02": 690,
+        "E6-DR-03": 690,
+        "E6-DR-04": 690,
+        "E6-DR-05": 810,
+        "E6-DR-06": 690
+      },
+      "forbidden_alternatives": [
+        "FFprobe in G4",
+        "FFmpeg video encoding or transcoding to file in G4",
+        "AAC extraction or audio decoding/processing/playback/generation",
+        "A/V mux or encoder in G4",
+        "PyAV",
+        "OpenCV FFmpeg backend",
+        "Qt Multimedia backend",
+        "Media Foundation or other new Foundation decoder route"
+      ],
+      "proof_required_before_g4": [
+        "Preserve the accepted historical 4,380/4,380 full-frame QImage run and its exact report/receipt hashes; do not repeat it.",
+        "Reconfirm the exact six native MP4 pins at the execution boundary as part of the one-shot run; prior 12-Dec 6/6 hash preflight is retained and is not repeated as a separate audit.",
+        "Pin the exact existing FFmpeg executable path, version, SHA-256 and exact argv from the established runner in the final G4 manifest.",
+        "For each row, decode only the video stream to RGB24 stdout/pipe; disable audio/subtitle/data output mapping; no audio output or audio processing.",
+        "Verify exact 810/690 frame count, 720x1280, 30 fps, ordered contiguous frame mapping and unchanged source hashes pre/post.",
+        "Construct QImages in memory; no complete frame files or video outputs are written; persist only the nine phase samples per Drill row and frame-hash JSONL/receipts.",
+        "Stop on first failure; no retry or fallback decoder."
+      ],
+      "scope": "G4 visual TEST_ONLY; six existing E4C native gameplay MP4 inputs only; no gameplay recapture.",
+      "status": "HISTORICAL_ROUTE_CONFIRMED_BY_OPERATOR; EXECUTION_MANIFEST_AND_G4_AUTHORIZATION_PENDING"
+    },
+    "editorial": {
+      "ellipsis": false,
+      "language": "METADATA_ONLY",
+      "overlay_occlusion": "Must be visually cleared per row; no overlay may obscure native gameplay content outside the explicitly approved PRE_ROLL title mask.",
+      "palette_typography": "Existing R6 authoritative contracts only; no invented font, palette or role style.",
+      "truncation": false,
+      "unknown_or_empty": "NOT_DRAWN; canonical values and hashes retained"
+    },
+    "fps": 30,
+    "frame_mapping": "One QImage for each FFmpeg-decoded native video frame in presentation order; zero-based contiguous frame index; no drop, duplicate, reorder, interpolation or time remap. RGB24 is transported only via stdout/pipe. Presentation timestamp is null unless the established runner supplies an independently captured timestamp; do not invent PTS from the frame index.",
+    "geometry": {
+      "canvas": [
+        720,
+        1280
+      ],
+      "crop": false,
+      "game": "Full native frame remains in place; D title/subtitle/CTA are additive only.",
+      "native_scale": 1.0,
+      "native_source_frame": [
+        720,
+        1280
+      ],
+      "stretch": false
+    },
+    "outputs": {
+      "full_frame_hashes": "FRAME_HASHES_V1.jsonl",
+      "review_samples_directory": "REVIEW_SAMPLES",
+      "row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/{scenario_id}",
+      "row_receipt": "ROW_RECEIPT_V1.json"
+    },
+    "phase_mapping": {
+      "END_CTA": {
+        "frames_per_row": 90,
+        "operation": "Full native C11-C frame passthrough; D overlay disabled."
+      },
+      "GAME": {
+        "frames_per_row_by_row": {
+          "E6-DR-01": 630,
+          "E6-DR-02": 510,
+          "E6-DR-03": 510,
+          "E6-DR-04": 510,
+          "E6-DR-05": 630,
+          "E6-DR-06": 510
+        },
+        "operation": "Additive D title/subtitle in approved top band and CTA in approved bottom band over the full native 720x1280 frame; no crop, no destructive replacement."
+      },
+      "PRE_ROLL": {
+        "frames_per_row": 90,
+        "operation": "D title replaces only the reserved native title mask; native countdown/body/footer pixel values remain unchanged."
+      },
+      "interval_convention": "ZERO_BASED_HALF_OPEN",
+      "phase_totals": {
+        "END_CTA": 540,
+        "GAME": 3300,
+        "PRE_ROLL": 540
+      }
+    },
+    "preservation": [
+      "Native MP4 source files and E4C receipts are read-only and hash-pinned.",
+      "The native 720x1280 frame is preserved in every GAME frame; D overlays are additive.",
+      "Only the approved R6 reserved title mask may be replaced during PRE_ROLL.",
+      "All END_CTA frames must be pixel-identical passthrough to native source frames."
+    ],
+    "review_sample_rule": {
+      "filename": "FRAME_{frame_index:06d}.png",
+      "indices_by_phase": "For each of PRE_ROLL, GAME and END_CTA: first, floor((phase_length-1)/2), and last frame of the phase.",
+      "png_total": 54,
+      "samples_per_row": 9
+    },
+    "rows": 6,
+    "rows_detail": [
+      {
+        "d_only_request_sha256": "b3dbd436416a9942ca75747cdce22071206685a0572efd7d1c96e36a0b5ff272",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+        "fixture_id": "E6_EDITORIAL_DRILL_V1",
+        "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fps": 30,
+        "frame_count": 810,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-01/FRAME_HASHES_V1.jsonl",
+        "native_mp4_bytes": 1186767,
+        "native_mp4_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "native_mp4_sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-01/REVIEW_SAMPLES",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-01/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-01",
+        "selector": "tracking/tier-2",
+        "v5_row_identity_sha256": "7084a18676f3f4e727783fd3b0ed7f40fb4449772bf0e11412cd081efc02049c"
+      },
+      {
+        "d_only_request_sha256": "1352b6b97f1e95fd551f5b953e52e21cfc29dd94f2804f85c597fa91ea612f5f",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+        "fixture_id": "E6_EDITORIAL_DRILL_V1",
+        "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-02/FRAME_HASHES_V1.jsonl",
+        "native_mp4_bytes": 1303237,
+        "native_mp4_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "native_mp4_sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-02/REVIEW_SAMPLES",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-02/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-02",
+        "selector": "pursuit/tier-1",
+        "v5_row_identity_sha256": "73c7d6722867786f3485620ecef8f416cdd3bd473fcc04810415a6ad706601d9"
+      },
+      {
+        "d_only_request_sha256": "26c774ea4087f359cbf82307dfbb5822870b17fb38ec91bece890d34cf6dc8cf",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+        "fixture_id": "E6_EDITORIAL_DRILL_V1",
+        "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-03/FRAME_HASHES_V1.jsonl",
+        "native_mp4_bytes": 567777,
+        "native_mp4_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "native_mp4_sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-03/REVIEW_SAMPLES",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-03/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-03",
+        "selector": "saccade/tier-1",
+        "v5_row_identity_sha256": "2ad58f18eef9af2f54e7c5a76d83b524e8223212908ab519b983bc39b2444be5"
+      },
+      {
+        "d_only_request_sha256": "efa7a4e31c5a3fb2ebd061d4a5af290b74da0a6341c44946a4b55490f354fb87",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+        "fixture_id": "E6_EDITORIAL_DRILL_V1",
+        "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-04/FRAME_HASHES_V1.jsonl",
+        "native_mp4_bytes": 597310,
+        "native_mp4_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "native_mp4_sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-04/REVIEW_SAMPLES",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-04/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-04",
+        "selector": "peripheral_scan/tier-1",
+        "v5_row_identity_sha256": "acb2b47a7ef903ab39455694b31bece4e34cfb362607eae14022a8a2b2281926"
+      },
+      {
+        "d_only_request_sha256": "96c9854371524471eb6ed0daaf7a8340bb01fa94fc2e8d57a1274f2d8c10be7e",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+        "fixture_id": "E6_EDITORIAL_DRILL_V1",
+        "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fps": 30,
+        "frame_count": 810,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-05/FRAME_HASHES_V1.jsonl",
+        "native_mp4_bytes": 1294684,
+        "native_mp4_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "native_mp4_sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-05/REVIEW_SAMPLES",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-05/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-05",
+        "selector": "tracking/tier-5",
+        "v5_row_identity_sha256": "25e80303a5d48a75023d82628765069de730dfb694318962037bdb15a96595f9"
+      },
+      {
+        "d_only_request_sha256": "abc6a70af074aea91d40e64e96e5909f83353fc5df86791d2d54bd88a864e371",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+        "fixture_id": "E6_EDITORIAL_DRILL_V1",
+        "fixture_sha256": "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-06/FRAME_HASHES_V1.jsonl",
+        "native_mp4_bytes": 602821,
+        "native_mp4_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "native_mp4_sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-06/REVIEW_SAMPLES",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/DRILL/E6-DR-06/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-06",
+        "selector": "peripheral_scan/tier-5",
+        "v5_row_identity_sha256": "8b968df6c93b70e3a35551ab048d7b6f8714286f7f98282478d8cda3096b39ae"
+      }
+    ],
+    "total_frames": 4380
+  },
+  "explicit_non_authorizations": {
+    "E6_ACCEPTED": "0/18",
+    "FFmpeg": false,
+    "FFprobe": false,
+    "G5": false,
+    "Godot_now": false,
+    "QImage_now": false,
+    "audio_decode": false,
+    "audio_generation": false,
+    "audio_playback": false,
+    "dispatch": false,
+    "full_sequence_render_now": false,
+    "mux": false,
+    "pixel_composition_now": false,
+    "release": false,
+    "sample_PNG_now": false,
+    "video_encode": false
+  },
+  "failure_and_retry": {
+    "automatic_retry": false,
+    "failure_codes": [
+      "MATRIX_PIN_MISMATCH",
+      "SOURCE_HASH_MISMATCH",
+      "SOURCE_MANIFEST_MISMATCH",
+      "FRAME_COUNT_MISMATCH",
+      "FRAME_ORDER_OR_TIMEBASE_MISMATCH",
+      "FRAME_GEOMETRY_MISMATCH",
+      "AUDIO_SUBTITLE_OR_DATA_OUTPUT_MAPPED",
+      "AUDIO_DECODE_OR_PROCESSING_OBSERVED",
+      "FFMPEG_OPERATION_OUTSIDE_DRILL_G4_DECODE_ONLY",
+      "LOOP_TEXT_COLOR_UNRESOLVED",
+      "EDITORIAL_STYLE_UNRESOLVED",
+      "TEXT_CLIP_OR_OVERLAP",
+      "NATIVE_FRAME_PRESERVATION_FAILED",
+      "OUTPUT_PATH_ALREADY_EXISTS",
+      "FRAME_HASH_WRITE_OR_VERIFY_FAILURE",
+      "ROW_RECEIPT_HASH_FAILURE"
+    ],
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "output_overwrite": false,
+    "partial_row_disposition": "FAILED_OR_BLOCKED_NOT_ACCEPTED",
+    "preserve_partial_evidence": true,
+    "retry_rule": "A later attempt requires a new run ID, fresh exact output-root absence check, updated hash-bound manifest and a new one-shot G4 authorization.",
+    "row_acceptance_on_failure": "NONE",
+    "same_run_retry": "PROHIBITED"
+  },
+  "global_output": {
+    "audio_file_created": false,
+    "family_order": [
+      "CHALLENGE",
+      "LOOP",
+      "DRILL"
+    ],
+    "global_run_receipt": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/G4_RUN_RECEIPT_V1.json",
+    "mux_or_encode": false,
+    "preexisting_output": "FAIL_CLOSED_NO_OVERWRITE",
+    "root": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6",
+    "row_receipts": 18,
+    "same_run_retry": "PROHIBITED",
+    "top_level_rows": 18,
+    "video_file_created": false
+  },
+  "governance": {
+    "E6_ACCEPTED": "0/18",
+    "G4": "BLOCKED_PENDING_EXACT_HASH_APPROVAL_AND_FINAL_MANIFEST",
+    "G4_authorized": false,
+    "G5": "NOT_AUTHORIZED",
+    "G5_authorized": false,
+    "media_created": false,
+    "release_authority": "NONE"
+  },
+  "index_and_receipt_schemas": {
+    "frame_hash_record_required_fields": [
+      "schema",
+      "scenario_id",
+      "matrix_file_sha256",
+      "matrix_root_identity_sha256",
+      "row_identity_sha256",
+      "frame_index_zero_based",
+      "presentation_timestamp_100ns_or_null",
+      "phase_or_null",
+      "source_reference",
+      "source_file_sha256_or_manifest_entry_sha256",
+      "source_rgba8888_sha256",
+      "composed_rgba8888_sha256",
+      "review_sample_png_path_or_null"
+    ],
+    "frame_hashes_file": "FRAME_HASHES_V1.jsonl",
+    "global_receipt_file": "G4_RUN_RECEIPT_V1.json",
+    "global_receipt_required_fields": [
+      "schema",
+      "manifest_id",
+      "policy_sha256",
+      "output_contract_sha256",
+      "matrix_file_sha256",
+      "matrix_root_identity_sha256",
+      "top_level_rows",
+      "challenge_invocation_results",
+      "loop_row_receipts",
+      "drill_row_receipts",
+      "failure_policy",
+      "first_failure_or_null",
+      "G4_authorized",
+      "G5_authorized",
+      "E6_ACCEPTED",
+      "release_authority"
+    ],
+    "hashing_rule": "Every frame-hash JSONL is UTF-8, LF line endings, one canonical JSON object per frame in ascending frame_index, no BOM. SHA-256 covers exact file bytes. Every row receipt records the frame-hash file SHA-256 and the exact sample-PNG file SHA-256 values.",
+    "row_receipt_file": "ROW_RECEIPT_V1.json",
+    "row_receipt_required_fields": [
+      "schema",
+      "scenario_id",
+      "family",
+      "matrix_file_sha256",
+      "matrix_root_identity_sha256",
+      "row_identity_sha256",
+      "d_only_request_sha256",
+      "source_identity",
+      "timebase",
+      "expected_frame_count",
+      "processed_frame_count",
+      "frame_hashes_path",
+      "frame_hashes_sha256",
+      "review_samples",
+      "sample_count",
+      "compositor_source_pins",
+      "preservation_checks",
+      "error_count",
+      "row_disposition"
+    ]
+  },
+  "loop": {
+    "canonical_source": "LSEQ_DIRECT_CAPTURE/source_frames only",
+    "editorial": {
+      "call_to_action": "BOTTOM_BAND_FULL_SEQUENCE",
+      "colorimetry": "UNDECLARED_NO_INFERRED_TRANSFORM",
+      "composition_gate": "BLOCK_BEFORE_PIXEL_DRAW_UNTIL_EXACT_TEXT_COLOR_AND_STYLE_SOURCE_IS_HASH_PINNED_AND_APPROVED",
+      "ellipsis": false,
+      "language": "METADATA_ONLY",
+      "subtitle": "TOP_BAND_FULL_SEQUENCE",
+      "text_color": "UNDECLARED_NO_INFERENCE",
+      "title": "TOP_BAND_FULL_SEQUENCE",
+      "truncation": false,
+      "unknown_or_empty": "NOT_DRAWN; canonical values and hashes retained"
+    },
+    "excluded_as_input": [
+      "historical_mp4",
+      "composited_frames"
+    ],
+    "fps": 30,
+    "frame_mapping": "One output QImage for each source_frames entry in manifest order; zero-based contiguous index; no drop, duplicate, reorder or temporal resampling.",
+    "geometry": {
+      "bottom_band": {
+        "height": 192,
+        "width": 720,
+        "x": 0,
+        "y": 1088
+      },
+      "canvas": [
+        720,
+        1280
+      ],
+      "crop": false,
+      "source_fit": "UNIFORM_CONTAIN_QIMAGE_SMOOTH_TRANSFORMATION",
+      "source_viewport": {
+        "height": 896,
+        "width": 504,
+        "x": 108,
+        "y": 192
+      },
+      "stretch": false,
+      "temporal_resampling": false,
+      "top_band": {
+        "height": 192,
+        "width": 720,
+        "x": 0,
+        "y": 0
+      }
+    },
+    "outputs": {
+      "full_frame_hashes": "FRAME_HASHES_V1.jsonl",
+      "review_samples_directory": "REVIEW_SAMPLES",
+      "row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/{scenario_id}",
+      "row_receipt": "ROW_RECEIPT_V1.json"
+    },
+    "preservation": [
+      "C11-C source frames remain immutable.",
+      "Each source manifest and every source-frame file hash is carried into frame-level provenance.",
+      "The original source frame is not overwritten; all D composition is a derived in-memory QImage."
+    ],
+    "review_sample_rule": {
+      "filename": "FRAME_{frame_index:06d}.png",
+      "indices": "0, floor((frame_count-1)/2), frame_count-1",
+      "png_total": 18,
+      "samples_per_row": 3
+    },
+    "rows": 6,
+    "rows_detail": [
+      {
+        "canonical_input": "source_frames",
+        "d_only_request_sha256": "fa5888743bd2c235f5994cc1ee5eeba5e2a3a5dc738db983d697cc57a786fb35",
+        "fps": 30,
+        "frame_count": 660,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-01/FRAME_HASHES_V1.jsonl",
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-01/REVIEW_SAMPLES",
+        "row_identity_sha256": "0c631b95f2aef28367c22b40da784b29d00be8f2087797ea62dfe69c70124c00",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-01",
+        "selector": "radial_bloom",
+        "source_branch": "LSEQ_DIRECT_CAPTURE",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+        "source_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de"
+      },
+      {
+        "canonical_input": "source_frames",
+        "d_only_request_sha256": "93f715704378a4c81cbc72c488948f5587be39e3970392f5539c60c97bb7eea2",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-02/FRAME_HASHES_V1.jsonl",
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-02/REVIEW_SAMPLES",
+        "row_identity_sha256": "a8d01ba56734e47706bc436353017e4f19263f0da926c26d2829e6ccbf793e7b",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-02",
+        "selector": "harmonic_membrane",
+        "source_branch": "LSEQ_DIRECT_CAPTURE",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+        "source_manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f"
+      },
+      {
+        "canonical_input": "source_frames",
+        "d_only_request_sha256": "cb6dd7a657edecbb63129a5c3591202f1508bf9945fb74d2dd47ac97159b063f",
+        "fps": 30,
+        "frame_count": 660,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-03/FRAME_HASHES_V1.jsonl",
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-03/REVIEW_SAMPLES",
+        "row_identity_sha256": "74836c02f7e492ce3644a485a05d0eea5c6e828ff7ccd0d37b308938245901db",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-03",
+        "selector": "dipole_field",
+        "source_branch": "LSEQ_DIRECT_CAPTURE",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+        "source_manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb"
+      },
+      {
+        "canonical_input": "source_frames",
+        "d_only_request_sha256": "8f128f8c251f4395c6c8ab691ce9ad46384d9d6027755f6338e58f4eaaeaecb9",
+        "fps": 30,
+        "frame_count": 600,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-04/FRAME_HASHES_V1.jsonl",
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-04/REVIEW_SAMPLES",
+        "row_identity_sha256": "15c0e1a17c92d43e81a7299b1c8e1f8e29b85d25028f03c77b5b6c4335bfa111",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-04",
+        "selector": "swarm",
+        "source_branch": "LSEQ_DIRECT_CAPTURE",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+        "source_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b"
+      },
+      {
+        "canonical_input": "source_frames",
+        "d_only_request_sha256": "2871fdcea2070f7fd50017ed8c94b1a932aadf856484e8b74abf4686b76c8313",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-05/FRAME_HASHES_V1.jsonl",
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-05/REVIEW_SAMPLES",
+        "row_identity_sha256": "d8dddcdcf2aafb5786ec44ab5d72a49d8c7cb1ab6b6196a6fc939518c1c58c56",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-05",
+        "selector": "astrolabe",
+        "source_branch": "LSEQ_DIRECT_CAPTURE",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+        "source_manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541"
+      },
+      {
+        "canonical_input": "source_frames",
+        "d_only_request_sha256": "200a05979e24bb36fe012395a98df439d80b51ded005ef3696454a33c6e9f076",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-06/FRAME_HASHES_V1.jsonl",
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-06/REVIEW_SAMPLES",
+        "row_identity_sha256": "394b20625713e48ab57663c7a54c68df83a4bc695dcd7eefee03947688e02828",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-06",
+        "selector": "interference_plane",
+        "source_branch": "LSEQ_DIRECT_CAPTURE",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+        "source_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f"
+      }
+    ],
+    "total_frames": 3990
+  },
+  "purpose": "Versioned successor to the exact-hash-approved V1 output contract. All output cardinality, QImage, Loop, Drill phase, preservation, receipt and failure rules are inherited unchanged except the Drill G4 source-frame acquisition path: use the established FFmpeg CLI video-only decode-to-RGB24-stdout pipe and in-memory QImage flow. This is not video encoding or A/V delivery; G5 remains separate.",
+  "schema": "C11E-E6-SMOKE18-LOOP-DRILL-OUTPUT-CONTRACT-DRAFT-V2",
+  "schema_version": "2.0",
+  "source_contract_predecessor": {
+    "amendment_scope": "DRILL_G4_FRAME_ACQUISITION_ONLY",
+    "contract_id": "C11E_SMOKE18_LOOP_DRILL_OUTPUT_CONTRACT_DRAFT_V1_20261210",
+    "disposition": "APPROVED_PREDECESSOR_RETAINED_BYTE_FOR_BYTE",
+    "sha256": "c7e1644068d916a2bbf97ea6885eea50814abe9ff4b66fb834961887c9f869de"
+  },
+  "status": "DRAFT_FOR_EXACT_HASH_OPERATOR_APPROVAL_NOT_EXECUTION_AUTHORIZED"
+}

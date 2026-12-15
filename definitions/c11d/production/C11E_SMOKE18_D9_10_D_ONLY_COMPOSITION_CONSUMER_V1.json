@@ -1,0 +1,517 @@
+{
+  "schema": "C11E-SMOKE18-D9.10-D-ONLY-COMPOSITION-CONSUMER-CONTRACT-V1",
+  "schema_version": "1.0",
+  "contract_id": "C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1",
+  "status": "OPERATOR_APPROVED_D_ONLY_CONSUMER_MAPPING_PREPARATION_ONLY_NOT_RENDERER_INPUT",
+  "matrix": {
+    "file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "internal_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "selected_rows": 18,
+    "supported_families": [
+      "visual_loop",
+      "visual_drill"
+    ],
+    "supported_row_count": 12,
+    "row_hash_method": "SHA256_CANONICAL_JSON_SORTED_KEYS_EXCLUDING_ROW_IDENTITY_SHA256"
+  },
+  "operator_approval": {
+    "approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "matrix_v5_file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "scope": {
+      "families": [
+        "visual_loop",
+        "visual_drill"
+      ],
+      "rows": 12,
+      "decision": "APPROVE_D_ONLY_COMPOSITION_CONTRACT_AND_EDITORIAL_OWNERSHIP_MAPPING",
+      "implementation_scope": "D9.10_VERSIONED_SMOKE18_CONSUMER_ONLY"
+    },
+    "mapping": {
+      "visual_loop": {
+        "title": {
+          "target": "TOP_EDITORIAL_BAND",
+          "window": "FULL_SEQUENCE"
+        },
+        "subtitle": {
+          "target": "TOP_EDITORIAL_BAND",
+          "window": "FULL_SEQUENCE"
+        },
+        "call_to_action": {
+          "target": "BOTTOM_EDITORIAL_BAND",
+          "window": "FULL_SEQUENCE"
+        }
+      },
+      "visual_drill": {
+        "PRE_ROLL": {
+          "title": "REPLACE_RESERVED_NATIVE_FAMILY_TITLE_SLOT_ONLY",
+          "subtitle": "NO_D",
+          "call_to_action": "NO_D"
+        },
+        "GAME": {
+          "title": "TOP_EDITORIAL_BAND",
+          "subtitle": "TOP_EDITORIAL_BAND",
+          "call_to_action": "BOTTOM_EDITORIAL_BAND"
+        },
+        "END_CTA": {
+          "title": "NATIVE_FULL_FRAME_INTACT",
+          "subtitle": "NATIVE_FULL_FRAME_INTACT",
+          "call_to_action": "NATIVE_FULL_FRAME_INTACT"
+        },
+        "DONE": "NO_FRAME"
+      }
+    },
+    "mandatory_rules": [
+      "UNKNOWN_AND_EMPTY_VALUES_ARE_NOT_VISIBLE",
+      "LANGUAGE_IS_METADATA_ONLY",
+      "CANONICAL_EDITORIAL_VALUES_AND_SHA256_PROVENANCE_ARE_PRESERVED",
+      "NO_NATIVE_C11C_CONTENT_REMOVAL_OR_REPLACEMENT_EXCEPT_RESERVED_PRE_ROLL_TITLE_SLOT",
+      "DRILL_END_CTA_FULL_NATIVE_FRAME_PASSTHROUGH",
+      "LOOP_COLOR_UNDECLARED_NO_INFERENCE",
+      "DRILL_STYLE_AND_PALETTE_ONLY_FROM_R6_CONTRACTS",
+      "SOURCE_FRAMES_AND_NATIVE_MEDIA_IDENTITIES_PRESERVED"
+    ],
+    "explicit_non_authorizations": {
+      "qimage": false,
+      "pixel_drawing": false,
+      "image_generation": false,
+      "godot": false,
+      "renderer_activation": false,
+      "g4": false,
+      "g5": false,
+      "audio_generation": false,
+      "mux": false,
+      "ffmpeg": false,
+      "ffprobe": false,
+      "dispatch": false,
+      "release": false
+    }
+  },
+  "operator_approval_sha256": "ccd5bf71d23e851021a70edad3b0014a16aa7db517cf1fed6152632c675c5e29",
+  "d910_integration": {
+    "upstream_bridge_contract": "C11-D-D9.10-EDITORIAL-RENDER-BRIDGE-CONTRACT-V1",
+    "upstream_adapter_contract": "C11-D-D9.10-RENDER-ADAPTER-BOUNDARY-CONTRACT-V1",
+    "consumed_preview_schema": "C11-D-D9-RENDERER-CANDIDATE-BINDING-PREVIEW-V1",
+    "consumed_logical_composition_schema": "C11-D-D9-LOGICAL-COMPOSITION-PLAN-V1",
+    "d910_legacy_destination_as_emitted": "FUTURE_D_RENDERER_BINDER_NOT_DEFINED",
+    "smoke18_destination_resolution": "C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1",
+    "resolution_mode": "VERSIONED_SMOKE18_D_ONLY_SEMANTIC_CONSUMER_EXTENSION; LEGACY_D910_V1_UNCHANGED"
+  },
+  "source_pins": [
+    {
+      "path": "tools/c11d/d9/universal_producer.py",
+      "bytes": 19692,
+      "sha256": "9ad2adbf54946f2225ae2ed36b88abfc5717387f2ff03bbed684aa8bd32d87d1"
+    },
+    {
+      "path": "tools/c11d/d9/universal_editorial_model.py",
+      "bytes": 27585,
+      "sha256": "dac95fb698b52f96432a517d8ec3196a397e5e6bd3c025300350dd55ddce3afd"
+    },
+    {
+      "path": "tools/c11d/d9/editorial_render_bridge.py",
+      "bytes": 10868,
+      "sha256": "fe9d40052b0f4ff6f1c862c010ae7b3b13070b6ce935be6d62f9dcaec63a644a"
+    },
+    {
+      "path": "tools/c11d/d9/d_render_adapter.py",
+      "bytes": 15051,
+      "sha256": "222742677cd498368429a3ec0dcdd922c44197bb5ada3638081138fb77c31bf1"
+    },
+    {
+      "path": "tools/c11d/d9/d_renderer_candidate.py",
+      "bytes": 20762,
+      "sha256": "b5f2239760bf00ae1ea4112ee3fc817f0e3f57ac8743692ac45af0e9aca3f59d"
+    },
+    {
+      "path": "tools/c11d/d9/d_renderer_logical_composition.py",
+      "bytes": 22030,
+      "sha256": "f3851b9566d82136f3750571e97ef79f1e4006f903b9f96265c432e06cb630ad"
+    },
+    {
+      "path": "tools/c11d/d9/d_renderer_loop_drill_editorial_field_windows.py",
+      "bytes": 25357,
+      "sha256": "8d4cd93c2a8d08eea764f2523f2c3576e00b5e1006e925393acad75afdd38356"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+      "bytes": 79200,
+      "sha256": "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8"
+    },
+    {
+      "path": "definitions/c11d/production/C11D_EDITORIAL_RENDER_BRIDGE_D9_10_V1.json",
+      "bytes": 4990,
+      "sha256": "5726310b48e9a85540d48b1e78784571ba04c3f900a5c09add35b49ce5575504"
+    },
+    {
+      "path": "definitions/c11d/production/C11D_RENDER_ADAPTER_BOUNDARY_D9_10_V1.json",
+      "bytes": 3497,
+      "sha256": "bcc9e96cb1acf3ce6c06b5f9ca894a9721aef2d5caeca4f5e4392baf5f4fb63d"
+    },
+    {
+      "path": "definitions/c11d/production/D_RENDERER_CANDIDATE_BINDING_PREVIEW_V1.json",
+      "bytes": 4224,
+      "sha256": "61e74eb501483b7a6445f536eac8d2290426359a1ce144a266d4946cdb7f5cc8"
+    },
+    {
+      "path": "definitions/c11d/production/D_RENDERER_CANDIDATE_LOGICAL_COMPOSITION_V1.json",
+      "bytes": 5473,
+      "sha256": "f8a6d83014c329067584decc322c5d6b24be93d5372b2526c67749f3f993cf7e"
+    },
+    {
+      "path": "definitions/c11d/production/D_RENDERER_CANDIDATE_LOGICAL_COMPOSITION_SCHEMA_V1.json",
+      "bytes": 7216,
+      "sha256": "101bdf4234fbbafa7f591439800f8985839ad60ed554dd03481a769590648657"
+    },
+    {
+      "path": "definitions/c11d/production/D_RENDERER_LOOP_DRILL_EDITORIAL_FIELD_WINDOW_PROPOSAL_V1.json",
+      "bytes": 8376,
+      "sha256": "609a4d183aac07c2cbe1abaf41444160fdd137217faffbead3aef618320d57dc"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_E4B_LOOP_EDITORIAL_COMPOSITION_PROPOSAL_V1.json",
+      "bytes": 5528,
+      "sha256": "9e206704665ea85226ecc10854be9f679c32fe9ed7efb690a829f6e8456d43da"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_E4C_DRILL_EDITORIAL_COMPOSITION_PROPOSAL_V2.json",
+      "bytes": 6105,
+      "sha256": "700447531e299be44d119c52caa44ee797ec00fbad6a0d7a08ad5bbeff82b5e2"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_E4C_DRILL_EDITORIAL_ROLE_STYLE_AMENDMENT_R1_20261114.json",
+      "bytes": 4597,
+      "sha256": "9d1a47ff9752e5fb60d8c4c474c47033b82f8f2c095ab6e28e43143a9ff92fd2"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_E4C_DRILL_EDITORIAL_FAMILY_TITLE_AMENDMENT_R1_20261114.json",
+      "bytes": 2758,
+      "sha256": "1d0d5393368ca1e1ecb867059314e28463205fffc81e8af902909896e0ac7331"
+    },
+    {
+      "path": "definitions/c11d/personalization/C11D_UNIVERSAL_EDITORIAL_MODEL_V1.json",
+      "bytes": 12932,
+      "sha256": "dabb458fc2215156ddb5ebea7e8ebec811098886ce2858733ba9fb13f6075ccb"
+    },
+    {
+      "path": "core/presentation/PresentationProfile.gd",
+      "bytes": 8837,
+      "sha256": "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+    },
+    {
+      "path": "core/presentation/C11CVisualEditorialLayer.gd",
+      "bytes": 19047,
+      "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+    },
+    {
+      "path": "core/presentation/C11CVisualTypography.gd",
+      "bytes": 2211,
+      "sha256": "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+    },
+    {
+      "path": "tools/prototypes/c11c_common/C11CDrillPaletteBank.gd",
+      "bytes": 27201,
+      "sha256": "757786a6bcc4e819fd43c1c41ea29e8b00dbe3b3f2f5c72fa19776a368b3c8ec"
+    },
+    {
+      "path": "assets/fonts/Inter-Bold.otf",
+      "bytes": 631880,
+      "sha256": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d"
+    },
+    {
+      "path": "assets/fonts/NotoSansMono-Regular.ttf",
+      "bytes": 510612,
+      "sha256": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+    }
+  ],
+  "editorial_projection": {
+    "canonical_fields": [
+      "title",
+      "subtitle",
+      "call_to_action",
+      "language"
+    ],
+    "visible_fields": [
+      "title",
+      "subtitle",
+      "call_to_action"
+    ],
+    "metadata_only_fields": [
+      "language"
+    ],
+    "suppress_values": [
+      "",
+      "UNKNOWN"
+    ],
+    "suppress_comparison": "TRIMMED_CASEFOLD_EQUAL",
+    "source_values_and_hashes": "PRESERVE_CANONICAL_D9_9_PREVIEW_VALUES_EXACTLY",
+    "line_break_policy": "D_OWNED_LAYOUT_ONLY_SOURCE_STRING_AND_HASH_UNCHANGED",
+    "overflow_policy": "NO_TRUNCATION_NO_ELLIPSIS_FAIL_CLOSED"
+  },
+  "layout": {
+    "visual_loop": {
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1280,
+        "aspect_ratio": "9:16"
+      },
+      "source_viewport": {
+        "x": 108,
+        "y": 192,
+        "width": 504,
+        "height": 896
+      },
+      "top_band": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 192
+      },
+      "bottom_band": {
+        "x": 0,
+        "y": 1088,
+        "width": 720,
+        "height": 192
+      },
+      "source_transform": "UNIFORM_CONTAIN_QIMAGE_SMOOTH_TRANSFORMATION",
+      "scale": 0.7,
+      "crop": false,
+      "stretch": false,
+      "frame_order": "IDENTITY",
+      "temporal_resampling": false,
+      "text_slots": {
+        "title": {
+          "x": 36,
+          "y": 0,
+          "width": 648,
+          "height": 92,
+          "font": "Inter-Bold",
+          "font_size_px": 15,
+          "line_height_px": 19,
+          "max_lines": 4,
+          "max_chars_per_line_conservative": 41
+        },
+        "subtitle": {
+          "x": 36,
+          "y": 100,
+          "width": 648,
+          "height": 92,
+          "font": "Inter-Bold",
+          "font_size_px": 15,
+          "line_height_px": 19,
+          "max_lines": 4,
+          "max_chars_per_line_conservative": 41
+        },
+        "call_to_action": {
+          "x": 36,
+          "y": 1151,
+          "width": 648,
+          "height": 66,
+          "font": "NotoSansMono-Regular",
+          "font_size_px": 15,
+          "line_height_px": 22,
+          "max_lines": 3,
+          "max_chars_per_line_conservative": 71
+        }
+      },
+      "font_pins": {
+        "assets/fonts/Inter-Bold.otf": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d",
+        "assets/fonts/NotoSansMono-Regular.ttf": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+      },
+      "text_color": "UNDECLARED",
+      "native_c11c_source": "FULL_SOURCE_FRAME_PRESERVED_IN_504x896_VIEWPORT"
+    },
+    "visual_drill": {
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1280,
+        "aspect_ratio": "9:16"
+      },
+      "header_band": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 192
+      },
+      "body_band": {
+        "x": 0,
+        "y": 192,
+        "width": 720,
+        "height": 896
+      },
+      "footer_band": {
+        "x": 0,
+        "y": 1088,
+        "width": 720,
+        "height": 192
+      },
+      "source_frame_policy": "FULL_NATIVE_FRAME_PRESERVED; D_OVERLAY_ADDITIVE_ONLY_EXCEPT_RESERVED_PRE_ROLL_TITLE_SLOT",
+      "pre_roll_title_reserved_mask": {
+        "x": 184,
+        "y": 64,
+        "width": 352,
+        "height": 102
+      },
+      "game_title": {
+        "x": 36,
+        "y": 63,
+        "width": 648,
+        "height": 104,
+        "font": "Inter-Bold",
+        "font_size_px": 22,
+        "line_height_px": 29,
+        "color_rgb": [
+          235,
+          215,
+          161
+        ],
+        "alignment": "CENTER",
+        "outline_width_px": 0
+      },
+      "game_subtitle": {
+        "x": 36,
+        "y": 163,
+        "width": 648,
+        "height": 29,
+        "font": "Inter-Bold",
+        "font_size_px": 22,
+        "line_height_px": 29,
+        "color_role": "palette.text_secondary",
+        "alignment": "CENTER",
+        "vertical_alignment": "BOTTOM",
+        "outline_width_px": 1,
+        "outline_color_rgb": [
+          0,
+          0,
+          0
+        ],
+        "outline_alpha": 0.72
+      },
+      "game_call_to_action": {
+        "x": 36,
+        "y": 1151,
+        "width": 648,
+        "height": 66,
+        "font": "NotoSansMono-Regular",
+        "font_size_px": 16,
+        "line_height_px": 22,
+        "color_role": "palette.text_data",
+        "alignment": "CENTER",
+        "vertical_alignment": "TOP",
+        "outline_width_px": 1,
+        "outline_color_rgb": [
+          0,
+          0,
+          0
+        ],
+        "outline_alpha": 0.78
+      },
+      "palette_resolution": {
+        "source": "UNMODIFIED_NATIVE_GAME_FRAME",
+        "method": "NEAREST_C11C_FAMILY_PALETTE_BACKGROUND_FROM_NATIVE_GAME_BODY_EDGE_MEDIAN",
+        "sample_x": [
+          8,
+          16,
+          704,
+          712
+        ],
+        "sample_y": [
+          205,
+          300,
+          500,
+          700,
+          900,
+          1000,
+          1080
+        ],
+        "maximum_channel_delta": 8,
+        "minimum_nearest_neighbor_separation": 1,
+        "match_policy": "UNIQUE_NEAREST_PALETTE_WITH_MINIMUM_SEPARATION_OR_FAIL_CLOSED",
+        "subtitle_role": "text_secondary",
+        "cta_role": "text_data",
+        "readback_state": "NOT_RUN_BY_THIS_CONSUMER; REQUIRED_IN_AUTHORIZED_VISUAL_STAGE"
+      },
+      "native_content_policy": {
+        "PRE_ROLL": "FULL_NATIVE_FRAME_PRESERVED_EXCEPT_RESERVED_TITLE_MASK_WHEN_D_TITLE_VISIBLE",
+        "GAME": "FULL_NATIVE_FRAME_PRESERVED; D_TEXT_IS_ADDITIVE; NO_NATIVE_HEADER_FOOTER_CROP_OR_MASK",
+        "END_CTA": "FULL_NATIVE_FRAME_PASSTHROUGH_NO_D_OVERLAY",
+        "DONE": "NO_FRAME"
+      },
+      "overlap_clearance": "NOT_VERIFIED_NO_PIXEL_READ; MUST_FAIL_CLOSED_IF_D_OVERLAY_OCCLUDES_NATIVE_C11C_CONTENT",
+      "font_pins": {
+        "assets/fonts/Inter-Bold.otf": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d",
+        "assets/fonts/NotoSansMono-Regular.ttf": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+      }
+    }
+  },
+  "field_window_projection": {
+    "interval_convention": "ZERO_BASED_HALF_OPEN",
+    "visual_loop": {
+      "title": [
+        0,
+        "total_frames"
+      ],
+      "subtitle": [
+        0,
+        "total_frames"
+      ],
+      "call_to_action": [
+        0,
+        "total_frames"
+      ]
+    },
+    "visual_drill": {
+      "title": [
+        {
+          "phase": "PRE_ROLL",
+          "start": 0,
+          "end": "PRE_ROLL"
+        },
+        {
+          "phase": "GAME",
+          "start": "PRE_ROLL",
+          "end": "PRE_ROLL_PLUS_GAME"
+        }
+      ],
+      "subtitle": [
+        {
+          "phase": "GAME",
+          "start": "PRE_ROLL",
+          "end": "PRE_ROLL_PLUS_GAME"
+        }
+      ],
+      "call_to_action": [
+        {
+          "phase": "GAME",
+          "start": "PRE_ROLL",
+          "end": "PRE_ROLL_PLUS_GAME"
+        }
+      ],
+      "END_CTA": "NO_D_FIELDS"
+    }
+  },
+  "required_locks": {
+    "renderer_input_emitted": false,
+    "renderer_dispatch_invoked": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "qimage_invoked": false,
+    "pixel_read_or_draw": false,
+    "godot_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_decode_or_generation": false,
+    "mux_invoked": false,
+    "dispatch_invoked": false,
+    "media_output_created": false,
+    "c11c_source_mutation": false,
+    "d4_8": "BLOCKED",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  }
+}
