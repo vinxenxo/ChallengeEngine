@@ -1,0 +1,96 @@
+{
+  "activation_boundary": {
+    "ffmpeg_invoked": false,
+    "godot_invoked": false,
+    "media_created": false,
+    "one_shot_execution_active": false,
+    "p14_approval_received": true,
+    "qimage_invoked": false,
+    "reason": "The P12 manifest is explicitly DRAFT / NOT EXECUTION READY. The exact production D-only payload required by Output Contract V2 is absent; the G4 run manifest cannot be finalized or hash-bound without it. This receipt records the operator approval and preserves its scope; it is not an executable token.",
+    "runtime_authorization_files_created": false
+  },
+  "allowed_visual_operations": {
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decode": true,
+    "godot_windowed_challenge_invocations_only": 18,
+    "qimage_in_memory_loop_and_drill_composition": true
+  },
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261215",
+  "governance": {
+    "e6_accepted": "0/18",
+    "g4": "BLOCKED_D_ONLY_PRODUCTION_PAYLOAD_AND_FINAL_MANIFEST_BINDING",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "manifest_binding": {
+    "binding_state": "PENDING_FINAL_EXECUTION_READY_MANIFEST_HASH",
+    "final_g4_manifest_path": null,
+    "final_g4_manifest_sha256": null,
+    "p12_draft_manifest_path": "manifests/C11E_SMOKE18_G4_VISUAL_EXECUTION_MANIFEST_V2_DRAFT_20261214.json",
+    "p12_draft_manifest_sha256": "d914fa3e24938fe5a60d020ed22e7a7417abc859e9d079bcb5f2f990caaa3f83"
+  },
+  "missing_exact_production_input": {
+    "bytes": 147194,
+    "path": "C11E_SMOKE18_DONLY_COMPOSITION_REQUESTS_V2.json",
+    "policy": "Do not reconstruct, substitute D9.10 V1 or use TEST-origin request objects.",
+    "sha256": "7935931efe4d64eb420ba401c0733887e4a2234d3ec9235904b086f1fd42e440"
+  },
+  "music_and_editorial_preservation": {
+    "drill_existing_music_a_b_c_identity_preserved": true,
+    "existing_wav_files_byte_identity_must_be_preserved": true,
+    "loop_editorial_mapping": "P08_APPROVED_EXACT_RECORD_HASH_3591AF634204A05E463A3E78863814022823E75E716FC26202CD107AA6B82F52",
+    "loop_existing_music_a_b_identity_preserved": true,
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d"
+  },
+  "operator_approval": {
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "no_reapproval_required_for_identical_scope_after_final_manifest_binding": true,
+    "one_shot_g4_approval_received": true,
+    "received_utc": "2026-12-15T19:28:45Z",
+    "statement": "Tienes autorización para las 18 vinculaciones P13 y autorización ya para one-shot P14"
+  },
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encoding": true,
+    "wav_mutation": true
+  },
+  "schema": "C11E-SMOKE18-G4-ONE-SHOT-OPERATOR-APPROVAL-RECEIPT-V1",
+  "schema_version": "1.0",
+  "scope": {
+    "automatic_retries": false,
+    "challenge_expected_native_composed_sample_pairs": 117,
+    "challenge_expected_pngs": 234,
+    "challenge_expected_processes": 18,
+    "challenge_nested_invocations": 18,
+    "challenge_timeout_operator_approved": true,
+    "challenge_timeout_seconds_per_process": 180,
+    "drill_expected_frame_compositions": 4380,
+    "drill_expected_review_pngs": 54,
+    "execution_order": [
+      "CHALLENGE",
+      "LOOP",
+      "DRILL"
+    ],
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "families": {
+      "challenge": 6,
+      "visual_drill": 6,
+      "visual_loop": 6
+    },
+    "loop_expected_frame_compositions": 3990,
+    "loop_expected_review_pngs": 18,
+    "max_concurrency": 1,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "top_level_rows": 18
+  },
+  "status": "OPERATOR_APPROVAL_RECEIVED_FINAL_MANIFEST_BINDING_PENDING"
+}

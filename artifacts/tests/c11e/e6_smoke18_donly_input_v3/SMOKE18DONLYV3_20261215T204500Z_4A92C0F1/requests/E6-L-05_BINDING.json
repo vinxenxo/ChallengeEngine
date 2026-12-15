@@ -1,0 +1,388 @@
+{
+  "schema": "C11E-SMOKE18-D9.10-D-ONLY-COMPOSITION-BINDING-V1",
+  "schema_version": "1.0",
+  "status": "PREPARATION_ONLY_D_ONLY_COMPOSITION_BINDING_NOT_RENDERER_INPUT",
+  "destination_contract": "C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1",
+  "consumer_contract_identity": {
+    "sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+    "operator_approval_sha256": "ccd5bf71d23e851021a70edad3b0014a16aa7db517cf1fed6152632c675c5e29"
+  },
+  "identity": {
+    "matrix_file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "matrix_internal_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "scenario_id": "E6-L-05",
+    "row_identity_sha256": "d8dddcdcf2aafb5786ec44ab5d72a49d8c7cb1ab6b6196a6fc939518c1c58c56"
+  },
+  "content_identity": {
+    "content_type": "visual_loops",
+    "family_id": "c11c_sacred_symmetry_v1",
+    "subtype_id": "astrolabe",
+    "variant_id": null,
+    "variant_scope_id": "visual-loop:c11c_sacred_symmetry_v1/astrolabe",
+    "difficulty_tier": null
+  },
+  "timebase": {
+    "fps": 30,
+    "total_frames": 690,
+    "phase_frames": null,
+    "interval_convention": "ZERO_BASED_HALF_OPEN",
+    "field_windows": {
+      "title": [
+        {
+          "phase": "FULL_LOOP_SEQUENCE",
+          "start_frame": 0,
+          "end_frame": 690
+        }
+      ],
+      "subtitle": [
+        {
+          "phase": "FULL_LOOP_SEQUENCE",
+          "start_frame": 0,
+          "end_frame": 690
+        }
+      ],
+      "call_to_action": [
+        {
+          "phase": "FULL_LOOP_SEQUENCE",
+          "start_frame": 0,
+          "end_frame": 690
+        }
+      ]
+    }
+  },
+  "source_binding": {
+    "source_kind": "LSEQ_SOURCE_FRAMES_MANIFEST",
+    "branch": "LSEQ_DIRECT_CAPTURE",
+    "canonical_D_input": "source_frames",
+    "manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+    "manifest_bytes": 257040,
+    "manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+    "frame_count": 690,
+    "source_dimensions": {
+      "width": 720,
+      "height": 1280,
+      "color_type": "RGBA"
+    },
+    "png_header_checks_previously_passed": 690,
+    "historical_mp4_role": "REFERENCE_ONLY_NOT_SOURCE",
+    "composited_frames_role": "REFERENCE_ONLY_NOT_SOURCE",
+    "source_manifest_rehashed_by_this_call": true,
+    "png_payloads_read_or_decoded_by_this_call": false
+  },
+  "canvas_target": {
+    "delivery_profile_requested_id": "REVIEW_720",
+    "delivery_profile_resolved_id": "REVIEW_720",
+    "width": 720,
+    "height": 1280,
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "pixel_format": "yuv420p",
+    "canvas_semantics": "DELIVERY_TARGET_ONLY_NOT_CAPTURE_OR_RENDER_AUTHORIZATION"
+  },
+  "family_layout": {
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 720,
+      "height": 1280,
+      "aspect_ratio": "9:16"
+    },
+    "source_viewport": {
+      "x": 108,
+      "y": 192,
+      "width": 504,
+      "height": 896
+    },
+    "top_band": {
+      "x": 0,
+      "y": 0,
+      "width": 720,
+      "height": 192
+    },
+    "bottom_band": {
+      "x": 0,
+      "y": 1088,
+      "width": 720,
+      "height": 192
+    },
+    "source_transform": "UNIFORM_CONTAIN_QIMAGE_SMOOTH_TRANSFORMATION",
+    "scale": 0.7,
+    "crop": false,
+    "stretch": false,
+    "frame_order": "IDENTITY",
+    "temporal_resampling": false,
+    "text_slots": {
+      "title": {
+        "x": 36,
+        "y": 0,
+        "width": 648,
+        "height": 92,
+        "font": "Inter-Bold",
+        "font_size_px": 15,
+        "line_height_px": 19,
+        "max_lines": 4,
+        "max_chars_per_line_conservative": 41
+      },
+      "subtitle": {
+        "x": 36,
+        "y": 100,
+        "width": 648,
+        "height": 92,
+        "font": "Inter-Bold",
+        "font_size_px": 15,
+        "line_height_px": 19,
+        "max_lines": 4,
+        "max_chars_per_line_conservative": 41
+      },
+      "call_to_action": {
+        "x": 36,
+        "y": 1151,
+        "width": 648,
+        "height": 66,
+        "font": "NotoSansMono-Regular",
+        "font_size_px": 15,
+        "line_height_px": 22,
+        "max_lines": 3,
+        "max_chars_per_line_conservative": 71
+      }
+    },
+    "font_pins": {
+      "assets/fonts/Inter-Bold.otf": "9fc6261e817d0b1b2bf1953d8799bb1c837d11aeebbf83ae352e7b4d6de6425d",
+      "assets/fonts/NotoSansMono-Regular.ttf": "6b692c4b6d15ccf59f1c1fe8d11cb8a92f51960f3e9f1f523781755a3af7e29f"
+    },
+    "text_color": "UNDECLARED",
+    "native_c11c_source": "FULL_SOURCE_FRAME_PRESERVED_IN_504x896_VIEWPORT"
+  },
+  "native_content_policy": {
+    "FULL_LOOP_SEQUENCE": "COMPLETE_LSEQ_SOURCE_FRAME_PRESERVED_IN_504x896_VIEWPORT; D_FIELDS_ONLY_IN_OUTER_BANDS",
+    "source_frame_order": "IDENTITY",
+    "source_frame_count_mutation": false,
+    "crop": false,
+    "stretch": false,
+    "temporal_resampling": false
+  },
+  "editorial": {
+    "canonical_provenance": {
+      "title": {
+        "value": "E6 · BUCLE EN PRUEBA",
+        "sha256_utf8": "49ecca14aa121d96d14842a54e0e820179c0b2a19256af96bc0a1ec6628b12d5",
+        "role": "EDITORIAL_SOURCE"
+      },
+      "subtitle": {
+        "value": "SECUENCIA VISUAL EN PRUEBA",
+        "sha256_utf8": "46db5aaa792d322d197e9c4a229ee1c20e7119c34c43131338e8dd011e69127c",
+        "role": "EDITORIAL_SOURCE"
+      },
+      "call_to_action": {
+        "value": "REPETIR BUCLE",
+        "sha256_utf8": "49a1a31e06bae042ebb1df43db30d59aaaff15f7f88d1f9040131461bb498e43",
+        "role": "EDITORIAL_SOURCE"
+      },
+      "language": {
+        "value": "es",
+        "sha256_utf8": "14ba00619711fab581c110c61f07619a6df0d8c35da91f7ce7c4436d3c3531b5",
+        "role": "METADATA_ONLY"
+      }
+    },
+    "visible_elements": [
+      {
+        "field_id": "title",
+        "text_value": "E6 · BUCLE EN PRUEBA",
+        "text_sha256": "49ecca14aa121d96d14842a54e0e820179c0b2a19256af96bc0a1ec6628b12d5",
+        "source_logical_element_id": "editorial.title",
+        "placements": [
+          {
+            "phase": "FULL_LOOP_SEQUENCE",
+            "start_frame": 0,
+            "end_frame": 690,
+            "target_region": "TOP_EDITORIAL_BAND",
+            "target_slot": "loop.title",
+            "rect": {
+              "x": 36,
+              "y": 0,
+              "width": 648,
+              "height": 92
+            },
+            "style": {
+              "font": "Inter-Bold",
+              "font_size_px": 15,
+              "line_height_px": 19,
+              "max_lines": 4,
+              "max_chars_per_line_conservative": 41
+            },
+            "source_frame_overlap": false
+          }
+        ],
+        "truncation": false,
+        "ellipsis": false,
+        "canonical_source_preserved": true
+      },
+      {
+        "field_id": "subtitle",
+        "text_value": "SECUENCIA VISUAL EN PRUEBA",
+        "text_sha256": "46db5aaa792d322d197e9c4a229ee1c20e7119c34c43131338e8dd011e69127c",
+        "source_logical_element_id": "editorial.subtitle",
+        "placements": [
+          {
+            "phase": "FULL_LOOP_SEQUENCE",
+            "start_frame": 0,
+            "end_frame": 690,
+            "target_region": "TOP_EDITORIAL_BAND",
+            "target_slot": "loop.subtitle",
+            "rect": {
+              "x": 36,
+              "y": 100,
+              "width": 648,
+              "height": 92
+            },
+            "style": {
+              "font": "Inter-Bold",
+              "font_size_px": 15,
+              "line_height_px": 19,
+              "max_lines": 4,
+              "max_chars_per_line_conservative": 41
+            },
+            "source_frame_overlap": false
+          }
+        ],
+        "truncation": false,
+        "ellipsis": false,
+        "canonical_source_preserved": true
+      },
+      {
+        "field_id": "call_to_action",
+        "text_value": "REPETIR BUCLE",
+        "text_sha256": "49a1a31e06bae042ebb1df43db30d59aaaff15f7f88d1f9040131461bb498e43",
+        "source_logical_element_id": "editorial.call_to_action",
+        "placements": [
+          {
+            "phase": "FULL_LOOP_SEQUENCE",
+            "start_frame": 0,
+            "end_frame": 690,
+            "target_region": "BOTTOM_EDITORIAL_BAND",
+            "target_slot": "loop.call_to_action",
+            "rect": {
+              "x": 36,
+              "y": 1151,
+              "width": 648,
+              "height": 66
+            },
+            "style": {
+              "font": "NotoSansMono-Regular",
+              "font_size_px": 15,
+              "line_height_px": 22,
+              "max_lines": 3,
+              "max_chars_per_line_conservative": 71
+            },
+            "source_frame_overlap": false
+          }
+        ],
+        "truncation": false,
+        "ellipsis": false,
+        "canonical_source_preserved": true
+      }
+    ],
+    "suppressed_fields": [],
+    "language": {
+      "value": "es",
+      "sha256_utf8": "14ba00619711fab581c110c61f07619a6df0d8c35da91f7ce7c4436d3c3531b5",
+      "visibility": "METADATA_ONLY"
+    },
+    "visibility_authority": "EXPLICIT_OPERATOR_APPROVAL_D_ONLY_SCOPE"
+  },
+  "music_identity_metadata": {
+    "profile_id": "ORBITAL_RITUAL",
+    "music_seed": 500011,
+    "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+    "existing_ab_pair_sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+    "existing_a_sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+    "existing_b_sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+    "source_identity_status": "PASS_A_B_IDENTICAL",
+    "source_identity_evidence_run_id": "LOOPMUSICAUDITV3_20261208T221933Z_4E3BE4B4",
+    "processing_in_this_call": false
+  },
+  "upstream_lineage": {
+    "canonical_request_hash": "beb63f0da8f3065a13a00731d4e6254fb456218b8a9d9472c621d2d0d4b7012b",
+    "canonical_editorial_hash": "da31e753fa3f8d217667d9109362fb531538271a21b6a1caa1e433d816daba27",
+    "canonical_plan_hash": "81e93354b618fb2fbcfbb93e41b26ca2583ec9a740835822bdaf5d1f66e5a989",
+    "d910_bridge_record_hash": "2e7ed8164fbd9f09364a72e908035b81c906910f04c482ec004a603a520b8439",
+    "d910_adapter_envelope_hash": "096af556e9abc24d103b43b6a9727be2d66f7c21609d74374c992e469a4f6f28",
+    "binding_preview_sha256": "2445eea57e48b3b8fe795c37ec9c59651aa1675ea672d9198a730869dc1e5739",
+    "logical_composition_sha256": "dbeb444c335f8988a18acd75d7eb46428eabf847305b7ef810af5d8e13899db0",
+    "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+    "d911_projection": {
+      "source_policy_state": "PROPOSED_NOT_APPROVED",
+      "source_windows": [
+        {
+          "field_id": "title",
+          "target_region": "HEADER",
+          "start_frame": 0,
+          "end_frame": 690,
+          "frame_count": 690,
+          "state": "PROPOSED_VISIBLE_WINDOW",
+          "source_text": "E6 · BUCLE EN PRUEBA"
+        },
+        {
+          "field_id": "subtitle",
+          "target_region": "HEADER",
+          "start_frame": 0,
+          "end_frame": 690,
+          "frame_count": 690,
+          "state": "PROPOSED_VISIBLE_WINDOW",
+          "source_text": "SECUENCIA VISUAL EN PRUEBA"
+        },
+        {
+          "field_id": "call_to_action",
+          "target_region": "FOOTER",
+          "start_frame": 0,
+          "end_frame": 690,
+          "frame_count": 690,
+          "state": "PROPOSED_VISIBLE_WINDOW",
+          "source_text": "REPETIR BUCLE"
+        }
+      ],
+      "interval_convention": "ZERO_BASED_HALF_OPEN",
+      "operator_approved_consumer_mapping": true,
+      "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+      "source_d911_policy_file_mutated": false
+    }
+  },
+  "preservation": {
+    "canonical_editorial_values_and_hashes_unchanged": true,
+    "c11c_source_frames_mutated": false,
+    "c11c_native_content_removed": false,
+    "c11c_native_content_replaced": false,
+    "c11c_replacement_scope": "NONE",
+    "end_cta_native_frame_passthrough": false,
+    "source_frame_order_mutated": false,
+    "source_frame_count_mutated": false,
+    "gameplay_seed_mutated": false,
+    "music_seed_mutated": false
+  },
+  "visual_clearance": {
+    "loop_outer_band_separation": "GEOMETRICALLY_DISJOINT_FROM_SOURCE_VIEWPORT",
+    "drill_native_overlay_occlusion": "NOT_APPLICABLE",
+    "renderer_may_consume_before_visual_clearance": false
+  },
+  "execution_boundary": {
+    "composition_mode": "IN_MEMORY_SEMANTIC_D_ONLY_BINDING_ONLY",
+    "renderer_input_emitted": false,
+    "renderer_dispatch_invoked": false,
+    "renderer_activation": false,
+    "qimage_invoked": false,
+    "pixel_read_or_draw": false,
+    "godot_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_decode_or_generation": false,
+    "mux_invoked": false,
+    "dispatch_invoked": false,
+    "media_output_created": false,
+    "c11c_source_mutation": false,
+    "d4_8": "BLOCKED",
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "request_sha256": "f3f0d7cfd361e0770d44739210d3749b39bdabd9944ddb3e6d22ef361094b35d"
+}

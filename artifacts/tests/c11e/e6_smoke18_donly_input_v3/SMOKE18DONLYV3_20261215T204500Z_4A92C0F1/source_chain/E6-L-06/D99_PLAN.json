@@ -1,0 +1,174 @@
+{
+  "status": "PLANNED",
+  "canonical_request": {
+    "schema": "C11-D-D9.9-UNIVERSAL-PRODUCER-REQUEST-V1",
+    "schema_version": "1.0",
+    "request_id": "E6-L-06_SMOKE18_DONLY_V3_CLI_REVIEW",
+    "mode": "REVIEW",
+    "selection": {
+      "content_type": "visual_loops",
+      "family_id": "c11c_geometric_waves_v1",
+      "subtype_id": "interference_plane",
+      "variant_id": null,
+      "variant_scope_id": "visual-loop:c11c_geometric_waves_v1/interference_plane",
+      "difficulty_tier": null
+    },
+    "seed": 100002,
+    "music_seed": 500002,
+    "delivery_profile_id": "REVIEW_720",
+    "resolved_delivery_profile_id": "REVIEW_720",
+    "presentation_profile_id": "social_default_v1",
+    "variation_index": 0,
+    "audio_enabled": false,
+    "personalization_enabled": true,
+    "editorial": {
+      "title": "E6 · BUCLE EN PRUEBA",
+      "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+      "call_to_action": "REPETIR BUCLE",
+      "language": "es"
+    },
+    "editorial_layers_applied": [
+      "production_override"
+    ],
+    "source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+    "request_origin": "UNKNOWN"
+  },
+  "request_hash": "059288776563520ffeab3833f3145e5dea4062b548cae786d0715093cd0e9714",
+  "editorial_resolution": {
+    "schema": "C11-D-D9-UNIVERSAL-EDITORIAL-RESOLUTION-V1",
+    "model_id": "C11D_UNIVERSAL_EDITORIAL_MODEL",
+    "selection": {
+      "content_type": "visual_loops",
+      "family_id": "c11c_geometric_waves_v1",
+      "subtype_id": "interference_plane",
+      "variant_id": null,
+      "variant_scope_id": "visual-loop:c11c_geometric_waves_v1/interference_plane",
+      "scope_keys": {
+        "content_type": "visual_loops",
+        "family": "visual-loop-family:c11c_geometric_waves_v1",
+        "subtype": "visual-loop-grammar:c11c_geometric_waves_v1/interference_plane",
+        "variant": "visual-loop:c11c_geometric_waves_v1/interference_plane"
+      },
+      "request_plan_compatible": false,
+      "d9_9_plan_compatible": true,
+      "d4_executable_compatible": false,
+      "editable_fields": [
+        "title",
+        "subtitle",
+        "call_to_action",
+        "language"
+      ],
+      "request_plan_compatibility": "D9_9_UNIVERSAL_EDITORIAL_INTENT_PLAN_ONLY; D4_EXECUTABLE_COMPATIBILITY_NOT_PROVEN"
+    },
+    "values": {
+      "title": "E6 · BUCLE EN PRUEBA",
+      "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+      "call_to_action": "REPETIR BUCLE",
+      "language": "es"
+    },
+    "applied_layers": [
+      "production_override"
+    ],
+    "request_plan_compatible": false,
+    "d9_9_plan_compatible": true,
+    "d4_executable_compatible": false,
+    "request_plan_state": "D9_9_UNIVERSAL_EDITORIAL_INTENT_PLAN_ONLY",
+    "runtime_authority": "NONE",
+    "renderer_activation": false,
+    "production_execution": false,
+    "release_authority": "NONE"
+  },
+  "editorial_hash": "4f1b18ffbe8fcbfedd911a3b10466e02f0c4704990790a680cbcfef4246ac64f",
+  "plan": {
+    "schema": "C11-D-D9.9-UNIVERSAL-PRODUCER-PLAN-V1",
+    "plan_version": "1.0",
+    "request_id": "E6-L-06_SMOKE18_DONLY_V3_CLI_REVIEW",
+    "mode": "REVIEW",
+    "plan_kind": "UNIVERSAL_EDITORIAL_INTENT_PLAN_ONLY",
+    "request_hash": "059288776563520ffeab3833f3145e5dea4062b548cae786d0715093cd0e9714",
+    "editorial_hash": "4f1b18ffbe8fcbfedd911a3b10466e02f0c4704990790a680cbcfef4246ac64f",
+    "selection": {
+      "content_type": "visual_loops",
+      "family_id": "c11c_geometric_waves_v1",
+      "subtype_id": "interference_plane",
+      "variant_id": null,
+      "variant_scope_id": "visual-loop:c11c_geometric_waves_v1/interference_plane",
+      "difficulty_tier": null
+    },
+    "editorial": {
+      "title": "E6 · BUCLE EN PRUEBA",
+      "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+      "call_to_action": "REPETIR BUCLE",
+      "language": "es"
+    },
+    "seed": 100002,
+    "music_seed": 500002,
+    "delivery_profile_id": "REVIEW_720",
+    "resolved_delivery_profile_id": "REVIEW_720",
+    "presentation_profile_id": "social_default_v1",
+    "variation_index": 0,
+    "audio_enabled": false,
+    "d4_subplan_status": "NOT_APPLICABLE_NO_D4_LOOP_DRILL_CONTRACT",
+    "d4_request_hash": null,
+    "d4_plan_hash": null,
+    "steps": [
+      {
+        "step_id": "validate_universal_request",
+        "type": "VALIDATION",
+        "authority": "C11D_D9.9_CANONICAL_ADAPTER"
+      },
+      {
+        "step_id": "resolve_content_identity",
+        "type": "CONTENT_SELECTION",
+        "content_type": "visual_loops",
+        "variant_scope_id": "visual-loop:c11c_geometric_waves_v1/interference_plane",
+        "authority": "D9.8_UNIVERSAL_EDITORIAL_MODEL"
+      },
+      {
+        "step_id": "resolve_editorial",
+        "type": "EDITORIAL_RESOLUTION",
+        "editorial_hash": "4f1b18ffbe8fcbfedd911a3b10466e02f0c4704990790a680cbcfef4246ac64f",
+        "authority": "D9.8_UNIVERSAL_EDITORIAL_MODEL"
+      },
+      {
+        "step_id": "preserve_seed_contract",
+        "type": "SEED_GOVERNANCE",
+        "gameplay_seed_field": "seed",
+        "music_seed_field": "music_seed",
+        "cross_domain_sharing": "FORBIDDEN",
+        "automatic_generation": false,
+        "runtime_derivation": false
+      },
+      {
+        "step_id": "resolve_delivery_profile",
+        "type": "DELIVERY_PROFILE",
+        "requested_id": "REVIEW_720",
+        "resolved_id": "REVIEW_720"
+      },
+      {
+        "step_id": "production_intent_plan",
+        "type": "PLAN_ONLY",
+        "renderer": false,
+        "production_execution": false,
+        "release_authority": "NONE"
+      }
+    ],
+    "runtime_authority": "NONE",
+    "simulation_truth_mutation": false,
+    "winning_frame_mutation": false,
+    "close_calls_mutation": false,
+    "gameplay_rng_consumption": false,
+    "structural_rng_consumption": false,
+    "automatic_seed_generation": false,
+    "runtime_seed_derivation": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "release_authority": "NONE",
+    "d4_8": "BLOCKED"
+  },
+  "plan_hash": "1127a146d584e766ff5264bf036bf3bcd4fb5bf4f77dc2be013768a20dc520ed",
+  "d4_evidence": null,
+  "renderer": false,
+  "execution": false,
+  "release_authority": "NONE"
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "C11-D-D9-LOGICAL-COMPOSITION-PLAN-V1",
+  "schema_version": "1.0",
+  "status": "PREPARATION_ONLY_LOGICAL_SCENE_NOT_RENDERER_INPUT",
+  "contract_identity": {
+    "schema": "C11-D-RENDERER-CANDIDATE-LOGICAL-COMPOSITION-CONTRACT-V1",
+    "schema_version": "1.0",
+    "sha256": "f8a6d83014c329067584decc322c5d6b24be93d5372b2526c67749f3f993cf7e",
+    "output_schema_sha256": "101bdf4234fbbafa7f591439800f8985839ad60ed554dd03481a769590648657",
+    "binding_preview_contract_sha256": "61e74eb501483b7a6445f536eac8d2290426359a1ce144a266d4946cdb7f5cc8"
+  },
+  "implementation_identity": {
+    "module": "tools/c11d/d9/d_renderer_logical_composition.py",
+    "version": "0.2.0-preparation",
+    "sha256": "f3851b9566d82136f3750571e97ef79f1e4006f903b9f96265c432e06cb630ad"
+  },
+  "source_identity": {
+    "request_hash": "92750c048134a7a1d3d60fcf5ecc20dcb277f269480cbd772b6353451e318346",
+    "editorial_hash": "910fa9fa2c1ed978c149e09ca7064c02722a27299d254cd75598f710afcfbffd",
+    "plan_hash": "f7ba0984d966753dc7bcc44641ecb2616960fee35c7accb147ed3fb3f93d83ff",
+    "bridge_record_hash": "aaed388901133b77d2c5b1f7a17120877e3d14ae04b23ed8d5fd9ec809b5c34c",
+    "adapter_envelope_hash": "982a919f52d980e1cecae4a2126892b1dc0bb58b52ccf32c35d9ed45db008f5c",
+    "binding_preview_sha256": "8d9b4b00c642946490a4e3c49172239107219469dd4e7e42ff56e8d5fd707cc9"
+  },
+  "content_identity": {
+    "content_type": "visual_loops",
+    "family_id": "c11c_living_particles_v1",
+    "subtype_id": "swarm",
+    "variant_id": null,
+    "variant_scope_id": "visual-loop:c11c_living_particles_v1/swarm",
+    "difficulty_tier": null
+  },
+  "canvas_target": {
+    "delivery_profile_requested_id": "REVIEW_720",
+    "delivery_profile_resolved_id": "REVIEW_720",
+    "width": 720,
+    "height": 1280,
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "pixel_format": "yuv420p",
+    "canvas_semantics": "DELIVERY_TARGET_ONLY_NOT_CAPTURE_OR_RENDER_AUTHORIZATION"
+  },
+  "localization": {
+    "locale": "es",
+    "applies_to_all_text_elements": true,
+    "source_field": "language",
+    "source_value_sha256": "14ba00619711fab581c110c61f07619a6df0d8c35da91f7ce7c4436d3c3531b5"
+  },
+  "text_elements": [
+    {
+      "element_id": "editorial.title",
+      "semantic_role": "HEADER_TITLE",
+      "target_region": "HEADER",
+      "z_order": 20,
+      "source_field": "title",
+      "source_preview_slot_id": "social_frame.header.title",
+      "target_mapping_state": "PROPOSED_NOT_APPROVED",
+      "text_value": "E6 · BUCLE EN PRUEBA",
+      "text_sha256": "49ecca14aa121d96d14842a54e0e820179c0b2a19256af96bc0a1ec6628b12d5",
+      "language": "es",
+      "content_binding": "DIRECT_CANONICAL_EDITORIAL_VALUE"
+    },
+    {
+      "element_id": "editorial.subtitle",
+      "semantic_role": "HEADER_SUBTITLE",
+      "target_region": "HEADER",
+      "z_order": 21,
+      "source_field": "subtitle",
+      "source_preview_slot_id": "social_frame.header.subtitle",
+      "target_mapping_state": "PROPOSED_NOT_APPROVED",
+      "text_value": "SECUENCIA VISUAL EN PRUEBA",
+      "text_sha256": "46db5aaa792d322d197e9c4a229ee1c20e7119c34c43131338e8dd011e69127c",
+      "language": "es",
+      "content_binding": "DIRECT_CANONICAL_EDITORIAL_VALUE"
+    },
+    {
+      "element_id": "editorial.call_to_action",
+      "semantic_role": "FOOTER_CALL_TO_ACTION",
+      "target_region": "FOOTER",
+      "z_order": 80,
+      "source_field": "call_to_action",
+      "source_preview_slot_id": "social_frame.footer.call_to_action",
+      "target_mapping_state": "PROPOSED_NOT_APPROVED",
+      "text_value": "REPETIR BUCLE",
+      "text_sha256": "49a1a31e06bae042ebb1df43db30d59aaaff15f7f88d1f9040131461bb498e43",
+      "language": "es",
+      "content_binding": "DIRECT_CANONICAL_EDITORIAL_VALUE"
+    }
+  ],
+  "seed_isolation": {
+    "gameplay_seed_source": "canonical_request.seed",
+    "gameplay_seed_domain": "GAMEPLAY",
+    "music_seed_source": "canonical_request.music_seed",
+    "music_seed_domain": "MUSIC",
+    "cross_domain_seed_sharing": "FORBIDDEN",
+    "scene_elements_seed_derived": false,
+    "audio_rendered": false
+  },
+  "truth_and_telemetry": {
+    "simulation_truth": "NOT_BOUND",
+    "derived_telemetry": "NOT_BOUND"
+  },
+  "execution_boundary": {
+    "composition_mode": "IN_MEMORY_SEMANTIC_REVIEW_ONLY",
+    "renderer_input_emitted": false,
+    "renderer_dispatch_invoked": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "media_output_created": false,
+    "output_artifact_path": null,
+    "d4_8": "BLOCKED",
+    "release_authority": "NONE",
+    "c11c_source_mutation": false
+  },
+  "composition_sha256": "10231f15b06f46de82dc913d8df9d0a3f4c585b7a9b5e733e7cc4a12feee3564"
+}

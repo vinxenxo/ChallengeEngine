@@ -1,0 +1,52 @@
+{
+  "allowed_operations": {
+    "ffmpeg_drill_video_only_rgb24_stdout_pipe_decodes": 6,
+    "godot_windowed_challenge_invocations": 18,
+    "qimage_drill_frame_compositions": 4380,
+    "qimage_loop_frame_compositions": 3990,
+    "review_pngs": 306
+  },
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261215",
+  "automatic_retries": false,
+  "binding_rule": "This activation binds the already-received P14 approval to the exact final G4 manifest hash; no scope expansion or reapproval is inferred.",
+  "challenge_processes": 18,
+  "challenge_timeout_operator_approved": true,
+  "challenge_timeout_seconds_per_process": 180,
+  "drill_rows": 6,
+  "execution_order": [
+    "CHALLENGE",
+    "LOOP",
+    "DRILL"
+  ],
+  "failure_policy": "STOP_FIRST_FAILURE",
+  "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v6_control/G4_EXECUTION_MANIFEST_V1.json",
+  "final_g4_manifest_sha256": "d798feb6a8a18f5e2f9cf1074d2f7fb28f138ec700e019bd03d55c98e971aa4b",
+  "g5_authorized": false,
+  "loop_rows": 6,
+  "max_concurrency": 1,
+  "one_shot": true,
+  "one_shot_consumption": "Runner creates G4_ONE_SHOT_STARTED.json before the first process/pixel operation and refuses same-run retries.",
+  "operator_authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+  "p14_source_receipt_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v2/CHVIS191PREP_20261215T164800Z_8D3F2B1A/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+  "p14_source_receipt_sha256": "cb38a93aad1b5a6b3468fcd05cced881e8585a1a9563025e940df9f0b4be137f",
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encode": true,
+    "wav_mutation": true
+  },
+  "release_authority": "NONE",
+  "schema": "C11E-SMOKE18-G4-FINAL-MANIFEST-BINDING-V1",
+  "schema_version": "1.0",
+  "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+  "status": "APPROVED_ONE_SHOT_MANIFEST_BOUND",
+  "top_level_rows": 18
+}

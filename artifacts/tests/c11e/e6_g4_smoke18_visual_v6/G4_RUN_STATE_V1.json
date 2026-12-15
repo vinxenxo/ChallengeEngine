@@ -1,0 +1,14 @@
+{
+  "completed_stages": [],
+  "first_failure": {
+    "error": "GODOT_EXIT_NONZERO:1:2",
+    "failed_utc": "2026-12-15T20:44:08Z",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_v1.py\", line 938, in main\n    challenge_results = run_challenge(root, manifest, manifest_sha, plan, approvals, run_root)\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_v1.py\", line 450, in run_challenge\n    raise RuntimeError(f\"GODOT_EXIT_NONZERO:{ordinal}:{code}\")\nRuntimeError: GODOT_EXIT_NONZERO:1:2\n"
+  },
+  "last_updated_utc": "2026-12-15T20:44:08Z",
+  "manifest_sha256": "d798feb6a8a18f5e2f9cf1074d2f7fb28f138ec700e019bd03d55c98e971aa4b",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-SMOKE18-G4-RUN-STATE-V1",
+  "started_utc": "2026-12-15T20:44:05Z",
+  "status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY"
+}

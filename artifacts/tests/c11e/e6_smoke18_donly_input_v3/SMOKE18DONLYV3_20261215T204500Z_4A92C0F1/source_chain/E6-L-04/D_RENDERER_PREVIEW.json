@@ -1,0 +1,131 @@
+{
+  "schema": "C11-D-D9-RENDERER-CANDIDATE-BINDING-PREVIEW-V1",
+  "schema_version": "1.0",
+  "status": "PREPARATION_ONLY_NOT_RENDERER_INPUT",
+  "contract_identity": {
+    "schema": "C11-D-RENDERER-CANDIDATE-BINDING-PREVIEW-CONTRACT-V1",
+    "schema_version": "1.0",
+    "sha256": "61e74eb501483b7a6445f536eac8d2290426359a1ce144a266d4946cdb7f5cc8",
+    "output_schema_sha256": "61d0a86ff16a49610ccc74e5f0e82fe54c01a6f948bbabae9735ea6951a4b056"
+  },
+  "source_contract_identities": {
+    "adapter_contract_canonical_sha256": "af3494d7fa100a75b95994f824bfe256c76fe7d9095e3905fa4d28647e3863df",
+    "adapter_contract_file_sha256": "bcc9e96cb1acf3ce6c06b5f9ca894a9721aef2d5caeca4f5e4392baf5f4fb63d",
+    "editorial_model_canonical_sha256": "b1756152f8080f4794d11041531d66d15769393fe8f76fc67466f2cda201c271",
+    "editorial_model_file_sha256": "dabb458fc2215156ddb5ebea7e8ebec811098886ce2858733ba9fb13f6075ccb",
+    "delivery_registry_file_sha256": "967831513eb225e6eafd56496ce0d0a0b0f0e158d205b5985e7bba11b0534ae3"
+  },
+  "implementation_identity": {
+    "module": "tools/c11d/d9/d_renderer_candidate.py",
+    "version": "0.1.0-preparation",
+    "sha256": "b5f2239760bf00ae1ea4112ee3fc817f0e3f57ac8743692ac45af0e9aca3f59d"
+  },
+  "source_identity": {
+    "request_hash": "92750c048134a7a1d3d60fcf5ecc20dcb277f269480cbd772b6353451e318346",
+    "editorial_hash": "910fa9fa2c1ed978c149e09ca7064c02722a27299d254cd75598f710afcfbffd",
+    "plan_hash": "f7ba0984d966753dc7bcc44641ecb2616960fee35c7accb147ed3fb3f93d83ff",
+    "bridge_record_hash": "aaed388901133b77d2c5b1f7a17120877e3d14ae04b23ed8d5fd9ec809b5c34c",
+    "adapter_envelope_hash": "982a919f52d980e1cecae4a2126892b1dc0bb58b52ccf32c35d9ed45db008f5c"
+  },
+  "content_identity": {
+    "content_type": "visual_loops",
+    "family_id": "c11c_living_particles_v1",
+    "subtype_id": "swarm",
+    "variant_id": null,
+    "variant_scope_id": "visual-loop:c11c_living_particles_v1/swarm",
+    "difficulty_tier": null
+  },
+  "editorial_binding_preview": [
+    {
+      "source_field": "call_to_action",
+      "proposed_slot_id": "social_frame.footer.call_to_action",
+      "mapping_state": "PROPOSED_NOT_APPROVED",
+      "value": "REPETIR BUCLE",
+      "value_sha256": "49a1a31e06bae042ebb1df43db30d59aaaff15f7f88d1f9040131461bb498e43"
+    },
+    {
+      "source_field": "language",
+      "proposed_slot_id": "metadata.editorial_language",
+      "mapping_state": "PROPOSED_NOT_APPROVED",
+      "value": "es",
+      "value_sha256": "14ba00619711fab581c110c61f07619a6df0d8c35da91f7ce7c4436d3c3531b5"
+    },
+    {
+      "source_field": "subtitle",
+      "proposed_slot_id": "social_frame.header.subtitle",
+      "mapping_state": "PROPOSED_NOT_APPROVED",
+      "value": "SECUENCIA VISUAL EN PRUEBA",
+      "value_sha256": "46db5aaa792d322d197e9c4a229ee1c20e7119c34c43131338e8dd011e69127c"
+    },
+    {
+      "source_field": "title",
+      "proposed_slot_id": "social_frame.header.title",
+      "mapping_state": "PROPOSED_NOT_APPROVED",
+      "value": "E6 · BUCLE EN PRUEBA",
+      "value_sha256": "49ecca14aa121d96d14842a54e0e820179c0b2a19256af96bc0a1ec6628b12d5"
+    }
+  ],
+  "delivery_profile": {
+    "requested_profile_id": "REVIEW_720",
+    "resolved_profile_id": "REVIEW_720",
+    "registry_schema": "C11C-VIDEO-DELIVERY-PROFILES-V1",
+    "registry_revision": "2.18.0",
+    "registry_sha256": "967831513eb225e6eafd56496ce0d0a0b0f0e158d205b5985e7bba11b0534ae3",
+    "resolved_profile_sha256": "61ab72bda29b3f2f4dafa9eb110cf932b4b0abd578034f9d892d2d96cdf1372d",
+    "profile": {
+      "width": 720,
+      "height": 1280,
+      "aspect_ratio": "9:16",
+      "fps": 30,
+      "fps_min": 24,
+      "fps_max": 60,
+      "codec": "h264",
+      "container": "mp4",
+      "pixel_format": "yuv420p",
+      "constant_fps": true,
+      "scan": "progressive",
+      "audio_codec": "aac",
+      "audio_profile": "aac_low",
+      "audio_bitrate_kbps": 192,
+      "audio_sample_rate_hz": 48000,
+      "audio_channels": 2,
+      "duration_min_s": 0,
+      "duration_max_s": 90,
+      "encoder": "libx264",
+      "preset": "fast",
+      "crf": 18,
+      "gop_frames": 90
+    }
+  },
+  "presentation_profile_id": "social_default_v1",
+  "variation_index": 0,
+  "audio_enabled": false,
+  "seed_contract": {
+    "gameplay_seed": 100016,
+    "gameplay_seed_source": "canonical_request.seed",
+    "gameplay_seed_domain": "GAMEPLAY",
+    "music_seed": 500016,
+    "music_seed_source": "canonical_request.music_seed",
+    "music_seed_domain": "MUSIC",
+    "cross_domain_seed_sharing": "FORBIDDEN",
+    "automatic_seed_generation": false,
+    "runtime_seed_derivation": false
+  },
+  "truth_and_telemetry": {
+    "simulation_truth": "NOT_BOUND",
+    "derived_telemetry": "NOT_BOUND"
+  },
+  "execution_boundary": {
+    "candidate_mode": "NON_EXECUTABLE_BINDING_REVIEW",
+    "renderer_input_emitted": false,
+    "renderer_dispatch_invoked": false,
+    "renderer_activation": false,
+    "production_execution": false,
+    "media_output_created": false,
+    "output_artifact_path": null,
+    "d4_8": "BLOCKED",
+    "release_authority": "NONE",
+    "c11c_source_mutation": false
+  },
+  "preview_sha256": "8d9b4b00c642946490a4e3c49172239107219469dd4e7e42ff56e8d5fd707cc9"
+}

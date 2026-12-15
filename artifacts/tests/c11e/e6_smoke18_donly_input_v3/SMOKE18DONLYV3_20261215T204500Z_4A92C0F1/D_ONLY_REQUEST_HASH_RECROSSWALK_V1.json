@@ -1,0 +1,1678 @@
+{
+  "schema": "C11E-SMOKE18-D9.10-SEMANTIC-REQUEST-HASH-RECROSSWALK-V1",
+  "schema_version": "1.0",
+  "record_id": "SMOKE18_DONLY_SEMANTIC_REQUEST_RECROSSWALK_V1_20261215",
+  "created_date": "2026-12-15",
+  "status": "PREPARED_12_OF_12_D9_10_CLI_REVIEW_REQUESTS_VALIDATED_G4_STILL_GATED",
+  "scope": {
+    "rows": 12,
+    "loop_rows": 6,
+    "drill_rows": 6,
+    "matrix_top_level_rows": 18,
+    "families": [
+      "visual_loops",
+      "visual_drills"
+    ]
+  },
+  "authority": {
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "matrix_v5_internal_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d",
+    "p08_style_approval_sha256": "3591af634204a05e463a3e78863814022823e75e716fc26202cd107aa6b82f52",
+    "d910_consumer_contract_sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+    "request_builder": "tools/c11d/d9/c11e_smoke18_d910_d_only_composition_consumer_v1.py::build_smoke18_donly_composition_binding",
+    "d99_producer": "tools/c11d/d9/universal_producer.py::evaluate_universal_request",
+    "d99_source_mode": "REVIEW",
+    "raw_request_origin": "CLI",
+    "test_origin_used": false
+  },
+  "change_boundary": {
+    "supersedes_only": "The 12 D9.10 semantic request object hashes used as input identity for the P09 visual compositor.",
+    "preserves_exactly": [
+      "Matrix V5 file and root identity",
+      "Output Contract V2 exact file hash and all frame/source/output requirements",
+      "Policy V6 exact file hash",
+      "P08 style/role/color/layout approval exact file hash",
+      "D9.10 consumer contract exact file hash",
+      "Loop LSEQ source_frames-only input and QImage_SmoothTransformation",
+      "Drill native E4C MP4 video-only decode source identities and R6 phase semantics",
+      "Existing music files byte identity; no audio processing in G4"
+    ],
+    "does_not_authorize": [
+      "G4",
+      "G5",
+      "Godot",
+      "QImage pixel processing",
+      "FFmpeg",
+      "FFprobe",
+      "audio processing",
+      "mux",
+      "dispatch",
+      "release"
+    ],
+    "legacy_hashes_retained_in_output_contract_v2": true,
+    "new_hashes_require_exact_recrosswalk_acceptance_before_runtime": true
+  },
+  "rows": [
+    {
+      "scenario_id": "E6-L-01",
+      "family": "visual_loops",
+      "family_id": "c11c_fractal_bloom_v1",
+      "selector": "radial_bloom",
+      "row_identity_sha256": "0c631b95f2aef28367c22b40da784b29d00be8f2087797ea62dfe69c70124c00",
+      "legacy_v2_request_sha256": "fa5888743bd2c235f5994cc1ee5eeba5e2a3a5dc738db983d697cc57a786fb35",
+      "new_d910_request_sha256": "336e71dc947e1c2590e615f7e6d8040679af434fde38c7268803b129a0bb52fb",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-01_BINDING.json",
+      "request_file_sha256": "2e54eb954e2181481b65ce5e83f676326d1acb9990bc6bae3b4610822deb977a",
+      "request_file_bytes": 13098,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-01_BINDING.json.sha256",
+      "request_sidecar_sha256": "b20d38b7bd80debd12a4949ca2ede0c440a9f044d46ff675df53f8b1897d11a6",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "ORGANIC_BLOOM",
+        "music_seed": 500006,
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "existing_ab_pair_sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c",
+        "existing_a_sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c",
+        "existing_b_sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c",
+        "source_identity_status": "PASS_A_B_IDENTICAL",
+        "source_identity_evidence_run_id": "LOOPMUSICAUDITV3_20261208T221933Z_4E3BE4B4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "d598a0f3f1ade0fa14edd9318aba62fa7b19e8212602959cdfb05d806aaf067c",
+        "canonical_editorial_hash": "e382f9a02dce53b388ac62387f74169bc79651b12d60cc3dafcffa02fc3933d7",
+        "canonical_plan_hash": "c7505bc6a790d67ae8dde16059721d825bc46cafa6e9a115bab828530b4e1b7b",
+        "d910_bridge_record_hash": "c6474ca027702ea22d2e823d1ee128c2f5e0f4ae44b5d2705e58e0117931578b",
+        "d910_adapter_envelope_hash": "fe82f2541f1b2136cf229e1e046e09ef7d3bfa3b558155071364b3c63f96da8d",
+        "binding_preview_sha256": "de12e6454c288f5d90b29e6c5d01b603ed1d0735306481ac3e2fb89cb99ee38e",
+        "logical_composition_sha256": "109c2f3425904ec73953c0ad95ba46acd3d92fa1f9a5f6f260ef5238562d8c6d",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 660,
+              "frame_count": 660,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · BUCLE EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 660,
+              "frame_count": 660,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "SECUENCIA VISUAL EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 660,
+              "frame_count": 660,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "REPETIR BUCLE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/RAW_CLI.json",
+          "bytes": 795,
+          "sha256": "a604fc376a025376a654a393267752349dd01a199b49dce21c5723e247ae192e",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/RAW_CLI.json.sha256",
+          "sidecar_sha256": "32cb132b89b7190e299d9b87c96ecb99231569f3eeb41a832a08e9c671a238ac"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D99_PLAN.json",
+          "bytes": 6047,
+          "sha256": "618c11f157a4467af62aea058b86ebc0de3d7ebf23adccad72d395d2cc8e4ba0",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D99_PLAN.json.sha256",
+          "sidecar_sha256": "050baadb8f748686099d53d04b6415f916b3275ef757e139f25dba061fbffee2"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D910_BRIDGE.json",
+          "bytes": 5558,
+          "sha256": "2d18d49c89c7377c3d255e1c5bc9afdf2ba094abd7664768053c1e6a5f7f3e20",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "5b26e91d6ee2140060e3e1651d870568aee9ec9b8ef796cb578d69abd24c0eb2"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3151,
+          "sha256": "c1f9fc19802f16def59bc1ce91d7f2b6ba52a2d200a92dfffbcc93719fa997af",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "5a7e54e4048c2bad5816bac8f69a2b68b0389aba4db373ef3e1c315e9de97a07"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D_RENDERER_PREVIEW.json",
+          "bytes": 5188,
+          "sha256": "4f391fd250a51c04c9ad85b3f78ed5f601df2c458a11aad4ae472f51914d073f",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "081309c7d973d227cb75a9c185d7c20ca4c50f453d2169e18336b3ff4d5cce73"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4683,
+          "sha256": "f3918f9dc813ccc4417d3839a6330298ff48a3a30d4bbb072f4cdbab9490fa6f",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "9b8de6eb22068207161704af678fc4c68a20a4f80cb9a896420ad35cad7cce4c"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D911_FIELD_WINDOWS.json",
+          "bytes": 1036,
+          "sha256": "fceb24954b09e2d5ed2004f4759f4bddbb06b8b610d421d7543747c919d649be",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-01/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "ad40b9290d48b32cea7f9b0777b880e372097306fa0acf14a3f095b609518482"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-L-02",
+      "family": "visual_loops",
+      "family_id": "c11c_geometric_waves_v1",
+      "selector": "harmonic_membrane",
+      "row_identity_sha256": "a8d01ba56734e47706bc436353017e4f19263f0da926c26d2829e6ccbf793e7b",
+      "legacy_v2_request_sha256": "93f715704378a4c81cbc72c488948f5587be39e3970392f5539c60c97bb7eea2",
+      "new_d910_request_sha256": "36b8632f071641ab8f9441f85379a43220727dcd8f798d5662156b83d90fe631",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-02_BINDING.json",
+      "request_file_sha256": "58e0df53b726a2d1c08c23c60df9b0a9d57bc1f539a3ec8a14737ce97a36078b",
+      "request_file_bytes": 13112,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-02_BINDING.json.sha256",
+      "request_sidecar_sha256": "914bc45a95b0ec0ad54dadc1f5f916e1719ec4912c219a867ed8532ce938229c",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "CIRCUIT_PULSE",
+        "music_seed": 500001,
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "existing_ab_pair_sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee",
+        "existing_a_sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee",
+        "existing_b_sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee",
+        "source_identity_status": "PASS_A_B_IDENTICAL",
+        "source_identity_evidence_run_id": "LOOPMUSICAUDITV3_20261208T221933Z_4E3BE4B4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "cdc4340e1965d901cdd3f819387ab4307f01a447fbf9fe8df76ad711c74f2586",
+        "canonical_editorial_hash": "3361c256bd630d4b30f5f23039c7a9e2571ce11249030a3aeab351639ef85abc",
+        "canonical_plan_hash": "cabd51da1e1c01296c01abb727a55c13c30c03f91b254fcc8bd7087864cd0bae",
+        "d910_bridge_record_hash": "72cf795abbdc313785e854afa7d8fd9881456a0d1b2f689b030244132fddc85c",
+        "d910_adapter_envelope_hash": "9054d49e19662840895e7078d97dbc67eb3272e5ccfbfaae16ce27870a7069b8",
+        "binding_preview_sha256": "5f4b38a220f7d3e52050b83c6ea9a787b6f1b4574312a7ddbffd0052485f21b4",
+        "logical_composition_sha256": "e11c820ba4d5bc81649d07edcbaf10a2a5c7d444ec973c003adbe4dce6501901",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · BUCLE EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "SECUENCIA VISUAL EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "REPETIR BUCLE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/RAW_CLI.json",
+          "bytes": 802,
+          "sha256": "a2922d82e9b9866dc96288023dc3a0c309937a7613fd1fe47e3b5c9dc65456fc",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/RAW_CLI.json.sha256",
+          "sidecar_sha256": "71adb6fb7537afd2079646cfab82ee829d9f6d554e4113b2439a4625ea4ab920"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D99_PLAN.json",
+          "bytes": 6112,
+          "sha256": "85b323ac32716c49371da6fbb26166af3ce681bc2fa0fe48c979558016634f35",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D99_PLAN.json.sha256",
+          "sidecar_sha256": "e643b04f4c80659ce4b4b14b540e2eb66447a909bc406e810018b4efc81e02ee"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D910_BRIDGE.json",
+          "bytes": 5572,
+          "sha256": "2df7f462c24cd1a004ed2586aa9d9526b602fcec2e5f86cc30f0a1ee364f4470",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "019b5cfe63614676ffeeb7c427a7063d3a0216f57325fe667e2fc00e4fb51418"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3165,
+          "sha256": "2db9f9cff3c7cfff6493ca8e6199c60a63676513daeb866da21d709b432b6a2f",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "d50874eb01050661ae1c29659cd5736fd988a48a0b0c0c0bbc74a5105719f2e3"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D_RENDERER_PREVIEW.json",
+          "bytes": 5202,
+          "sha256": "bf9767e1df6eca9086ab789f2077d429cb5ea5c6fd0e14e54505d1eae243b7ed",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "8ca5d0d26e0cf150b1813093278ac355a9af051845f5b06611784c4483b6d931"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4697,
+          "sha256": "86faa7e1f8d1a6ced08cca2a49cfc172caa330b5c2c192b9b8eb3a821738c181",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "30b53412c211363e851580eada2fe369b86f951bdc3b2c2436ebc321b3fda6d9"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D911_FIELD_WINDOWS.json",
+          "bytes": 1036,
+          "sha256": "7df9181b2f08adbbc5c7da491eb01cd49c5d37bc7109558c055b92f91f319409",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-02/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "dc0023aabc61ab7578224c2a98b394d7842d07c5bea909f7deb4b1aa61aa5fbd"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-L-03",
+      "family": "visual_loops",
+      "family_id": "c11c_invisible_forces_v1",
+      "selector": "dipole_field",
+      "row_identity_sha256": "74836c02f7e492ce3644a485a05d0eea5c6e828ff7ccd0d37b308938245901db",
+      "legacy_v2_request_sha256": "cb6dd7a657edecbb63129a5c3591202f1508bf9945fb74d2dd47ac97159b063f",
+      "new_d910_request_sha256": "b0192460ebd61073570ddae709dda445ceeb62c77c8f7a1477114c929bb87713",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-03_BINDING.json",
+      "request_file_sha256": "72cb188fa59f38f6bfad6e0fe3378df72a4c39f4a10d258c7c69d80444831c0e",
+      "request_file_bytes": 13105,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-03_BINDING.json.sha256",
+      "request_sidecar_sha256": "b1ec4f1b5a67bbd984a950dce7da72f0193d4fffa58d67e7094aabcd563eed0e",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "FLOWING_VECTOR",
+        "music_seed": 500021,
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "existing_ab_pair_sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091",
+        "existing_a_sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091",
+        "existing_b_sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091",
+        "source_identity_status": "PASS_A_B_IDENTICAL",
+        "source_identity_evidence_run_id": "LOOPMUSICAUDITV3_20261208T221933Z_4E3BE4B4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "6400732b89eb46b603e69734e4780bdb8efcb404b2a249434bf705882f68ff46",
+        "canonical_editorial_hash": "4f46413f8e20406e02a43c8c6283a663adbcf72d0d5866c27bea32cd30eb860d",
+        "canonical_plan_hash": "af618196957d1ae8b92acf8ace5dcaabd6cbf0e0103c199a7371690b52d97322",
+        "d910_bridge_record_hash": "7b87fcaa9989b47571109539149f48a6b4988c27a36bc6837f3aea119ea8aa31",
+        "d910_adapter_envelope_hash": "4c95a627f91f606d43edf85c79cf8e1e8dca42e911bc7ee679c8814a5db0a304",
+        "binding_preview_sha256": "289fa8dc2f550946c7e64fe128f1d07792e2f190ddf189b9ab022e0f05fb1a17",
+        "logical_composition_sha256": "617ecc84749f0555a3055b2f3b0c19cb5d292fe4df7b9934c7f55fddee80ca9c",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 660,
+              "frame_count": 660,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · BUCLE EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 660,
+              "frame_count": 660,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "SECUENCIA VISUAL EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 660,
+              "frame_count": 660,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "REPETIR BUCLE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/RAW_CLI.json",
+          "bytes": 798,
+          "sha256": "d68f09d86ef480fefc3baad0a733a7fcc770bfe906dbc14d4095bc9165b3b1be",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/RAW_CLI.json.sha256",
+          "sidecar_sha256": "8ddbee4359a07c5e416ec55aeac8cc79aaf17a0262d46656d1ec954b5e995ec0"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D99_PLAN.json",
+          "bytes": 6077,
+          "sha256": "46599c9832c284538f535fcd57e0c003762c14932352feabe762406b7af67412",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D99_PLAN.json.sha256",
+          "sidecar_sha256": "84098a99aeb303b05cf027ad15ccdf0a800472ab6bd28735ecb6c730a6a53ab7"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D910_BRIDGE.json",
+          "bytes": 5564,
+          "sha256": "de9fd3955a3c60dd596161260c544e10eee833c9ad69251c43030f2fa3b75261",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "0cea90436385216b1f635848b93e8a72c9f114447d22f0850a666149d40d123a"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3157,
+          "sha256": "b426899223827e4e41e465665f6553fec8e0c8d19c60cb093ac5d37412836659",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "d876f66e52ecdc46dcdca3b95c9fe6166c2f7835e656b6d15c1ae334b6698f83"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D_RENDERER_PREVIEW.json",
+          "bytes": 5194,
+          "sha256": "835b4ff52d0d3e019b77aca216fc6b6054c029bde5208c1d1b6edaab3fdf71e9",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "64ea9671e045901bb970eac7bc09a1a9da37722cd409cba0ef85564ac97671eb"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4689,
+          "sha256": "0de2a03d28e5044a2757f407bdfd1c84222052da2594ee2edd6b8ebc0074e5bd",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "c2357aa0c23adf55e30e9f9b092b4c92a3156704a69cf1770860eadc22ae870e"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D911_FIELD_WINDOWS.json",
+          "bytes": 1036,
+          "sha256": "fceb24954b09e2d5ed2004f4759f4bddbb06b8b610d421d7543747c919d649be",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-03/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "ad40b9290d48b32cea7f9b0777b880e372097306fa0acf14a3f095b609518482"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-L-04",
+      "family": "visual_loops",
+      "family_id": "c11c_living_particles_v1",
+      "selector": "swarm",
+      "row_identity_sha256": "15c0e1a17c92d43e81a7299b1c8e1f8e29b85d25028f03c77b5b6c4335bfa111",
+      "legacy_v2_request_sha256": "8f128f8c251f4395c6c8ab691ce9ad46384d9d6027755f6338e58f4eaaeaecb9",
+      "new_d910_request_sha256": "0d75b61707d6a039f3b94c244b2baba2c928455fea2053da9c5d41b2dd76b7ef",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-04_BINDING.json",
+      "request_file_sha256": "8d867022fc35ab1bed70f5919f06cf6137a09afbcf863665539e1ac54159665c",
+      "request_file_bytes": 13090,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-04_BINDING.json.sha256",
+      "request_sidecar_sha256": "07b18d3253970ff162e192c65abd415867d6bcb75d62e5593be472b88afd6e8d",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "ORGANIC_BLOOM",
+        "music_seed": 500016,
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "existing_ab_pair_sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666",
+        "existing_a_sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666",
+        "existing_b_sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666",
+        "source_identity_status": "PASS_A_B_IDENTICAL",
+        "source_identity_evidence_run_id": "LOOPMUSICAUDITV3_20261208T221933Z_4E3BE4B4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "92750c048134a7a1d3d60fcf5ecc20dcb277f269480cbd772b6353451e318346",
+        "canonical_editorial_hash": "910fa9fa2c1ed978c149e09ca7064c02722a27299d254cd75598f710afcfbffd",
+        "canonical_plan_hash": "f7ba0984d966753dc7bcc44641ecb2616960fee35c7accb147ed3fb3f93d83ff",
+        "d910_bridge_record_hash": "aaed388901133b77d2c5b1f7a17120877e3d14ae04b23ed8d5fd9ec809b5c34c",
+        "d910_adapter_envelope_hash": "982a919f52d980e1cecae4a2126892b1dc0bb58b52ccf32c35d9ed45db008f5c",
+        "binding_preview_sha256": "8d9b4b00c642946490a4e3c49172239107219469dd4e7e42ff56e8d5fd707cc9",
+        "logical_composition_sha256": "10231f15b06f46de82dc913d8df9d0a3f4c585b7a9b5e733e7cc4a12feee3564",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 600,
+              "frame_count": 600,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · BUCLE EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 600,
+              "frame_count": 600,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "SECUENCIA VISUAL EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 600,
+              "frame_count": 600,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "REPETIR BUCLE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/RAW_CLI.json",
+          "bytes": 791,
+          "sha256": "1ffd25bfecb9858bc64e238a9db1923fae2f7bb979a2c1ff5179152cd948dc9e",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/RAW_CLI.json.sha256",
+          "sidecar_sha256": "4f904c7997e6f559c0ff188211714f110cd15e0c6d4dff7a746a6746b3c6ae44"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D99_PLAN.json",
+          "bytes": 6014,
+          "sha256": "e708e1301dab3a308864aaacacbbab664b4385b7acce62b7b790a4d91d580c9d",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D99_PLAN.json.sha256",
+          "sidecar_sha256": "2c53ede906ccfa3f12def9c84246b3fd17d388e18314b356d8276a7ae00226a7"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D910_BRIDGE.json",
+          "bytes": 5550,
+          "sha256": "cae2d3a59a4375eaf2c147f10e29c5ee60ee9fee2b6169c8219f074f40ee272b",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "71f0a165bb5fe044d4ea678ce41c782df84fef43b5f139921c64ebc335affb8f"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3143,
+          "sha256": "eae6cc080d1705d8298a8c63090346e77820e70eb9e91752d0a931c43732878a",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "9b7755baf35e3705f5a475ed8642bc6d41094da79d437630f1530d19c49c2a05"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D_RENDERER_PREVIEW.json",
+          "bytes": 5180,
+          "sha256": "206654fafd747b7e1f6cd6db5e3c5d2642916838ec61704eb3ea016769818ffb",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "3a96fbb5a0de1c55132cf9cd4538e061c060b8b0d238db60e7042a1149144b67"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4675,
+          "sha256": "827280ccbbac80cadf9b37bb73a42781a978a052bcad06da52c68bf6696bcc6b",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "091f0c3e8e2b277a545ef19dc826e429ad91fb4b36b5fed34c03c715ead566eb"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D911_FIELD_WINDOWS.json",
+          "bytes": 1036,
+          "sha256": "703904fd2827d2bd5d0242c2c9b641faa7590e5c304b0861dd1894d726b7c21d",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-04/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "47c86db71250360af6c3df35713234dcad9b57b9080d3cf20405ac79742badda"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-L-05",
+      "family": "visual_loops",
+      "family_id": "c11c_sacred_symmetry_v1",
+      "selector": "astrolabe",
+      "row_identity_sha256": "d8dddcdcf2aafb5786ec44ab5d72a49d8c7cb1ab6b6196a6fc939518c1c58c56",
+      "legacy_v2_request_sha256": "2871fdcea2070f7fd50017ed8c94b1a932aadf856484e8b74abf4686b76c8313",
+      "new_d910_request_sha256": "f3f0d7cfd361e0770d44739210d3749b39bdabd9944ddb3e6d22ef361094b35d",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-05_BINDING.json",
+      "request_file_sha256": "006786326bd8aba5dd6ffd10f29f74bac1a30a3062ff374038c67945ad81ca52",
+      "request_file_bytes": 13097,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-05_BINDING.json.sha256",
+      "request_sidecar_sha256": "e4072a7af0e557550a33fca91a527d4e2a04b9ca816189ad8da2fcb1c8d64c67",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "ORBITAL_RITUAL",
+        "music_seed": 500011,
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "existing_ab_pair_sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+        "existing_a_sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+        "existing_b_sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+        "source_identity_status": "PASS_A_B_IDENTICAL",
+        "source_identity_evidence_run_id": "LOOPMUSICAUDITV3_20261208T221933Z_4E3BE4B4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "beb63f0da8f3065a13a00731d4e6254fb456218b8a9d9472c621d2d0d4b7012b",
+        "canonical_editorial_hash": "da31e753fa3f8d217667d9109362fb531538271a21b6a1caa1e433d816daba27",
+        "canonical_plan_hash": "81e93354b618fb2fbcfbb93e41b26ca2583ec9a740835822bdaf5d1f66e5a989",
+        "d910_bridge_record_hash": "2e7ed8164fbd9f09364a72e908035b81c906910f04c482ec004a603a520b8439",
+        "d910_adapter_envelope_hash": "096af556e9abc24d103b43b6a9727be2d66f7c21609d74374c992e469a4f6f28",
+        "binding_preview_sha256": "2445eea57e48b3b8fe795c37ec9c59651aa1675ea672d9198a730869dc1e5739",
+        "logical_composition_sha256": "dbeb444c335f8988a18acd75d7eb46428eabf847305b7ef810af5d8e13899db0",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · BUCLE EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "SECUENCIA VISUAL EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "REPETIR BUCLE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/RAW_CLI.json",
+          "bytes": 794,
+          "sha256": "ffad329c62845c9f71ab2e56d82c2e12c75345d6ccd4b2eb0c38954ca038dad2",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/RAW_CLI.json.sha256",
+          "sidecar_sha256": "051e1a3440643750f974de41bb490281d4118785923ce03a1882edf98d2ab178"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D99_PLAN.json",
+          "bytes": 6040,
+          "sha256": "96455ea2a15f147914c7ba8d6825699c04e98b25957522b522359df27aa8131a",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D99_PLAN.json.sha256",
+          "sidecar_sha256": "32266de3adb1d5b9d40bdea7057684990bb381ab97d932a9d21b3de35c048b46"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D910_BRIDGE.json",
+          "bytes": 5556,
+          "sha256": "4e6bf1d56a35b0d7b61183704d563fa4291b81a04f85510d829147949b811427",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "0a1460111a987fb2b1144308bd050dc02a007ef37224a86d24694523ff5f6499"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3149,
+          "sha256": "78a53607003e9f2daa1dbe8128b4a10a430da577ee93aef7572518a3ff52b1b7",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "699916e71a1709aa29626813376773c24299130bfa41744492a238d41682035c"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D_RENDERER_PREVIEW.json",
+          "bytes": 5186,
+          "sha256": "a44fcb92564437abf4d4e1caa6a352cbb91d881058749d6a792679423cc514dc",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "263fb06706ab20eedc1d0d445b246261feb2866367d06cafacf936383587f03b"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4681,
+          "sha256": "e870d0971ecd92c46d4b9cb44afd8badbe4629acaf3784ffb06ec2e77a33c457",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "10bf2ccecff4edb09b2b017e42d316f1b9121d43f5813060f2fc82eb8b633ad9"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D911_FIELD_WINDOWS.json",
+          "bytes": 1036,
+          "sha256": "7df9181b2f08adbbc5c7da491eb01cd49c5d37bc7109558c055b92f91f319409",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-05/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "dc0023aabc61ab7578224c2a98b394d7842d07c5bea909f7deb4b1aa61aa5fbd"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-L-06",
+      "family": "visual_loops",
+      "family_id": "c11c_geometric_waves_v1",
+      "selector": "interference_plane",
+      "row_identity_sha256": "394b20625713e48ab57663c7a54c68df83a4bc695dcd7eefee03947688e02828",
+      "legacy_v2_request_sha256": "200a05979e24bb36fe012395a98df439d80b51ded005ef3696454a33c6e9f076",
+      "new_d910_request_sha256": "64712c04b1bcb32a5db9d15049245554f3f012437b95802fbaff4747dfa33107",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-06_BINDING.json",
+      "request_file_sha256": "6e0501b80b7212133b557b4308cc40d7fbfed447e7970fb72f20902da23dadde",
+      "request_file_bytes": 13128,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-L-06_BINDING.json.sha256",
+      "request_sidecar_sha256": "ce84d9fa0b8da2b2d06aaf4b4ac3ba0b4352b47cb4ae6f84b13b229032abfbf4",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "CIRCUIT_PULSE",
+        "music_seed": 500002,
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "existing_ab_pair_sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874",
+        "existing_a_sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874",
+        "existing_b_sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874",
+        "source_identity_status": "PASS_NATIVE_SOURCE_WAV_IDENTITY_AND_RIFF_HEADER_NO_DECODE",
+        "source_identity_evidence_run_id": "L22_191801_27ABF3",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "059288776563520ffeab3833f3145e5dea4062b548cae786d0715093cd0e9714",
+        "canonical_editorial_hash": "4f1b18ffbe8fcbfedd911a3b10466e02f0c4704990790a680cbcfef4246ac64f",
+        "canonical_plan_hash": "1127a146d584e766ff5264bf036bf3bcd4fb5bf4f77dc2be013768a20dc520ed",
+        "d910_bridge_record_hash": "41d026aa4de3db196c9ebfe74f09e13f3ee089fe53a9c31ea77db966fdb21fca",
+        "d910_adapter_envelope_hash": "244f16de4978d33ed1afc49413e6978a0a0c14cfbba9df256bb5a0e4aa5f5c97",
+        "binding_preview_sha256": "5127e41ff40ec3846c6594b13815b00d2062d0303f3f1a3432b543609446b734",
+        "logical_composition_sha256": "bf5b423985db3b1e129c8249745c3493c8511a1eb9444493862c161c31f5125d",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · BUCLE EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "SECUENCIA VISUAL EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 690,
+              "frame_count": 690,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "REPETIR BUCLE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/RAW_CLI.json",
+          "bytes": 803,
+          "sha256": "543d6be93165a6bdb9ca7d6087944ecda14a41d5997c07ca032c303d894b6d8b",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/RAW_CLI.json.sha256",
+          "sidecar_sha256": "fc8498200f6f7c21fa0be59dbf96c2e44d33ff6b5664c66de385e0c4c586101e"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D99_PLAN.json",
+          "bytes": 6121,
+          "sha256": "bbdb56b59f1fce96d1a385fd1a9711a5e700a145d24574ef499513998561e02f",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D99_PLAN.json.sha256",
+          "sidecar_sha256": "d65aa081b8e53a10c6299cb41b9a329dff163b5f59f726a504ffc81f34721308"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D910_BRIDGE.json",
+          "bytes": 5574,
+          "sha256": "dd8b9ad2de50e062da03071449e08ed7500acb48bbcd619254c81406c0a7b80c",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "a791918970f7e9f8e76cd466eafac6ead1f31b527b7784048e16b46c897b1988"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3167,
+          "sha256": "12b0b841730b5b7926690f02c6be34072e1c2a0191edc48e67dc545e5de53ce2",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "1fabf02a67e647c4e00092d9f7e4d469936d5351c00a0caa035014e71eedbf5c"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D_RENDERER_PREVIEW.json",
+          "bytes": 5204,
+          "sha256": "34ab426aac2c9f4c32d6acd51ae0f497ce59aad2104a0a1083255cab3670748c",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "be389247b2ceaeae17b6844998ed49ba0e78ac5fb9b55dd6fc2e26da9359c585"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4699,
+          "sha256": "a1601e0262802a651e61fea9a867aee0e7fb3a378f6d138dc04d86dd1bade73b",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "3474322b66b7e07b9985656e1296b118c00206ed6cbb5cc058231801d8ff99db"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D911_FIELD_WINDOWS.json",
+          "bytes": 1036,
+          "sha256": "7df9181b2f08adbbc5c7da491eb01cd49c5d37bc7109558c055b92f91f319409",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-L-06/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "dc0023aabc61ab7578224c2a98b394d7842d07c5bea909f7deb4b1aa61aa5fbd"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-DR-01",
+      "family": "visual_drills",
+      "family_id": "tracking",
+      "selector": "tracking/tier-2",
+      "row_identity_sha256": "7084a18676f3f4e727783fd3b0ed7f40fb4449772bf0e11412cd081efc02049c",
+      "legacy_v2_request_sha256": "b3dbd436416a9942ca75747cdce22071206685a0572efd7d1c96e36a0b5ff272",
+      "new_d910_request_sha256": "3c6d28e43da99d8630b29d31a6c7ecd00eecb388d10e16a10a162bf46e6edb08",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-01_BINDING.json",
+      "request_file_sha256": "9c961087323e0cb8a7df6b62ef5a0967415eff3b9d2f967bbd2a57fd977ce778",
+      "request_file_bytes": 16585,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-01_BINDING.json.sha256",
+      "request_sidecar_sha256": "e2c356e15bcab176ee1ee415f30ce2f9749e0b912c66d1846e6d2538e384d4ae",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "FLOWING_VECTOR",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "existing_family_music_hashes": {
+          "A": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "B": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "C": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40"
+        },
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "198ff38e8bfed06ec3a62720d6116d7f01da14b9b26163616381b3c5dde25858",
+        "canonical_editorial_hash": "dc90a5b1bc4e2b42ac03bcb4bb3aa34abb266335582865449ba04423cb0d88c8",
+        "canonical_plan_hash": "6400a1460788a895b297d5b6cbfd9adbb706804c35c50611fe4a56bf81d83397",
+        "d910_bridge_record_hash": "3d207fbba6f206aa67399e12cd1814bc05dd3df06c473b60a778342562dac3fc",
+        "d910_adapter_envelope_hash": "f96c8d4236cac8eebc587ac6bb9481fd93d1a5bfb47d6c6f0208539de7ca493b",
+        "binding_preview_sha256": "0d6facfb9eafa925424e825bfcc4db3526ea201075c8ca0ce0a4e11ec57180cd",
+        "logical_composition_sha256": "ceeeca85e54a0923f34eb1e8c17065e55bc2896942d7431e96e5bac073f6313d",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 630,
+              "frame_count": 630,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · DRILL EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 630,
+              "frame_count": 630,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "CONTROL DE SERIES EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 630,
+              "frame_count": 630,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "INICIAR SERIE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/RAW_CLI.json",
+          "bytes": 778,
+          "sha256": "bea6b0b4651bceb0c98fb6f5a776a0c2897604c1c0dedd042eb1b5722573478b",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/RAW_CLI.json.sha256",
+          "sidecar_sha256": "70785517562f1da9f5e0cfa5892e3e8fc00aace96dba6443824ca0d8bc29df28"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D99_PLAN.json",
+          "bytes": 5864,
+          "sha256": "13eb808626c363f202812ed85717e12793c87517156caaccb5dcf7a10a952788",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D99_PLAN.json.sha256",
+          "sidecar_sha256": "c1ede72877c5d329539181d7aa44dcd73f1584f64db4693b57653bf56b043d69"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D910_BRIDGE.json",
+          "bytes": 5521,
+          "sha256": "d7b41fa67a5f6da5746a6026b9124d8463384c94eaf621212b8f8096811ccc06",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "5490fb87f8a3acc8ff9dc6d5d7506bfaad57046600b580b902149ce7ab8ea440"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3113,
+          "sha256": "28692de008d7e7b8c4b7ba7f3ada37c5deb432d02064ac313a78e307b24144f8",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "12a5bc303b668d3d74fc6c8899186ca02e5b1b08f10396c15200d05f3f4146ee"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D_RENDERER_PREVIEW.json",
+          "bytes": 5149,
+          "sha256": "d7bdab57adf0233e803d541fdbc7f3b660f9af5e5bb1f529f3b5fd26a5c6f48a",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "6b1bfe7151d7b2dd6141fb6c9026c9dc7fcf9c9396da8cb9e765db89245f92c7"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4645,
+          "sha256": "26bbc1886bba028cda1c6159e88f72b45dbb12716f506275ed270f6e3cc32ebb",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "5e1836aa6290d786870341129f0e7497e5357ebd5e55da1fda5d990e0f7f48fb"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D911_FIELD_WINDOWS.json",
+          "bytes": 1038,
+          "sha256": "0dd8be04bed98b04cc22d47a5f83fcc41da4ae944194cf4b0071193a98e77fc5",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-01/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "17a8ad949d42bce13b5fe827d80eae89285d2690ca1056bb42df6efa54fd6fae"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-DR-02",
+      "family": "visual_drills",
+      "family_id": "pursuit",
+      "selector": "pursuit/tier-1",
+      "row_identity_sha256": "73c7d6722867786f3485620ecef8f416cdd3bd473fcc04810415a6ad706601d9",
+      "legacy_v2_request_sha256": "1352b6b97f1e95fd551f5b953e52e21cfc29dd94f2804f85c597fa91ea612f5f",
+      "new_d910_request_sha256": "36b1d9f3b6c1c81b3ebae86835a6ac9bc97d421f201203a313512a419fdd5a95",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-02_BINDING.json",
+      "request_file_sha256": "732b1e5df5156d8ad30ff0e34596cc3ad6bd1fe201500c169b0ce8f46b78331d",
+      "request_file_bytes": 16579,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-02_BINDING.json.sha256",
+      "request_sidecar_sha256": "27b1c1ac9d1b556e23ff4ce194ed2127473786b761d9344c9cea78a7976dcf64",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "ORGANIC_BLOOM",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "existing_family_music_hashes": {
+          "A": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "B": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+          "C": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662"
+        },
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "1d34a0c6517455a63e1a3ac8a4dcdbd3e3d2e53216500faf329506c0d7ee9a5c",
+        "canonical_editorial_hash": "f1b573b2424c29476eeb4b982979502380d2c3a51a787d00c39a442ba53f204f",
+        "canonical_plan_hash": "1f2af75654442ea756a27fe5e7d86c584f70fc04dce0ef4897388d0bc1e33da1",
+        "d910_bridge_record_hash": "911a4646a2a514d363a22770ffb97eacbb8da022810048274527ac10885d14ff",
+        "d910_adapter_envelope_hash": "a0e7b8a8ac4e1cf9aa14b567a5e4bc028c99c64df021ba39ed25c1643c4e6108",
+        "binding_preview_sha256": "ed44d8165b44942e2ad37a51417cf6ec5f812cd281dcf77fbec1b123253123dc",
+        "logical_composition_sha256": "93dd7c34b523085982178b7184418c0f39e78245f20f0a367198d35f14ef0369",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · DRILL EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "CONTROL DE SERIES EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "INICIAR SERIE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/RAW_CLI.json",
+          "bytes": 777,
+          "sha256": "1f04d0ac0a0f688817a78af5214592f20c22404f6e565befa4681d52d4060a59",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/RAW_CLI.json.sha256",
+          "sidecar_sha256": "196c44606f7e063e14b503a265d388dae77e6f6487bcf75af515ae354f8fd461"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D99_PLAN.json",
+          "bytes": 5855,
+          "sha256": "305b297140b29f3e0b2c8ca10de2c2beea0a3223e028b854e9b521388e8688a2",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D99_PLAN.json.sha256",
+          "sidecar_sha256": "68bd6d1417b0e71d459cf39a2daa95745fc35113e204c5af4903849ac0634dfc"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D910_BRIDGE.json",
+          "bytes": 5519,
+          "sha256": "9a54bc4ff2509643e1332489f8d915070cea9705195257bedc6a50e2883ee318",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "bb0b1babfa644236f104563e01b2dc1c721aba61be90b8ded27daf3001afdc16"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3111,
+          "sha256": "ba80d23660047b2486e97181c84e9f014738b9a39ffbd1e169ce548ecc9542c5",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "47e40f59acfe2b4689740f51285e43094aec8b3657c3ce4c9f6992d1b4a31375"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D_RENDERER_PREVIEW.json",
+          "bytes": 5147,
+          "sha256": "67afb52c717755a52990a75832513b995e0fe54a08a5d018a488e6b7bad32c3f",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "531ef087abecfa2db51fd20219d571a32a528932c14491b8e9aa39c772d42728"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4643,
+          "sha256": "b4064e2e29e18d394d1971caed0c9083cf1d54ff47ead0ef5f3747c9e18e06d8",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "5a77ab2ec7c30f66dc0914fbffc9213ece6d4c65bb913c2373ed0f0ee0e3e9ff"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D911_FIELD_WINDOWS.json",
+          "bytes": 1038,
+          "sha256": "6465b42afa1b55ae898ee1d7dc48e12735d8a9a33e26a998aed05bd4c5c53657",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-02/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "bdfa7eeec837263622738d2c6360118ddc4a66c5aa567c77edc0adc4f181ddb1"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-DR-03",
+      "family": "visual_drills",
+      "family_id": "saccade",
+      "selector": "saccade/tier-1",
+      "row_identity_sha256": "2ad58f18eef9af2f54e7c5a76d83b524e8223212908ab519b983bc39b2444be5",
+      "legacy_v2_request_sha256": "26c774ea4087f359cbf82307dfbb5822870b17fb38ec91bece890d34cf6dc8cf",
+      "new_d910_request_sha256": "3085c7c096b296fccbe556232e8f722e9a61a323ca95f947767fec980a742e05",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-03_BINDING.json",
+      "request_file_sha256": "4377cd66ef492a80098519976698e2abdbffca09635b14bf563a3a659160352c",
+      "request_file_bytes": 16578,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-03_BINDING.json.sha256",
+      "request_sidecar_sha256": "230d0e78f4810daedab3d25625456ae8c6d9c3306d56a225de87d0a5efa66277",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "CIRCUIT_PULSE",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "existing_family_music_hashes": {
+          "A": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "B": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+          "C": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5"
+        },
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "c0316107d1c087d1b613671cb2ce43cc968be1f3090eda9bbbfd6226bd11cba6",
+        "canonical_editorial_hash": "e9450e38d0c4c4281345a5b5ce3e362f3588f6af50eba1fb3566221f6f945b71",
+        "canonical_plan_hash": "eef60c07039a7aa3fa7fcc035f3d47159b6117a9a2413f4a8a0e8bb345935cb8",
+        "d910_bridge_record_hash": "3d55a491e67961c0460b422fb2f53d33f1617907e0c51ef5b34ba777fa3c468d",
+        "d910_adapter_envelope_hash": "70627019ac0adab89e09c43bd77dc55ae576c5a7a69a8af0ecc556990f393045",
+        "binding_preview_sha256": "adea70225b2712a473e1e7e42f767eb1a4f8d64e5422593d184d472fafbcd16c",
+        "logical_composition_sha256": "cecf677aeead1273189c46ff22617a171f055916364dceb3da2759a49af3bc44",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · DRILL EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "CONTROL DE SERIES EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "INICIAR SERIE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/RAW_CLI.json",
+          "bytes": 777,
+          "sha256": "96b95d0dc7b2735098029d1f59b1619e16508f96872636e96d0573a35cd5c9ea",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/RAW_CLI.json.sha256",
+          "sidecar_sha256": "59fbbcf6376ea7c34837134a7b97a5c525a66945acc52d335c6161c79a2abf21"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D99_PLAN.json",
+          "bytes": 5855,
+          "sha256": "d99651f90a01d1a29c3692b0c7903c12b33ea53b23efad000708944c5421bd3d",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D99_PLAN.json.sha256",
+          "sidecar_sha256": "7e0824a6e1aecd3b6d76905a6066afab1c36d4447aee95f672593f88a150128a"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D910_BRIDGE.json",
+          "bytes": 5519,
+          "sha256": "07091e0b41ea489b1cb2f975d7c9c84473f71afb16e27a7ea186f2248574f272",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "71b4a175e8953c50aca629355893953243964c8059a06ede9da1ee1220dc3f9e"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3111,
+          "sha256": "d9e5c743c7769e45728b8ff23a486bc40d81d3a110d11e60a26cc0208a0f9703",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "cdeadb3f21c00a760c5d997c177124863bc5018e873461b59c42f6821df4f460"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D_RENDERER_PREVIEW.json",
+          "bytes": 5147,
+          "sha256": "076d78c804bd6ba01ff3bd7ca9f30a2a9e1fd5ab7691fc9c1d6bf2e792e3a8ff",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "d2cdbe909053ce482054dc217a273620d5d7d0fcafc5a7f2a2b8772e045e4b1a"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4643,
+          "sha256": "8e7a55d63bdbb9ecc1830c58cbc0177cea5578d2c20766235c73a508ac50a0f3",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "102d2eee16d2855cf448d69ed6a30dcef450d51cb6193411cf5f112f2645e7e7"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D911_FIELD_WINDOWS.json",
+          "bytes": 1038,
+          "sha256": "6465b42afa1b55ae898ee1d7dc48e12735d8a9a33e26a998aed05bd4c5c53657",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-03/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "bdfa7eeec837263622738d2c6360118ddc4a66c5aa567c77edc0adc4f181ddb1"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-DR-04",
+      "family": "visual_drills",
+      "family_id": "peripheral_scan",
+      "selector": "peripheral_scan/tier-1",
+      "row_identity_sha256": "acb2b47a7ef903ab39455694b31bece4e34cfb362607eae14022a8a2b2281926",
+      "legacy_v2_request_sha256": "efa7a4e31c5a3fb2ebd061d4a5af290b74da0a6341c44946a4b55490f354fb87",
+      "new_d910_request_sha256": "fde4510de7948ccb5a316f1c0ef0da568f4b22bd821ecc94803fbb0f636fc52d",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-04_BINDING.json",
+      "request_file_sha256": "2b877c97311eb25d891b147e959ce8f1d5e4d741c077440f5b28f39c44423fa0",
+      "request_file_bytes": 16619,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-04_BINDING.json.sha256",
+      "request_sidecar_sha256": "829e4a5817de278db2e9dc753daf26ecb4c578d62a89e1178982c932d9c8ebf7",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "ORBITAL_RITUAL",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "existing_family_music_hashes": {
+          "A": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "B": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "C": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9"
+        },
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "b2eec2cc0e7c9e4c70419e62fc259f368b6aa0c0393ccf82db0614f6e23a9416",
+        "canonical_editorial_hash": "ebb398ca6d72307ed06469ecf785a3454046876cb38462199619205a9c5e7426",
+        "canonical_plan_hash": "1a6083de04bbada5111a9f39e05da4dc72551ee3c93a5f60fc4788d4d8b854a5",
+        "d910_bridge_record_hash": "55029fb85914e497a03690ed349be6d359f24dd34e35ac13013482d368fab4ab",
+        "d910_adapter_envelope_hash": "53e2ca8901ed61241b1da19525b814adddad50eb8d4959ade1bedd44ace0c4c7",
+        "binding_preview_sha256": "56b7f717a4ecfec9767570c162eedb5bb0b09b667a4cf0b1709eee521a999061",
+        "logical_composition_sha256": "165dab76e8e539c9cfff39a1a938b0765467d01c1d06744fb32ddaa9cfde5b74",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · DRILL EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "CONTROL DE SERIES EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "INICIAR SERIE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/RAW_CLI.json",
+          "bytes": 785,
+          "sha256": "28a80d887cf7e1bf63aed81ef84a94ac8a2ca1a3c41d41762a2bbbed57f88a1e",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/RAW_CLI.json.sha256",
+          "sidecar_sha256": "9cdc094a7b28e1ce7b2a8dd9bf6a38b2ee94467f745212747e8c64e3b5a3d763"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D99_PLAN.json",
+          "bytes": 5927,
+          "sha256": "e72f29ff2b164f51497cbf81685b5cb4f162ea826eabfb054389c03d9b3e0ed0",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D99_PLAN.json.sha256",
+          "sidecar_sha256": "40ca408d930f98208f816334ccffe91c7c8d8f0b6ae70ec2611a3da8b6710c1d"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D910_BRIDGE.json",
+          "bytes": 5535,
+          "sha256": "ecbc8d03f9837a4f16c2effe2c6278796e162e312deeaa0891bc348114313d57",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "233dccc5ed936907147bcbee4438d453254bbf678fb1c701ebfea060e108288a"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3127,
+          "sha256": "1a09c1139bf70a779e83a1c62f0161a80847d023e59618cd97b2972ff23853de",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "f37b905fb11a1d1305320c64849a09e00a2053603113acfffcbe7bd57390744f"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D_RENDERER_PREVIEW.json",
+          "bytes": 5163,
+          "sha256": "b05bee3028a82930ab9125a99f3676aef2791c167c690a23ab6c2e85b17c8eab",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "63717d79a367be183bbb01d695569a42a825ee9bbc22368d49cb07da4594041d"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4659,
+          "sha256": "2f4a461db653d720c5f1160d8ec2f0b577d7c1bded6de3db6e8a7ed5b0ca577a",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "e715cdf0010132af7f75ca5c3d943e443dbbd0bdc51cb1950946192ccd914805"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D911_FIELD_WINDOWS.json",
+          "bytes": 1038,
+          "sha256": "6465b42afa1b55ae898ee1d7dc48e12735d8a9a33e26a998aed05bd4c5c53657",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-04/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "bdfa7eeec837263622738d2c6360118ddc4a66c5aa567c77edc0adc4f181ddb1"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-DR-05",
+      "family": "visual_drills",
+      "family_id": "tracking",
+      "selector": "tracking/tier-5",
+      "row_identity_sha256": "25e80303a5d48a75023d82628765069de730dfb694318962037bdb15a96595f9",
+      "legacy_v2_request_sha256": "96c9854371524471eb6ed0daaf7a8340bb01fa94fc2e8d57a1274f2d8c10be7e",
+      "new_d910_request_sha256": "21f31a8943f165b40513f8db2b15541b3b6abfb444a8dcce657e48af6b34916d",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-05_BINDING.json",
+      "request_file_sha256": "189e5d158a903ac0be63509d2ec9373da9c734de4c0c4466730ce2f4295c570a",
+      "request_file_bytes": 16585,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-05_BINDING.json.sha256",
+      "request_sidecar_sha256": "cf3397f03ee27740dc31a056bb558dbb607567b8a81fe65ad10a4841975f4358",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "FLOWING_VECTOR",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "existing_family_music_hashes": {
+          "A": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "B": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+          "C": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40"
+        },
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "14cd80c8bea335aeff591971db5482cdb20d30ca6b5a1914edfe815f9b43908b",
+        "canonical_editorial_hash": "4e65a92db44f7aa238a172864fa367c722c2809f634f8ee56a2f1739d6cca075",
+        "canonical_plan_hash": "c78d6dec6acf6e9507a90a82df49e80d4cdc00a388db38a241fcec6c77ab5a99",
+        "d910_bridge_record_hash": "d990d3d47847fbba7124383f2e5d6772285e5488be5b99bca8b867adf6349428",
+        "d910_adapter_envelope_hash": "a90e04bb717469fd35d38f1c2a09b771f93350b8c7f9be909091d94d7ffb5184",
+        "binding_preview_sha256": "2eb2e6f51026469d625b82160d44e4faed79913a09ac94073fdba7f8ba3f1750",
+        "logical_composition_sha256": "e73cc65ee9d59027e75def187487f4e34c60756edbf77084db18ca0bc65b32d7",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 630,
+              "frame_count": 630,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · DRILL EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 630,
+              "frame_count": 630,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "CONTROL DE SERIES EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 630,
+              "frame_count": 630,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "INICIAR SERIE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/RAW_CLI.json",
+          "bytes": 778,
+          "sha256": "ae8bc0de1dbd484caef902549fd00521caff40b32932ac89ba9321b54583ff79",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/RAW_CLI.json.sha256",
+          "sidecar_sha256": "dca507f86b90851fecc0f68a6de1596ac72e69d69a532866e0de954220f03ed4"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D99_PLAN.json",
+          "bytes": 5864,
+          "sha256": "104c30532670093e9aad85e84ac59465bc6c79426dd5c56114683eeaca4e9de1",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D99_PLAN.json.sha256",
+          "sidecar_sha256": "cfc9c9081a837ab9081b94dd3e0a5afc7caedf5f2aa2f1caf153fcd51075eb67"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D910_BRIDGE.json",
+          "bytes": 5521,
+          "sha256": "e32f39d39ef096b3b1743bfcde65a14e5192cdc378ff16d0d628b61011511cd3",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "31aa003b849fa28ab6f9d7e03a0a89cb98ff841548e56e3de27ebea93a9b52cb"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3113,
+          "sha256": "0c0acb90d3f2d0883292009071402a91210bca25120c04f7c09e9f8b95970046",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "3aac9c373dcc9faf2f591a1cd1f942f8e8dff3a03996f6bb1ed1c53826364e53"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D_RENDERER_PREVIEW.json",
+          "bytes": 5149,
+          "sha256": "3d973505370e203438161191d256ae42d07f8f6737002cec5266da4cbddaa145",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "c7e08a7655d5ae8178603556d6f5f04c1e309713aa3694c9a62de26632d9c758"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4645,
+          "sha256": "c643a0d25d0925dbcfa41aa11c964cbfa1144df511ac661b54a78597114a5f8b",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "5dd0a027fa49419cabd15fb547b71d1bf5b225f52800da326b3e7abb1a7c310a"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D911_FIELD_WINDOWS.json",
+          "bytes": 1038,
+          "sha256": "0dd8be04bed98b04cc22d47a5f83fcc41da4ae944194cf4b0071193a98e77fc5",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-05/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "17a8ad949d42bce13b5fe827d80eae89285d2690ca1056bb42df6efa54fd6fae"
+        }
+      ]
+    },
+    {
+      "scenario_id": "E6-DR-06",
+      "family": "visual_drills",
+      "family_id": "peripheral_scan",
+      "selector": "peripheral_scan/tier-5",
+      "row_identity_sha256": "8b968df6c93b70e3a35551ab048d7b6f8714286f7f98282478d8cda3096b39ae",
+      "legacy_v2_request_sha256": "abc6a70af074aea91d40e64e96e5909f83353fc5df86791d2d54bd88a864e371",
+      "new_d910_request_sha256": "1bcf28096eccda0bfe11dc9beabfce0afb6aef7b960f11944c63cba24eb1bd8d",
+      "request_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-06_BINDING.json",
+      "request_file_sha256": "e10e1433b595e3bbbe21df0c5b3197a47375ef059162e69f7f1cfc9b4b2a1506",
+      "request_file_bytes": 16619,
+      "request_sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/requests/E6-DR-06_BINDING.json.sha256",
+      "request_sidecar_sha256": "9988f41c0dd7871a1bc21de06a42cb25e19f5a1bb993c7d45976f4acb4e10a83",
+      "raw_request_origin": "CLI",
+      "canonical_d99_request_origin": "UNKNOWN",
+      "canonical_d99_mode": "REVIEW",
+      "canonical_d99_source_revision": "C11D-D9.9-PRODUCER-0.11.0",
+      "music_identity_metadata": {
+        "profile_id": "ORBITAL_RITUAL",
+        "music_seed_A_B": 840001,
+        "music_seed_C": 840002,
+        "existing_family_music_hashes": {
+          "A": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "B": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+          "C": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9"
+        },
+        "route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC_V4",
+        "processing_in_this_call": false
+      },
+      "upstream_lineage": {
+        "canonical_request_hash": "4088ecac789c1445f415c0171f04a63d24d41f236a2ebc951709fa5eb3e5818f",
+        "canonical_editorial_hash": "d7a483e9f0ed4c0e353c3124c55992cbe08a795c17ac27626d4378d3224509ab",
+        "canonical_plan_hash": "b65fff486100c634e13eccbcc0827d8f5e5711e791a8d7b15d5fc5414041ad83",
+        "d910_bridge_record_hash": "8cafdcd9dd0bebe4f8187f00a5bb5da6f932021ec1e19bbb99e1a63800aabb8e",
+        "d910_adapter_envelope_hash": "b37c8c024420c6afcaae528c2f2a4113ffdca2760c6fd691aeb09530cca6eea0",
+        "binding_preview_sha256": "992331ca3a9d8ddfc6a6154619850bbc66f254b4bd3a57e5edaba3ff68994d5b",
+        "logical_composition_sha256": "a3e0586d91b9e2f1ac08faf82ff3f16f53ba8043ca382ca31e4df924a2512c65",
+        "d911_proposal_policy_state": "PROPOSED_NOT_APPROVED",
+        "d911_projection": {
+          "source_policy_state": "PROPOSED_NOT_APPROVED",
+          "source_windows": [
+            {
+              "field_id": "title",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "E6 · DRILL EN PRUEBA"
+            },
+            {
+              "field_id": "subtitle",
+              "target_region": "HEADER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "CONTROL DE SERIES EN PRUEBA"
+            },
+            {
+              "field_id": "call_to_action",
+              "target_region": "FOOTER",
+              "start_frame": 0,
+              "end_frame": 510,
+              "frame_count": 510,
+              "state": "PROPOSED_VISIBLE_WINDOW",
+              "source_text": "INICIAR SERIE"
+            }
+          ],
+          "interval_convention": "ZERO_BASED_HALF_OPEN",
+          "operator_approved_consumer_mapping": true,
+          "operator_approval_id": "SMOKE18_DONLY_EDITORIAL_MAPPING_APPROVAL_20261210_V1",
+          "source_d911_policy_file_mutated": false
+        }
+      },
+      "source_chain": [
+        {
+          "stage": "RAW_CLI",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/RAW_CLI.json",
+          "bytes": 785,
+          "sha256": "a2f5d64e457052dddaa19f91a416249419f6f4bce2a2543a3c8422f6aa09a2ea",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/RAW_CLI.json.sha256",
+          "sidecar_sha256": "70a7dc83f08c1f4eb12d847fbca6f440c0616b63369d18946bf79b01fa64b33e"
+        },
+        {
+          "stage": "D99_PLAN",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D99_PLAN.json",
+          "bytes": 5927,
+          "sha256": "4592e28fd5b778fca7cad3078a47a19fea100bb5bade192dccea2f5cb276c768",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D99_PLAN.json.sha256",
+          "sidecar_sha256": "2d79b7e31b21ce3c751805ef171efe358bd9763ade513043a1199de6cd7d39cd"
+        },
+        {
+          "stage": "D910_BRIDGE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D910_BRIDGE.json",
+          "bytes": 5535,
+          "sha256": "63c3d59f6a0c089664691aa7cc287261d0f3b4356d4c47e643bf4460c4d43cb4",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D910_BRIDGE.json.sha256",
+          "sidecar_sha256": "71091fa711b66593337b99bddf2ba8c9aaa677582d41640b8e15d99c315d9e2a"
+        },
+        {
+          "stage": "D_ADAPTER_ENVELOPE",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D_ADAPTER_ENVELOPE.json",
+          "bytes": 3127,
+          "sha256": "348a6d33cc5ffcb4a595bcbe260458f30e202eaf933b1fa1fbf872a2d9301f34",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D_ADAPTER_ENVELOPE.json.sha256",
+          "sidecar_sha256": "57dff298a916a5bf348acda80f99fca90b1bec48bcbcf0f3efa14ed0a4ad8b8c"
+        },
+        {
+          "stage": "D_RENDERER_PREVIEW",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D_RENDERER_PREVIEW.json",
+          "bytes": 5163,
+          "sha256": "f579521685a23c49db5460033f526ecbf77b148d8420f23474673c0d833b1763",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D_RENDERER_PREVIEW.json.sha256",
+          "sidecar_sha256": "946826c65069eeb402cbd445f227b40aff3984828cf054af85a66da7ab89ae1a"
+        },
+        {
+          "stage": "D_LOGICAL_COMPOSITION",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D_LOGICAL_COMPOSITION.json",
+          "bytes": 4659,
+          "sha256": "c2fedd9446acb7e8428e79b64bf3c532d164974ac27d806cb2f002a886110f45",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D_LOGICAL_COMPOSITION.json.sha256",
+          "sidecar_sha256": "4e737729ec5a2b681daa510d0d7a60e5cf8c79eb0a17d5ee8d837e633edc8cdd"
+        },
+        {
+          "stage": "D911_FIELD_WINDOWS",
+          "path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D911_FIELD_WINDOWS.json",
+          "bytes": 1038,
+          "sha256": "6465b42afa1b55ae898ee1d7dc48e12735d8a9a33e26a998aed05bd4c5c53657",
+          "sidecar_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/source_chain/E6-DR-06/D911_FIELD_WINDOWS.json.sha256",
+          "sidecar_sha256": "bdfa7eeec837263622738d2c6360118ddc4a66c5aa567c77edc0adc4f181ddb1"
+        }
+      ]
+    }
+  ],
+  "execution_boundary": {
+    "godot_invoked": false,
+    "qimage_invoked": false,
+    "pixel_read_or_draw": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "audio_decoded": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "media_created": false,
+    "dispatch_invoked": false,
+    "g4": "BLOCKED",
+    "g5": "NOT_AUTHORIZED",
+    "e6_accepted": "0/18",
+    "release_authority": "NONE"
+  },
+  "record_sha256": "2a84b87c2787729d2dce8cedd1332a22f9e79d3300700c22414ffe293edfcdff"
+}

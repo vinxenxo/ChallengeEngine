@@ -1,0 +1,51 @@
+{
+  "approval_id": "P13-CHVIS191-012",
+  "binding": {
+    "authorization_text_sha256": "c2be621ad8609b7e21736ddc4820279f5ba3a5bb19e33e8ac755d49288aabac4",
+    "candidate_bytes": 4873,
+    "candidate_path": "P13_CANDIDATE_012.json",
+    "candidate_sha256": "fa206ddcb65ce2b837c747ef24f5bd1e8f36a8383cf4ed60b83f681d4445c2a1",
+    "descriptor_bytes": 2494,
+    "descriptor_path": "INVOCATION_012.json",
+    "descriptor_sha256": "278674c589df0823cfb065aa7e1574f13215772539394359ffb4623e5f55491d",
+    "exact_argv": [
+      "--c11e-pixel-seam-descriptor=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v2/CHVIS191PREP_20261215T164800Z_8D3F2B1A/INVOCATION_012.json",
+      "--c11e-pixel-seam-authorization=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v2/CHVIS191PREP_20261215T164800Z_8D3F2B1A/AUTHORIZATION_REQUEST_012.json",
+      "--c11e-pixel-seam-plan=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v2/CHVIS191PREP_20261215T164800Z_8D3F2B1A/PLAN_V1.json",
+      "--c11e-pixel-seam-output=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v1/CHVIS191PREP_20261215T164800Z_8D3F2B1A/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED",
+      "--config=res://challenges/CHALLENGE_005.json",
+      "--c11e-editorial-envelope=res://artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+    ],
+    "ordinal": 12,
+    "plan_binding_sha256": "52ccedd3c0a1c7d5047a31483fb4a3d12397d473f975e72f1ad0da2999b49b5d",
+    "plan_path": "PLAN_V1.json",
+    "plan_sha256": "d92535c16b5081e725a301412577c2e136ed65395c6ba81500b79a9efe80ede0",
+    "runtime_run_id": "CHVIS191PREP_20261215T164800Z_8D3F2B1A",
+    "scenario_id": "E6-CH-005",
+    "selector": "CHALLENGE_005",
+    "source_run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+    "variant": "C_CHANGED_MUSIC_SEED"
+  },
+  "execution_boundary": {
+    "controller_authorization_file_created": false,
+    "godot_invoked": false,
+    "individual_p13_binding_approved": true,
+    "must_be_armed_by_final_p14_manifest_runner": true,
+    "output_created": false,
+    "runtime_authorized": false
+  },
+  "governance": {
+    "g4": "APPROVAL_RECEIVED_FINAL_MANIFEST_BINDING_PENDING",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "operator_approval": {
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "received_utc": "2026-12-15T19:28:45Z",
+    "scope": "APPROVE_THE_18_EXACT_P13_CANDIDATES_FOR_CHVIS191_ONLY",
+    "statement": "Tienes autorización para las 18 vinculaciones P13 y autorización ya para one-shot P14"
+  },
+  "schema": "C11E-CHVIS191-P13-INDIVIDUAL-BINDING-APPROVAL-V1",
+  "schema_version": "1.0",
+  "status": "APPROVED_FOR_EXACT_CHVIS191_P13_BINDING_RUNTIME_HELD"
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "C11-D-D9.10-D-ONLY-RENDER-ADAPTER-ENVELOPE-V1",
+  "schema_version": "1.0",
+  "status": "PREPARED_NOT_DISPATCHED_RENDERER_DISABLED",
+  "adapter_contract_identity": {
+    "schema": "C11-D-D9.10-RENDER-ADAPTER-BOUNDARY-CONTRACT-V1",
+    "schema_version": "1.0",
+    "sha256": "af3494d7fa100a75b95994f824bfe256c76fe7d9095e3905fa4d28647e3863df"
+  },
+  "bridge_contract_identity": {
+    "schema": "C11-D-D9.10-EDITORIAL-RENDER-BRIDGE-CONTRACT-V1",
+    "schema_version": "1.0",
+    "sha256": "55eedb88a76b491bae3fb1093f8dd03717b3c2a2464e130dc460da80d88cb3ed"
+  },
+  "editorial_model_identity": {
+    "schema": "C11-D-D9-UNIVERSAL-EDITORIAL-MODEL-V1",
+    "schema_version": "1.0",
+    "checkpoint": "D9.8",
+    "sha256": "b1756152f8080f4794d11041531d66d15769393fe8f76fc67466f2cda201c271"
+  },
+  "source_identity": {
+    "request_id": "E6-L-01_SMOKE18_DONLY_V3_CLI_REVIEW",
+    "request_hash": "d598a0f3f1ade0fa14edd9318aba62fa7b19e8212602959cdfb05d806aaf067c",
+    "editorial_hash": "e382f9a02dce53b388ac62387f74169bc79651b12d60cc3dafcffa02fc3933d7",
+    "plan_hash": "c7505bc6a790d67ae8dde16059721d825bc46cafa6e9a115bab828530b4e1b7b",
+    "bridge_record_hash": "c6474ca027702ea22d2e823d1ee128c2f5e0f4ae44b5d2705e58e0117931578b"
+  },
+  "content_identity": {
+    "content_type": "visual_loops",
+    "family_id": "c11c_fractal_bloom_v1",
+    "subtype_id": "radial_bloom",
+    "variant_id": null,
+    "variant_scope_id": "visual-loop:c11c_fractal_bloom_v1/radial_bloom",
+    "difficulty_tier": null
+  },
+  "binding_preview": {
+    "editorial_bindings": {
+      "title": "E6 · BUCLE EN PRUEBA",
+      "subtitle": "SECUENCIA VISUAL EN PRUEBA",
+      "call_to_action": "REPETIR BUCLE",
+      "language": "es"
+    },
+    "editorial_allowlist_fields": [
+      "call_to_action",
+      "language",
+      "subtitle",
+      "title"
+    ],
+    "delivery_profile_id": "REVIEW_720",
+    "presentation_profile_id": "social_default_v1",
+    "variation_index": 0,
+    "audio_enabled": false,
+    "seed_contract": {
+      "gameplay_seed": 100006,
+      "gameplay_seed_source": "canonical_request.seed",
+      "gameplay_seed_domain": "GAMEPLAY",
+      "music_seed": 500006,
+      "music_seed_source": "canonical_request.music_seed",
+      "music_seed_domain": "MUSIC",
+      "cross_domain_seed_sharing": "FORBIDDEN",
+      "automatic_seed_generation": false,
+      "runtime_seed_derivation": false
+    },
+    "simulation_truth": "NOT_BOUND",
+    "derived_telemetry": "NOT_BOUND"
+  },
+  "adapter_execution": {
+    "mode": "PREPARE_ONLY",
+    "scope": "C11-D_ONLY",
+    "adapter_prepare_enabled": true,
+    "renderer_dispatch_invoked": false,
+    "reason_not_dispatched": "D4.8_BLOCKED_AND_D_BASELINE_NOT_APPROVED"
+  },
+  "d_only_adapter_prepare_invoked": true,
+  "renderer_dispatch_invoked": false,
+  "renderer_input_emitted": false,
+  "renderer_activation": false,
+  "production_execution": false,
+  "media_output_created": false,
+  "output_artifact_path": null,
+  "d4_8": "BLOCKED",
+  "release_authority": "NONE",
+  "c11c_source_mutation": false,
+  "policy_identity": null,
+  "envelope_hash": "fe82f2541f1b2136cf229e1e046e09ef7d3bfa3b558155071364b3c63f96da8d"
+}
