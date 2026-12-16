@@ -1,0 +1,49 @@
+{
+  "approval_id": "P13-CHVIS192-012",
+  "binding": {
+    "authorization_text_sha256": "91674fa4e34ba58af6bb6261e3190aeb67b5cfca242e68a8eb040a401c386b85",
+    "candidate_bytes": 5163,
+    "candidate_sha256": "16c6e14b1c45b0ffcb1fe2070bb3e633146bc9e98f3e3000ffe8460eabc20368",
+    "controller_sha256": "6cda6aefb2a47c9491d64789aa3e007de49d7e6fd4126f9d4c7aca26db0e502d",
+    "descriptor_bytes": 2494,
+    "descriptor_sha256": "7f4983d2613aa2d4fb41fdf76e944add23eb06693475cda021261cb7eb4fd708",
+    "exact_argv": [
+      "--c11e-pixel-seam-descriptor=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/INVOCATION_012.json",
+      "--c11e-pixel-seam-authorization=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/AUTHORIZATION_REQUEST_012.json",
+      "--c11e-pixel-seam-plan=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/PLAN_V1.json",
+      "--c11e-pixel-seam-output=res://artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED",
+      "--config=res://challenges/CHALLENGE_005.json",
+      "--c11e-editorial-envelope=res://artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+    ],
+    "exact_argv_sha256": "b5819e0d0cb92ad69cdfebed10930544b62212e2098cdf56d8e3885497f50043",
+    "godot_executable_sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "ordinal": 12,
+    "plan_binding_sha256": "48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3",
+    "plan_sha256": "4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970",
+    "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "scenario_id": "E6-CH-005",
+    "scene_sha256": "be9f35033915c5fc6b844cffc028a0003dc5b3ad7479f86b2aefab5f70189516",
+    "selector": "CHALLENGE_005",
+    "variant": "C_CHANGED_MUSIC_SEED"
+  },
+  "execution_boundary": {
+    "controller_authorization_file_created": false,
+    "godot_invoked": false,
+    "individual_p13_binding_approved": true,
+    "must_be_armed_by_final_p14_manifest_runner": true,
+    "output_created": false,
+    "runtime_authorized": false,
+    "same_run_retry": "PROHIBITED"
+  },
+  "operator_approval": {
+    "approval_scope": "THIS_EXACT_CANDIDATE_HASH_DESCRIPTOR_HASH_AND_SIX_USER_ARGV_VALUES_ONLY",
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "received_date": "2026-12-15",
+    "statement": "ya tenemos el pass verde, tienes aproved para continuar y lanzar smoke18 completo con godot",
+    "timestamp_precision": "DATE_ONLY_NOT_INFERRED"
+  },
+  "runtime_authorized": false,
+  "schema": "C11E-CHVIS192-P13-INDIVIDUAL-BINDING-APPROVAL-V1",
+  "schema_version": "1.0",
+  "status": "APPROVED_FOR_EXACT_CHVIS192_P13_BINDING_RUNTIME_HELD"
+}

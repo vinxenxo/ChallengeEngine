@@ -1,0 +1,737 @@
+{
+    "schema":  "C11E-CHVIS192-G4-AUTHORIZED-APPLY-TRANSACTION-JOURNAL-V1",
+    "status":  "PREPARED_BEFORE_FIRST_PAYLOAD_MUTATION",
+    "transaction_id":  "32295c7cc523b8c935cab785c771a72c",
+    "run_id":  "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "created_utc":  "2026-12-16T13:16:51Z",
+    "active_checkout":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "package_zip_sha256":  "b9da8796bc3650250a41b248a15a986c7d03c47b399230bb02538ccc3ef82a5a",
+    "package_manifest_sha256":  "6e93b6cc4adca018c294f01850e93ba1e637a8dda2452fb0d742a819a7eb5704",
+    "final_g4_manifest_sha256":  "83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d",
+    "payload_add_count":  63,
+    "payload_identical_count":  0,
+    "operations":  [
+                       {
+                           "path":  "README_OPERATOR_ES.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\README_OPERATOR_ES.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\.c192_001.tmp",
+                           "bytes":  2250,
+                           "sha256":  "5ee2e6a239a09c0b22cd89d700a9bc9afd0eee76a424d69fa8e5bb778c0910b2",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_APPROVAL_REGISTER_V1.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_APPROVAL_REGISTER_V1.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_002.tmp",
+                           "bytes":  12494,
+                           "sha256":  "1950e35f1fbb0ec21db2b0d8c802ea76f387e8c9aff9b25ae6992b5b4ad527c8",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_APPROVAL_REGISTER_V1.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_APPROVAL_REGISTER_V1.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_003.tmp",
+                           "bytes":  96,
+                           "sha256":  "76f5fc94bb4b23f93f769daa89924e8fed54bca745c02ff6c84a7a4706209b36",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_001.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_001.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_004.tmp",
+                           "bytes":  3004,
+                           "sha256":  "28387c2930ed8ff2552e74a2f80303faada915f647a2cd1d68677fdc48e40b87",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_001.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_001.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_005.tmp",
+                           "bytes":  96,
+                           "sha256":  "d6c3fce2e741eae6c835d9f5715996d65d656fc90f2525ef81786dcf9a3a02a9",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_002.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_002.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_006.tmp",
+                           "bytes":  3025,
+                           "sha256":  "93cbc67b7773997a85a4e40c2de8a345f09cc3d83b4e5c15f8d93cc5731db349",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_002.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_002.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_007.tmp",
+                           "bytes":  96,
+                           "sha256":  "12a4b1e8ac0f8c7c49d07a3ae452f592f16a28aab35ef6cc864014926f86ce36",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_003.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_003.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_008.tmp",
+                           "bytes":  3061,
+                           "sha256":  "1d9f7aa69a163b8b2ebfd50fd3315b3d85e670c11101958bd9c24ec8a3bdf751",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_003.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_003.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_009.tmp",
+                           "bytes":  96,
+                           "sha256":  "d4f59179aced91bfbe98ed33994aa4c805b8164114ad25e8ba0ad0062b42d6f2",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_004.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_004.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_010.tmp",
+                           "bytes":  3004,
+                           "sha256":  "e39b1f4a223cd1332f540f3a89d64c2c1e4a35ecec169648ccaf01916b5cf2e2",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_004.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_004.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_011.tmp",
+                           "bytes":  96,
+                           "sha256":  "231054010defa0dcd3429d32dd0f8d6893d6dcb728929bca7f536412656ddcdd",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_005.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_005.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_012.tmp",
+                           "bytes":  3025,
+                           "sha256":  "ea9e517c285b57bc45263be4b985e02f403066af3c2111db4578ca16f75c6c65",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_005.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_005.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_013.tmp",
+                           "bytes":  96,
+                           "sha256":  "5dbcf18e5d940ac6bdf2162cde5a89f429b2728fcfb81b6d262aa08d3db99824",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_006.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_006.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_014.tmp",
+                           "bytes":  3061,
+                           "sha256":  "0357ac50f33f68fbeeaba68e2c8fe8d0b191cd8fe1e1f602a45b39ec24c2e170",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_006.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_006.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_015.tmp",
+                           "bytes":  96,
+                           "sha256":  "5650517cd2fbeacc8ac41c3bd7a531e9a2c276a963750679e3fb4cd39bc1799a",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_007.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_007.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_016.tmp",
+                           "bytes":  3004,
+                           "sha256":  "8e5c62f154a029c3e1776423745e49e146c4af7136fad89a20fef690657914e9",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_007.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_007.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_017.tmp",
+                           "bytes":  96,
+                           "sha256":  "41d81a5b447c477e0427bc7c1466e101d8c1c56f69a6f49a41a287ff827cf56a",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_008.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_008.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_018.tmp",
+                           "bytes":  3025,
+                           "sha256":  "31a47792b2115efd543d746b06097ee6f6e4eb8f095ae24b45218cfaaeff2d99",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_008.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_008.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_019.tmp",
+                           "bytes":  96,
+                           "sha256":  "9411f5f1b9cbef40124c502d613e44f90cbd55e0eb439ab58db6f3dddf9790c0",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_009.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_009.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_020.tmp",
+                           "bytes":  3061,
+                           "sha256":  "7de12ce482e0d6a88b2b312babef32a2fe71f095c17963019c5b8834b6fd7b99",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_009.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_009.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_021.tmp",
+                           "bytes":  96,
+                           "sha256":  "cb40833e0742aedba4594fc74654f3428ee67c8648373d20aad4d15f35ad5dc2",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_010.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_010.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_022.tmp",
+                           "bytes":  3005,
+                           "sha256":  "20c71fd3fc7f10ed52a0ff1eec082b1fd31704e3bd1e058a5da63fe7ddaed7b2",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_010.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_010.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_023.tmp",
+                           "bytes":  96,
+                           "sha256":  "cacd4ec83daae4b217e74d85a828b75e26b3c1d5de8b610545afa15b03663fdc",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_011.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_011.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_024.tmp",
+                           "bytes":  3026,
+                           "sha256":  "35a856f57d943fdb14ed7d9202e5815ba14e0653da0f116b12ebac6e1d93551c",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_011.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_011.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_025.tmp",
+                           "bytes":  96,
+                           "sha256":  "3ccc3522a0ea671e2c049571312495b703f532fa1d3f23e08464855bd8678029",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_012.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_012.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_026.tmp",
+                           "bytes":  3062,
+                           "sha256":  "4a2b063eb11675476be0b6128273897314321d3de890ab176175787431f77ad8",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_012.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_012.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_027.tmp",
+                           "bytes":  96,
+                           "sha256":  "5273e041a5a92ef4c582a2a57668223aa98cfaf244817d2a20ebe0176e2e9c39",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_013.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_013.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_028.tmp",
+                           "bytes":  3005,
+                           "sha256":  "218a1f067de1aaa3312cff27f767bd7ab5cfcdae13ceba9c8242e0e7c3170104",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_013.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_013.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_029.tmp",
+                           "bytes":  96,
+                           "sha256":  "61adaf9b406552e7c4a86b21f9b44309e93fa5c58e47273ff6caf7bb5b9409aa",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_014.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_014.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_030.tmp",
+                           "bytes":  3026,
+                           "sha256":  "3c5d8d0d608f7274815fa15787ccfb6802f939d1b3a9b732df9ccbc823b3c532",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_014.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_014.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_031.tmp",
+                           "bytes":  96,
+                           "sha256":  "c6749630eaf488bd9d3206caf8a756fc098321dc4b5730aa1bca4ccfc2a15d91",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_015.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_015.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_032.tmp",
+                           "bytes":  3062,
+                           "sha256":  "619770af5c5e45df64bfd1732ceef632558af8466b604867df16454e7a6e96e7",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_015.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_015.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_033.tmp",
+                           "bytes":  96,
+                           "sha256":  "a9c45987717163357a3d4252207583a72fc6b96855d594e9e90720fc4d88dd90",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_016.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_016.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_034.tmp",
+                           "bytes":  3005,
+                           "sha256":  "1f8623670c687f9682df6662b1269cc4e6cf4ef980b7b1082254d70ed7eac8f0",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_016.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_016.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_035.tmp",
+                           "bytes":  96,
+                           "sha256":  "06599fc3405ef82a067d24ae6d3e07a22d98ffdcc5cb4c9b5fbe9e405e417ec0",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_017.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_017.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_036.tmp",
+                           "bytes":  3026,
+                           "sha256":  "d5d0cad714ad257d3e560951035a2eb7dc6e443aa7cb5571022764021289323c",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_017.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_017.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_037.tmp",
+                           "bytes":  96,
+                           "sha256":  "1b2c8ef5075012a1b2423969f756069720c94024a46112540caa2df761a7baac",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_018.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_018.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_038.tmp",
+                           "bytes":  3062,
+                           "sha256":  "a6a87f059a66db08257ff14bca55e27fd3a5223b55af3414442d19f0c98984b4",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_BINDING_APPROVAL_018.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P13_BINDING_APPROVAL_018.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_039.tmp",
+                           "bytes":  96,
+                           "sha256":  "7d37468b9300a62dac6bbec2ada8d4e47415ed196b63bde64806b7e95fe38925",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_FINAL_MANIFEST_BINDING_V1.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P14_FINAL_MANIFEST_BINDING_V1.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_040.tmp",
+                           "bytes":  2237,
+                           "sha256":  "5f514ccfdcecddee90f33e4410847b5e52af1d2d74592f7fd2fd5d74715b9f4f",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_FINAL_MANIFEST_BINDING_V1.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P14_FINAL_MANIFEST_BINDING_V1.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_041.tmp",
+                           "bytes":  101,
+                           "sha256":  "14b0b30123b5c24eb9f9d6a8c0340568bdf2170cc758acd1f09ca997450ef204",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_042.tmp",
+                           "bytes":  4112,
+                           "sha256":  "d8bc66facbdcb3299400d25515ea130755c5537b113e3f3271784fbb8042fb9d",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v3\\CH192_F1A69E6DDED9204903F32E07DCB8DE43\\.c192_043.tmp",
+                           "bytes":  107,
+                           "sha256":  "482efc36137e88f0b2b78961af073e1d39f558b2a68ba639bddc976ebe9bf971",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_g4_smoke18_visual_v7_control/G4_EXECUTION_MANIFEST_V1.json",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\G4_EXECUTION_MANIFEST_V1.json",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\.c192_044.tmp",
+                           "bytes":  66434,
+                           "sha256":  "83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "artifacts/tests/c11e/e6_g4_smoke18_visual_v7_control/G4_EXECUTION_MANIFEST_V1.json.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\G4_EXECUTION_MANIFEST_V1.json.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\.c192_045.tmp",
+                           "bytes":  96,
+                           "sha256":  "32ec258cdd4d12bee63c8ac894e53d9b4f20a0a2e82f961aa1991f81e8948481",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/C11E_MASTER_HANDOVER_20261216_V51.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\C11E_MASTER_HANDOVER_20261216_V51.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\.c192_046.tmp",
+                           "bytes":  14669,
+                           "sha256":  "adfb99949ee70a0652948e7f432b8ac5be8e2de3764d618ea7cf49fe81cd6fdc",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/prompts/C11E_CONTINUATION_MASTER_PROMPT_20261216_V45.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\prompts\\C11E_CONTINUATION_MASTER_PROMPT_20261216_V45.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\prompts\\.c192_047.tmp",
+                           "bytes":  10103,
+                           "sha256":  "eb05dce47fbd869fcb6fd032fa11b3244a043e236a36d2ff0890df721338a383",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/prompts/C11E_FIRST_PROMPT_20261216_V37.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\prompts\\C11E_FIRST_PROMPT_20261216_V37.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\prompts\\.c192_048.tmp",
+                           "bytes":  7946,
+                           "sha256":  "d49e25246d13e58184ba3e590dcbebc16d71f1d072881e2debb9f59a88c11fea",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/prompts/C11E_NEXT_WINDOW_START_PROMPT_20261216_V277.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\prompts\\C11E_NEXT_WINDOW_START_PROMPT_20261216_V277.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\prompts\\.c192_049.tmp",
+                           "bytes":  6992,
+                           "sha256":  "b0a81e4777533b59900ac7327769451581f916057c231ea63a8548a59834d7d0",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/smoke18/20261216/C11D_TO_C11E_FULL_FAMILY_ROADMAP_V171_20261216.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\C11D_TO_C11E_FULL_FAMILY_ROADMAP_V171_20261216.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\.c192_050.tmp",
+                           "bytes":  9681,
+                           "sha256":  "4d8cfe278d01dce2afd5d056ec3c2edff1283575c600e292d6211a1b53a17af4",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/smoke18/20261216/C11E_CHVIS192_AUTHORIZED_APPLY_V1_INCIDENT_AND_V2_CORRECTIVE_RECORD.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\C11E_CHVIS192_AUTHORIZED_APPLY_V1_INCIDENT_AND_V2_CORRECTIVE_RECORD.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\.c192_051.tmp",
+                           "bytes":  4736,
+                           "sha256":  "afffcdac7c034ef72053e12faabdc82073553fd1a9dba251f5cb2a60c86f22af",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/smoke18/20261216/C11E_SMOKE18_DE_HARNESS_COMPLIANCE_CHVIS192_V6.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\C11E_SMOKE18_DE_HARNESS_COMPLIANCE_CHVIS192_V6.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\.c192_052.tmp",
+                           "bytes":  13427,
+                           "sha256":  "2ebb20eef77e59a7d8951bb179eaeaef1d3eb757d509a26a068f41bb9826c97b",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/smoke18/20261216/C11E_SMOKE18_EVIDENCE_LEDGER_V27_20261216.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\C11E_SMOKE18_EVIDENCE_LEDGER_V27_20261216.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\.c192_053.tmp",
+                           "bytes":  7740,
+                           "sha256":  "27cc3edc21377ca9cb01af3f23c800eb171780e18535878ff53db958dde38f27",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/smoke18/20261216/C11E_SMOKE18_G4_AUTHORIZATION_AND_EXECUTION_PLAN_CHVIS192_V2.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\C11E_SMOKE18_G4_AUTHORIZATION_AND_EXECUTION_PLAN_CHVIS192_V2.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\.c192_054.tmp",
+                           "bytes":  5714,
+                           "sha256":  "9ca69ae1031181b509fc51d4fdeea7ae51daff26e982e47b607271a26a43f8be",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "docs/current/e/smoke18/20261216/C11E_SMOKE18_PHASE_STATE_AND_NEXT_ACTIONS_20261216_V6.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\C11E_SMOKE18_PHASE_STATE_AND_NEXT_ACTIONS_20261216_V6.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\docs\\current\\e\\smoke18\\20261216\\.c192_055.tmp",
+                           "bytes":  7783,
+                           "sha256":  "c1edf310004972cc1c0c01954e12c05c5ca90e7435cbef938303ac8f3c9bc2a1",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261216_V45.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\C11E_CONTINUATION_MASTER_PROMPT_20261216_V45.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\.c192_056.tmp",
+                           "bytes":  10103,
+                           "sha256":  "eb05dce47fbd869fcb6fd032fa11b3244a043e236a36d2ff0890df721338a383",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "prompts/C11E_FIRST_PROMPT_20261216_V37.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\C11E_FIRST_PROMPT_20261216_V37.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\.c192_057.tmp",
+                           "bytes":  7946,
+                           "sha256":  "d49e25246d13e58184ba3e590dcbebc16d71f1d072881e2debb9f59a88c11fea",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "prompts/C11E_MASTER_HANDOVER_20261216_V51.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\C11E_MASTER_HANDOVER_20261216_V51.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\.c192_058.tmp",
+                           "bytes":  14669,
+                           "sha256":  "adfb99949ee70a0652948e7f432b8ac5be8e2de3764d618ea7cf49fe81cd6fdc",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261216_V277.md",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\C11E_NEXT_WINDOW_START_PROMPT_20261216_V277.md",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\prompts\\.c192_059.tmp",
+                           "bytes":  6992,
+                           "sha256":  "b0a81e4777533b59900ac7327769451581f916057c231ea63a8548a59834d7d0",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "tests/c11e/test_c11e_smoke18_chvis192_g4_authorized_bundle_v2.py",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tests\\c11e\\test_c11e_smoke18_chvis192_g4_authorized_bundle_v2.py",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tests\\c11e\\.c192_060.tmp",
+                           "bytes":  12519,
+                           "sha256":  "b18e931f0608bf48de0ec9701bbe97bda1146dc10781b1185591e313234e0ddf",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "tests/c11e/test_c11e_smoke18_chvis192_installer_source_contract_v2.py",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tests\\c11e\\test_c11e_smoke18_chvis192_installer_source_contract_v2.py",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tests\\c11e\\.c192_061.tmp",
+                           "bytes":  1526,
+                           "sha256":  "c69e4cf800297c5ccf5a094448cf14fffdd06d46edfc9f16dbdfbbf6892551ce",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "tools/c11d/e6/c11e_smoke18_g4_one_shot_runner_chvis192_v1.py",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_chvis192_v1.py",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\.c192_062.tmp",
+                           "bytes":  67194,
+                           "sha256":  "8deee8b8d3ab8fa9b3908c1f4afc529523293a1779ffed784fae27b7f36bb142",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       },
+                       {
+                           "path":  "tools/c11d/e6/c11e_smoke18_g4_one_shot_runner_chvis192_v1.py.sha256",
+                           "target":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_chvis192_v1.py.sha256",
+                           "temp":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\.c192_063.tmp",
+                           "bytes":  113,
+                           "sha256":  "98e42f24a588ad8c439230e3bb34ff0b13ab33f5bbeed060d4ecfd2af7824667",
+                           "operation":  "ADD_ONLY_ATOMIC"
+                       }
+                   ],
+    "receipt_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\CHVIS192_G4_AUTH_APPLY_INSTALL_RECEIPT_V1.json",
+    "receipt_sidecar_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\CHVIS192_G4_AUTH_APPLY_INSTALL_RECEIPT_V1.json.sha256",
+    "outcome_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v7_control\\CHVIS192_G4_AUTH_APPLY_TRANSACTION_OUTCOME_V1.json",
+    "previous_attempt_manifest_sha256":  "d798feb6a8a18f5e2f9cf1074d2f7fb28f138ec700e019bd03d55c98e971aa4b",
+    "v4_predecessor_receipt_sha256":  "26d2143ad704b758987dc478c10bb95ae0db29c66636f80c94a05acd01569689",
+    "v4_predecessor_journal_sha256":  "1710594e439b88169ee03833189510fdee9227417e15d1ad58084ba2837f1fef",
+    "preserved_incident_evidence":  [
+                                        {
+                                            "label":  "OLD_G4_RUN_STATE",
+                                            "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v6\\G4_RUN_STATE_V1.json",
+                                            "bytes":  1007,
+                                            "sha256":  "593f41194b1e02258c1420e1c051e6a5a757050a950a1d86bcd244819fe3eaae"
+                                        },
+                                        {
+                                            "label":  "OLD_G4_FAILURE",
+                                            "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v6\\G4_FAILURE_V1.json",
+                                            "bytes":  632,
+                                            "sha256":  "d6df02b066d2eff30fb4950541b25b29bdea138997a9534f1733272d60a59fa2"
+                                        },
+                                        {
+                                            "label":  "OLD_CONSUMED_ONE_SHOT_MARKER",
+                                            "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v6\\G4_ONE_SHOT_STARTED.json",
+                                            "bytes":  313,
+                                            "sha256":  "25f91d507379a03d09e991797f893a2746b0306566d426eb17e482a16a3cdc42"
+                                        },
+                                        {
+                                            "label":  "OLD_RUNTIME_AUTHORIZATION",
+                                            "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v2\\CHVIS191PREP_20261215T164800Z_8D3F2B1A\\AUTHORIZATION_REQUEST_001.json",
+                                            "bytes":  3210,
+                                            "sha256":  "8c04bf36e997b9d03943bac37be6275e96f7cf81690205c7d3ce393eb822787d"
+                                        },
+                                        {
+                                            "label":  "OLD_RUNTIME_AUTHORIZATION_SIDECAR",
+                                            "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_challenge_visual_pixel_capture_route_prepare_only_v2\\CHVIS191PREP_20261215T164800Z_8D3F2B1A\\AUTHORIZATION_REQUEST_001.json.sha256",
+                                            "bytes":  97,
+                                            "sha256":  "b53a2bbaf874024d4d7855766c69f679f023896e52385a7497673a6beec22564"
+                                        },
+                                        {
+                                            "label":  "OLD_GODOT_LOG",
+                                            "path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\e6_g4_smoke18_visual_v6\\PROCESS_LOGS\\CHALLENGE\\001_INVOCATION_001.log",
+                                            "bytes":  767,
+                                            "sha256":  "b310dcb2b5d5ab4fadc4dd1d14b59586f2832e95dc0d74a3b2e725130780b12e"
+                                        }
+                                    ],
+    "live_source_pins":  [
+                             {
+                                 "bytes":  796318,
+                                 "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                 "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                             },
+                             {
+                                 "bytes":  12996,
+                                 "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                                 "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                             },
+                             {
+                                 "bytes":  26627,
+                                 "path":  "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+                                 "sha256":  "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc"
+                             },
+                             {
+                                 "bytes":  5256,
+                                 "path":  "tools/c11d/d3/c11d_music_engine_v5.py",
+                                 "sha256":  "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1"
+                             },
+                             {
+                                 "bytes":  2818,
+                                 "path":  "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+                                 "sha256":  "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de"
+                             },
+                             {
+                                 "bytes":  8128,
+                                 "path":  "definitions/c11e/test_only/C11E_E6_SMOKE18_FAMILY_EDITORIAL_FIXTURE_V1.json",
+                                 "sha256":  "a63aeb9b97be29c716d6ab8a1f303ef66843a5eb9fb4f972a4ac6cd89f0a78aa"
+                             },
+                             {
+                                 "bytes":  151984,
+                                 "path":  "definitions/c11e/test_only/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V4_CANDIDATE_20261128.json",
+                                 "sha256":  "6a974795d225dba6a0066215ef017a7af03b8336c60d64afa4af1ac582d549b7"
+                             },
+                             {
+                                 "bytes":  1943,
+                                 "path":  "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+                                 "sha256":  "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8"
+                             },
+                             {
+                                 "bytes":  3313,
+                                 "path":  "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+                                 "sha256":  "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2"
+                             },
+                             {
+                                 "bytes":  14167,
+                                 "path":  "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+                                 "sha256":  "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846"
+                             },
+                             {
+                                 "bytes":  19047,
+                                 "path":  "core/presentation/C11CVisualEditorialLayer.gd",
+                                 "sha256":  "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+                             },
+                             {
+                                 "bytes":  2211,
+                                 "path":  "core/presentation/C11CVisualTypography.gd",
+                                 "sha256":  "9ee823a28cef721a26f66436b5b168d92f5b9d1597ed6e4e3f518debb0910633"
+                             },
+                             {
+                                 "bytes":  9631,
+                                 "path":  "tools/prototypes/c11c_common/C11CHeaderAnimatorV2.gd",
+                                 "sha256":  "44c4a9a11c334e6e84fcc1413667accac175781787866c3d6b894beeba3ea255"
+                             },
+                             {
+                                 "bytes":  2087,
+                                 "path":  "core/presentation/UnifiedSocialFrame.gd",
+                                 "sha256":  "d80c07103f56a2abfe34be60547285e61b0d03b50a5ed93c3c72d4241f6585ba"
+                             },
+                             {
+                                 "bytes":  1471,
+                                 "path":  "core/presentation/UnifiedSocialFrame.tscn",
+                                 "sha256":  "a89051019ab78bc35757acaa8b46a3b62526432bfa86582f07a66187e80e1b4b"
+                             },
+                             {
+                                 "bytes":  384,
+                                 "path":  "core/timeline/VideoTimeline.gd",
+                                 "sha256":  "0887364e8ca682e729908cef337c5d7877343d9b85e27954312ca1d104450114"
+                             },
+                             {
+                                 "bytes":  39767,
+                                 "path":  "GeneradorMaestro.gd",
+                                 "sha256":  "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82"
+                             },
+                             {
+                                 "bytes":  1086,
+                                 "path":  "Main.tscn",
+                                 "sha256":  "5271714b9a5c31aeda1d7347347f1429ca37a48c081e59e6ec42383626731de7"
+                             },
+                             {
+                                 "bytes":  868,
+                                 "path":  "project.godot",
+                                 "sha256":  "d20b0f275c58a34881420705bb1990564d719427c550478c434345ced72805d3"
+                             },
+                             {
+                                 "bytes":  4200,
+                                 "path":  "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+                                 "sha256":  "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5"
+                             },
+                             {
+                                 "bytes":  2907,
+                                 "path":  "docs/current/d/D1.5_PLATFORM_LAYOUT_TEMPLATE_CONTRACT.md",
+                                 "sha256":  "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461"
+                             },
+                             {
+                                 "bytes":  55517,
+                                 "path":  "tools/c11d/d9/c11e_e6_challenge_six_row_binding_prepare_only_v2.py",
+                                 "sha256":  "9e14bf0deb065ae94537ce1814c992d28ad61277790d7422e1318bed63108128"
+                             },
+                             {
+                                 "bytes":  2260,
+                                 "path":  "docs/current/d/D1.1_CHALLENGE_VISUAL_EDITORIAL_MAPPING_V1.0.md",
+                                 "sha256":  "7060e72c6b32c31a3f1eb9f7bd242e9dbb3c792aecc2728f67ee86403af06e84"
+                             },
+                             {
+                                 "bytes":  1797,
+                                 "path":  "docs/current/d/D1.7_CHALLENGE_VISUAL_EDITORIAL_DECLARATIVE_MAPPING.md",
+                                 "sha256":  "283a659af9c9d8c482355ef77fedd0ccc7bfc7461b60b867ecc1a9ac3a60950a"
+                             },
+                             {
+                                 "bytes":  44857,
+                                 "path":  "artifacts/tests/c11d_d1/d1_1_visual_editorial_mapping.json",
+                                 "sha256":  "667ea84a5e26dd2d218ec18c75d217e3dedaac0370ea47120673c494d81723c6"
+                             },
+                             {
+                                 "bytes":  48247,
+                                 "path":  "artifacts/tests/c11d_d1/d1_7_challenge_mapping/d1_7_challenge_visual_editorial_mapping.json",
+                                 "sha256":  "c78fe0d5f06387a6297a1dc8cf6f464b0df945968e2c81b328701f4e9a0e0b66"
+                             },
+                             {
+                                 "bytes":  2193,
+                                 "path":  "artifacts/tests/c11d_d1/d1_5_layout_profile_instagram_reels_v1.json",
+                                 "sha256":  "8d63102432cdac3c85ef2f04c4e3b87fae7c185a92434b329a996b5d748ab7fa"
+                             },
+                             {
+                                 "bytes":  5560,
+                                 "path":  "docs/current/d/D_RENDERER_EDITORIAL_FIELD_CONSUMPTION_AUDIT_CHECKPOINT_V1.md",
+                                 "sha256":  "a4b540dce0797cf47bb3b6bc9405a9aedf792bfbb60ea8149322eecaac60a489"
+                             },
+                             {
+                                 "bytes":  4606,
+                                 "path":  "docs/current/d/D_RENDERER_EDITORIAL_FIELD_ROUTING_VISIBILITY_RECONCILIATION_CHECKPOINT_V1.md",
+                                 "sha256":  "db2ed4a6565315e1446bec153b34bbe2fc6fc28e8083ecbee22e0dc5856312c3"
+                             },
+                             {
+                                 "bytes":  3766,
+                                 "path":  "docs/current/d/D_RENDERER_EDITORIAL_FIELD_WINDOW_PROPOSAL_CHECKPOINT_V1.md",
+                                 "sha256":  "0eff10de60f321dfb4d831da660016c457261379db1f52b7da3fc0df909260fd"
+                             },
+                             {
+                                 "bytes":  8837,
+                                 "path":  "core/presentation/PresentationProfile.gd",
+                                 "sha256":  "187b1cf8ab96b9031785a0f36b0054a60383c97cb3d81906c7d9bbcd373bef24"
+                             },
+                             {
+                                 "bytes":  21702,
+                                 "path":  "tools/c11d/d9/c11e_e4a_challenge_pixel_review.py",
+                                 "sha256":  "939a12f369df9eaa0dbaf5b06b0635a0d4dc906e14fd7d5bdf9c12b3ec2b97a0"
+                             }
+                         ],
+    "protected_anchor_pins":  [
+                                  {
+                                      "bytes":  796318,
+                                      "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                      "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                                  },
+                                  {
+                                      "bytes":  12996,
+                                      "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                                      "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                                  }
+                              ]
+}

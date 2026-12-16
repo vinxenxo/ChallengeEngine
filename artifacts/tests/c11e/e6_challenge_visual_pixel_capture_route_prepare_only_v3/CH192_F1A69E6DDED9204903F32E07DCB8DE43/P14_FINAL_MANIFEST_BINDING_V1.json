@@ -1,0 +1,53 @@
+{
+  "allowed_operations": {
+    "ffmpeg_drill_video_only_rgb24_stdout_pipe_decodes": 6,
+    "godot_windowed_challenge_invocations": 18,
+    "qimage_drill_frame_compositions": 4380,
+    "qimage_loop_frame_compositions": 3990,
+    "review_pngs": 306
+  },
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261215-CHVIS192",
+  "automatic_retries": false,
+  "binding_rule": "This activation binds the explicit operator-approved CHVIS192 P14 scope to the exact final G4 manifest hash; no scope expansion is inferred.",
+  "challenge_processes": 18,
+  "challenge_timeout_operator_approved": true,
+  "challenge_timeout_seconds_per_process": 180,
+  "drill_rows": 6,
+  "execution_order": [
+    "CHALLENGE",
+    "LOOP",
+    "DRILL"
+  ],
+  "failure_policy": "STOP_FIRST_FAILURE",
+  "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7_control/G4_EXECUTION_MANIFEST_V1.json",
+  "final_g4_manifest_sha256": "83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d",
+  "g5_authorized": false,
+  "loop_rows": 6,
+  "max_concurrency": 1,
+  "one_shot": true,
+  "one_shot_consumption": "Runner creates G4_ONE_SHOT_STARTED.json before the first process/pixel operation and refuses same-run retries.",
+  "p14_final_binding_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_FINAL_MANIFEST_BINDING_V1.json",
+  "p14_source_receipt_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+  "p14_source_receipt_sha256": "d8bc66facbdcb3299400d25515ea130755c5537b113e3f3271784fbb8042fb9d",
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encode": true,
+    "video_encoding": true,
+    "wav_mutation": true
+  },
+  "release_authority": "NONE",
+  "schema": "C11E-SMOKE18-G4-FINAL-MANIFEST-BINDING-V1",
+  "schema_version": "1.0",
+  "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+  "status": "APPROVED_ONE_SHOT_MANIFEST_BOUND",
+  "top_level_rows": 18
+}

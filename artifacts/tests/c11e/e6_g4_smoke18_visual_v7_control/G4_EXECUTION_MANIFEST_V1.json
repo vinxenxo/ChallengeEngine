@@ -1,0 +1,1325 @@
+{
+  "authority": {
+    "P13_individual_bindings": "APPROVED_18_OF_18_CHVIS192_EXACT_CANDIDATES",
+    "P14_one_shot": "OPERATOR_APPROVED_AND_BOUND_TO_THIS_EXACT_CHVIS192_MANIFEST_HASH",
+    "authorization_source": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION_2026-12-15",
+    "authorization_statement": "ya tenemos el pass verde, tienes aproved para continuar y lanzar smoke18 completo con godot",
+    "execution_authorized": true,
+    "matrix_v5_operator_identity_freeze": "APPROVED_2026-12-10",
+    "output_contract_v2_operator_approval": "HASH_PINNED_BY_P12_V1_2_AND_P14_SCOPE",
+    "p14_approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261215-CHVIS192",
+    "p14_source_receipt_sha256": "d8bc66facbdcb3299400d25515ea130755c5537b113e3f3271784fbb8042fb9d",
+    "policy_v6_operator_approval": "HASH_PINNED_BY_P12_V1_2_AND_P14_SCOPE"
+  },
+  "challenge": {
+    "actual_process_argv_prefix": [
+      "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "--path",
+      "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+      "--scene",
+      "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS192.tscn",
+      "--"
+    ],
+    "approvals": [
+      {
+        "approval_id": "P13-CHVIS192-001",
+        "bytes": 3004,
+        "path": "P13_BINDING_APPROVAL_001.json",
+        "sha256": "28387c2930ed8ff2552e74a2f80303faada915f647a2cd1d68677fdc48e40b87",
+        "sidecar_sha256": "d6c3fce2e741eae6c835d9f5715996d65d656fc90f2525ef81786dcf9a3a02a9"
+      },
+      {
+        "approval_id": "P13-CHVIS192-002",
+        "bytes": 3025,
+        "path": "P13_BINDING_APPROVAL_002.json",
+        "sha256": "93cbc67b7773997a85a4e40c2de8a345f09cc3d83b4e5c15f8d93cc5731db349",
+        "sidecar_sha256": "12a4b1e8ac0f8c7c49d07a3ae452f592f16a28aab35ef6cc864014926f86ce36"
+      },
+      {
+        "approval_id": "P13-CHVIS192-003",
+        "bytes": 3061,
+        "path": "P13_BINDING_APPROVAL_003.json",
+        "sha256": "1d9f7aa69a163b8b2ebfd50fd3315b3d85e670c11101958bd9c24ec8a3bdf751",
+        "sidecar_sha256": "d4f59179aced91bfbe98ed33994aa4c805b8164114ad25e8ba0ad0062b42d6f2"
+      },
+      {
+        "approval_id": "P13-CHVIS192-004",
+        "bytes": 3004,
+        "path": "P13_BINDING_APPROVAL_004.json",
+        "sha256": "e39b1f4a223cd1332f540f3a89d64c2c1e4a35ecec169648ccaf01916b5cf2e2",
+        "sidecar_sha256": "231054010defa0dcd3429d32dd0f8d6893d6dcb728929bca7f536412656ddcdd"
+      },
+      {
+        "approval_id": "P13-CHVIS192-005",
+        "bytes": 3025,
+        "path": "P13_BINDING_APPROVAL_005.json",
+        "sha256": "ea9e517c285b57bc45263be4b985e02f403066af3c2111db4578ca16f75c6c65",
+        "sidecar_sha256": "5dbcf18e5d940ac6bdf2162cde5a89f429b2728fcfb81b6d262aa08d3db99824"
+      },
+      {
+        "approval_id": "P13-CHVIS192-006",
+        "bytes": 3061,
+        "path": "P13_BINDING_APPROVAL_006.json",
+        "sha256": "0357ac50f33f68fbeeaba68e2c8fe8d0b191cd8fe1e1f602a45b39ec24c2e170",
+        "sidecar_sha256": "5650517cd2fbeacc8ac41c3bd7a531e9a2c276a963750679e3fb4cd39bc1799a"
+      },
+      {
+        "approval_id": "P13-CHVIS192-007",
+        "bytes": 3004,
+        "path": "P13_BINDING_APPROVAL_007.json",
+        "sha256": "8e5c62f154a029c3e1776423745e49e146c4af7136fad89a20fef690657914e9",
+        "sidecar_sha256": "41d81a5b447c477e0427bc7c1466e101d8c1c56f69a6f49a41a287ff827cf56a"
+      },
+      {
+        "approval_id": "P13-CHVIS192-008",
+        "bytes": 3025,
+        "path": "P13_BINDING_APPROVAL_008.json",
+        "sha256": "31a47792b2115efd543d746b06097ee6f6e4eb8f095ae24b45218cfaaeff2d99",
+        "sidecar_sha256": "9411f5f1b9cbef40124c502d613e44f90cbd55e0eb439ab58db6f3dddf9790c0"
+      },
+      {
+        "approval_id": "P13-CHVIS192-009",
+        "bytes": 3061,
+        "path": "P13_BINDING_APPROVAL_009.json",
+        "sha256": "7de12ce482e0d6a88b2b312babef32a2fe71f095c17963019c5b8834b6fd7b99",
+        "sidecar_sha256": "cb40833e0742aedba4594fc74654f3428ee67c8648373d20aad4d15f35ad5dc2"
+      },
+      {
+        "approval_id": "P13-CHVIS192-010",
+        "bytes": 3005,
+        "path": "P13_BINDING_APPROVAL_010.json",
+        "sha256": "20c71fd3fc7f10ed52a0ff1eec082b1fd31704e3bd1e058a5da63fe7ddaed7b2",
+        "sidecar_sha256": "cacd4ec83daae4b217e74d85a828b75e26b3c1d5de8b610545afa15b03663fdc"
+      },
+      {
+        "approval_id": "P13-CHVIS192-011",
+        "bytes": 3026,
+        "path": "P13_BINDING_APPROVAL_011.json",
+        "sha256": "35a856f57d943fdb14ed7d9202e5815ba14e0653da0f116b12ebac6e1d93551c",
+        "sidecar_sha256": "3ccc3522a0ea671e2c049571312495b703f532fa1d3f23e08464855bd8678029"
+      },
+      {
+        "approval_id": "P13-CHVIS192-012",
+        "bytes": 3062,
+        "path": "P13_BINDING_APPROVAL_012.json",
+        "sha256": "4a2b063eb11675476be0b6128273897314321d3de890ab176175787431f77ad8",
+        "sidecar_sha256": "5273e041a5a92ef4c582a2a57668223aa98cfaf244817d2a20ebe0176e2e9c39"
+      },
+      {
+        "approval_id": "P13-CHVIS192-013",
+        "bytes": 3005,
+        "path": "P13_BINDING_APPROVAL_013.json",
+        "sha256": "218a1f067de1aaa3312cff27f767bd7ab5cfcdae13ceba9c8242e0e7c3170104",
+        "sidecar_sha256": "61adaf9b406552e7c4a86b21f9b44309e93fa5c58e47273ff6caf7bb5b9409aa"
+      },
+      {
+        "approval_id": "P13-CHVIS192-014",
+        "bytes": 3026,
+        "path": "P13_BINDING_APPROVAL_014.json",
+        "sha256": "3c5d8d0d608f7274815fa15787ccfb6802f939d1b3a9b732df9ccbc823b3c532",
+        "sidecar_sha256": "c6749630eaf488bd9d3206caf8a756fc098321dc4b5730aa1bca4ccfc2a15d91"
+      },
+      {
+        "approval_id": "P13-CHVIS192-015",
+        "bytes": 3062,
+        "path": "P13_BINDING_APPROVAL_015.json",
+        "sha256": "619770af5c5e45df64bfd1732ceef632558af8466b604867df16454e7a6e96e7",
+        "sidecar_sha256": "a9c45987717163357a3d4252207583a72fc6b96855d594e9e90720fc4d88dd90"
+      },
+      {
+        "approval_id": "P13-CHVIS192-016",
+        "bytes": 3005,
+        "path": "P13_BINDING_APPROVAL_016.json",
+        "sha256": "1f8623670c687f9682df6662b1269cc4e6cf4ef980b7b1082254d70ed7eac8f0",
+        "sidecar_sha256": "06599fc3405ef82a067d24ae6d3e07a22d98ffdcc5cb4c9b5fbe9e405e417ec0"
+      },
+      {
+        "approval_id": "P13-CHVIS192-017",
+        "bytes": 3026,
+        "path": "P13_BINDING_APPROVAL_017.json",
+        "sha256": "d5d0cad714ad257d3e560951035a2eb7dc6e443aa7cb5571022764021289323c",
+        "sidecar_sha256": "1b2c8ef5075012a1b2423969f756069720c94024a46112540caa2df761a7baac"
+      },
+      {
+        "approval_id": "P13-CHVIS192-018",
+        "bytes": 3062,
+        "path": "P13_BINDING_APPROVAL_018.json",
+        "sha256": "a6a87f059a66db08257ff14bca55e27fd3a5223b55af3414442d19f0c98984b4",
+        "sidecar_sha256": "7d37468b9300a62dac6bbec2ada8d4e47415ed196b63bde64806b7e95fe38925"
+      }
+    ],
+    "authorization_texts": [
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|5bc55e8edb4d87a8fa07a701dcfd32ae42da8e03e7e255aa823a2dbff7d7f6c9|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=1|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|7174ff5a5a241309abb71e1c89bb243b080609685b6933419d84ea828322b4a9|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=2|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|a0c00e229ddc4378cb1e5223ec7425a4fbf596418d17cbf23bf22d873cf5341b|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=3|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|7151791bd725a9fc613ea75ba11a11a346046f920eb92eb28de4a140c78606c4|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=4|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|5c006e5fc426d91ea6fa5e5bcbe68fb884f3ec094e1c79db334f668ddfab9c59|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=5|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|65e731b8057a80c027881cce14c7ce2c6b279efb32a1a91a23c7d0b4824dd47e|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=6|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|989db294480711685d09080ebd4d47dcc1bdf00d2d4ba9c2fec0c10e100c7470|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=7|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|436e6582484b6d39baa8748448939af6b727c8669f87553efe6d9627a6827ae5|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=8|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|a10803fa968feebcb0e8201436a01122a1c33c97c47644483a1d498c74f847af|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=9|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|f42f3414f3e0b6bf1a15f80bd6b5a78f3feb2f3e483d95bfa4dfcba77ebc9f40|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=10|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|cbb44737b8151b3131f85e80e25df9a56f8433bd17947e9115c157b1979f2c8d|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=11|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|7f4983d2613aa2d4fb41fdf76e944add23eb06693475cda021261cb7eb4fd708|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=12|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|5b34afb9e2e50ffca4c2c7ab7a4dbcd1425d9f74e7e0c6eb0b6fe8897b55a5eb|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=13|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|9fad3f69502fa399c8041a0c0ca0c0e507ed65faa9d68552671a070de72ddaa3|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=14|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|df5754a68e71ce8e4eac6dcdda0b34dcb73222e908f2df7e127efa06ac5a78b9|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=15|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|bae4d561413ad66ee57cc51f432051f76a57cf98f50a5cba117254941dde28b4|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=16|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|58cdefc408cafef27127e760c5ecde2897a62072486aebaf61496326f1bd9408|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=17|AUDIO=0|MEDIA=0|RELEASE=NONE",
+      "AUTHORIZE_CHVIS190_18_SEQUENTIAL_TEST_ONLY|4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970|48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3|626d7187ccfafee63e4f1643b25ac4a5dec7fc49e91acfc1332d3fbc3a304aa8|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|c:\\users\\vinxe\\projects\\challengeenginev01_stateless|ORD=18|AUDIO=0|MEDIA=0|RELEASE=NONE"
+    ],
+    "base_candidate_process_argv_scene": "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS192.tscn",
+    "candidates": [
+      {
+        "bytes": 5047,
+        "path": "P13_CANDIDATE_001.json",
+        "sha256": "4d453a9273600d6bde9404eb545b304b7c41f414331f65984a166ce585c8bcaa",
+        "sidecar_sha256": "63d3c83596b534f3013a3ab7fc40e7aab9924773bc2deb7ff9505d059f3acf28"
+      },
+      {
+        "bytes": 5089,
+        "path": "P13_CANDIDATE_002.json",
+        "sha256": "2806947e85efbcd7c3867c60c5856c0d2e081f5f1977514990a697407aa3754e",
+        "sidecar_sha256": "d7df9fe91fdc1e18c02d2cd31ce826735fca8328550acd8e2cf11484b0ac21bf"
+      },
+      {
+        "bytes": 5161,
+        "path": "P13_CANDIDATE_003.json",
+        "sha256": "af2ad92c409dcce85ac05ba827050a8b1bb6270cd010b3eccbdda29745269eff",
+        "sidecar_sha256": "bd27fd61497d0bcf9e0fbad4e6f73565f0ba95b7cc083ce3a0450768c14ee538"
+      },
+      {
+        "bytes": 5047,
+        "path": "P13_CANDIDATE_004.json",
+        "sha256": "a7400f83e0a4c89f1a8b913e97ad1c551a411f1d2ff8c99e2e8a7a60d121a3be",
+        "sidecar_sha256": "50f8fa5e7f5aed2d57aff4839de7a567425ee3e821bed7b5261bda57730f1852"
+      },
+      {
+        "bytes": 5089,
+        "path": "P13_CANDIDATE_005.json",
+        "sha256": "a1b5dac321c2e6abe6622cca318423f99448976ddf682adede94b8f2b2cdeec0",
+        "sidecar_sha256": "24ac144a22cbb02bdc37d880311236067ee1124d432854150c16c0155ea76481"
+      },
+      {
+        "bytes": 5161,
+        "path": "P13_CANDIDATE_006.json",
+        "sha256": "6d00e4fb9aba361a9305527e5e752aedb70c89a2810a0c54c39159da3dc0c2df",
+        "sidecar_sha256": "40b48fad776d2ffd94a5677d2d2f38e29b890d607babb5089ee59deeb76eb954"
+      },
+      {
+        "bytes": 5047,
+        "path": "P13_CANDIDATE_007.json",
+        "sha256": "10ddd7a12c518b36db69d0790b4fe6c00650fcb2a64762e4858bbf950c1bab63",
+        "sidecar_sha256": "c3ea77d6b695de903e21f0e1935b54a12ed6ca69e413e8a52918af692aee64df"
+      },
+      {
+        "bytes": 5089,
+        "path": "P13_CANDIDATE_008.json",
+        "sha256": "5095ca718199782d41367430ba3589e5da057652ccdc0f02dc2c7017433bd325",
+        "sidecar_sha256": "68066271d510de4d10fda2463b1e6bb9dd098b4bc8c69daa046dbc2020ec4ac6"
+      },
+      {
+        "bytes": 5161,
+        "path": "P13_CANDIDATE_009.json",
+        "sha256": "d6ffab1f4603f1a162629ba6828b9c23f84cb8c777f2a2548006965ebb5b66c4",
+        "sidecar_sha256": "c71ff7ec68517d122220d301fb8d9f313f5338f689561f4a9842391a12c46709"
+      },
+      {
+        "bytes": 5049,
+        "path": "P13_CANDIDATE_010.json",
+        "sha256": "c9a9a869026a7f14399a54a1dec18223a90723a777b324585ed0eda15e402f04",
+        "sidecar_sha256": "6f92ba9f723f1b2e2ca0424192e82fc09741b34fd66e3d3917469376332faede"
+      },
+      {
+        "bytes": 5091,
+        "path": "P13_CANDIDATE_011.json",
+        "sha256": "a139f10f21703bd0f0dec747f3f168c547be86ba45bdcae7e698c5423d90443e",
+        "sidecar_sha256": "08ad338ddd7eae22fde1e6eff346d67559c3f03e5b5a35f5a07d7ed30612a4bf"
+      },
+      {
+        "bytes": 5163,
+        "path": "P13_CANDIDATE_012.json",
+        "sha256": "16c6e14b1c45b0ffcb1fe2070bb3e633146bc9e98f3e3000ffe8460eabc20368",
+        "sidecar_sha256": "80ce62abd3b8abfc9da82dc87ccf755483d093ac492308c434454ddd3b8e5219"
+      },
+      {
+        "bytes": 5049,
+        "path": "P13_CANDIDATE_013.json",
+        "sha256": "572f51ff9c170815fa64a825e636f0b4926a6840978af6ca96491abc04217a7e",
+        "sidecar_sha256": "cd4fca5bfddea5d7846e3091c2e5124347c1c36d1a2bf8753802332f2e4d3d63"
+      },
+      {
+        "bytes": 5091,
+        "path": "P13_CANDIDATE_014.json",
+        "sha256": "2a7e2c0840c227c1744ef927248b95ec5d21757887425b5502c85f8652818489",
+        "sidecar_sha256": "3e41201b85a96dfbcc650130aba71fab9dfabe3b26f8fbb2c81bc8b99063ebad"
+      },
+      {
+        "bytes": 5163,
+        "path": "P13_CANDIDATE_015.json",
+        "sha256": "fe15a7f9eca6233435dfef446c9c988edfb1431853fc53e0fa59315b92556c78",
+        "sidecar_sha256": "dc654025fa7015f745191f8c7c6a3074f860ebc022f7cc4d561c31687d17bc42"
+      },
+      {
+        "bytes": 5049,
+        "path": "P13_CANDIDATE_016.json",
+        "sha256": "abcac0d8b79a8e93f93f09497257620c6e0e561e0b7965c66abeba24effaf1fc",
+        "sidecar_sha256": "f613dc413028f0b9af4b9a14f35f1f4ebdfcec3152f54d2451051a4b05dc38d0"
+      },
+      {
+        "bytes": 5091,
+        "path": "P13_CANDIDATE_017.json",
+        "sha256": "bcb84dacf10e706b521507c40b5c104a666e547f428357a715eb3286886c0f85",
+        "sidecar_sha256": "fba0ede327563d10a51da11f1685b84e60adc931520a44afb4001e818c06eabf"
+      },
+      {
+        "bytes": 5163,
+        "path": "P13_CANDIDATE_018.json",
+        "sha256": "7d529effc07d352750808bad10ac76e4f628d7efdad14856dc536b683adba159",
+        "sidecar_sha256": "e1f3ee255389a634c2195a4d0f5116e32775c2bfb52f74599837ab5869067bf9"
+      }
+    ],
+    "chvis192_controller_sha256": "6cda6aefb2a47c9491d64789aa3e007de49d7e6fd4126f9d4c7aca26db0e502d",
+    "chvis192_scene_sha256": "be9f35033915c5fc6b844cffc028a0003dc5b3ad7479f86b2aefab5f70189516",
+    "controller_path": "tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS192.gd",
+    "invocations": [
+      {
+        "bytes": 3116,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 1,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/001_CHALLENGE_001_A",
+        "path": "INVOCATION_001.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          209,
+          419,
+          420,
+          479,
+          539
+        ],
+        "scenario_id": "E6-CH-001",
+        "selector": "CHALLENGE_001",
+        "sha256": "5bc55e8edb4d87a8fa07a701dcfd32ae42da8e03e7e255aa823a2dbff7d7f6c9",
+        "sidecar_sha256": "3aa50015388cd2e36dc40a765f50b6a612f1c3f6919052b9eeaf39c1636d5b86",
+        "variant": "A"
+      },
+      {
+        "bytes": 3151,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 2,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/002_CHALLENGE_001_B_REPEAT",
+        "path": "INVOCATION_002.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          209,
+          419,
+          420,
+          479,
+          539
+        ],
+        "scenario_id": "E6-CH-001",
+        "selector": "CHALLENGE_001",
+        "sha256": "7174ff5a5a241309abb71e1c89bb243b080609685b6933419d84ea828322b4a9",
+        "sidecar_sha256": "d5a1c6e510a8a587e0a047a278d3333ebf2267e98995daa1acc8db25730bc63e",
+        "variant": "B_REPEAT"
+      },
+      {
+        "bytes": 3211,
+        "music_seed_metadata_only": 840002,
+        "ordinal": 3,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/003_CHALLENGE_001_C_CHANGED_MUSIC_SEED",
+        "path": "INVOCATION_003.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          209,
+          419,
+          420,
+          479,
+          539
+        ],
+        "scenario_id": "E6-CH-001",
+        "selector": "CHALLENGE_001",
+        "sha256": "a0c00e229ddc4378cb1e5223ec7425a4fbf596418d17cbf23bf22d873cf5341b",
+        "sidecar_sha256": "7bfd8dd763ef014fc18bcf04bf36b46fcacfa3b61e9a04faa26ca03e4ede179b",
+        "variant": "C_CHANGED_MUSIC_SEED"
+      },
+      {
+        "bytes": 3171,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 4,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/004_CHALLENGE_002_A",
+        "path": "INVOCATION_004.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599
+        ],
+        "scenario_id": "E6-CH-002",
+        "selector": "CHALLENGE_002",
+        "sha256": "7151791bd725a9fc613ea75ba11a11a346046f920eb92eb28de4a140c78606c4",
+        "sidecar_sha256": "c4845b055733a25e487934944323523f2313ec5004331a9d29b00b55ef52bdb8",
+        "variant": "A"
+      },
+      {
+        "bytes": 3206,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 5,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/005_CHALLENGE_002_B_REPEAT",
+        "path": "INVOCATION_005.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599
+        ],
+        "scenario_id": "E6-CH-002",
+        "selector": "CHALLENGE_002",
+        "sha256": "5c006e5fc426d91ea6fa5e5bcbe68fb884f3ec094e1c79db334f668ddfab9c59",
+        "sidecar_sha256": "74fccf247818c9138e148b1eaa61917992c2463b1861807e058ca7b91a49ccf3",
+        "variant": "B_REPEAT"
+      },
+      {
+        "bytes": 3266,
+        "music_seed_metadata_only": 840002,
+        "ordinal": 6,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/006_CHALLENGE_002_C_CHANGED_MUSIC_SEED",
+        "path": "INVOCATION_006.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599
+        ],
+        "scenario_id": "E6-CH-002",
+        "selector": "CHALLENGE_002",
+        "sha256": "65e731b8057a80c027881cce14c7ce2c6b279efb32a1a91a23c7d0b4824dd47e",
+        "sidecar_sha256": "a572f7f9e75d22b6e0d43eb1f34452ee44c021e9defeb24828472b8de73e370a",
+        "variant": "C_CHANGED_MUSIC_SEED"
+      },
+      {
+        "bytes": 4543,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 7,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/007_CHALLENGE_004_A",
+        "path": "INVOCATION_007.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 12,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599,
+          600,
+          689,
+          779,
+          780,
+          839,
+          899
+        ],
+        "scenario_id": "E6-CH-004",
+        "selector": "CHALLENGE_004",
+        "sha256": "989db294480711685d09080ebd4d47dcc1bdf00d2d4ba9c2fec0c10e100c7470",
+        "sidecar_sha256": "e175246b6357afe08519cd3cd2ceb6564060a5e0da53060ed68874c571ce49f0",
+        "variant": "A"
+      },
+      {
+        "bytes": 4578,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 8,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/008_CHALLENGE_004_B_REPEAT",
+        "path": "INVOCATION_008.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 12,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599,
+          600,
+          689,
+          779,
+          780,
+          839,
+          899
+        ],
+        "scenario_id": "E6-CH-004",
+        "selector": "CHALLENGE_004",
+        "sha256": "436e6582484b6d39baa8748448939af6b727c8669f87553efe6d9627a6827ae5",
+        "sidecar_sha256": "f43143eb09edc50d82903d1a1ca3176aae761363cbc673dee5863aa4ecb8eb78",
+        "variant": "B_REPEAT"
+      },
+      {
+        "bytes": 4638,
+        "music_seed_metadata_only": 840002,
+        "ordinal": 9,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/009_CHALLENGE_004_C_CHANGED_MUSIC_SEED",
+        "path": "INVOCATION_009.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 12,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599,
+          600,
+          689,
+          779,
+          780,
+          839,
+          899
+        ],
+        "scenario_id": "E6-CH-004",
+        "selector": "CHALLENGE_004",
+        "sha256": "a10803fa968feebcb0e8201436a01122a1c33c97c47644483a1d498c74f847af",
+        "sidecar_sha256": "6b3de0485aee5b5f35daebccfefda99f43061a7afe5e46cb6d88fd376d74c021",
+        "variant": "C_CHANGED_MUSIC_SEED"
+      },
+      {
+        "bytes": 2399,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 10,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/010_CHALLENGE_005_A",
+        "path": "INVOCATION_010.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 3,
+        "sample_frames": [
+          0,
+          209,
+          419
+        ],
+        "scenario_id": "E6-CH-005",
+        "selector": "CHALLENGE_005",
+        "sha256": "f42f3414f3e0b6bf1a15f80bd6b5a78f3feb2f3e483d95bfa4dfcba77ebc9f40",
+        "sidecar_sha256": "1770a8bd5ebf564d3c814d31ed2422bb9b43e0eaf502f29f918cb0244cd131cd",
+        "variant": "A"
+      },
+      {
+        "bytes": 2434,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 11,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/011_CHALLENGE_005_B_REPEAT",
+        "path": "INVOCATION_011.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 3,
+        "sample_frames": [
+          0,
+          209,
+          419
+        ],
+        "scenario_id": "E6-CH-005",
+        "selector": "CHALLENGE_005",
+        "sha256": "cbb44737b8151b3131f85e80e25df9a56f8433bd17947e9115c157b1979f2c8d",
+        "sidecar_sha256": "8d96aeea6a2363a17a01cc0db04ed7f6eef238e6901bcce5b84d2d3ac431081a",
+        "variant": "B_REPEAT"
+      },
+      {
+        "bytes": 2494,
+        "music_seed_metadata_only": 840002,
+        "ordinal": 12,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED",
+        "path": "INVOCATION_012.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 3,
+        "sample_frames": [
+          0,
+          209,
+          419
+        ],
+        "scenario_id": "E6-CH-005",
+        "selector": "CHALLENGE_005",
+        "sha256": "7f4983d2613aa2d4fb41fdf76e944add23eb06693475cda021261cb7eb4fd708",
+        "sidecar_sha256": "9a7aa1f033fe1804c042343166e0d708532cda79bc7e8d80256e4716b7014388",
+        "variant": "C_CHANGED_MUSIC_SEED"
+      },
+      {
+        "bytes": 3117,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 13,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/013_CHALLENGE_006_A",
+        "path": "INVOCATION_013.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          209,
+          419,
+          420,
+          479,
+          539
+        ],
+        "scenario_id": "E6-CH-006",
+        "selector": "CHALLENGE_006",
+        "sha256": "5b34afb9e2e50ffca4c2c7ab7a4dbcd1425d9f74e7e0c6eb0b6fe8897b55a5eb",
+        "sidecar_sha256": "e00f9054adf812a4ee0782ce3e21e5fb91c4a8b54c4226e3ac5ca4dc9491ca66",
+        "variant": "A"
+      },
+      {
+        "bytes": 3152,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 14,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/014_CHALLENGE_006_B_REPEAT",
+        "path": "INVOCATION_014.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          209,
+          419,
+          420,
+          479,
+          539
+        ],
+        "scenario_id": "E6-CH-006",
+        "selector": "CHALLENGE_006",
+        "sha256": "9fad3f69502fa399c8041a0c0ca0c0e507ed65faa9d68552671a070de72ddaa3",
+        "sidecar_sha256": "5064d2d54492b48b362fed5d3c92a8694cabb4b69d5c5805aba7954d08d65067",
+        "variant": "B_REPEAT"
+      },
+      {
+        "bytes": 3212,
+        "music_seed_metadata_only": 840002,
+        "ordinal": 15,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/015_CHALLENGE_006_C_CHANGED_MUSIC_SEED",
+        "path": "INVOCATION_015.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          209,
+          419,
+          420,
+          479,
+          539
+        ],
+        "scenario_id": "E6-CH-006",
+        "selector": "CHALLENGE_006",
+        "sha256": "df5754a68e71ce8e4eac6dcdda0b34dcb73222e908f2df7e127efa06ac5a78b9",
+        "sidecar_sha256": "b793ced59252f8cf0fdf689bd37358633908a2a5cfc97587ba7399b91a33aa56",
+        "variant": "C_CHANGED_MUSIC_SEED"
+      },
+      {
+        "bytes": 3172,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 16,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/016_CHALLENGE_007_A",
+        "path": "INVOCATION_016.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599
+        ],
+        "scenario_id": "E6-CH-007",
+        "selector": "CHALLENGE_007",
+        "sha256": "bae4d561413ad66ee57cc51f432051f76a57cf98f50a5cba117254941dde28b4",
+        "sidecar_sha256": "71ae2296ae26437b562039bccf9f6c97e47664372587769f282fe671ce12c311",
+        "variant": "A"
+      },
+      {
+        "bytes": 3207,
+        "music_seed_metadata_only": 840001,
+        "ordinal": 17,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/017_CHALLENGE_007_B_REPEAT",
+        "path": "INVOCATION_017.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599
+        ],
+        "scenario_id": "E6-CH-007",
+        "selector": "CHALLENGE_007",
+        "sha256": "58cdefc408cafef27127e760c5ecde2897a62072486aebaf61496326f1bd9408",
+        "sidecar_sha256": "2a9eba0bf7e5221bd0654517cf4aaa4d0b89a9f7005ebcd9c6eba6cb001eadbb",
+        "variant": "B_REPEAT"
+      },
+      {
+        "bytes": 3267,
+        "music_seed_metadata_only": 840002,
+        "ordinal": 18,
+        "output_relative_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED",
+        "path": "INVOCATION_018.json",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "sample_count": 6,
+        "sample_frames": [
+          0,
+          89,
+          179,
+          180,
+          389,
+          599
+        ],
+        "scenario_id": "E6-CH-007",
+        "selector": "CHALLENGE_007",
+        "sha256": "626d7187ccfafee63e4f1643b25ac4a5dec7fc49e91acfc1332d3fbc3a304aa8",
+        "sidecar_sha256": "732f0fe3029e3c9f84dcfc1528304e38d589e1fb823ddf261326d1e1535a7668",
+        "variant": "C_CHANGED_MUSIC_SEED"
+      }
+    ],
+    "output_root": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "p13_register_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_APPROVAL_REGISTER_V1.json",
+    "p13_register_sha256": "1950e35f1fbb0ec21db2b0d8c802ea76f387e8c9aff9b25ae6992b5b4ad527c8",
+    "p14_receipt_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+    "p14_receipt_sha256": "d8bc66facbdcb3299400d25515ea130755c5537b113e3f3271784fbb8042fb9d",
+    "plan_binding_sha256": "48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3",
+    "plan_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/PLAN_V1.json",
+    "plan_sha256": "4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970",
+    "rows": [
+      {
+        "canonical_definition_path": "challenges/CHALLENGE_001.json",
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "expected_png_images": 36,
+        "expected_sample_pairs": 18,
+        "gameplay_seed": 193847,
+        "invocation_ordinals": [
+          1,
+          2,
+          3
+        ],
+        "music_seeds": {
+          "A": 840001,
+          "B_REPEAT": 840001,
+          "C_CHANGED_MUSIC_SEED": 840002
+        },
+        "row_identity_sha256": "ce55f9454023342c84fdb71bd9b31574685bb455245715cd7df5d5e423c37f9a",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "scenario_id": "E6-CH-01",
+        "selector": "CHALLENGE_001",
+        "source_timebase": {
+          "duration_seconds": 9,
+          "fps": 60,
+          "frames": 540
+        }
+      },
+      {
+        "canonical_definition_path": "challenges/CHALLENGE_002.json",
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "expected_png_images": 36,
+        "expected_sample_pairs": 18,
+        "gameplay_seed": 987654,
+        "invocation_ordinals": [
+          4,
+          5,
+          6
+        ],
+        "music_seeds": {
+          "A": 840001,
+          "B_REPEAT": 840001,
+          "C_CHANGED_MUSIC_SEED": 840002
+        },
+        "row_identity_sha256": "87d525535c5b0f918d44b9dfd2782032cf2b224ceee4e0a77b358706d856ae51",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "scenario_id": "E6-CH-02",
+        "selector": "CHALLENGE_002",
+        "source_timebase": {
+          "duration_seconds": 10,
+          "fps": 60,
+          "frames": 600
+        }
+      },
+      {
+        "canonical_definition_path": "challenges/CHALLENGE_004.json",
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "expected_png_images": 72,
+        "expected_sample_pairs": 36,
+        "gameplay_seed": 314159,
+        "invocation_ordinals": [
+          7,
+          8,
+          9
+        ],
+        "music_seeds": {
+          "A": 840001,
+          "B_REPEAT": 840001,
+          "C_CHANGED_MUSIC_SEED": 840002
+        },
+        "row_identity_sha256": "0d4d89eb40ec4bcbf7bbfbcad7b4f1fff288f816391e856d369d842b69ba3cd6",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "scenario_id": "E6-CH-04",
+        "selector": "CHALLENGE_004",
+        "source_timebase": {
+          "duration_seconds": 15,
+          "fps": 60,
+          "frames": 900
+        }
+      },
+      {
+        "canonical_definition_path": "challenges/CHALLENGE_005.json",
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "expected_png_images": 18,
+        "expected_sample_pairs": 9,
+        "gameplay_seed": 998877,
+        "invocation_ordinals": [
+          10,
+          11,
+          12
+        ],
+        "music_seeds": {
+          "A": 840001,
+          "B_REPEAT": 840001,
+          "C_CHANGED_MUSIC_SEED": 840002
+        },
+        "row_identity_sha256": "56501944003e34fc4990580dcd42d0527647ddc9ca89042d17f37fabf3f54bbd",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "scenario_id": "E6-CH-05",
+        "selector": "CHALLENGE_005",
+        "source_timebase": {
+          "duration_seconds": 7,
+          "fps": 60,
+          "frames": 420
+        }
+      },
+      {
+        "canonical_definition_path": "challenges/CHALLENGE_006.json",
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "expected_png_images": 36,
+        "expected_sample_pairs": 18,
+        "gameplay_seed": 884422,
+        "invocation_ordinals": [
+          13,
+          14,
+          15
+        ],
+        "music_seeds": {
+          "A": 840001,
+          "B_REPEAT": 840001,
+          "C_CHANGED_MUSIC_SEED": 840002
+        },
+        "row_identity_sha256": "b3a8c9c61abfe01fb6930b83f4e8d437b9e816a013bd53b4e06b7213b78e77b9",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "scenario_id": "E6-CH-06",
+        "selector": "CHALLENGE_006",
+        "source_timebase": {
+          "duration_seconds": 9,
+          "fps": 60,
+          "frames": 540
+        }
+      },
+      {
+        "canonical_definition_path": "challenges/CHALLENGE_007.json",
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "expected_png_images": 36,
+        "expected_sample_pairs": 18,
+        "gameplay_seed": 7770001,
+        "invocation_ordinals": [
+          16,
+          17,
+          18
+        ],
+        "music_seeds": {
+          "A": 840001,
+          "B_REPEAT": 840001,
+          "C_CHANGED_MUSIC_SEED": 840002
+        },
+        "row_identity_sha256": "554d47c8a52f91f0dbcee07eca7c923dd563a645074afdc33dd439f658128ab0",
+        "runtime_run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+        "scenario_id": "E6-CH-07",
+        "selector": "CHALLENGE_007",
+        "source_timebase": {
+          "duration_seconds": 10,
+          "fps": 60,
+          "frames": 600
+        }
+      }
+    ],
+    "run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "runtime_authorizations": "Created one-by-one immediately before each matching invocation; each is bound to the exact P13 approval, final P14 manifest hash and controller token. No authorization files exist before execution.",
+    "scene_path": "tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS192.tscn",
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "source_run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+    "user_argv_binding": "All six P13-approved user arguments and the six outer process prefix arguments, including the CHVIS192 scene, remain byte-for-byte identical to each candidate; no late scene rewrite is allowed."
+  },
+  "created_date": "2026-12-15",
+  "drill": {
+    "decoder_route": "FFmpeg video-only RGB24 rawvideo stdout/pipe -> in-memory PySide6/QImage",
+    "exact_argv_template": [
+      "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-nostdin",
+      "-i",
+      "{native_mp4_path}",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-sn",
+      "-dn",
+      "-fps_mode",
+      "passthrough",
+      "-pix_fmt",
+      "rgb24",
+      "-f",
+      "rawvideo",
+      "pipe:1"
+    ],
+    "max_concurrency": 1,
+    "media_files_written": false,
+    "phase_semantics": {
+      "END_CTA": "Native full-frame passthrough; D overlay disabled",
+      "GAME": "D overlays additive only; full native frame/base preserved",
+      "PRE_ROLL": "Replace only reserved native family-title mask; native body/footer unchanged"
+    },
+    "review_sample_rule": "For each phase: first, floor((phase_length-1)/2), last frame; 9 PNG per row.",
+    "rows": [
+      {
+        "d_only_request_sha256": "3c6d28e43da99d8630b29d31a6c7ecd00eecb388d10e16a10a162bf46e6edb08",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+        "fps": 30,
+        "frame_count": 810,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-01/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "b3dbd436416a9942ca75747cdce22071206685a0572efd7d1c96e36a0b5ff272",
+        "native_mp4_bytes": 1186767,
+        "native_mp4_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "native_mp4_sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-01",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-01/REVIEW_SAMPLES",
+        "row_identity_sha256": "7084a18676f3f4e727783fd3b0ed7f40fb4449772bf0e11412cd081efc02049c",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-01/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-01",
+        "selector": "tracking/tier-2"
+      },
+      {
+        "d_only_request_sha256": "36b1d9f3b6c1c81b3ebae86835a6ac9bc97d421f201203a313512a419fdd5a95",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-02/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "1352b6b97f1e95fd551f5b953e52e21cfc29dd94f2804f85c597fa91ea612f5f",
+        "native_mp4_bytes": 1303237,
+        "native_mp4_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "native_mp4_sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-02",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-02/REVIEW_SAMPLES",
+        "row_identity_sha256": "73c7d6722867786f3485620ecef8f416cdd3bd473fcc04810415a6ad706601d9",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-02/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-02",
+        "selector": "pursuit/tier-1"
+      },
+      {
+        "d_only_request_sha256": "3085c7c096b296fccbe556232e8f722e9a61a323ca95f947767fec980a742e05",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-03/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "26c774ea4087f359cbf82307dfbb5822870b17fb38ec91bece890d34cf6dc8cf",
+        "native_mp4_bytes": 567777,
+        "native_mp4_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "native_mp4_sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-03",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-03/REVIEW_SAMPLES",
+        "row_identity_sha256": "2ad58f18eef9af2f54e7c5a76d83b524e8223212908ab519b983bc39b2444be5",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-03/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-03",
+        "selector": "saccade/tier-1"
+      },
+      {
+        "d_only_request_sha256": "fde4510de7948ccb5a316f1c0ef0da568f4b22bd821ecc94803fbb0f636fc52d",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-04/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "efa7a4e31c5a3fb2ebd061d4a5af290b74da0a6341c44946a4b55490f354fb87",
+        "native_mp4_bytes": 597310,
+        "native_mp4_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "native_mp4_sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-04",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-04/REVIEW_SAMPLES",
+        "row_identity_sha256": "acb2b47a7ef903ab39455694b31bece4e34cfb362607eae14022a8a2b2281926",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-04/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-04",
+        "selector": "peripheral_scan/tier-1"
+      },
+      {
+        "d_only_request_sha256": "21f31a8943f165b40513f8db2b15541b3b6abfb444a8dcce657e48af6b34916d",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+        "fps": 30,
+        "frame_count": 810,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-05/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "96c9854371524471eb6ed0daaf7a8340bb01fa94fc2e8d57a1274f2d8c10be7e",
+        "native_mp4_bytes": 1294684,
+        "native_mp4_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "native_mp4_sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-05",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-05/REVIEW_SAMPLES",
+        "row_identity_sha256": "25e80303a5d48a75023d82628765069de730dfb694318962037bdb15a96595f9",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-05/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-05",
+        "selector": "tracking/tier-5"
+      },
+      {
+        "d_only_request_sha256": "1bcf28096eccda0bfe11dc9beabfce0afb6aef7b960f11944c63cba24eb1bd8d",
+        "e4c_receipt_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/E4C_DRILL_AV_QUALIFICATION_RECEIPT.json",
+        "e4c_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-06/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "abc6a70af074aea91d40e64e96e5909f83353fc5df86791d2d54bd88a864e371",
+        "native_mp4_bytes": 602821,
+        "native_mp4_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "native_mp4_sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-06",
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        },
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-06/REVIEW_SAMPLES",
+        "row_identity_sha256": "8b968df6c93b70e3a35551ab048d7b6f8714286f7f98282478d8cda3096b39ae",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/DRILL/E6-DR-06/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-DR-06",
+        "selector": "peripheral_scan/tier-5"
+      }
+    ],
+    "source": "Existing native E4C MP4 video stream only"
+  },
+  "governance": {
+    "E6_ACCEPTED": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+    "G4": "ONE_SHOT_VISUAL_EXECUTION_AUTHORIZED_BY_P14",
+    "G5": "NOT_AUTHORIZED",
+    "release_authority": "NONE",
+    "same_run_retry": "PROHIBITED",
+    "stop_first_failure": true
+  },
+  "loop": {
+    "canvas": [
+      720,
+      1280
+    ],
+    "colorimetry": "UNDECLARED_NO_TRANSFORM",
+    "crop": false,
+    "music": "PRESERVE_EXISTING_FAMILY_MUSIC_NO_AUDIO_PROCESSING",
+    "resampler": "QImage_SmoothTransformation",
+    "rows": [
+      {
+        "d_only_request_sha256": "336e71dc947e1c2590e615f7e6d8040679af434fde38c7268803b129a0bb52fb",
+        "fps": 30,
+        "frame_count": 660,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-01/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "fa5888743bd2c235f5994cc1ee5eeba5e2a3a5dc738db983d697cc57a786fb35",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-01",
+        "review_sample_indices": [
+          0,
+          329,
+          659
+        ],
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-01/REVIEW_SAMPLES",
+        "row_identity_sha256": "0c631b95f2aef28367c22b40da784b29d00be8f2087797ea62dfe69c70124c00",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-01",
+        "selector": "radial_bloom",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+        "source_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de"
+      },
+      {
+        "d_only_request_sha256": "36b8632f071641ab8f9441f85379a43220727dcd8f798d5662156b83d90fe631",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-02/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "93f715704378a4c81cbc72c488948f5587be39e3970392f5539c60c97bb7eea2",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-02",
+        "review_sample_indices": [
+          0,
+          344,
+          689
+        ],
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-02/REVIEW_SAMPLES",
+        "row_identity_sha256": "a8d01ba56734e47706bc436353017e4f19263f0da926c26d2829e6ccbf793e7b",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-02",
+        "selector": "harmonic_membrane",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+        "source_manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f"
+      },
+      {
+        "d_only_request_sha256": "b0192460ebd61073570ddae709dda445ceeb62c77c8f7a1477114c929bb87713",
+        "fps": 30,
+        "frame_count": 660,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-03/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "cb6dd7a657edecbb63129a5c3591202f1508bf9945fb74d2dd47ac97159b063f",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-03",
+        "review_sample_indices": [
+          0,
+          329,
+          659
+        ],
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-03/REVIEW_SAMPLES",
+        "row_identity_sha256": "74836c02f7e492ce3644a485a05d0eea5c6e828ff7ccd0d37b308938245901db",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-03",
+        "selector": "dipole_field",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+        "source_manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb"
+      },
+      {
+        "d_only_request_sha256": "0d75b61707d6a039f3b94c244b2baba2c928455fea2053da9c5d41b2dd76b7ef",
+        "fps": 30,
+        "frame_count": 600,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-04/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "8f128f8c251f4395c6c8ab691ce9ad46384d9d6027755f6338e58f4eaaeaecb9",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-04",
+        "review_sample_indices": [
+          0,
+          299,
+          599
+        ],
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-04/REVIEW_SAMPLES",
+        "row_identity_sha256": "15c0e1a17c92d43e81a7299b1c8e1f8e29b85d25028f03c77b5b6c4335bfa111",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-04",
+        "selector": "swarm",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+        "source_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b"
+      },
+      {
+        "d_only_request_sha256": "f3f0d7cfd361e0770d44739210d3749b39bdabd9944ddb3e6d22ef361094b35d",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-05/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "2871fdcea2070f7fd50017ed8c94b1a932aadf856484e8b74abf4686b76c8313",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-05",
+        "review_sample_indices": [
+          0,
+          344,
+          689
+        ],
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-05/REVIEW_SAMPLES",
+        "row_identity_sha256": "d8dddcdcf2aafb5786ec44ab5d72a49d8c7cb1ab6b6196a6fc939518c1c58c56",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-05",
+        "selector": "astrolabe",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+        "source_manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541"
+      },
+      {
+        "d_only_request_sha256": "64712c04b1bcb32a5db9d15049245554f3f012437b95802fbaff4747dfa33107",
+        "fps": 30,
+        "frame_count": 690,
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-06/FRAME_HASHES_V1.jsonl",
+        "legacy_output_contract_v2_request_sha256": "200a05979e24bb36fe012395a98df439d80b51ded005ef3696454a33c6e9f076",
+        "output_row_directory": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-06",
+        "review_sample_indices": [
+          0,
+          344,
+          689
+        ],
+        "review_samples_dir": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-06/REVIEW_SAMPLES",
+        "row_identity_sha256": "394b20625713e48ab57663c7a54c68df83a4bc695dcd7eefee03947688e02828",
+        "row_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+        "scenario_id": "E6-L-06",
+        "selector": "interference_plane",
+        "source_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+        "source_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f"
+      }
+    ],
+    "source_branch": "LSEQ_DIRECT_CAPTURE/source_frames only",
+    "source_viewport": {
+      "height": 896,
+      "width": 504,
+      "x": 108,
+      "y": 192
+    },
+    "stretch": false,
+    "temporal_resampling": false,
+    "text_color": "P08 hash-pinned roles only"
+  },
+  "manifest_id": "SMOKE18G4_20261215_CHVIS192_DONLYV3",
+  "music_and_editorial_preservation": {
+    "audio_decode": false,
+    "audio_playback": false,
+    "challenge_audio_bypassed": true,
+    "challenge_visual_identity_invariant_across_music_seed_variants": true,
+    "d3_audio": false,
+    "drill_R6_phase_ownership_preserved": true,
+    "drill_existing_music_A_B_C_identity_preserved": true,
+    "loop_colorimetry": "UNDECLARED_NO_TRANSFORM",
+    "loop_editorial_mapping": "P08_APPROVED_EXACT_RECORD_HASH",
+    "loop_existing_music_A_B_identity_preserved": true,
+    "wav_mutation": false
+  },
+  "output": {
+    "challenge_row_receipts": "CHALLENGE/{E6-CH-XX}/ROW_RECEIPT_V1.json",
+    "challenge_runtime_root": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_runtime_v2/CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "drill_row_receipts": "DRILL/{E6-DR-XX}/ROW_RECEIPT_V1.json",
+    "frame_hash_file": "FRAME_HASHES_V1.jsonl",
+    "global_receipt": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7/G4_RUN_RECEIPT_V1.json",
+    "global_root": "artifacts/tests/c11e/e6_g4_smoke18_visual_v7",
+    "loop_row_receipts": "LOOP/{E6-L-XX}/ROW_RECEIPT_V1.json",
+    "no_full_sequence_png_persistence": true,
+    "no_video_file_created": true,
+    "review_sample_png_only": true
+  },
+  "p14_approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261215-CHVIS192",
+  "pins": {
+    "d910_consumer_contract_path": "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+    "d910_consumer_contract_sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+    "d_only_semantic_recrosswalk_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/D_ONLY_REQUEST_HASH_RECROSSWALK_V1.json",
+    "d_only_semantic_recrosswalk_sha256": "c2c1ee24e9e37724427ce3ea5c59e4c41fc8d0034eb889e4ba18f0c5e5326659",
+    "e4c_consumer_source_path": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+    "e4c_consumer_source_sha256": "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8",
+    "matrix_v5_path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+    "matrix_v5_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "output_contract_v2_path": "docs/current/e/smoke18/20261210/C11E_SMOKE18_LOOP_DRILL_OUTPUT_CONTRACT_V2_20261212.json",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "p08_style_approval_path": "docs/current/e/smoke18/20261214/C11E_SMOKE18_P08_LOOP_TEXT_STYLE_APPROVAL_V1.json",
+    "p08_style_approval_sha256": "3591af634204a05e463a3e78863814022823e75e716fc26202cd107aa6b82f52",
+    "p13_register_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P13_APPROVAL_REGISTER_V1.json",
+    "p13_register_sha256": "1950e35f1fbb0ec21db2b0d8c802ea76f387e8c9aff9b25ae6992b5b4ad527c8",
+    "p14_receipt_path": "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+    "p14_receipt_sha256": "d8bc66facbdcb3299400d25515ea130755c5537b113e3f3271784fbb8042fb9d",
+    "policy_v6_path": "docs/current/e/smoke18/20261210/C11E_D4_8_SMOKE18_VISUAL_SUCCESSOR_POLICY_DRAFT_V6_20261212.json",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d",
+    "protected_c11c_freeze_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "protected_d48_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+  },
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encode": true,
+    "video_encoding": true,
+    "wav_mutation": true
+  },
+  "runner": {
+    "path": "tools/c11d/e6/c11e_smoke18_g4_one_shot_runner_chvis192_v1.py",
+    "sha256": "8deee8b8d3ab8fa9b3908c1f4afc529523293a1779ffed784fae27b7f36bb142"
+  },
+  "schema": "C11E-SMOKE18-G4-EXECUTION-MANIFEST-V1",
+  "schema_version": "1.0",
+  "scope": {
+    "automatic_retries": false,
+    "challenge_expected_native_composed_sample_pairs": 117,
+    "challenge_expected_pngs": 234,
+    "challenge_expected_processes": 18,
+    "challenge_nested_invocations": 18,
+    "challenge_timeout_operator_approved": true,
+    "challenge_timeout_seconds_per_process": 180,
+    "drill_expected_frame_compositions": 4380,
+    "drill_expected_review_pngs": 54,
+    "execution_order": [
+      "CHALLENGE",
+      "LOOP",
+      "DRILL"
+    ],
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "families": {
+      "challenge": 6,
+      "visual_drill": 6,
+      "visual_loop": 6
+    },
+    "loop_expected_frame_compositions": 3990,
+    "loop_expected_review_pngs": 18,
+    "max_concurrency": 1,
+    "row_receipts": 18,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "top_level_rows": 18,
+    "total_pixel_compositions": 8370,
+    "total_review_pngs": 306
+  },
+  "status": "FINAL_EXECUTION_READY_OPERATOR_APPROVED",
+  "toolchain": {
+    "ffmpeg": {
+      "bytes": 222248960,
+      "ffprobe": false,
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "processes": 6,
+      "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+      "version": "ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "godot": {
+      "bytes": 179589128,
+      "git_hash_prefix": "a13da4feb",
+      "headless": false,
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "processes": 18,
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "version": "4.7.1.stable.mono.official.a13da4feb",
+      "version_string": "4.7.1.stable.mono.official",
+      "windowed": true
+    },
+    "pyside6": {
+      "version": "6.11.2"
+    },
+    "python": {
+      "version": "3.13.14"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+# C11-E Smoke18 — phase state and next actions V6
+
+**Checkpoint:** 15 December 2026. **Checkout:** `C:\Users\vinxe\Projects\ChallengeEngineV01_STATELESS`.
+
+## Current state
+
+| Area | State | Detail |
+|---|---|---|
+| Matrix V5 | Frozen | SHA `aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f`; root `7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9`. |
+| P12 V1.2 | PASS, operator-reported | 291/291 active-checkout read-only checks. |
+| D-only semantic V3 | Installed/tested | 196/196 package, 84/84 source chain, tests 17/17. |
+| CHVIS191 G4 | Failed, consumed | Challenge invocation 1 exited 2 before capture; preserve marker/auth/log/state; no retry. |
+| CHVIS192 payload | Prepare-only candidate | Run `CH192_F1A69E6DDED9204903F32E07DCB8DE43`; plan SHA `4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970`; 18 new P13 candidates pending. |
+| APPLY V1 | Failed read-only gate | Signed `ExternalAttributes` Int32→UInt32 overflow; no writes. |
+| APPLY V2 | Failed read-only path gate | `.json.sha256.tmp` control temp reached 222 chars; no V2 Apply or project writes. |
+| APPLY V3 | Failed read-only gate | Wrong 65-char superseded D4.8 transcription in manifest and build test; no writes. |
+| APPLY V5 | Rebuilt and independently build-tested | Package/source audit 30/30; CHVIS192 identity suite 12/12; Python compile 4/4; independent V5 verified-hash oracle; 122 payloads and short temp map. Native PS5.1 and live Apply pending. |
+| E6 accepted | `0/18` | No Smoke18 row accepted yet. |
+| G5 / release | Not authorized / none | No FFprobe, mux, encode, dispatch or release. |
+
+## V5 installation procedure — actual active checkout, two Apply passes
+
+Keep these files together in `%USERPROFILE%\Downloads`: V5 ZIP, ZIP `.sha256`, V5 installer and installer `.sha256`. Do not manually extract the ZIP. Open native Windows PowerShell 5.1 at the active checkout root.
+
+1. Verify the four file identities using the exact hashes supplied with this V5 delivery. Run `-ValidateOnly`. Required status: native PS5.1 AST PASS; 125/125 ZIP members; 122/122 payloads; 32/32 live source pins; 2/2 immutable anchors; CHVIS191 incident preserved; all 122 destination/temp paths and six control-temp paths <=220; `ADD_ONLY_PREFLIGHT=PASS`; `INSTALL_STATUS=VALIDATE_ONLY_PREFLIGHT_PASS_NO_CHECKOUT_WRITES`.
+2. **Pass 1:** run this exact V5 installer with `-Apply` on the real active checkout. Require `PASS_INSTALLED_PREPARE_ONLY_RUNTIME_HELD`, 122 payload files, durable journal before payload writes, receipt and sidecar.
+3. **Pass 2:** run the exact same V5 installer + same ZIP with `-Apply` again in the same checkout. Require `PASS_ALREADY_INSTALLED_IDENTICAL`, `ADD_ONLY_NEW_FILES=0`, `IDENTICAL_FILES_UNCHANGED=122`. This is a read-only idempotence verification.
+4. Run the V5 installed-state test and the existing version identity suite:
+
+```powershell
+py -3.13 .\tests\c11e\test_c11e_smoke18_chvis192_apply_installed_state_v1.py
+py -3.13 .\tests\c11e\test_c11e_smoke18_chvis192_version_identity.py
+```
+
+5. Run the read-only P13 preflight and inspect all 18 candidate files.
+
+No clone, checkout copy, stage checkout or extracted snapshot. `-ValidateOnly` is not counted as a pass. If a journal exists without committed receipt, stop and preserve all evidence; same-run retry is prohibited. Do not switch installers/ZIPs between passes.
+
+## Next Smoke18 sequence
+
+After the two passes and tests:
+1. P13 read-only preflight; inspect exact candidate/index hashes and obtain fresh explicit 18/18 P13 approval. CHVIS191 approvals are not transferable.
+2. Bind new P13 approvals, then build and independently verify the final CHVIS192 G4 runner/manifest with the exact scene argv.
+3. Obtain fresh P14 one-shot approval bound to the exact final G4 manifest SHA.
+4. Install and execute G4 once; STOP_FIRST_FAILURE/no retry.
+5. If G4 completes, human-review all 18 rows; only then update E6 acceptance.
+
+## G4 scope and invariants
+
+18 top-level rows; 18 Challenge A/B/C invocations; 3,990 Loop LSEQ direct/QImage SmoothTransformation compositions; 4,380 Drill existing MP4 video-only FFmpeg RGB24 pipe/QImage compositions; 8,370 total; 306 review PNG; concurrency 1; STOP_FIRST_FAILURE; Challenge timeout 180s. No audio, WAV mutation, D3, FFprobe, mux, encode, dispatch, G5 or release. Colorimetry remains `UNDECLARED`. C11-C/D4.8 anchors, core audio, timeline, RNG/canonical seeds and previous accepted evidence remain untouched.
+
+## Roadmap after E6
+
+E6 Smoke18 → E7 Matrix101 (54 Challenge + 27 Loop + 20 Drill) → E8 full C11-C→D+E visual/audio/layout/editorial/GUI/CLI regression and independent acceptance → separately authorized cutover. C11-C remains production authority.
+
+
+## Estado posterior a V4 y aprobación CHVIS192 — 15 diciembre 2026
+
+| Control | Estado | Evidencia |
+|---|---|---|
+| V4 Apply | PASS cerrado | ValidateOnly; pass 1=122 nuevos; pass 2=0 nuevos/122 idénticos. |
+| Installed-state | PASS | 21/21. |
+| Version identity | PASS | 12/12. |
+| P13 readonly preflight | PASS | Plan/descriptors/candidates 18/18 exactos. |
+| P13 approvals CHVIS192 | 18/18 | Registros nuevos `P13-CHVIS192-001..018`; hash+argv bound. |
+| P14 one-shot | APPROVED + BOUND | ID `P14-SMOKE18-G4-ONE-SHOT-20261215-CHVIS192`, manifest SHA `83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d`. |
+| G4 runner | Built | SHA `8deee8b8d3ab8fa9b3908c1f4afc529523293a1779ffed784fae27b7f36bb142`, preflight-only and execute modes. |
+| G4 execution | Pending local package install/preflight | No Godot launched by installer. |
+| E6 accepted | 0/18 | Pending complete G4 + visual human review. |
+| G5 / release | Not authorized / none | Sin cambios. |
+
+Siguiente paso: instalar el bundle de autorización en el mismo checkout activo con dos pasadas; ejecutar test del bundle; runner `--preflight-only`; luego `--execute` una vez si PASS. STOP_FIRST_FAILURE, no retry. CHVIS191 no se relanza.
+
+
+## Current update — 16 December 2026
+
+| Item | Exact state |
+|---|---|
+| V4 preparation overlay | Installed and closed; 122/122, two passes, tests 21/21 + 12/12, P13 read-only PASS. |
+| CHVIS192 authorization records | P13=18/18 and P14 bound to G4 manifest `83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d`. One-shot not consumed. |
+| Authorized bundle APPLY V1 | Failed closed before transaction at P13 approval payload lookup; do not reuse. |
+| V1 operator result guard | `$ValidateOutput` displayed stale V4 status after the V1 assignment threw. This was not a CHVIS192 ValidateOnly PASS. |
+| Corrective authorized bundle APPLY V2 | Built and locally verified; native target PS5.1 + active checkout ValidateOnly/Apply/test still pending. |
+| G4 execution | Not started; Godot not invoked. |
+| E6 / G5 / release | `0/18`; `NOT_AUTHORIZED`; `NONE`. |
+
+**V1 root cause:** installer constructs `$approvalFileRel` with a backslash while `payloadByPath` is keyed by forward-slash manifest paths. All 18 P13 approval bytes and sidecars are valid; register and G4 manifest agree 18/18. The throw occurs before transaction creation or any V1 payload writes.
+
+**V2 re-entry:** use only the V2 ZIP and installer as a pair. Run `-ValidateOnly` in a fresh try/catch block, with `$ValidateOutput=@()` first. On any exception, stop. Only after the exact current-call no-write PASS may Apply pass 1 run; after its status passes, run the same pair pass 2. Both passes stay on the actual active checkout.
+
+After install, run `test_c11e_smoke18_chvis192_g4_authorized_bundle_v2.py` and `test_c11e_smoke18_chvis192_installer_source_contract_v2.py --installer-path $Installer`, then runner `--preflight-only`. Only then use the authorized CHVIS192 G4 one-shot once. STOP_FIRST_FAILURE/no retry. Scope and prohibitions remain unchanged.
