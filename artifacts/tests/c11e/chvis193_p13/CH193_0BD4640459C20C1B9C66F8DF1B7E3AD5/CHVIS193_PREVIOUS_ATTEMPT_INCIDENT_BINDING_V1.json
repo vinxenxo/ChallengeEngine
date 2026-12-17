@@ -1,0 +1,87 @@
+{
+  "authority": {
+    "g5_authorized": false,
+    "new_run_id": "CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5",
+    "old_incident_mutation": false,
+    "release_authority": "NONE",
+    "same_run_retry_allowed": false
+  },
+  "installation_predecessor": {
+    "added_files": 63,
+    "identical_files": 0,
+    "transaction_status": "COMMITTED",
+    "v2_apply_zip_sha256": "b9da8796bc3650250a41b248a15a986c7d03c47b399230bb02538ccc3ef82a5a",
+    "v2_install_receipt_sha256": "4d5cd991d2893cb709f8acbd46c8a063281fb579dfed31754658f9bf48636475",
+    "v2_transaction_journal_sha256": "e78dd04f35fc02c86beada355bbb40d818e922ec6e4d1d60ba0bdb35d0dfb083"
+  },
+  "operator_uploaded_archive": {
+    "library_name": "e6_g4_smoke18_visual_v7_and_control.zip",
+    "member_count": 10,
+    "members": [
+      {
+        "bytes": 2280,
+        "path": "e6_g4_smoke18_visual_v7_control/CHVIS192_G4_AUTH_APPLY_INSTALL_RECEIPT_V1.json",
+        "sha256": "4d5cd991d2893cb709f8acbd46c8a063281fb579dfed31754658f9bf48636475"
+      },
+      {
+        "bytes": 113,
+        "path": "e6_g4_smoke18_visual_v7_control/CHVIS192_G4_AUTH_APPLY_INSTALL_RECEIPT_V1.json.sha256",
+        "sha256": "8d0ce3935209173e1229e91cf700b6e1d7a4b41cc9edda1b821b2acdc634500d"
+      },
+      {
+        "bytes": 70471,
+        "path": "e6_g4_smoke18_visual_v7_control/CHVIS192_G4_AUTH_APPLY_TRANSACTION_JOURNAL_V1.json",
+        "sha256": "e78dd04f35fc02c86beada355bbb40d818e922ec6e4d1d60ba0bdb35d0dfb083"
+      },
+      {
+        "bytes": 117,
+        "path": "e6_g4_smoke18_visual_v7_control/CHVIS192_G4_AUTH_APPLY_TRANSACTION_JOURNAL_V1.json.sha256",
+        "sha256": "5e8b0a7f53e56b47da753e9327a6419e8600ec434f011bdca72a8d85b6f4bbcf"
+      },
+      {
+        "bytes": 66434,
+        "path": "e6_g4_smoke18_visual_v7_control/G4_EXECUTION_MANIFEST_V1.json",
+        "sha256": "83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d"
+      },
+      {
+        "bytes": 96,
+        "path": "e6_g4_smoke18_visual_v7_control/G4_EXECUTION_MANIFEST_V1.json.sha256",
+        "sha256": "32ec258cdd4d12bee63c8ac894e53d9b4f20a0a2e82f961aa1991f81e8948481"
+      },
+      {
+        "bytes": 650,
+        "path": "e6_g4_smoke18_visual_v7/G4_FAILURE_V1.json",
+        "sha256": "b1c3fcc005dcf44e7e57dd4c847675a6e502770ad8c18e3bff613adced50517e"
+      },
+      {
+        "bytes": 322,
+        "path": "e6_g4_smoke18_visual_v7/G4_ONE_SHOT_STARTED.json",
+        "sha256": "04eb3aa41f019675cfa625e35973b2dc947d56d19e3e66d0c70ecd60870cf34a"
+      },
+      {
+        "bytes": 1011,
+        "path": "e6_g4_smoke18_visual_v7/G4_RUN_STATE_V1.json",
+        "sha256": "574f9ee68102a45927a7965742e04dcb72211f8ec27fc494e883a6d43b23d446"
+      },
+      {
+        "bytes": 781,
+        "path": "e6_g4_smoke18_visual_v7/PROCESS_LOGS/CHALLENGE/001_INVOCATION_001.log",
+        "sha256": "0ec6228cb555b7088fd5467bee43111a165bdf5f4e77709a1c4b68d75f211def"
+      }
+    ],
+    "project_archive_path": "artifacts/tests/c11e/chvis192_incident/e6_g4_smoke18_visual_v7_and_control.zip",
+    "sha256": "454e305e440d71befd49806d2a195fe7042fb317d72bbea5398903fcda09ba3d"
+  },
+  "previous_attempt": {
+    "accepted_outputs": 0,
+    "completed_stages": [],
+    "controller": "C11EChallengeVisualPixelCaptureController_CHVIS192.gd",
+    "error": "CHVIS192_PRE_RUNTIME_BLOCK=GODOT_VERSION_STRING_AUTHORIZATION_MISMATCH",
+    "first_invocation": "GODOT_EXIT_NONZERO:1:2",
+    "g4_manifest_sha256": "83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d",
+    "run_id": "CH192_F1A69E6DDED9204903F32E07DCB8DE43",
+    "same_run_retry": "PROHIBITED"
+  },
+  "schema": "C11E-CHVIS193-PREVIOUS-G4-ATTEMPT-INCIDENT-BINDING-V1",
+  "status": "PRESERVED_READ_ONLY_NOT_RETRIED"
+}

@@ -1,0 +1,103 @@
+{
+  "activation_boundary": {
+    "ffmpeg_invoked": false,
+    "godot_invoked": false,
+    "media_created": false,
+    "one_shot_execution_active": false,
+    "p14_approval_received": false,
+    "qimage_invoked": false,
+    "reason": "Successor-creation approval does not by itself approve the new exact CHVIS193 final G4 manifest one-shot. Await explicit operator approval after manifest hash review.",
+    "runtime_authorization_files_created": false
+  },
+  "allowed_visual_operations": {
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decode": true,
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decodes": 6,
+    "godot_windowed_challenge_invocations_only": 18,
+    "proposal_only_not_yet_authorized": true,
+    "qimage_drill_frame_compositions": 4380,
+    "qimage_in_memory_loop_and_drill_composition": true,
+    "qimage_loop_frame_compositions": 3990,
+    "review_pngs": 306
+  },
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261216-CHVIS193",
+  "governance": {
+    "e6_accepted": "0/18",
+    "g4": "PENDING_NEW_CHVIS193_EXACT_MANIFEST_ONE_SHOT_APPROVAL",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "manifest_binding": {
+    "binding_state": "PENDING_EXPLICIT_OPERATOR_APPROVAL_AND_FINAL_CHVIS193_G4_MANIFEST_HASH",
+    "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v8_control/G4_EXECUTION_MANIFEST_FINAL_V1.json",
+    "final_g4_manifest_sha256": null,
+    "p14_final_binding_path": "artifacts/tests/c11e/chvis193_p13/CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5/P14_FINAL_MANIFEST_BINDING_V2.json"
+  },
+  "music_and_editorial_preservation": {
+    "colorimetry": "UNDECLARED_NO_TRANSFORM",
+    "drill_existing_music_a_b_c_identity_preserved": true,
+    "existing_wav_files_byte_identity_must_be_preserved": true,
+    "loop_capture_route": "LSEQ_DIRECT_CAPTURE_ONLY",
+    "loop_editorial_mapping": "P08_APPROVED_EXACT_RECORD_HASH_3591AF634204A05E463A3E78863814022823E75E716FC26202CD107AA6B82F52",
+    "loop_existing_music_a_b_identity_preserved": true,
+    "loop_interpolation": "QImage_SmoothTransformation",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d"
+  },
+  "operator_approval": {
+    "authority": "SUCCESSOR_CREATION_APPROVAL_ONLY; NEW_G4_ONE_SHOT_NOT_YET_APPROVED",
+    "one_shot_g4_approval_received": false,
+    "prior_chvis192_one_shot_approval_inherited": false,
+    "received_date": "2026-12-16",
+    "scope_confirmed": null,
+    "statement": "Tienes aproved para continuar creando un sucesor limpio, no repetir la ejecución ni reconstruir todo Smoke18. El objetivo sigue siendo completar las 18 filas, obtener sus 306 imágenes de revisión, cerrar la revisión humana y después completar G5 con música y audio.",
+    "timestamp_precision": "DATE_ONLY_NOT_INFERRED"
+  },
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encode": true,
+    "video_encoding": true,
+    "wav_mutation": true
+  },
+  "schema": "C11E-SMOKE18-G4-ONE-SHOT-OPERATOR-APPROVAL-RECEIPT-V1",
+  "schema_version": "1.0",
+  "scope": {
+    "automatic_retries": false,
+    "challenge_expected_native_composed_sample_pairs": 117,
+    "challenge_expected_pngs": 234,
+    "challenge_expected_processes": 18,
+    "challenge_nested_invocations": 18,
+    "challenge_timeout_operator_approved": true,
+    "challenge_timeout_seconds_per_process": 180,
+    "drill_expected_frame_compositions": 4380,
+    "drill_expected_review_pngs": 54,
+    "execution_order": [
+      "CHALLENGE",
+      "LOOP",
+      "DRILL"
+    ],
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "families": {
+      "challenge": 6,
+      "visual_drill": 6,
+      "visual_loop": 6
+    },
+    "loop_expected_frame_compositions": 3990,
+    "loop_expected_review_pngs": 18,
+    "max_concurrency": 1,
+    "row_receipts": 18,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "top_level_rows": 18,
+    "total_pixel_compositions": 8370,
+    "total_review_pngs": 306
+  },
+  "status": "PENDING_EXPLICIT_CHVIS193_G4_ONE_SHOT_OPERATOR_APPROVAL"
+}

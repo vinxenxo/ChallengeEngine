@@ -1,0 +1,49 @@
+{
+  "approval_id": "P13-CHVIS193-009",
+  "binding": {
+    "authorization_text_sha256": "810e23ccb744685e5933ebe73b04045bd58692f35a9146c1405be0e6c60e379d",
+    "candidate_bytes": 5170,
+    "candidate_sha256": "09fc927eed33e537b97a5c899e821b625462b50175da648070943e9b4f916e7f",
+    "controller_sha256": "a8331d00ce7bcc50acd57e04e9c8ace9f22bb79917aab49b402ce90d4c1ffb34",
+    "descriptor_bytes": 4610,
+    "descriptor_sha256": "cdf846bfb3d95edb2ae72230c291dd17193bc487b026a767319e8a569d73e858",
+    "exact_argv": [
+      "--c11e-pixel-seam-descriptor=res://artifacts/tests/c11e/chvis193_p13/CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5/INVOCATION_009.json",
+      "--c11e-pixel-seam-authorization=res://artifacts/tests/c11e/chvis193_p13/CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5/AUTHORIZATION_REQUEST_009.json",
+      "--c11e-pixel-seam-plan=res://artifacts/tests/c11e/chvis193_p13/CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5/PLAN_V1.json",
+      "--c11e-pixel-seam-output=res://artifacts/tests/c11e/chvis193_runtime/CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5/009_CHALLENGE_004_C_CHANGED_MUSIC_SEED",
+      "--config=res://challenges/CHALLENGE_004.json",
+      "--c11e-editorial-envelope=res://artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json"
+    ],
+    "exact_argv_sha256": "7a8262e9cc3571eda0cd7410989193c864436ed2ddf7ccb0f269808247e30fde",
+    "godot_executable_sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "ordinal": 9,
+    "plan_binding_sha256": "13c588a0da1223b63c2fab0bab7964a467cae427f446e6f75da129dd748a9650",
+    "plan_sha256": "0d9e3780287cb775f4716da4f83ea258aa7e21509a2222e514b430923bdd683c",
+    "runtime_run_id": "CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5",
+    "scenario_id": "E6-CH-004",
+    "scene_sha256": "717f44acb0810a9237a7f8cafbe948d022558d96bfbf84e62835c9a5352d62c3",
+    "selector": "CHALLENGE_004",
+    "variant": "C_CHANGED_MUSIC_SEED"
+  },
+  "execution_boundary": {
+    "controller_authorization_file_created": false,
+    "godot_invoked": false,
+    "individual_p13_binding_approved": true,
+    "must_be_armed_by_new_final_p14_manifest_runner": true,
+    "output_created": false,
+    "runtime_authorized": false,
+    "same_run_retry": "PROHIBITED"
+  },
+  "operator_approval": {
+    "approval_scope": "THIS_EXACT_CHVIS193_CANDIDATE_HASH_DESCRIPTOR_HASH_AND_SIX_USER_ARGV_VALUES_ONLY; RUNTIME_REMAINS_HELD",
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "received_date": "2026-12-16",
+    "statement": "Tienes aproved para continuar creando un sucesor limpio, no repetir la ejecución ni reconstruir todo Smoke18. El objetivo sigue siendo completar las 18 filas, obtener sus 306 imágenes de revisión, cerrar la revisión humana y después completar G5 con música y audio.",
+    "timestamp_precision": "DATE_ONLY_NOT_INFERRED"
+  },
+  "runtime_authorized": false,
+  "schema": "C11E-CHVIS193-P13-INDIVIDUAL-BINDING-APPROVAL-V1",
+  "schema_version": "1.0",
+  "status": "APPROVED_FOR_EXACT_CHVIS193_P13_BINDING_RUNTIME_HELD"
+}
