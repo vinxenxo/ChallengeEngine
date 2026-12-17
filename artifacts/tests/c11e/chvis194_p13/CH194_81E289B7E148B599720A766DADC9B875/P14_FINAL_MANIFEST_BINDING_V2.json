@@ -1,0 +1,24 @@
+{
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261217-CHVIS194",
+  "automatic_retries": false,
+  "execution_order": [
+    "CHALLENGE",
+    "LOOP",
+    "DRILL"
+  ],
+  "failure_policy": "STOP_FIRST_FAILURE",
+  "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v9_control/G4_EXECUTION_MANIFEST_FINAL_V2.json",
+  "final_g4_manifest_sha256": "dbe2652b0b0eadc89aa878b4fcf7b26acfe7b58682b661325d9e5cb9d6809d26",
+  "max_concurrency": 1,
+  "one_shot": true,
+  "operator_approval_received_date": "2026-12-17",
+  "operator_approval_source": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION_2026-12-17",
+  "operator_approval_statement": "tienes mi autorización adelante",
+  "p14_source_receipt_path": "artifacts/tests/c11e/chvis194_p13/CH194_81E289B7E148B599720A766DADC9B875/P14_G4_OPERATOR_APPROVAL_RECEIPT_V2.json",
+  "p14_source_receipt_sha256": "d420ce5c0dea6a758d3f77e2708bb8b37e02afe123f2f6c4c16f3780dbffba30",
+  "schema": "C11E-SMOKE18-G4-FINAL-MANIFEST-BINDING-V1",
+  "schema_version": "1.0",
+  "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+  "scope_sha256": "604e29b27305b20652d65c6567a09b76c3afc632f3d773f073c531152ee9a801",
+  "status": "APPROVED_ONE_SHOT_MANIFEST_BOUND"
+}

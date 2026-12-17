@@ -1,0 +1,116 @@
+{
+  "activation_boundary": {
+    "ffmpeg_invoked": false,
+    "godot_invoked": false,
+    "media_created": false,
+    "one_shot_execution_active": false,
+    "p14_approval_received": true,
+    "qimage_invoked": false,
+    "reason": "Explicit operator approval for the identical SMOKE18_G4_VISUAL_ONLY scope. CHVIS193 failure is preserved; this is a distinct CHVIS194 one-shot run and new manifest-bound authorization.",
+    "runtime_authorization_files_created": false
+  },
+  "allowed_visual_operations": {
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decode": true,
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decodes": 6,
+    "godot_windowed_challenge_invocations_only": 18,
+    "proposal_only_not_yet_authorized": false,
+    "qimage_drill_frame_compositions": 4380,
+    "qimage_in_memory_loop_and_drill_composition": true,
+    "qimage_loop_frame_compositions": 3990,
+    "review_pngs": 306
+  },
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261217-CHVIS194",
+  "governance": {
+    "e6_accepted": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+    "g4": "P14_APPROVED_FINAL_MANIFEST_BOUND_RUNTIME_NOT_STARTED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "manifest_binding": {
+    "binding_state": "FINAL_MANIFEST_HASH_AND_SOURCE_RECEIPT_HASH_ARE_BOUND_IN_SEPARATE_ACTIVATION_FILE",
+    "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v9_control/G4_EXECUTION_MANIFEST_FINAL_V2.json",
+    "p14_final_binding_path": "artifacts/tests/c11e/chvis194_p13/CH194_81E289B7E148B599720A766DADC9B875/P14_FINAL_MANIFEST_BINDING_V2.json"
+  },
+  "music_and_editorial_preservation": {
+    "colorimetry": "UNDECLARED_NO_TRANSFORM",
+    "drill_existing_music_a_b_c_identity_preserved": true,
+    "existing_wav_files_byte_identity_must_be_preserved": true,
+    "loop_capture_route": "LSEQ_DIRECT_CAPTURE_ONLY",
+    "loop_editorial_mapping": "P08_APPROVED_EXACT_RECORD_HASH_3591AF634204A05E463A3E78863814022823E75E716FC26202CD107AA6B82F52",
+    "loop_existing_music_a_b_identity_preserved": true,
+    "loop_interpolation": "QImage_SmoothTransformation",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d"
+  },
+  "operator_approval": {
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "no_reapproval_required_for_identical_scope_after_final_manifest_binding": true,
+    "one_shot_g4_approval_received": true,
+    "prior_chvis192_one_shot_approval_inherited": false,
+    "prior_chvis193_one_shot_approval_inherited": false,
+    "received_date": "2026-12-17",
+    "scope_confirmation": "18 top-level rows: 6 Challenge, 6 Loop, 6 Drill; Challenge 18 windowed Godot processes with 180-second per-process timeout; Loop 3,990 LSEQ QImage compositions; Drill 4,380 existing-video-only FFmpeg RGB24/QImage compositions; 8,370 total pixel compositions; 306 review PNGs; sequence CHALLENGE then LOOP then DRILL; max concurrency 1; STOP_FIRST_FAILURE; no automatic retry; no audio processing, G5, mux, encode, FFprobe, dispatch or release.",
+    "scope_confirmed": true,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "scope_sha256": "604e29b27305b20652d65c6567a09b76c3afc632f3d773f073c531152ee9a801",
+    "statement": "tienes mi autorización adelante",
+    "timestamp_precision": "DATE_ONLY_NOT_INFERRED"
+  },
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encode": true,
+    "video_encoding": true,
+    "wav_mutation": true
+  },
+  "run_binding": {
+    "controller_sha256": "6a6529bd7b5bee6513e6c4806d91e1bfd8d9753a782df3407aa5c7812c4cfa68",
+    "p13_register_sha256": "09076abe104642bbc2b461889502ee94b24dc2b6db59c6090efb2b4bce1aa98d",
+    "plan_binding_sha256": "13c588a0da1223b63c2fab0bab7964a467cae427f446e6f75da129dd748a9650",
+    "plan_sha256": "f6e23399754cc30736a22f0b212d5348c9af2001747ed887a2aae897c42d4957",
+    "run_id": "CH194_81E289B7E148B599720A766DADC9B875",
+    "runner_path": "tools/c11d/e6/c11e_smoke18_g4_one_shot_runner_chvis194_v2.py",
+    "scene_sha256": "61d3d7f93caa62244a18abf0bd5809ef2d5c9a3910975a13674907be3e6b3065"
+  },
+  "schema": "C11E-SMOKE18-G4-ONE-SHOT-OPERATOR-APPROVAL-RECEIPT-V2",
+  "schema_version": "2.0",
+  "scope": {
+    "automatic_retries": false,
+    "challenge_expected_native_composed_sample_pairs": 117,
+    "challenge_expected_pngs": 234,
+    "challenge_expected_processes": 18,
+    "challenge_nested_invocations": 18,
+    "challenge_timeout_operator_approved": true,
+    "challenge_timeout_seconds_per_process": 180,
+    "drill_expected_frame_compositions": 4380,
+    "drill_expected_review_pngs": 54,
+    "execution_order": [
+      "CHALLENGE",
+      "LOOP",
+      "DRILL"
+    ],
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "families": {
+      "challenge": 6,
+      "visual_drill": 6,
+      "visual_loop": 6
+    },
+    "loop_expected_frame_compositions": 3990,
+    "loop_expected_review_pngs": 18,
+    "max_concurrency": 1,
+    "row_receipts": 18,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "top_level_rows": 18,
+    "total_pixel_compositions": 8370,
+    "total_review_pngs": 306
+  },
+  "status": "APPROVED_CHVIS194_G4_ONE_SHOT_OPERATOR_SCOPE"
+}

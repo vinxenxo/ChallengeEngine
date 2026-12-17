@@ -1,0 +1,14 @@
+{
+  "schema": "C11E-CHVIS194-PREVIOUS-ATTEMPT-INCIDENT-BINDING-V1",
+  "current_run_id": "CH194_81E289B7E148B599720A766DADC9B875",
+  "previous_failed_run_id": "CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5",
+  "previous_manifest_sha256": "ef57318d3f2403f05a1c118098a0bdae902c2aefaea7dcd0f77f882749e2b5e4",
+  "previous_failure": "RUNTIME_AUTHORIZATION_TEXT_MISMATCH",
+  "root_cause": "P13 candidate authorization_text used a Windows-backslash project-root token while the controller reconstructed it from ProjectSettings.globalize_path using forward slashes. The plan/descriptor/executable/Godot identity and all other token components matched.",
+  "first_mismatch_character_1_based": 306,
+  "fix": "Generate the signed P13 authorization token using the controller canonical project-root representation (lowercase forward slashes), while retaining the Windows-backslash project_root field and --path process argument.",
+  "same_run_retry": "PROHIBITED",
+  "previous_outputs_accepted": 0,
+  "previous_attempt_reuse": false,
+  "preservation": "CHVIS193 one-shot marker, run state, stdout/stderr and user-uploaded evidence ZIP remain immutable."
+}

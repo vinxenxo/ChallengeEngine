@@ -1,0 +1,24 @@
+{
+  "schema": "C11E-SMOKE18-G4-FINAL-MANIFEST-BINDING-V1",
+  "schema_version": "1.0",
+  "status": "APPROVED_ONE_SHOT_MANIFEST_BOUND",
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261217-CHVIS194",
+  "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v9_control/G4_EXECUTION_MANIFEST_FINAL_V1.json",
+  "final_g4_manifest_sha256": "04238ba8f605f95f69d3a12224ee68080440c037352b1a2f18fa23fa6b3b4055",
+  "p14_source_receipt_path": "artifacts/tests/c11e/chvis194_p13/CH194_81E289B7E148B599720A766DADC9B875/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+  "p14_source_receipt_sha256": "cb3bab7242a6f668dae4c2cb5997aaa6780ea5ae316927885a8acdb8cea27581",
+  "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+  "scope_sha256": "604e29b27305b20652d65c6567a09b76c3afc632f3d773f073c531152ee9a801",
+  "one_shot": true,
+  "automatic_retries": false,
+  "failure_policy": "STOP_FIRST_FAILURE",
+  "max_concurrency": 1,
+  "execution_order": [
+    "CHALLENGE",
+    "LOOP",
+    "DRILL"
+  ],
+  "operator_approval_source": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION_2026-12-17",
+  "operator_approval_statement": "tienes mi autorización adelante",
+  "operator_approval_received_date": "2026-12-17"
+}
