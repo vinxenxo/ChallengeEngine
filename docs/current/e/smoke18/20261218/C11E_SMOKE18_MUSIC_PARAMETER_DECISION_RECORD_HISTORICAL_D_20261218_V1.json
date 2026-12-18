@@ -1,0 +1,293 @@
+{
+  "baseline": {
+    "archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261218_221601_192_218cf029.zip",
+    "bytes": 76661427,
+    "sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e"
+  },
+  "decision_authority": {
+    "interpretation": "Explicit operator adoption of the historical D Challenge test fixture for this specific Smoke18 G5 test scope. This is not a family-wide production default and does not authorize runtime execution.",
+    "operator_instruction": "Use the historical decisions recorded in C11-D and the historical C11-E D-derived test fixtures for this point.",
+    "runtime_authority": "NONE; final G5 execution still requires a separate explicit one-shot approval bound to the exact final G5 manifest SHA-256."
+  },
+  "decision_scope": {
+    "E1_general_defaults_changed": false,
+    "Loop_Drill_music_changed": false,
+    "family": "CHALLENGE",
+    "phase": "E6_SMOKE18_G5_PREPARATION",
+    "product_default": false,
+    "request_count": 18,
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "test_only": true,
+    "variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ]
+  },
+  "decisions": {
+    "duration": {
+      "decision": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+      "expected_by_selector": [
+        {
+          "expected_review_fps": 30,
+          "expected_review_frames": 270,
+          "phase_sum_seconds": 9,
+          "selector": "CHALLENGE_001",
+          "source_frames": 540,
+          "source_timebase_fps": 60
+        },
+        {
+          "expected_review_fps": 30,
+          "expected_review_frames": 300,
+          "phase_sum_seconds": 10,
+          "selector": "CHALLENGE_002",
+          "source_frames": 600,
+          "source_timebase_fps": 60
+        },
+        {
+          "expected_review_fps": 30,
+          "expected_review_frames": 450,
+          "phase_sum_seconds": 15,
+          "selector": "CHALLENGE_004",
+          "source_frames": 900,
+          "source_timebase_fps": 60
+        },
+        {
+          "expected_review_fps": 30,
+          "expected_review_frames": 210,
+          "phase_sum_seconds": 7,
+          "selector": "CHALLENGE_005",
+          "source_frames": 420,
+          "source_timebase_fps": 60
+        },
+        {
+          "expected_review_fps": 30,
+          "expected_review_frames": 270,
+          "phase_sum_seconds": 9,
+          "selector": "CHALLENGE_006",
+          "source_frames": 540,
+          "source_timebase_fps": 60
+        },
+        {
+          "expected_review_fps": 30,
+          "expected_review_frames": 300,
+          "phase_sum_seconds": 10,
+          "selector": "CHALLENGE_007",
+          "source_frames": 600,
+          "source_timebase_fps": 60
+        }
+      ],
+      "not_authorized_interpretations": [
+        "D3.2 four-second determinism fixture as a delivery duration",
+        "unverified CLI duration default",
+        "a source/game duration where the final D-composited video fails the canonical timebase cross-check"
+      ],
+      "policy": "For each selector, D3 duration_seconds equals the canonical Challenge phase-sum duration. Before any D3 render, the exact D-composited silent visual input must be probed during the separately approved G5 run; frame count, frame rate, stream duration and container duration must agree with the canonical expected review timebase. Any mismatch is STOP_FIRST_FAILURE; do not render audio for that selector."
+    },
+    "music_seed_matrix": {
+      "A": 840001,
+      "B_REPEAT": 840001,
+      "C_CHANGED_MUSIC_SEED": 840002,
+      "invariants": [
+        "Same selector gameplay seed across A/B/C.",
+        "A and B use identical music seed and all non-seed music parameters.",
+        "C changes only the dedicated music seed; it must not change gameplay seed, timeline, D inputs or visual frames.",
+        "Music seed remains independent from gameplay and structural RNG."
+      ]
+    },
+    "tempo": {
+      "classification": "TEST_ONLY_HISTORICAL_DERIVED_FIXTURE_NOT_PRODUCT_DEFAULT",
+      "decision": "ONE_GLOBAL_TEMPO_BPM",
+      "provenance": "D9.2 fixed Challenge pilot fixture; independently reused by accepted CHALLENGE_004 E4A.7 fixture; proposed for all six Smoke18 Challenge selectors in the six-selector test-only proposal.",
+      "scope": "All six selectors and all A/B_REPEAT/C_CHANGED_MUSIC_SEED variants (18 requests).",
+      "tempo_bpm": 104
+    },
+    "variation_index": {
+      "classification": "TEST_ONLY_HISTORICAL_DERIVED_FIXTURE_NOT_PRODUCT_DEFAULT",
+      "operator_decision": 0,
+      "provenance": "D9.2 fixed Challenge pilot fixture, E4A.7 CHALLENGE_004 fixture, and six-selector test-only proposal.",
+      "scope": "All six selectors and all A/B_REPEAT/C_CHANGED_MUSIC_SEED variants (18 requests)."
+    }
+  },
+  "execution_boundary": {
+    "audio_generated": false,
+    "audio_played": false,
+    "d3_invoked": false,
+    "dispatch_authorized": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "g5_execution_authorized": false,
+    "mux_invoked": false,
+    "release_authority": "NONE",
+    "video_encode_invoked": false
+  },
+  "historical_sources": [
+    {
+      "bytes": 1602,
+      "path": "docs/current/d/D9.2_AUDIO_ENABLED_PILOT_CONTRACT.md",
+      "purpose": "D9.2 historical fixed Challenge pilot contract",
+      "sha256": "fd53e64db5826560b4d9c0087e88ddc666bbdf3965dfe43799dcf32cb14defe9"
+    },
+    {
+      "bytes": 645,
+      "path": "artifacts/tests/c11d_d9/d9_2/evidence/d9_2_music_render.json",
+      "purpose": "D9.2 actual 9-second D3 V5 pilot parameter receipt",
+      "sha256": "36f1a478a000945fb77d215b67c34a328396045e5021730d8751535fcc969f2e"
+    },
+    {
+      "bytes": 1534,
+      "path": "docs/current/d/D3.2_DETERMINISTIC_MUSIC_IMPLEMENTATION_CONTRACT.md",
+      "purpose": "D3.2 deterministic test contract; its 4-second fixture is test-only",
+      "sha256": "8d3dc9d5f64d366579fdc61bca79997e02b31d239f3428b51a745462f92b5d7a"
+    },
+    {
+      "bytes": 7149,
+      "path": "artifacts/tests/c11d_d3/d3_2/d3_2_validation_receipt.json",
+      "purpose": "D3.2 deterministic render receipt; 4-second test fixture only",
+      "sha256": "776a79374452b772647ac7ce26d1405b290ff176f4ceef20b6165f60cd5a5839"
+    },
+    {
+      "bytes": 6046,
+      "path": "docs/history/c11e/C11E_E3_CHALLENGE_AUDIOVISUAL_IMPLEMENTATION_PLAN_20261103_V1.md",
+      "purpose": "E3 rule: duration from verified visual, not CLI default",
+      "sha256": "b505036cb354944d797b14c2fefd0c9cbe74efb6cb808aaeafaf0be4fb0ff631"
+    },
+    {
+      "bytes": 8477,
+      "path": "artifacts/tests/c11e/e4a_d_composited_av_review/RUN_20261106T070808Z-62F31F9C/C11E_E4A7_D_COMPOSITED_CHALLENGE_AV_REPORT.json",
+      "purpose": "Accepted CH004 E4A.7 A/B/C audiovisual fixture at 104 BPM, variation 0, 15 seconds",
+      "sha256": "efb0f1a9245d3fce15bf48041c8972e90f6874d308fa99340afb5c731f94403a"
+    },
+    {
+      "bytes": 3925,
+      "path": "definitions/c11d/production/C11E_E6_CHALLENGE_SIX_SELECTOR_PROPOSAL_20261117_V1.json",
+      "purpose": "Six-selector historical test-fixture proposal",
+      "sha256": "8c2696f62ae76eb2d1bee22a52dbea0656bb466233b5004497b74e73953144ef"
+    },
+    {
+      "bytes": 5637,
+      "path": "docs/current/e/smoke18/20261218/C11E_SMOKE18_MUSIC_OPERATOR_DECISION_TEMPLATE_20261218_V1.json",
+      "purpose": "Current null decision template; preserved unchanged",
+      "sha256": "3f9f4c9156b7559ba5ca2028c65f823cbd8f62bad683f8849fd99b1c9e8adca8"
+    },
+    {
+      "bytes": 7726,
+      "path": "docs/current/e/smoke18/20261218/C11E_SMOKE18_G5_PREPARE_ONLY_PLAN_20261218_V1.json",
+      "purpose": "Current prepare-only scope plan; preserved unchanged",
+      "sha256": "96b1366bdbeab9782d91385b8fe893400fd8f702fe18dc520eb94a5b4e4777e2"
+    },
+    {
+      "bytes": 10324,
+      "path": "docs/current/e/smoke18/20261208/C11E_LOOP_SIX_ROW_MUSIC_PROVENANCE_LEDGER_20261208_V1.json",
+      "purpose": "Loop native-family music lineage; preserve existing bytes",
+      "sha256": "c25174a210ebc527509b64713f7f158c278ea099ee89b37da9b1699afb57b82b"
+    },
+    {
+      "bytes": 49089,
+      "path": "artifacts/tests/c11e/e6_drill_audio_source_readback_v1/DRILLE6AUDIOREADBACK_20261201T205003Z_7E27E463/REPORT_V1.json",
+      "purpose": "Drill exact A/B/C native WAV source readback; preserve existing bytes",
+      "sha256": "63f1b488a2563398ced1e447b711d6824e5b6c50020afeb381752693ed27d757"
+    },
+    {
+      "bytes": 3311,
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_FAMILY_AUDIO_SCOPE_AMENDMENT_V1.json",
+      "purpose": "D4.8 family-native audio scope; no D3 for Loop/Drill",
+      "sha256": "c0a6a1e2391b0528347fc3a0a8e5b10b0c691e90131d0a0afbaaacfd15ec9905"
+    }
+  ],
+  "record_id": "SMOKE18_MUSIC_PARAMETER_DECISIONS_HISTORICAL_D_ADOPTED_20261218_V1",
+  "schema": "C11E-SMOKE18-MUSIC-PARAMETER-DECISION-RECORD-V1",
+  "schema_version": "1.0",
+  "selector_bindings": [
+    {
+      "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+      "canonical_phase_sum_seconds": 9,
+      "expected_review_fps": 30,
+      "expected_review_frames": 270,
+      "gameplay_seed": 193847,
+      "mechanic": "key",
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_001",
+      "source_fps": 60,
+      "source_frames": 540
+    },
+    {
+      "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+      "canonical_phase_sum_seconds": 10,
+      "expected_review_fps": 30,
+      "expected_review_frames": 300,
+      "gameplay_seed": 987654,
+      "mechanic": "parking",
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_002",
+      "source_fps": 60,
+      "source_frames": 600
+    },
+    {
+      "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+      "canonical_phase_sum_seconds": 15,
+      "expected_review_fps": 30,
+      "expected_review_frames": 450,
+      "gameplay_seed": 314159,
+      "mechanic": "parking_v2",
+      "reuse_disposition": "REUSE_CONDITIONAL_ANCHOR_ONLY",
+      "selector": "CHALLENGE_004",
+      "source_fps": 60,
+      "source_frames": 900
+    },
+    {
+      "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+      "canonical_phase_sum_seconds": 7,
+      "expected_review_fps": 30,
+      "expected_review_frames": 210,
+      "gameplay_seed": 998877,
+      "mechanic": "hit_v1",
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_005",
+      "source_fps": 60,
+      "source_frames": 420
+    },
+    {
+      "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+      "canonical_phase_sum_seconds": 9,
+      "expected_review_fps": 30,
+      "expected_review_frames": 270,
+      "gameplay_seed": 884422,
+      "mechanic": "catch_v1",
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_006",
+      "source_fps": 60,
+      "source_frames": 540
+    },
+    {
+      "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+      "canonical_phase_sum_seconds": 10,
+      "expected_review_fps": 30,
+      "expected_review_frames": 300,
+      "gameplay_seed": 7770001,
+      "mechanic": "find_v1",
+      "reuse_disposition": "FRESH_REQUIRED",
+      "selector": "CHALLENGE_007",
+      "source_fps": 60,
+      "source_frames": 600
+    }
+  ],
+  "status": "DECISIONS_RESOLVED_FOR_SMOKE18_TEST_ONLY_PREPARE_ONLY",
+  "supersedes": "No existing D/E source evidence or decision register is overwritten. This is a new, versioned operator-directed resolution record.",
+  "unchanged_fields": {
+    "D3_CLI_defaults": "NOT_AUTHORITY; always pass the explicit manifest-bound parameters",
+    "D3_engine": "c11d_music_engine_v5 version 5.0",
+    "D3_style_profile": "challenge_8bit_v1 version 1.0",
+    "Drill_music": "Preserve the accepted existing C11-C family music WAV source identities and bytes; do not regenerate or modify source WAVs.",
+    "E1_duration_seconds": "MUST_REMAIN_NULL",
+    "E1_tempo_bpm": "MUST_REMAIN_NULL",
+    "Loop_music": "Preserve C11C_FAMILY_MUSIC_V4 source identities and source WAV bytes; D3 V5 is prohibited for Visual Loop."
+  }
+}
