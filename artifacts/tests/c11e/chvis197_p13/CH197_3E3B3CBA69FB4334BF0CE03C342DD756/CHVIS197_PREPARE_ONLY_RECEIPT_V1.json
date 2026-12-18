@@ -1,0 +1,53 @@
+{
+  "authorization_text_path_normalization": "FORWARD_SLASH_CANONICAL",
+  "candidate_count": 18,
+  "controller": {
+    "path": "tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS197.gd",
+    "sha256": "ec1f5a437e745cfa92b2a05febb1eb7f87c48f84c6cc7086e71cb63e43dd4c4b"
+  },
+  "execution": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "media": 0,
+    "mux": 0,
+    "pixels": 0,
+    "png": 0,
+    "renderer": 0
+  },
+  "godot_launched": false,
+  "governance": {
+    "e6_accepted": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+    "g4": "P14_BOUND_RUNTIME_NOT_STARTED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "invocation_count": 18,
+  "p13_approved_count": 18,
+  "p13_register": {
+    "path": "P13_APPROVAL_REGISTER_V1.json",
+    "sha256": "02100826157540cfa3d0ffbf7ec1564f2fd02e382628e9e2b88c5538f8bd2519"
+  },
+  "p14_approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261217-CHVIS197",
+  "p14_one_shot_approved": true,
+  "plan": {
+    "path": "PLAN_V1.json",
+    "plan_binding_sha256": "ba7e1d77c8ff1e09c0e171a0fac498eedd42b7b7ef94ebcb6c217e7cba9fd490",
+    "sha256": "caf1561c3b88ae116c2e839de6b7d20a1227b1dc816ea4432033df297884ee4e"
+  },
+  "run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+  "runtime_authorization_files_created": 0,
+  "runtime_authorized": false,
+  "scene": {
+    "path": "tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS197.tscn",
+    "sha256": "dfc6cda191b3a5cc637dbbc5d19e67d09c1ca3ec139110a6cb97735e456b74a8"
+  },
+  "schema": "C11E-CHVIS197-PREPARE-ONLY-RECEIPT-V1",
+  "source_run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+  "status": "PASS_CHVIS197_PREPARE_ONLY_P13_AND_P14_BOUND_RUNTIME_NOT_STARTED",
+  "version_guard": "GODOT_MAJOR_MINOR_PATCH_STATUS_BUILD_FIELDS_PLUS_GIT_HASH_PREFIX_PLUS_FULL_EXECUTABLE_SHA256"
+}

@@ -1,0 +1,106 @@
+{
+  "challenge_capture_source": {
+    "invocations": 18,
+    "png_images": 234,
+    "sample_pairs": 117,
+    "source_challenge_root": "artifacts/tests/c11e/chvis197_runtime",
+    "source_failure": "'memoryview' object has no attribute 'setsize'",
+    "source_global_root": "artifacts/tests/c11e/e6_g4_smoke18_visual_v12",
+    "source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+    "source_one_shot_status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY",
+    "source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756"
+  },
+  "challenge_invocations_completed": 18,
+  "challenge_invocations_relaunched": 0,
+  "challenge_row_receipts": [
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-01/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-01",
+      "sha256": "badb59bf7856f94a956e11ad1679573056dc1cc2cebfcde6c0de2816113caf4e",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-02/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-02",
+      "sha256": "6ec8055e50515825dd090d4ef11d8f7d7befd3ef4a517ae8a9c5b61ac8fb8e4f",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-04/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-04",
+      "sha256": "bf3e53b730c7682878a687844f51b6b8b20d709a2c2c335c46135c28624dbf63",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-05/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-05",
+      "sha256": "b53bfd2e935b44d4618422f716fc3b17bc86bd49562411b0c51f3a550e318e59",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-06/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-06",
+      "sha256": "1b65fb9112d6ad76548ea31c2bb6b06f3115e0b46d3e3944acefd3e53cf4e523",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-07/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-07",
+      "sha256": "d44548ff63892102f2bbee1b57eb460f63277ce798a1baad83afa53e52709a05",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    }
+  ],
+  "completed_stages": [
+    "CHALLENGE_18_INVOCATIONS_IMPORTED_FROM_CHVIS197",
+    "LOOP_6_ROWS_3990_FRAMES"
+  ],
+  "first_failure": {
+    "error": "source frame must normalize to 720x1280 RGB888",
+    "failed_utc": "2026-12-18T14:00:00Z",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_resume_runner_chvis200_v1.py\", line 1369, in main\n    drill_rows = run_drill(root, manifest, manifest_sha, compositor, requests, g4_auth, run_root, ffmpeg)\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_resume_runner_chvis200_v1.py\", line 1058, in run_drill\n    composed = compositor.compose_drill_frame(source_image, req, sid, frame_index, root, g4_auth)\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\c11e_smoke18_donly_qimage_pixel_compositor_v3.py\", line 721, in compose_drill_frame\n    if _qimage_rgb_bytes(body_before, QImage) != _qimage_rgb_bytes(body_after, QImage) or _qimage_rgb_bytes(footer_before, QImage) != _qimage_rgb_bytes(footer_after, QImage):\n       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\d9\\c11e_smoke18_donly_qimage_pixel_compositor_v3.py\", line 395, in _qimage_rgb_bytes\n    raise Smoke18QImageCompositorError(\"source frame must normalize to 720x1280 RGB888\")\nc11e_smoke18_donly_qimage_pixel_compositor_v3.Smoke18QImageCompositorError: source frame must normalize to 720x1280 RGB888\n"
+  },
+  "last_updated_utc": "2026-12-18T14:00:00Z",
+  "loop_row_receipts": [
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-01",
+      "sha256": "49551bc656497a40b24e6ddd6ecfcd62f08c7d801c0b487ea9c15ca209b3e887",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-02",
+      "sha256": "15effd87c4fa5a2e4f3492e95d6038d65acab8390aef5bd864cf207dc1238d68",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-03",
+      "sha256": "36860dd9fdb234ae7c07d132460ed76080043bd8dc34a757add19d1c8e9482e8",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-04",
+      "sha256": "9acc2cf584870acaa2c5daea16041f42cd9f3174281dab229ecc9af352dc2d9d",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-05",
+      "sha256": "252f29ba2f5abc62baca17137e3699a32d8b074b19e86e0a59c65a0aa347c828",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-06",
+      "sha256": "0e320b01bd399de6a464e5885a4e946835b45e41af57ae7f3a8ecef7cb3a7268",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    }
+  ],
+  "manifest_sha256": "9f101df8d9127cc09c94f1fcd68d22522a8dccccfefb25ab7f7119df922938c2",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-SMOKE18-G4-RUN-STATE-V1",
+  "started_utc": "2026-12-18T13:40:33Z",
+  "status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY"
+}

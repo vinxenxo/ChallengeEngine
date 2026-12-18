@@ -1,0 +1,49 @@
+{
+  "approval_id": "P13-CHVIS197-001",
+  "binding": {
+    "authorization_text_sha256": "1066be6febe2584665cde53d68c7b3869930df38fd22adfc3cf746186dcb62c1",
+    "candidate_bytes": 5052,
+    "candidate_sha256": "2340f2030f6ae02a29a6340f0e74c1f199edb7f28a112b88f031fd30eb820e29",
+    "controller_sha256": "ec1f5a437e745cfa92b2a05febb1eb7f87c48f84c6cc7086e71cb63e43dd4c4b",
+    "descriptor_bytes": 3088,
+    "descriptor_sha256": "0f25dd4bc6b8554213f984c7b155da15ca78ac3c1eb6fb3152682c01101af57c",
+    "exact_argv": [
+      "--c11e-pixel-seam-descriptor=res://artifacts/tests/c11e/chvis197_p13/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/INVOCATION_001.json",
+      "--c11e-pixel-seam-authorization=res://artifacts/tests/c11e/chvis197_p13/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/AUTHORIZATION_REQUEST_001.json",
+      "--c11e-pixel-seam-plan=res://artifacts/tests/c11e/chvis197_p13/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/PLAN_V1.json",
+      "--c11e-pixel-seam-output=res://artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/001_CHALLENGE_001_A",
+      "--config=res://challenges/CHALLENGE_001.json",
+      "--c11e-editorial-envelope=res://artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json"
+    ],
+    "exact_argv_sha256": "98ffe198d0b5c0bc5066d456481616022481f44076e956b9c87480ec82587d33",
+    "godot_executable_sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "ordinal": 1,
+    "plan_binding_sha256": "ba7e1d77c8ff1e09c0e171a0fac498eedd42b7b7ef94ebcb6c217e7cba9fd490",
+    "plan_sha256": "caf1561c3b88ae116c2e839de6b7d20a1227b1dc816ea4432033df297884ee4e",
+    "runtime_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+    "scenario_id": "E6-CH-001",
+    "scene_sha256": "dfc6cda191b3a5cc637dbbc5d19e67d09c1ca3ec139110a6cb97735e456b74a8",
+    "selector": "CHALLENGE_001",
+    "variant": "A"
+  },
+  "execution_boundary": {
+    "controller_authorization_file_created": false,
+    "godot_invoked": false,
+    "individual_p13_binding_approved": true,
+    "must_be_armed_by_new_final_p14_manifest_runner": true,
+    "output_created": false,
+    "runtime_authorized": false,
+    "same_run_retry": "PROHIBITED"
+  },
+  "operator_approval": {
+    "approval_scope": "THIS_EXACT_CHVIS197_CANDIDATE_HASH_DESCRIPTOR_HASH_AND_SIX_USER_ARGV_VALUES_ONLY; RUNTIME REMAINS HELD; ORDINAL=1",
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "received_date": "2026-12-17",
+    "statement": "tienes approved para continuar con el nuevo sucesor",
+    "timestamp_precision": "DATE_ONLY_NOT_INFERRED"
+  },
+  "runtime_authorized": false,
+  "schema": "C11E-CHVIS197-P13-INDIVIDUAL-BINDING-APPROVAL-V1",
+  "schema_version": "1.0",
+  "status": "APPROVED_FOR_EXACT_CHVIS197_P13_BINDING_RUNTIME_HELD"
+}

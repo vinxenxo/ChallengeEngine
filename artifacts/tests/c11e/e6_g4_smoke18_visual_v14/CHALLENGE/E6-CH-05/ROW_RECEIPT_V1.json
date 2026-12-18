@@ -1,0 +1,253 @@
+{
+  "challenge_invocations": [
+    {
+      "authorization_sha256": "5603d8216277e75c1a797ff7a86965b9bac25e01f1ec13d91742cd2522a4e5f5",
+      "capture_imported": true,
+      "capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+      "capture_source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+      "godot_exit": 0,
+      "invocation_result_path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/INVOCATION_RESULT_V1.json",
+      "invocation_result_sha256": "e389659557098812ce116401c0cdddb97cbac900212d72a534b9a9d96358a4f1",
+      "ordinal": 10,
+      "output_directory": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A",
+      "png_images": 6,
+      "sample_pairs": 3,
+      "scenario_id": "E6-CH-005",
+      "selector": "CHALLENGE_005",
+      "status": "PASS_TEST_ONLY_PIXEL_CAPTURE",
+      "variant": "A"
+    },
+    {
+      "authorization_sha256": "1df6b386950a4cca343302848b192b8d5428e4725041798a550cfe2a51776de4",
+      "capture_imported": true,
+      "capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+      "capture_source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+      "godot_exit": 0,
+      "invocation_result_path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/INVOCATION_RESULT_V1.json",
+      "invocation_result_sha256": "92156dc1b42e264d1a9ef6ad48c7ee9f24aedce766e8ad792c82b8fac843892e",
+      "ordinal": 11,
+      "output_directory": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT",
+      "png_images": 6,
+      "sample_pairs": 3,
+      "scenario_id": "E6-CH-005",
+      "selector": "CHALLENGE_005",
+      "status": "PASS_TEST_ONLY_PIXEL_CAPTURE",
+      "variant": "B_REPEAT"
+    },
+    {
+      "authorization_sha256": "06a2c9ea2224a3d19a4678e3d24f57bccafa65914dd2e5ff6c2be4e9f873808b",
+      "capture_imported": true,
+      "capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+      "capture_source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+      "godot_exit": 0,
+      "invocation_result_path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/INVOCATION_RESULT_V1.json",
+      "invocation_result_sha256": "437b7fa0642c6d6793ecae28b65d6379ec8a4d559d0eb674529101e62bfbb351",
+      "ordinal": 12,
+      "output_directory": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED",
+      "png_images": 6,
+      "sample_pairs": 3,
+      "scenario_id": "E6-CH-005",
+      "selector": "CHALLENGE_005",
+      "status": "PASS_TEST_ONLY_PIXEL_CAPTURE",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    }
+  ],
+  "d_only_request_sha256": null,
+  "error_count": 0,
+  "expected_frame_count": 420,
+  "family": "challenge",
+  "frame_hashes_path": null,
+  "frame_hashes_sha256": null,
+  "matrix_file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+  "matrix_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+  "preservation_checks": {
+    "audio_processed": false,
+    "d3_invoked": false,
+    "gameplay_seed_identical_A_B_C": true,
+    "media_created": false,
+    "music_seed_A_B_identical_C_changed": true,
+    "native_visual_pixel_identity_across_music_seed_variants": true
+  },
+  "processed_frame_count": 420,
+  "review_samples": [
+    {
+      "bytes": 11708,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/CHALLENGE_005_A_F000000_NATIVE_PRE_D.png",
+      "sha256": "d09cee3aa934ab316965fce58e4e7839d5f77cb9d181766250e596f1d44e6899",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 11703,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/CHALLENGE_005_A_F000000_COMPOSED_POST_D.png",
+      "sha256": "bda76065ae6cdd82b75291d65766db9b6a88621697d0c27aec584e2532a6bb5d",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 11984,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/CHALLENGE_005_A_F000209_NATIVE_PRE_D.png",
+      "sha256": "77a6bb3e6db48d0ca5d35b9bd66af3412238c0cfe2faf3276f24e0c159792b15",
+      "source_frame": 209,
+      "width": 540
+    },
+    {
+      "bytes": 11984,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/CHALLENGE_005_A_F000209_COMPOSED_POST_D.png",
+      "sha256": "77a6bb3e6db48d0ca5d35b9bd66af3412238c0cfe2faf3276f24e0c159792b15",
+      "source_frame": 209,
+      "width": 540
+    },
+    {
+      "bytes": 11360,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/CHALLENGE_005_A_F000419_NATIVE_PRE_D.png",
+      "sha256": "5e72c6f2418aefba000d47b15fef29c0d1e273f7a234e6676dc19c31f185df80",
+      "source_frame": 419,
+      "width": 540
+    },
+    {
+      "bytes": 11360,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/010_CHALLENGE_005_A/CHALLENGE_005_A_F000419_COMPOSED_POST_D.png",
+      "sha256": "5e72c6f2418aefba000d47b15fef29c0d1e273f7a234e6676dc19c31f185df80",
+      "source_frame": 419,
+      "width": 540
+    },
+    {
+      "bytes": 11708,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/CHALLENGE_005_B_REPEAT_F000000_NATIVE_PRE_D.png",
+      "sha256": "d09cee3aa934ab316965fce58e4e7839d5f77cb9d181766250e596f1d44e6899",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 11703,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/CHALLENGE_005_B_REPEAT_F000000_COMPOSED_POST_D.png",
+      "sha256": "bda76065ae6cdd82b75291d65766db9b6a88621697d0c27aec584e2532a6bb5d",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 11984,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/CHALLENGE_005_B_REPEAT_F000209_NATIVE_PRE_D.png",
+      "sha256": "77a6bb3e6db48d0ca5d35b9bd66af3412238c0cfe2faf3276f24e0c159792b15",
+      "source_frame": 209,
+      "width": 540
+    },
+    {
+      "bytes": 11984,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/CHALLENGE_005_B_REPEAT_F000209_COMPOSED_POST_D.png",
+      "sha256": "77a6bb3e6db48d0ca5d35b9bd66af3412238c0cfe2faf3276f24e0c159792b15",
+      "source_frame": 209,
+      "width": 540
+    },
+    {
+      "bytes": 11360,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/CHALLENGE_005_B_REPEAT_F000419_NATIVE_PRE_D.png",
+      "sha256": "5e72c6f2418aefba000d47b15fef29c0d1e273f7a234e6676dc19c31f185df80",
+      "source_frame": 419,
+      "width": 540
+    },
+    {
+      "bytes": 11360,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/011_CHALLENGE_005_B_REPEAT/CHALLENGE_005_B_REPEAT_F000419_COMPOSED_POST_D.png",
+      "sha256": "5e72c6f2418aefba000d47b15fef29c0d1e273f7a234e6676dc19c31f185df80",
+      "source_frame": 419,
+      "width": 540
+    },
+    {
+      "bytes": 11708,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/CHALLENGE_005_C_CHANGED_MUSIC_SEED_F000000_NATIVE_PRE_D.png",
+      "sha256": "d09cee3aa934ab316965fce58e4e7839d5f77cb9d181766250e596f1d44e6899",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 11703,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/CHALLENGE_005_C_CHANGED_MUSIC_SEED_F000000_COMPOSED_POST_D.png",
+      "sha256": "bda76065ae6cdd82b75291d65766db9b6a88621697d0c27aec584e2532a6bb5d",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 11984,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/CHALLENGE_005_C_CHANGED_MUSIC_SEED_F000209_NATIVE_PRE_D.png",
+      "sha256": "77a6bb3e6db48d0ca5d35b9bd66af3412238c0cfe2faf3276f24e0c159792b15",
+      "source_frame": 209,
+      "width": 540
+    },
+    {
+      "bytes": 11984,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/CHALLENGE_005_C_CHANGED_MUSIC_SEED_F000209_COMPOSED_POST_D.png",
+      "sha256": "77a6bb3e6db48d0ca5d35b9bd66af3412238c0cfe2faf3276f24e0c159792b15",
+      "source_frame": 209,
+      "width": 540
+    },
+    {
+      "bytes": 11360,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/CHALLENGE_005_C_CHANGED_MUSIC_SEED_F000419_NATIVE_PRE_D.png",
+      "sha256": "5e72c6f2418aefba000d47b15fef29c0d1e273f7a234e6676dc19c31f185df80",
+      "source_frame": 419,
+      "width": 540
+    },
+    {
+      "bytes": 11360,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/012_CHALLENGE_005_C_CHANGED_MUSIC_SEED/CHALLENGE_005_C_CHANGED_MUSIC_SEED_F000419_COMPOSED_POST_D.png",
+      "sha256": "5e72c6f2418aefba000d47b15fef29c0d1e273f7a234e6676dc19c31f185df80",
+      "source_frame": 419,
+      "width": 540
+    }
+  ],
+  "row_disposition": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW",
+  "row_identity_sha256": "56501944003e34fc4990580dcd42d0527647ddc9ca89042d17f37fabf3f54bbd",
+  "sample_count": 9,
+  "scenario_id": "E6-CH-05",
+  "schema": "C11E-SMOKE18-G4-ROW-RECEIPT-V1",
+  "source_identity": {
+    "canonical_definition_path": "challenges/CHALLENGE_005.json",
+    "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+    "gameplay_seed": 998877,
+    "selector": "CHALLENGE_005"
+  },
+  "timebase": {
+    "duration_seconds": 7,
+    "fps": 60,
+    "frames": 420
+  },
+  "visual_review_clearance": "PENDING_OPERATOR_VISUAL_REVIEW"
+}

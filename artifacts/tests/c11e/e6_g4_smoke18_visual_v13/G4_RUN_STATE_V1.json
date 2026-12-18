@@ -1,0 +1,14 @@
+{
+  "completed_stages": [],
+  "first_failure": {
+    "error": "'path'",
+    "failed_utc": "2026-12-17T21:55:58Z",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_resume_runner_chvis198_v1.py\", line 1262, in main\n    challenge_results = import_completed_challenge_results(root, approvals, source_capture_summary)\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_resume_runner_chvis198_v1.py\", line 752, in import_completed_challenge_results\n    print(f\"CHALLENGE_CAPTURE_REUSED={ordinal}/18; {data['invocation']['path']}; PNG={item['png_images']}; GODOT_LAUNCHED=0\", flush=True)\n                                                    ~~~~~~~~~~~~~~~~~~^^^^^^^^\nKeyError: 'path'\n"
+  },
+  "last_updated_utc": "2026-12-17T21:55:58Z",
+  "manifest_sha256": "eecd1135ef0d95473d96f913b83241f082a96ae7eb79a8567de69a73e440d85b",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-SMOKE18-G4-RUN-STATE-V1",
+  "started_utc": "2026-12-17T21:55:58Z",
+  "status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY"
+}

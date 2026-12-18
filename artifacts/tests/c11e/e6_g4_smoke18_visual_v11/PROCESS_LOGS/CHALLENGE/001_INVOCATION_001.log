@@ -1,0 +1,20 @@
+Godot Engine v4.7.1.stable.mono.official.a13da4feb - https://godotengine.org
+OpenGL API 3.3.0 - Build 32.0.101.8132 - Compatibility - Using Device: Intel - Intel(R) Arc(TM) Graphics
+
+CHVIS196_GODOT_VERSION_IDENTITY=PASS; major=4; minor=7; patch=1; status=stable; build=official; string=4.7.1-stable (official); git_prefix=a13da4feb
+CHVIS190_RUNTIME_BINDING=PASS; RUN=CH196_AE73782917DE58E4E7E6C8924B1E6E55; ORDINAL=1; PLAN_SHA=9065b7bb87acf5549d5572fdf09db6219d48232ffda123fb2047536f55c646b3
+=== GENERADOR MAESTRO INICIADO ===
+best_frame=335 min_dist=0.00736591562275 tolerance=0.07853981633974
+[VALIDATION] relative_winning_frame=335 absolute_winning_frame=335 valid_window=0-420 close_calls=0 valid=true
+best_frame=335 min_dist=0.00736591562275 tolerance=0.07853981633974
+[VALIDATION] relative_winning_frame=335 absolute_winning_frame=335 valid_window=0-420 close_calls=0 valid=true
+[C6-F4.3] Effective Runtime + independent legacy oracle: PASS
+[C6E_PROFILE] id=social_default_v1 source=(540.0, 960.0) master=(1080.0, 1920.0) safe=[P: (24.0, 24.0), S: (492.0, 912.0)]
+ERROR: CHVIS196_PRE_RUNTIME_BLOCK=D_ENVELOPE_PATH_DIFFERS_FROM_INVOCATION_DESCRIPTOR
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _fail_before_runtime (res://tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS196.gd:646)
+       [1] _configure_c11e_live_editorial_consumer (res://tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS196.gd:344)
+       [2] _ready (res://GeneradorMaestro.gd:253)
+       [3] _ready (res://tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS196.gd:53)
+CHVIS196_PRE_RUNTIME_BLOCK=D_ENVELOPE_PATH_DIFFERS_FROM_INVOCATION_DESCRIPTOR

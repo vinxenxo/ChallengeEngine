@@ -1,0 +1,14 @@
+{
+  "completed_stages": [],
+  "first_failure": {
+    "error": "'memoryview' object has no attribute 'setsize'",
+    "failed_utc": "2026-12-17T21:15:22Z",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_chvis197_v1.py\", line 1100, in main\n    challenge_rows = write_challenge_row_receipts(root, run_root, challenge_results, manifest)\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_chvis197_v1.py\", line 918, in write_challenge_row_receipts\n    pixel_hash = image_rgba_hash(img, QImage)\n  File \"C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\tools\\c11d\\e6\\c11e_smoke18_g4_one_shot_runner_chvis197_v1.py\", line 487, in image_rgba_hash\n    ptr.setsize(int(normalized.sizeInBytes()))\n    ^^^^^^^^^^^\nAttributeError: 'memoryview' object has no attribute 'setsize'. Did you mean: 'itemsize'?\n"
+  },
+  "last_updated_utc": "2026-12-17T21:15:22Z",
+  "manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-SMOKE18-G4-RUN-STATE-V1",
+  "started_utc": "2026-12-17T21:11:32Z",
+  "status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY"
+}

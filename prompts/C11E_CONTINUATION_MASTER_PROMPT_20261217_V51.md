@@ -1,0 +1,167 @@
+
+
+---
+
+## ACTUALIZACIÓN AUTORITATIVA — 17-12-2026 — CHVIS193 P14 aprobado y ligado
+
+**Aprobación del operador:** “tienes mi autorización adelante”. Recibida como respuesta directa a la solicitud de autorización del único lanzamiento visual G4 CHVIS193 con el alcance SMOKE18_G4_VISUAL_ONLY descrito en el mensaje inmediatamente anterior. Fecha registrada: 2026-12-17 (sin inferir hora).
+
+**Identidad de ejecución:** run `CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5`; P13 `18/18`; Godot `4.7.1.stable.mono.official`, versión estructurada `major=4`, `minor=7`, `patch=1`, `status=stable`, `build=official`, Git `a13da4feb`, ejecutable SHA-256 `8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d`. El probe headless devolvió `CHVIS193_ENGINE_VERSION_PROBE=PASS`, exit 0. No se recompila caché .NET: el proyecto no contiene `.cs`, `.csproj`, `.sln` o `.slnx` y el controlador es GDScript.
+
+**Instalación CHVIS193 ya cerrada:** instalador V3 corregido, `ValidateOnly=PASS`; Apply 1 `180` archivos nuevos con journal durable; Apply 2 `0` nuevos / `180` idénticos; preparación `12/12`, identidad `20/20`, runner `5/5`, contrato instalador `8/8`; P13 preflight `18/18`. El fallo anterior al invocar el test del instalador era únicamente la llamada `unittest` y quedó resuelto con harness Python auxiliar; no se repitieron las otras suites.
+
+**P14:** recibo `P14_G4_OPERATOR_APPROVAL_RECEIPT_V2.json`, ID `P14-SMOKE18-G4-ONE-SHOT-20261216-CHVIS193`. Manifiesto final `G4_EXECUTION_MANIFEST_FINAL_V1.json`, SHA-256 `ef57318d3f2403f05a1c118098a0bdae902c2aefaea7dcd0f77f882749e2b5e4`. Binding `P14_FINAL_MANIFEST_BINDING_V2.json`, SHA-256 `2dca11ccc71190161c32571e8fd5aaa8ad3d2479179359aa30fd3638aeb92de5`. Recibo fuente P14 SHA-256 `2f209a2452052c4f58e8ebb5776c8fd615bf2e00eb06a7bec7956760ebdc302e`. La autorización es exclusiva para ese manifiesto y ese run; no hereda ni reabre CHVIS192.
+
+**Alcance autorizado:** 18 filas superiores (6 Challenge, 6 Loop, 6 Drill); 18 procesos Godot windowed Challenge, 180 s por proceso; Loop LSEQ directo 3.990 composiciones; Drill FFmpeg video-only RGB24/QImage 4.380 composiciones; total 8.370 composiciones y 306 PNG de revisión; orden Challenge → Loop → Drill; concurrencia 1; `STOP_FIRST_FAILURE`; sin reintentos.
+
+**Límites:** sin audio decode/generation/playback, sin mutación WAV, sin FFprobe, mux, encode, D3, dispatch, G5 ni release. La música familiar, semillas, identidad A/B/C y mapeo editorial se preservan como metadata/inputs; G5 solo después de la revisión humana. `E6_ACCEPTED=0/18` hasta la revisión humana de las 306 imágenes.
+
+**Estado de runtime:** la autorización P14 está ligada, pero todavía no se ha consumido el one-shot. No hay `G4_ONE_SHOT_STARTED.json`, no hay runtime authorization requests, no hay outputs de G4. Ejecutar primero `--preflight-only`; únicamente con `G4_PREFLIGHT=PASS; P13=18/18; P14=BOUND; DONLY=12/12; TOOLCHAIN=PINS_MATCH`, ejecutar una sola vez `--execute`. Tras cualquier fallo que aparezca después de crear el marcador, preservar logs/estado y no reintentar ese run.
+
+
+---
+
+## Historical prior version
+
+
+
+---
+
+## ACTUALIZACIÓN V46 — 16-12-2026 — sucesor CHVIS193
+
+**Último estado autoritativo:** CHVIS192 G4 consumió su one-shot y terminó `FAILED_STOP_FIRST_FAILURE_NO_RETRY` por `CHVIS192_PRE_RUNTIME_BLOCK=GODOT_VERSION_STRING_AUTHORIZATION_MISMATCH`; `completed_stages=[]`, 0/18, 0 capturas aceptables, Loop/Drill sin iniciar. Su marcador y logs son inmutables. No reintentar CHVIS192.
+
+**Decisión del operador:** crear un sucesor limpio CHVIS193; no reconstruir Smoke18 ni repetir auditorías aceptadas. El objetivo sigue siendo 18 filas, 306 PNG de revisión, revisión humana y G5 posterior.
+
+**Corrección de identidad:** el nuevo controlador `C11EChallengeVisualPixelCaptureController_CHVIS193.gd` valida `Engine.get_version_info()` por `major=4`, `minor=7`, `patch=1`, `status=stable`, `build=official`; comprueba prefijo Git `a13da4feb` y SHA-256 de ejecutable `8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d`. El campo `string` es diagnóstico, nunca comparación de autorización. Se añade probe headless de identidad sin escena Challenge ni composición.
+
+**CHVIS193 actual:** run `CH193_0BD4640459C20C1B9C66F8DF1B7E3AD5`; plan y 18 descriptores/candidatos regenerados conservando las seis filas, 18 variantes, seeds, sample frames, configs y sobres editoriales de la línea CHVIS180. P13 18/18 queda ligado al nuevo controller/scene/descriptors/argv y mantiene `runtime_authorized=false`. No se ha creado ninguna autorización runtime.
+
+**P14:** NO APROBADO para el nuevo manifiesto. El permiso vigente autoriza crear el sucesor, no se hereda el one-shot P14 de CHVIS192. El paquete contiene un G4 manifest prepare-only y P14 pendiente; no contiene manifiesto final ni binding. No ejecutar `--execute`.
+
+**Siguiente control:** instalar el overlay CHVIS193 mediante dos Apply directos en el checkout activo, ejecutar los tests nuevos y `c11e_smoke18_chvis193_p13_preflight.py`; después ejecutar una única prueba headless de identidad Godot sin render/scene, inspeccionar su resultado y vincular el nuevo P14 al hash final cuando exista aprobación explícita.
+
+**Se mantiene:** G0/G1/G2/Drill E4C/G3, Matrix V5, D-only V3, D9.10, P08, QImage `SmoothTransformation`, Loop LSEQ directo y Drill video-only FFmpeg/RGB24. No repetir esas auditorías. G5/audio, WAV mutation, D3, FFprobe, mux, encode, dispatch y release siguen no autorizados. E6_ACCEPTED=0/18 hasta revisión humana.
+
+# C11-E continuation master prompt — V45 — 16 December 2026
+
+Continue the existing ChallengeEngine C11-D/C11-E project from the active Windows checkout only:
+
+`C:\Users\vinxe\Projects\ChallengeEngineV01_STATELESS`
+
+Do not restart the project, repeat accepted gates, use Git/HEAD/status, clone, create a full checkout copy or stage a second checkout. Operator explicitly clarified that D+E two-pass installer testing is performed directly on the real active checkout, as done for branch C. Snapshots are context only and must never be extracted over checkout.
+
+## 1. Mission and roadmap
+
+Close E6 Smoke18 (18 rows: six Challenge, six Loop, six Drill), then E7 Matrix101 (54 Challenge + 27 Loop + 20 Drill), E8 full C11-C→D+E historical visual/audio/layout/editorial/GUI/CLI regression, and only then a separately approved cutover. C11-C remains production authority. `E6_ACCEPTED=0/18`.
+
+Read the current versioned authority docs first:
+- `docs/current/e/C11E_MASTER_HANDOVER_20261216_V51.md`
+- `docs/current/e/smoke18/20261215/C11E_SMOKE18_PHASE_STATE_AND_NEXT_ACTIONS_20261216_V6.md`
+- `docs/current/e/smoke18/20261215/C11E_SMOKE18_G4_INCIDENT_RCA_CHVIS192_20261215_V4.md`
+- `docs/current/e/smoke18/20261215/C11E_SMOKE18_EVIDENCE_LEDGER_V27_20261216.md`
+- `docs/current/e/smoke18/20261215/C11D_TO_C11E_FULL_FAMILY_ROADMAP_V171_20261216.md`
+- `docs/current/e/smoke18/20261215/C11E_SMOKE18_DE_HARNESS_COMPLIANCE_CHVIS192_V6.md`
+- applicable current D+E harness source files.
+
+## 2. CHVIS191 incident — never retry
+
+CHVIS191 G4 manifest `d798feb6a8a18f5e2f9cf1074d2f7fb28f138ec700e019bd03d55c98e971aa4b` was P14-bound and run once. Challenge invocation 1 exited 2 before runtime capture because it compared the Godot banner (with short Git hash suffix) against `Engine.get_version_info().string`. The API returns Git hash separately. Preserve run state, consumed marker, first runtime authorization+sidecar and process log. Same-run retry prohibited; no captures/Loop/Drill/QImage/FFmpeg/audio happened.
+
+## 3. CHVIS192 prepare-only candidate
+
+Run `CH192_F1A69E6DDED9204903F32E07DCB8DE43`; plan SHA `4049d94158ff86c10c90e8c3b31e4ea06a1c2bb3c2ae8e024d2048054c7a5970`; binding SHA `48c03d1002130503f41f9995672fad68547c15b04b6c1dfead7501d98ceee7a3`; controller SHA `6cda6aefb2a47c9491d64789aa3e007de49d7e6fd4126f9d4c7aca26db0e502d`; scene SHA `be9f35033915c5fc6b844cffc028a0003dc5b3ad7479f86b2aefab5f70189516`. Controller requires `string=4.7.1.stable.mono.official`, Git hash prefix `a13da4feb`, full executable SHA `8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d`. Actual scene is directly present in each P13 process argv. Eighteen P13 candidates pending; no fresh P13 approvals, P14 or runtime authorization.
+
+## 4. APPLY V1/V2/V3 failures and V4 unified rebuild
+
+- V1 `-ValidateOnly`: direct signed Int32→UInt32 cast overflow on ZIP `ExternalAttributes=-2119958528`; stopped before writes.
+- V2 `-ValidateOnly`: bit-preserving cast correct, but constructed journal sidecar temporary as `.json.sha256.tmp`, absolute path length 222 > 220. Stopped before directory creation/journal/payload write. V2 was not applied.
+
+- APPLY V3 `-ValidateOnly`: stopped at `PROTECTED_ANCHOR_PIN_IDENTITY_INVALID`, before any checkout write. The V3 package manifest and build test copied the 65-character `superseded_transcription` instead of `verified_sha256`; the test repeated that same wrong literal and was not an independent oracle. The correct verified SHA is `0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07` (64 hex; 12,996 bytes), verified against the source-rebind expected and actual fields. No V3 Apply was run.
+- V4: one unified rebuild (not a patch chain). It retains bit-preserving ZIP mode extraction and symlink rejection `0xA000`; defines six short same-directory control temps `.c192ctl_001.tmp` through `.c192ctl_004.tmp`, `.c192_123.tmp`, `.c192_124.tmp`; uses the same precomputed values in path preflight and writers; checks all target/temp/control paths <=220; includes 122 payloads and an installed-state audit test. Do not mix V1/V2/V3.
+
+## 5. Mandatory direct active-checkout two-pass protocol
+
+1. Keep exact V4 ZIP, its `.sha256`, installer and installer `.sha256` together in Downloads. Verify the supplied hashes. Run native Windows PowerShell 5.1 from the checkout root and execute `-ValidateOnly`. Require AST PASS, 125 ZIP members, 122 payloads, 32 live source pins, 2 immutable anchors, old incident preservation, ADD_ONLY/reparse/collision and 220-char path checks, `VALIDATE_ONLY_PREFLIGHT_PASS_NO_CHECKOUT_WRITES`.
+2. Pass 1: same V4 installer, `-Apply`, actual active checkout. Expected `PASS_INSTALLED_PREPARE_ONLY_RUNTIME_HELD`, 122 payloads and durable receipt/journal.
+3. Pass 2: same V4 installer, same exact ZIP, same active checkout, `-Apply`. Expected `PASS_ALREADY_INSTALLED_IDENTICAL`, 0 new and 122 identical; receipt, journal, sidecars and all payloads rehashed. It must make no payload writes.
+4. Do not run V1/V2. Do not change archives between passes. If journal exists without committed receipt, preserve all files/logs and stop; no same-run retry.
+
+## 6. Tests and next gates
+
+After pass 2, run:
+
+```powershell
+py -3.13 .\tests\c11e\test_c11e_smoke18_chvis192_apply_installed_state_v1.py
+py -3.13 .\tests\c11e\test_c11e_smoke18_chvis192_version_identity.py
+py -3.13 .\tools\c11d\e6\c11e_smoke18_chvis192_p13_preflight.py --project-root $Project
+```
+
+Review all 18 candidates and obtain fresh explicit P13 approvals; CHVIS191 approvals do not transfer. Then bind P13, independently audit final CHVIS192 G4 runner/manifest, obtain fresh P14 bound to exact manifest, install and execute once (STOP_FIRST_FAILURE/no retry), then human-review all 18 rows.
+
+## 7. G4 boundary and E roadmap
+
+Visual-only: 18 rows, 18 Challenge A/B/C invocations, 3,990 Loop LSEQ direct QImage `QImage_SmoothTransformation`, 4,380 Drill existing MP4 video-only FFmpeg RGB24 pipe/QImage; 8,370 compositions and 306 review PNG; concurrency 1; STOP_FIRST_FAILURE; 180s per Challenge. No audio decode/generation/playback/WAV mutation/D3/FFprobe/mux/encode/dispatch/G5/release. Loop colorimetry remains `UNDECLARED`. After E6: E7 Matrix101 → E8 full C→D+E regression → separately authorized cutover; C11-C remains production authority.
+
+
+## Estado vigente 15-12-2026 — V4 cerrado; CHVIS192 G4 autorizado y hash-bound
+
+El operador ya completó V4 en el checkout activo: `ValidateOnly` PASS; Apply pass 1 añadió 122 archivos con journal durable y recibo; Apply pass 2 reportó 0 nuevos / 122 idénticos. Tests: installed-state 21/21, version identity 12/12, P13 preflight PASS. No clones ni staging checkout; runtime no lanzado.
+
+Aprobación explícita nueva recibida: “ya tenemos el pass verde, tienes aproved para continuar y lanzar smoke18 completo con godot”. Se generaron 18 registros P13 exactos para CHVIS192 y P14 nuevo, ligado al manifiesto final:
+- Manifest: `artifacts/tests/c11e/e6_g4_smoke18_visual_v7_control/G4_EXECUTION_MANIFEST_V1.json` SHA `83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d`.
+- P14 binding: `artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3/CH192_F1A69E6DDED9204903F32E07DCB8DE43/P14_FINAL_MANIFEST_BINDING_V1.json` SHA `5f514ccfdcecddee90f33e4410847b5e52af1d2d74592f7fd2fd5d74715b9f4f`.
+- Runner: `tools/c11d/e6/c11e_smoke18_g4_one_shot_runner_chvis192_v1.py` SHA `8deee8b8d3ab8fa9b3908c1f4afc529523293a1779ffed784fae27b7f36bb142`.
+- `P13=18/18`; `P14=BOUND`; scope G4 visual only 18/18 rows, 8.370 composiciones y 306 PNG review.
+
+Siguiente secuencia única: instalar el overlay autorizado con ValidateOnly + dos Apply directos en checkout activo; ejecutar test `test_c11e_smoke18_chvis192_g4_authorized_bundle_v1.py`; ejecutar runner `--preflight-only`; solo si PASS ejecutar `--execute` una vez. No reintentar tras marcador ni reutilizar CHVIS191.
+
+G4 no procesa audio ni modifica WAV; no D3, FFprobe, mux/encode, dispatch, G5 o release. `E6_ACCEPTED=0/18` hasta revisión visual humana. Mantener anchors C11-C/D4.8 y D+E harness.
+
+
+## 8. Current exact state — 16 December 2026, after APPLY V1 failure
+
+Do not accept the previous `$ValidateOutput` shown in the console as a CHVIS192 V1 result. The V1 `-ValidateOnly` call threw at `P13_APPROVAL_PAYLOAD_HASH_MISMATCH: 001` before assigning the variable; PowerShell retained the prior V4 value. The attempted V1 `-Apply` threw at the same P13 check and did not reach transaction creation or payload writes.
+
+Root cause: package payload lookup keys use forward slashes. V1 appended a backslash when building the P13 approval key. Exact checks show all 18 P13 approval payload hashes, P13 register hashes, G4-manifest pins and sidecars match. This is a package-installer path separator defect, not source corruption. Do not reuse the V1 installer.
+
+Use the corrective V2 pair only:
+- ZIP: `SMOKE18_CHVIS192_G4_AUTHORIZED_EXECUTION_APPLY_20261216_V2.zip`.
+- Installer: `INSTALL_SMOKE18_CHVIS192_G4_AUTHORIZED_EXECUTION_APPLY_V2.ps1`.
+- V2 corrects the key to forward-slash form, checks the register filename and G4 approval path/SHA/sidecar, and distinguishes missing payload from bad hash.
+- Latest incident record: `docs/current/e/smoke18/20261216/C11E_CHVIS192_AUTHORIZED_APPLY_V1_INCIDENT_AND_V2_CORRECTIVE_RECORD.md`.
+
+The V2 target `-ValidateOnly` must pass natively on Windows PowerShell 5.1 before any Apply. The operator command must initialize `$ValidateOutput=@()` and catch the current installer exception; never inspect a value left over from V4 or V1. Then Apply pass 1 and pass 2 directly on the same active checkout, only after each preceding gate passes. No clone or full checkout copy.
+
+CHVIS192 P13=18/18, P14 is bound to G4 manifest SHA `83bb4d8819c1f1aae8c0deeff8e83c8be44f672373ae0b4c6bcc3d64ae269e1d`; G4 one-shot remains unconsumed and not launched. CHVIS191 remains consumed failure, never retry. No runtime until V2 install/test and fresh read-only G4 preflight pass. Scope and prohibitions are unchanged: visual-only Smoke18; no audio/WAV/D3/FFprobe/mux/encode/dispatch/G5/release.
+
+
+## 2026-12-17 CHVIS194 latest continuation — do not repeat accepted work
+
+CHVIS193 failed at its first Challenge invocation because the signed P13 `authorization_text` embedded the project root with Windows backslashes while the controller reconstructed the token after `ProjectSettings.globalize_path` using lowercase forward slashes. The first different character was 306. The engine identity probe had passed. CHVIS193 one-shot is consumed and must not be retried or cleared.
+
+CHVIS194 is the fresh run `CH194_81E289B7E148B599720A766DADC9B875`. It has new invocation descriptors, P13 candidates/approvals, plan SHA, final G4 manifest, P14 ID `P14-SMOKE18-G4-ONE-SHOT-20261217-CHVIS194` and new output roots. The only candidate-text fix is to sign lowercase forward-slash project root; the JSON `project_root` and Godot `--path` remain Windows paths. Scenario identities, selectors, variants, seeds, frames, configs, editorial envelopes, Matrix V5, D-only V3, LSEQ Loop and Drill sources remain unchanged.
+
+Do not repeat accepted G0/G1/G2/E4C/G3, D-only V3, CHVIS193 installer tests or CHVIS193 identity tests. Apply CHVIS194 only; run its final `--preflight-only`; launch its `--execute` once only after the preflight PASS. G4 scope: 18 rows, 8,370 compositions, 306 review PNGs; Challenge → Loop → Drill; max concurrency 1; `STOP_FIRST_FAILURE`; no retries. G5/audio and release remain outside G4.
+
+
+## 2026-12-17 CHVIS195 continuation checkpoint
+
+- CHVIS194 was consumed and failed at the first Godot invocation before any capture: controller `RuntimeOutputRootRel` still referenced `artifacts/tests/c11e/chvis193_runtime` while P13 output descriptors/candidates/authorization argv referenced `artifacts/tests/c11e/chvis194_runtime`. Do not retry CHVIS194.
+- Approved corrective successor: CHVIS195, with a new run ID, P13 candidates/individual approvals, controller/scene/runner pins, final manifest and P14 binding. The controller constant and all 18 output paths must match exactly.
+- CHVIS195 runner preflight adds the missing earliest gate: controller constant == manifest output root == all 18 descriptor/candidate/approval output roots and exact output argv entries. A mismatch must fail before one-shot marker or Godot.
+- Keep accepted G0–G3, D-only V3, Loop, Drill and their audits closed. Do not repeat them for a localized runtime defect. Investigate only the first failing process log and its owning contract; add a focused regression test to preflight and continue.
+- Scope remains Smoke18 visual G4 only: 18 rows, 8,370 compositions, 306 review PNGs, serial execution, STOP_FIRST_FAILURE; no audio/G5/mux/encode/FFprobe/dispatch/release.
+- Immediate next action: install CHVIS195 ADD_ONLY overlay in active checkout with validate-only and two apply passes, then run only CHVIS195 `--preflight-only`. Do not execute until green.
+
+## CHVIS197 runtime correction — 17 December 2026
+
+CHVIS195 reached the first Godot invocation and stopped before capture with `CHVIS195_PRE_RUNTIME_BLOCK=INVOCATION_SAMPLE_FRAME_INVALID_OR_DUPLICATE`. The exact defect was the strict `typeof(frame_value) == TYPE_INT` check for values loaded through Godot JSON. Godot's JSON parser represents JSON numeric values as `TYPE_FLOAT`, including integer-valued JSON tokens. CHVIS197 accepts only numeric values that are finite-range, integral, nonnegative, within 2,147,483,647, and unique after integer conversion; it applies the same exact-integer rule to `sample_assertions.source_frame`. Fractional, negative, duplicate, non-numeric and mismatched assertions remain rejected.
+
+CHVIS197 keeps all 18 sample-frame values, sample assertions, seeds, challenge definitions, editorial envelopes, and functional argument values unchanged. It uses a fresh run ID, fresh P13 candidates and individual approvals, fresh P14 final manifest binding, fresh controller/scene/runner pins and a fresh output root. Loop and Drill accepted input manifests remain unchanged.
+
+CHVIS193, CHVIS194 and CHVIS195 one-shots are failed/consumed and immutable. Never retry or clear their markers. The new CHVIS197 overlay remains prepare-only/runtime-held until the operator starts its separate one-shot. The required short preflight must validate the JSON numeric contract for all 18 descriptors and statically verify the controller accepts Godot's integral float representation before launching Godot. Do not repeat G0–G3, D-only, Loop, Drill or previously accepted evidence.
+
+
+## Latest Smoke18 continuation — CHVIS197
+CHVIS196 failed before capture with `D_ENVELOPE_PATH_DIFFERS_FROM_INVOCATION_DESCRIPTOR`: the descriptor envelope path is project-relative but the CLI arg is `res://`. CHVIS197 normalizes the descriptor with the same `res://` prefix already used by the earlier authorization guard, and the runner checks the 18 envelope argv/descriptor pairs before one-shot start. Preserve CHVIS196 as consumed/failed; CHVIS197 remains held until its active-checkout validation and operator launch decision. Do not repeat G0–G3, D-only, Loop or Drill.

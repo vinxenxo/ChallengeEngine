@@ -1,0 +1,18 @@
+{
+  "argv_envelope_path": "res://artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+  "controller_location": "tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS196.gd:343",
+  "descriptor_envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+  "failure": "GODOT_EXIT_NONZERO:1:2",
+  "failure_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v11/G4_FAILURE_V1.json",
+  "functional_inputs_changed": false,
+  "godot_internal_error": "D_ENVELOPE_PATH_DIFFERS_FROM_INVOCATION_DESCRIPTOR",
+  "one_shot_started_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v11/G4_ONE_SHOT_STARTED.json",
+  "previous_global_root": "artifacts/tests/c11e/e6_g4_smoke18_visual_v11",
+  "previous_run_id": "CH196_AE73782917DE58E4E7E6C8924B1E6E55",
+  "repair": "CHVIS197 uses the same res:// normalization as the earlier successful check and adds a runner preflight assertion for all 18 envelope argv/descriptor bindings.",
+  "root_cause": "CHVIS196 compared ProjectSettings.globalize_path(relative descriptor path without res://) against ProjectSettings.globalize_path(res:// CLI argument), despite the earlier authorization guard correctly prefixing res://.",
+  "run_state_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v11/G4_RUN_STATE_V1.json",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-CHVIS196-PREVIOUS-ATTEMPT-INCIDENT-BINDING-V1",
+  "source_envelopes_or_hashes_changed": false
+}

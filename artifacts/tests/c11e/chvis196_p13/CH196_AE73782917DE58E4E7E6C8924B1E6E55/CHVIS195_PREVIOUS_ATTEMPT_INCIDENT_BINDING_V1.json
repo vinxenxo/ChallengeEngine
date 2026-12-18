@@ -1,0 +1,35 @@
+{
+  "current_run_id": "CH196_AE73782917DE58E4E7E6C8924B1E6E55",
+  "fix": "CHVIS196 accepts TYPE_INT or TYPE_FLOAT only when the numeric value is finite-range, integral, nonnegative, within signed 32-bit frame index range, unique after int conversion; sample_assertions.source_frame is validated under the same numeric rule and exact frame link.",
+  "functional_inputs_unchanged": true,
+  "history": [
+    {
+      "root_cause": "RUNTIME_AUTHORIZATION_TEXT_MISMATCH_WINDOWS_BACKSLASH_VS_CANONICAL_FORWARD_SLASH",
+      "run_id": "CHVIS193",
+      "same_run_retry": "PROHIBITED"
+    },
+    {
+      "root_cause": "CONTROLLER_SCENE_PIN_COMPARISON_USED_HISTORICAL_CHVIS193_HASH_FIELDS",
+      "run_id": "CHVIS194",
+      "same_run_retry": "PROHIBITED"
+    },
+    {
+      "root_cause": "GODOT_JSON_SAMPLE_FRAME_NUMBERS_ARE_FLOAT_BUT_CONTROLLER_REQUIRED_TYPE_INT",
+      "run_id": "CHVIS195",
+      "same_run_retry": "PROHIBITED"
+    }
+  ],
+  "preservation": "CHVIS193, CHVIS194 AND CHVIS195 FAILED ONE-SHOTS AND EVIDENCE REMAIN UNCHANGED; NEW CHVIS196 RUN ID, NEW P13/P14 AND NEW OUTPUT ROOT.",
+  "previous_attempt_reuse": false,
+  "previous_failed_run_id": "CH195_7D40CFE8610D42B9AC1E3948A022E44B",
+  "previous_failure": "GODOT_EXIT_NONZERO:1:2",
+  "previous_manifest_sha256": "33afac38a956396b08cb0596928203c519b47fc58834d511da90071a34eb6490",
+  "previous_outputs_accepted": false,
+  "previous_process_log_exact_marker": "CHVIS195_PRE_RUNTIME_BLOCK=INVOCATION_SAMPLE_FRAME_INVALID_OR_DUPLICATE",
+  "previous_process_log_path": "e6_g4_smoke18_visual_v10/PROCESS_LOGS/CHALLENGE/001_INVOCATION_001.log",
+  "previous_process_log_sha256": "bebc7fc4a8834cc0c236ea3a39eb057eab44c6d677cb66385dde1bd390413f43",
+  "previous_run_state": "FAILED_STOP_FIRST_FAILURE_NO_RETRY",
+  "root_cause": "Godot JSON.parse maps every JSON number to TYPE_FLOAT; CHVIS195 required typeof(sample_frames[i]) == TYPE_INT and rejected integral JSON values before capture.",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-CHVIS195-PREVIOUS-ATTEMPT-INCIDENT-BINDING-V1"
+}

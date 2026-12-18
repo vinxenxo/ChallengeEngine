@@ -1,0 +1,1196 @@
+#!/usr/bin/env python3
+"""One-shot Smoke18 G4 visual executor. No G5/audio/mux/encode/dispatch."""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import math
+import json
+import os
+import re
+import struct
+import subprocess
+import sys
+import time
+import traceback
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+RUN_ID = 'SMOKE18G4_20261217_CHVIS197_DONLYV3'
+MANIFEST_REL = Path('artifacts/tests/c11e/e6_g4_smoke18_visual_v12_control/G4_EXECUTION_MANIFEST_FINAL_V1.json')
+ACTIVATION_REL = Path('artifacts/tests/c11e/chvis197_p13/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/P14_FINAL_MANIFEST_BINDING_V1.json')
+CHVIS_REL = Path('artifacts/tests/c11e/chvis197_p13/CH197_3E3B3CBA69FB4334BF0CE03C342DD756')
+GLOBAL_ROOT_REL = Path('artifacts/tests/c11e/e6_g4_smoke18_visual_v12')
+CHALLENGE_RUNTIME_ROOT_REL = Path('artifacts/tests/c11e/chvis197_runtime')
+DONLY_RUN_REL = Path("artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1")
+GODOT_REL = Path(r"C:\Users\vinxe\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\Godot_v4.7.1-stable_mono_win64\godot.exe")
+FFMPEG_REL = Path(r"C:\Users\vinxe\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0-full_build\bin\ffmpeg.exe")
+GODOT_SHA = "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d"
+FFMPEG_SHA = "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740"
+GODOT_BYTES = 179589128
+FFMPEG_BYTES = 222248960
+GODOT_VERSION = '4.7.1.stable.mono.official'  # Informational candidate label only; runtime guard uses GODOT_VERSION_FIELDS.
+GODOT_VERSION_FIELDS = {'major': 4, 'minor': 7, 'patch': 1, 'status': 'stable', 'build': 'official'}
+FFMPEG_VERSION = "ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+P13_APPROVAL_ID_PREFIX = 'P13-CHVIS197-'
+P14_APPROVAL_ID = 'P14-SMOKE18-G4-ONE-SHOT-20261217-CHVIS197'
+P14_RECEIPT_REL = 'P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json'
+P13_APPROVAL_STATEMENT = 'tienes approved para continuar con el nuevo sucesor'
+CHALLENGE_POLICY_SHA = "d68a4aecf36eb1f4c353d4c825287d0ca23578d24833e35bc966a59faaaeceae"
+EXPECTED_ORDER = ["CHALLENGE", "LOOP", "DRILL"]
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def sha_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def sha_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def read_json(path: Path) -> dict[str, Any]:
+    obj = json.loads(path.read_text(encoding="utf-8-sig"))
+    if not isinstance(obj, dict):
+        raise RuntimeError(f"EXPECTED_JSON_OBJECT:{path}")
+    return obj
+
+
+def canonical_json_bytes(obj: Any) -> bytes:
+    return (json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False) + "\n").encode("utf-8")
+
+
+def _write_bytes_atomic(path: Path, data: bytes) -> str:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    if path.exists() or tmp.exists():
+        raise RuntimeError(f"NO_OVERWRITE:{path}")
+    with tmp.open("xb") as stream:
+        stream.write(data)
+        stream.flush()
+        os.fsync(stream.fileno())
+    digest = sha_bytes(data)
+    if sha_file(tmp) != digest:
+        raise RuntimeError(f"ATOMIC_TEMP_POSTIMAGE_MISMATCH:{path}")
+    if path.exists():
+        raise RuntimeError(f"ATOMIC_DESTINATION_RACE:{path}")
+    os.replace(tmp, path)
+    if sha_file(path) != digest:
+        raise RuntimeError(f"ATOMIC_FINAL_POSTIMAGE_MISMATCH:{path}")
+    return digest
+
+
+def write_json_atomic(path: Path, obj: Any) -> str:
+    data = (json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2, allow_nan=False) + "\n").encode("utf-8")
+    return _write_bytes_atomic(path, data)
+
+
+def write_text_atomic(path: Path, text: str) -> str:
+    return _write_bytes_atomic(path, text.encode("utf-8"))
+
+
+def replace_json_durable(path: Path, obj: Any) -> str:
+    data = (json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2, allow_nan=False) + "\n").encode("utf-8")
+    if not path.is_file():
+        raise RuntimeError(f"RUN_STATE_REPLACEMENT_SOURCE_MISSING:{path}")
+    tmp = path.with_name(path.name + ".replace.tmp")
+    if tmp.exists():
+        raise RuntimeError(f"RUN_STATE_REPLACEMENT_TEMP_EXISTS:{tmp}")
+    with tmp.open("xb") as stream:
+        stream.write(data)
+        stream.flush()
+        os.fsync(stream.fileno())
+    expected = sha_bytes(data)
+    if sha_file(tmp) != expected:
+        raise RuntimeError(f"RUN_STATE_REPLACEMENT_TEMP_HASH_MISMATCH:{path}")
+    os.replace(tmp, path)
+    if sha_file(path) != expected:
+        raise RuntimeError(f"RUN_STATE_REPLACEMENT_FINAL_HASH_MISMATCH:{path}")
+    return expected
+
+def write_sidecar(path: Path, digest: str) -> str:
+    side = Path(str(path) + ".sha256")
+    write_text_atomic(side, f"{digest}  {path.name}\n")
+    return sha_file(side)
+
+
+def verify_sidecar(path: Path, expected_digest: str | None = None) -> str:
+    actual = sha_file(path)
+    if expected_digest is not None and actual != expected_digest:
+        raise RuntimeError(f"FILE_HASH_MISMATCH:{path}")
+    side = Path(str(path) + ".sha256")
+    if not side.is_file():
+        raise RuntimeError(f"SIDECAR_MISSING:{side}")
+    line = side.read_text(encoding="ascii").strip()
+    if line != actual + "  " + path.name:
+        raise RuntimeError(f"SIDECAR_CONTENT_MISMATCH:{side}")
+    return actual
+
+
+def require_absent(path: Path, label: str) -> None:
+    if path.exists():
+        raise RuntimeError(f"ONE_SHOT_OUTPUT_ALREADY_EXISTS_NO_RETRY:{label}:{path}")
+
+
+def safe_rel(root: Path, rel: str | Path) -> Path:
+    p = Path(rel)
+    if p.is_absolute() or ".." in p.parts:
+        raise RuntimeError(f"UNSAFE_RELATIVE_PATH:{rel}")
+    out = (root / p).resolve()
+    if root.resolve() not in out.parents and out != root.resolve():
+        raise RuntimeError(f"PATH_ESCAPES_PROJECT_ROOT:{rel}")
+    return out
+
+
+def load_manifest_and_activation(root: Path) -> tuple[dict[str, Any], dict[str, Any], str]:
+    manifest_path = safe_rel(root, MANIFEST_REL)
+    activation_path = safe_rel(root, ACTIVATION_REL)
+    manifest_sha = verify_sidecar(manifest_path)
+    activation_sha = verify_sidecar(activation_path)
+    manifest = read_json(manifest_path)
+    activation = read_json(activation_path)
+    if activation.get("schema") != "C11E-SMOKE18-G4-FINAL-MANIFEST-BINDING-V1":
+        raise RuntimeError("P14_FINAL_BINDING_SCHEMA_INVALID")
+    if activation.get("status") != "APPROVED_ONE_SHOT_MANIFEST_BOUND":
+        raise RuntimeError("P14_FINAL_BINDING_NOT_ACTIVE")
+    if activation.get("approval_id") != P14_APPROVAL_ID or activation.get("final_g4_manifest_sha256") != manifest_sha:
+        raise RuntimeError("P14_FINAL_MANIFEST_HASH_BINDING_MISMATCH")
+    if activation.get("one_shot") is not True or activation.get("scope_id") != "SMOKE18_G4_VISUAL_ONLY":
+        raise RuntimeError("P14_SCOPE_OR_ONE_SHOT_INVALID")
+    if manifest.get("schema") != "C11E-SMOKE18-G4-EXECUTION-MANIFEST-V1" or manifest.get("status") != "FINAL_EXECUTION_READY_OPERATOR_APPROVED":
+        raise RuntimeError("G4_FINAL_MANIFEST_SCHEMA_OR_STATUS_INVALID")
+    if manifest.get("manifest_id") != RUN_ID or manifest.get("scope", {}).get("scope_id") != "SMOKE18_G4_VISUAL_ONLY":
+        raise RuntimeError("G4_MANIFEST_ID_OR_SCOPE_INVALID")
+    if manifest.get("p14_approval_id") != P14_APPROVAL_ID or activation.get("p14_source_receipt_sha256") != manifest.get("pins", {}).get("p14_receipt_sha256"):
+        raise RuntimeError("G4_MANIFEST_P14_SOURCE_RECEIPT_BINDING_MISMATCH")
+    runner_path = Path(__file__).resolve()
+    runner_rel = str(runner_path.relative_to(root.resolve())).replace("\\", "/")
+    if runner_rel != manifest.get("runner", {}).get("path"):
+        raise RuntimeError("G4_RUNNER_SOURCE_PATH_MISMATCH")
+    runner_sha = sha_file(runner_path)
+    if runner_sha != manifest.get("runner", {}).get("sha256"):
+        raise RuntimeError("G4_RUNNER_SOURCE_SHA256_MISMATCH")
+    return manifest, activation, manifest_sha
+
+
+def import_compositor(root: Path):
+    sys.path.insert(0, str(root / "tools" / "c11d" / "d9"))
+    import c11e_smoke18_donly_qimage_pixel_compositor_v3 as compositor
+    return compositor
+
+
+def validate_json_sample_frame_contract(inv: dict[str, Any], ordinal: int) -> list[int]:
+    """Validate frame numbers as JSON numbers; Godot parses all JSON numbers as float."""
+    frames = inv.get("sample_frames")
+    assertions = inv.get("sample_assertions")
+    if not isinstance(frames, list) or not frames or not isinstance(assertions, list) or len(assertions) != len(frames):
+        raise RuntimeError(f"CHVIS197_SAMPLE_SET_INVALID:{ordinal}")
+    normalized: list[int] = []
+    seen: set[int] = set()
+    for index, value in enumerate(frames):
+        if isinstance(value, bool) or not isinstance(value, (int, float)):
+            raise RuntimeError(f"CHVIS197_SAMPLE_FRAME_NOT_NUMERIC:{ordinal}:{index}")
+        number = float(value)
+        if not math.isfinite(number) or number < 0 or number > 2147483647 or not number.is_integer():
+            raise RuntimeError(f"CHVIS197_SAMPLE_FRAME_NOT_NONNEGATIVE_INTEGER:{ordinal}:{index}")
+        frame = int(number)
+        if frame in seen:
+            raise RuntimeError(f"CHVIS197_SAMPLE_FRAME_DUPLICATE:{ordinal}:{index}")
+        seen.add(frame)
+        assertion = assertions[index]
+        if not isinstance(assertion, dict):
+            raise RuntimeError(f"CHVIS197_SAMPLE_ASSERTION_NOT_OBJECT:{ordinal}:{index}")
+        assertion_value = assertion.get("source_frame", -1)
+        if isinstance(assertion_value, bool) or not isinstance(assertion_value, (int, float)):
+            raise RuntimeError(f"CHVIS197_SAMPLE_ASSERTION_FRAME_NOT_NUMERIC:{ordinal}:{index}")
+        assertion_number = float(assertion_value)
+        if (not math.isfinite(assertion_number) or assertion_number < 0 or assertion_number > 2147483647
+                or not assertion_number.is_integer() or int(assertion_number) != frame):
+            raise RuntimeError(f"CHVIS197_SAMPLE_ASSERTION_FRAME_LINK_INVALID:{ordinal}:{index}")
+        normalized.append(frame)
+    if len(normalized) != inv.get("sample_count"):
+        raise RuntimeError(f"CHVIS197_SAMPLE_COUNT_INVALID:{ordinal}")
+    return normalized
+
+
+def verify_controller_json_sample_guard(root: Path, manifest: dict[str, Any]) -> None:
+    """Require JSON frame numeric handling and canonical project-relative envelope path comparison."""
+    controller_rel = manifest.get("challenge", {}).get("controller_path", "")
+    source = safe_rel(root, controller_rel).read_text(encoding="utf-8-sig")
+    required = (
+        "frame_type != TYPE_INT and frame_type != TYPE_FLOAT",
+        "frame_number != floor(frame_number)",
+        "assertion_frame_number != floor(assertion_frame_number)",
+        "var frame_index := int(frame_number)",
+        'ProjectSettings.globalize_path("res://" + descriptor_envelope_path).simplify_path()',
+    )
+    if any(token not in source for token in required):
+        raise RuntimeError("CHVIS197_CONTROLLER_RUNTIME_CONTRACT_GUARD_MISSING")
+
+
+def verify_challenge_package(root: Path, manifest: dict[str, Any]) -> tuple[dict[str, Any], dict[int, dict[str, Any]]]:
+    chvis = safe_rel(root, CHVIS_REL)
+    verify_controller_json_sample_guard(root, manifest)
+    plan_path = chvis / "PLAN_V1.json"
+    plan_sha = verify_sidecar(plan_path, manifest["challenge"]["plan_sha256"])
+    plan = read_json(plan_path)
+    if plan.get("run_id") != manifest["challenge"]["run_id"] or plan.get("plan_binding_sha256") != manifest["challenge"]["plan_binding_sha256"]:
+        raise RuntimeError("CHVIS197_PLAN_IDENTITY_MISMATCH")
+    if plan.get("schema") != "C11E-CHVIS190-PREPARE-ONLY-PLAN-V1" or plan.get("status") != "PASS_D_OWNED_PIXEL_CAPTURE_ROUTE_PREPARE_ONLY_RUNTIME_HELD":
+        raise RuntimeError("CHVIS197_PLAN_SCHEMA_OR_STATUS_INVALID")
+    register_path = chvis / "P13_APPROVAL_REGISTER_V1.json"
+    register_sha = verify_sidecar(register_path, manifest["challenge"]["p13_register_sha256"])
+    register = read_json(register_path)
+    records = register.get("records", [])
+    if len(records) != 18 or register.get("record_count") != 18 or register.get("runtime_run_id") != manifest["challenge"]["run_id"]:
+        raise RuntimeError("P13_REGISTER_COUNT_OR_RUN_ID_INVALID")
+    register_by_ordinal = {int(r.get("ordinal", 0)): r for r in records}
+    if set(register_by_ordinal) != set(range(1, 19)):
+        raise RuntimeError("P13_REGISTER_ORDINAL_SET_INVALID")
+    approvals_by_ordinal: dict[int, dict[str, Any]] = {}
+    for ordinal in range(1, 19):
+        cand_path = chvis / f"P13_CANDIDATE_{ordinal:03d}.json"
+        appr_path = chvis / f"P13_BINDING_APPROVAL_{ordinal:03d}.json"
+        cand_pin = manifest["challenge"]["candidates"][ordinal - 1]
+        appr_pin = manifest["challenge"]["approvals"][ordinal - 1]
+        cand_sha = verify_sidecar(cand_path, cand_pin["sha256"])
+        appr_sha = verify_sidecar(appr_path, appr_pin["sha256"])
+        if sha_file(Path(str(cand_path) + ".sha256")) != cand_pin["sidecar_sha256"]:
+            raise RuntimeError(f"P13_CANDIDATE_SIDECAR_HASH_MISMATCH:{ordinal}")
+        if sha_file(Path(str(appr_path) + ".sha256")) != appr_pin["sidecar_sha256"]:
+            raise RuntimeError(f"P13_APPROVAL_SIDECAR_HASH_MISMATCH:{ordinal}")
+        cand = read_json(cand_path)
+        appr = read_json(appr_path)
+        if cand.get("schema") != "C11E-CHVIS197-P13-BINDING-CANDIDATE-V1":
+            raise RuntimeError(f"CHVIS197_CANDIDATE_SCHEMA_INVALID:{ordinal}")
+        if cand.get("invocation_ordinal") != ordinal or cand.get("run_id") != plan.get("run_id") or cand.get("runtime_authorized") is not False:
+            raise RuntimeError(f"P13_CANDIDATE_BINDING_INVALID:{ordinal}")
+        if cand.get("status") != "PENDING_OPERATOR_AUTHORIZATION" or cand.get("authorization_text_disposition", "").find("NOT_AN_AUTHORIZATION") < 0:
+            raise RuntimeError(f"P13_CANDIDATE_NOT_PENDING_SOURCE:{ordinal}")
+        if appr.get("status") != "APPROVED_FOR_EXACT_CHVIS197_P13_BINDING_RUNTIME_HELD" or appr.get("approval_id") != P13_APPROVAL_ID_PREFIX + f"{ordinal:03d}":
+            raise RuntimeError(f"P13_INDIVIDUAL_APPROVAL_INVALID:{ordinal}")
+        op = appr.get("operator_approval", {})
+        if op.get("authority") != "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION" or op.get("statement") != P13_APPROVAL_STATEMENT:
+            raise RuntimeError(f"P13_OPERATOR_APPROVAL_SOURCE_INVALID:{ordinal}")
+        if appr.get("runtime_authorized") is not False:
+            raise RuntimeError(f"P13_BINDING_APPROVAL_MUST_NOT_PREAUTHORIZE_CONTROLLER:{ordinal}")
+        binding = appr.get("binding", {})
+        if (binding.get("candidate_sha256") != cand_sha
+                or binding.get("descriptor_sha256") != cand.get("invocation_sha256")
+                or binding.get("exact_argv") != cand.get("exact_argv")
+                or binding.get("plan_sha256") != cand.get("plan_sha256")
+                or binding.get("plan_binding_sha256") != cand.get("plan_binding_sha256")
+                or binding.get("runtime_run_id") != cand.get("run_id")
+                or binding.get("ordinal") != ordinal):
+            raise RuntimeError(f"P13_APPROVAL_BINDING_FIELDS_MISMATCH:{ordinal}")
+        reg_row = register_by_ordinal[ordinal]
+        if (reg_row.get("candidate_sha256") != cand_sha
+                or reg_row.get("approval_sha256") != appr_sha
+                or reg_row.get("descriptor_sha256") != cand.get("invocation_sha256")
+                or reg_row.get("scenario_id") != binding.get("scenario_id")
+                or reg_row.get("selector") != binding.get("selector")
+                or reg_row.get("variant") != binding.get("variant")):
+            raise RuntimeError(f"P13_REGISTER_MEMBER_BINDING_MISMATCH:{ordinal}")
+        inv_path = chvis / f"INVOCATION_{ordinal:03d}.json"
+        inv_pin = manifest["challenge"]["invocations"][ordinal - 1]
+        inv_sha = verify_sidecar(inv_path, inv_pin["sha256"])
+        if sha_file(Path(str(inv_path) + ".sha256")) != inv_pin["sidecar_sha256"]:
+            raise RuntimeError(f"CHVIS197_INVOCATION_SIDECAR_HASH_MISMATCH:{ordinal}")
+        inv = read_json(inv_path)
+        validate_json_sample_frame_contract(inv, ordinal)
+        expected_envelope_arg = "--c11e-editorial-envelope=res://" + str(inv.get("envelope_path", "")).lstrip("/")
+        envelope_args = [arg for arg in cand.get("exact_argv", []) if arg.startswith("--c11e-editorial-envelope=")]
+        if not inv.get("envelope_path") or envelope_args != [expected_envelope_arg]:
+            raise RuntimeError(f"CHVIS197_D_ENVELOPE_ARG_DESCRIPTOR_MISMATCH:{ordinal}")
+        if (inv.get("ordinal") != ordinal or inv.get("run_id") != plan.get("run_id")
+                or inv.get("status") != "PREPARED_NOT_EXECUTED"
+                or inv.get("selector") != binding.get("selector")
+                or inv.get("variant") != binding.get("variant")
+                or inv.get("row_id") != binding.get("scenario_id")):
+            raise RuntimeError(f"CHVIS197_INVOCATION_INVALID:{ordinal}")
+        # P13 binding schema calls this field descriptor_sha256 (not
+        # invocation_sha256); the candidate carries invocation_sha256.
+        if inv_sha != cand.get("invocation_sha256") or inv_sha != binding.get("descriptor_sha256"):
+            raise RuntimeError(f"CHVIS197_INVOCATION_SHA_BINDING_INVALID:{ordinal}")
+        if cand.get("plan_sha256") != plan_sha or cand.get("plan_binding_sha256") != plan.get("plan_binding_sha256"):
+            raise RuntimeError(f"P13_PLAN_SHA_BINDING_INVALID:{ordinal}")
+        process_candidate = cand.get("process_argv_candidate", [])
+        expected_original_prefix = [str(GODOT_REL), "--path", cand.get("project_root"), "--scene", "res://tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS197.tscn", "--"]
+        if cand.get("exact_argv") != process_candidate[6:] or process_candidate[:6] != expected_original_prefix:
+            raise RuntimeError(f"P13_EXACT_ARGV_PROCESS_PREFIX_MISMATCH:{ordinal}")
+        if len(cand.get("exact_argv", [])) != 6 or "--headless" in process_candidate:
+            raise RuntimeError(f"P13_GODOT_ARGV_INVALID:{ordinal}")
+        if cand.get("timeout_seconds") != 180 or cand.get("timeout_operator_approved") is not True:
+            raise RuntimeError(f"P13_TIMEOUT_NOT_APPROVED:{ordinal}")
+        if cand.get("process_count") != 18 or cand.get("max_concurrency") != 1 or cand.get("failure_policy") != "STOP_FIRST_FAILURE":
+            raise RuntimeError(f"P13_SEQUENTIAL_SCOPE_INVALID:{ordinal}")
+        if cand.get("godot_executable_path") != str(GODOT_REL) or cand.get("godot_executable_sha256") != GODOT_SHA or cand.get("godot_version") != GODOT_VERSION or cand.get("godot_version_fields") != GODOT_VERSION_FIELDS:
+            raise RuntimeError(f"P13_GODOT_PIN_INVALID:{ordinal}")
+        if cand.get("authorization_text") != manifest["challenge"]["authorization_texts"][ordinal - 1]:
+            raise RuntimeError(f"P13_AUTH_TEXT_CANDIDATE_CHANGED:{ordinal}")
+        expected_auth_path = f"AUTHORIZATION_REQUEST_{ordinal:03d}.json"
+        if (chvis / expected_auth_path).exists() or Path(str(chvis / expected_auth_path) + ".sha256").exists():
+            raise RuntimeError(f"RUNTIME_AUTH_FILE_ALREADY_EXISTS_NO_RETRY:{ordinal}")
+        output_path = safe_rel(root, cand["output_relative_path"])
+        require_absent(output_path, f"CHALLENGE_OUTPUT_{ordinal:03d}")
+        approvals_by_ordinal[ordinal] = {"candidate": cand, "candidate_sha256": cand_sha, "approval": appr, "approval_sha256": appr_sha, "invocation": inv, "invocation_sha256": inv_sha}
+    # Verify all 18 descriptor rows are bound exactly once by the plan.
+    plan_rows = plan.get("invocation_descriptors", [])
+    if len(plan_rows) != 18:
+        raise RuntimeError("CHVIS197_PLAN_INVOCATION_COUNT_INVALID")
+    for ordinal, data in approvals_by_ordinal.items():
+        matches = [r for r in plan_rows if r.get("ordinal") == ordinal]
+        if len(matches) != 1:
+            raise RuntimeError(f"CHVIS197_PLAN_ROW_NOT_UNIQUE:{ordinal}")
+        row = matches[0]
+        inv = data["invocation"]
+        if row.get("path") != f"INVOCATION_{ordinal:03d}.json" or row.get("selector") != inv.get("selector") or row.get("variant") != inv.get("variant") or row.get("status", "PREPARED_NOT_EXECUTED") != "PREPARED_NOT_EXECUTED" or row.get("runtime_run_id", plan.get("run_id")) != plan.get("run_id"):
+            raise RuntimeError(f"CHVIS197_PLAN_ROW_BINDING_MISMATCH:{ordinal}")
+    if len(approvals_by_ordinal) != 18:
+        raise RuntimeError("CHVIS197_SAMPLE_FRAME_GUARD_CARDINALITY_INVALID")
+    print("CHVIS197_JSON_SAMPLE_NUMERIC_CONTRACT=PASS; 18/18", flush=True)
+    return plan, approvals_by_ordinal
+
+
+
+
+def verify_runtime_output_root_contract(root: Path, manifest: dict[str, Any], approvals: dict[int, dict[str, Any]]) -> None:
+    """Fail before Godot unless controller, final manifest and all 18 P13 routes agree."""
+    expected_root = manifest.get("challenge", {}).get("output_root")
+    if not isinstance(expected_root, str) or expected_root != str(CHALLENGE_RUNTIME_ROOT_REL).replace("\\", "/"):
+        raise RuntimeError("CHVIS197_MANIFEST_OUTPUT_ROOT_INVALID")
+    controller_rel = manifest["challenge"].get("controller_path")
+    controller_path = safe_rel(root, controller_rel)
+    source = controller_path.read_text(encoding="utf-8-sig")
+    found = re.search(r'(?m)^const RuntimeOutputRootRel := "([^"]+)"\s*$', source)
+    if not found or found.group(1) != expected_root:
+        actual = found.group(1) if found else "<MISSING_OR_UNPARSEABLE>"
+        raise RuntimeError(f"CHVIS197_CONTROLLER_OUTPUT_ROOT_MISMATCH:{actual}:{expected_root}")
+    if len(approvals) != 18 or set(approvals) != set(range(1, 19)):
+        raise RuntimeError("CHVIS197_OUTPUT_ROOT_BINDING_CARDINALITY_INVALID")
+    for ordinal in range(1, 19):
+        data = approvals[ordinal]
+        cand, inv, appr = data["candidate"], data["invocation"], data["approval"]
+        rel = cand.get("output_relative_path", "")
+        expected_prefix = expected_root + "/"
+        if (cand.get("output_root") != expected_root
+                or not isinstance(rel, str) or not rel.startswith(expected_prefix)
+                or rel != inv.get("output_relative_path")
+                or not rel.startswith(expected_prefix + str(cand.get("run_id", "")) + "/")):
+            raise RuntimeError(f"CHVIS197_P13_OUTPUT_ROOT_OR_DESCRIPTOR_MISMATCH:{ordinal}")
+        output_args = [x for x in cand.get("exact_argv", []) if x.startswith("--c11e-pixel-seam-output=")]
+        if output_args != ["--c11e-pixel-seam-output=res://" + rel]:
+            raise RuntimeError(f"CHVIS197_P13_OUTPUT_ARGV_ROOT_MISMATCH:{ordinal}")
+        if appr.get("binding", {}).get("exact_argv") != cand.get("exact_argv"):
+            raise RuntimeError(f"CHVIS197_P13_APPROVAL_OUTPUT_ARGV_MISMATCH:{ordinal}")
+        if cand.get("process_argv_candidate", [None] * 6)[6:] != cand.get("exact_argv"):
+            raise RuntimeError(f"CHVIS197_P13_PROCESS_OUTPUT_ARGV_MISMATCH:{ordinal}")
+    print("CHVIS197_OUTPUT_ROOT_CONTRACT=PASS; CONTROLLER=1/1; P13_DESCRIPTOR_CANDIDATE_APPROVAL_ARGV=18/18", flush=True)
+
+def verify_live_toolchain(root: Path, manifest: dict[str, Any]) -> tuple[Path, Path]:
+    godot = Path(str(GODOT_REL))
+    ffmpeg = Path(str(FFMPEG_REL))
+    if not godot.is_file() or godot.stat().st_size != GODOT_BYTES or sha_file(godot) != GODOT_SHA:
+        raise RuntimeError("GODOT_EXECUTABLE_LIVE_PIN_MISMATCH")
+    if not ffmpeg.is_file() or ffmpeg.stat().st_size != FFMPEG_BYTES or sha_file(ffmpeg) != FFMPEG_SHA:
+        raise RuntimeError("FFMPEG_EXECUTABLE_LIVE_PIN_MISMATCH")
+    if manifest.get("toolchain", {}).get("godot", {}).get("sha256") != GODOT_SHA or manifest.get("toolchain", {}).get("ffmpeg", {}).get("sha256") != FFMPEG_SHA:
+        raise RuntimeError("G4_MANIFEST_TOOLCHAIN_PIN_MISMATCH")
+    if sys.version_info[:3] != (3, 13, 14):
+        raise RuntimeError(f"PYTHON_VERSION_MISMATCH:{sys.version}")
+    try:
+        import PySide6
+        if str(PySide6.__version__) != "6.11.2":
+            raise RuntimeError(f"PYSIDE6_VERSION_MISMATCH:{PySide6.__version__}")
+    except ImportError as exc:
+        raise RuntimeError("PYSIDE6_NOT_AVAILABLE") from exc
+    return godot, ffmpeg
+
+
+def make_g4_compositor_authorization(manifest_sha: str, manifest: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "schema": "C11E-SMOKE18-G4-ONE-SHOT-AUTHORIZATION-V1",
+        "status": "APPROVED_ONE_SHOT_BY_OPERATOR",
+        "scope": "SMOKE18_G4_VISUAL_ONLY",
+        "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+        "matrix_internal_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+        "policy_v6_sha256": manifest["pins"]["policy_v6_sha256"],
+        "output_contract_v2_sha256": manifest["pins"]["output_contract_v2_sha256"],
+        "one_shot": True,
+        "stop_first_failure": True,
+        "automatic_retries": False,
+        "g4_manifest_sha256": manifest_sha,
+        "operator_approval_id": P14_APPROVAL_ID,
+        "run_id": RUN_ID,
+        # The QImage D-only compositor is scoped to the exact 12 Loop/Drill
+        # rows; Challenge is authorized separately by its 18 individual P13
+        # invocation bindings.
+        "authorized_scenarios": [row["scenario_id"] for row in (manifest["loop"]["rows"] + manifest["drill"]["rows"])],
+    }
+
+
+def build_runtime_authorization(data: dict[str, Any], final_manifest_sha: str) -> dict[str, Any]:
+    c = data["candidate"]
+    return {
+        "schema": "C11E-CHVIS190-RUNTIME-AUTHORIZATION-REQUEST-V1",
+        "status": "APPROVED_ONE_SHOT_TEST_ONLY",
+        "runtime_authorized": True,
+        "run_id": c["run_id"],
+        "invocation_ordinal": c["invocation_ordinal"],
+        "audio": 0,
+        "d3": 0,
+        "media": 0,
+        "dispatch": 0,
+        "release_authority": "NONE",
+        "max_concurrency": 1,
+        "process_count": 18,
+        "timeout_seconds": 180,
+        "timeout_operator_approved": True,
+        "plan_path": c["plan_path"],
+        "invocation_descriptor_path": c["invocation_descriptor_path"],
+        "plan_sha256": c["plan_sha256"],
+        "invocation_sha256": c["invocation_sha256"],
+        "plan_binding_sha256": c["plan_binding_sha256"],
+        "godot_executable_path": c["godot_executable_path"],
+        "godot_executable_sha256": c["godot_executable_sha256"],
+        "godot_version": c["godot_version"],  # Informational legacy label; controller does not compare Engine.string.
+        "godot_version_fields": c["godot_version_fields"],
+        "godot_git_hash_prefix": c["godot_git_hash_prefix"],
+        "project_root": c["project_root"],
+        "exact_argv": c["exact_argv"],
+        "authorization_text": c["authorization_text"],
+        "output_relative_path": c["output_relative_path"],
+        "output_root": c["output_root"],
+        "policy_sha256": c["policy_sha256"],
+        "p13_approval_id": data["approval"]["approval_id"],
+        "p13_approval_sha256": data["approval_sha256"],
+        "p14_approval_id": P14_APPROVAL_ID,
+        "g4_manifest_sha256": final_manifest_sha,
+    }
+
+
+def image_rgba_hash(image: Any, QImage: Any) -> str:
+    normalized = image.convertToFormat(QImage.Format.Format_RGBA8888)
+    if normalized.isNull() or normalized.width() <= 0 or normalized.height() <= 0:
+        raise RuntimeError("QIMAGE_RGBA_NORMALIZATION_FAILED")
+    stride = int(normalized.bytesPerLine())
+    row_bytes = normalized.width() * 4
+    ptr = normalized.constBits()
+    ptr.setsize(int(normalized.sizeInBytes()))
+    raw = bytes(ptr)
+    return sha_bytes(b"".join(raw[y * stride:y * stride + row_bytes] for y in range(normalized.height())))
+
+
+def verify_challenge_result(root: Path, ordinal: int, data: dict[str, Any], auth_sha: str, stdout_path: Path) -> dict[str, Any]:
+    c = data["candidate"]
+    inv = data["invocation"]
+    out_dir = safe_rel(root, c["output_relative_path"])
+    result_path = out_dir / "INVOCATION_RESULT_V1.json"
+    if not result_path.is_file():
+        raise RuntimeError(f"CHALLENGE_RESULT_MISSING:{ordinal}")
+    result = read_json(result_path)
+    if result.get("schema") != "C11E-CHVIS190-INVOCATION-RESULT-V1" or result.get("status") != "PASS_TEST_ONLY_PIXEL_CAPTURE":
+        raise RuntimeError(f"CHALLENGE_RESULT_STATUS_INVALID:{ordinal}")
+    result_invocation = result.get("invocation", {})
+    if (result_invocation.get("ordinal") != ordinal
+            or result_invocation.get("selector") != inv.get("selector")
+            or result_invocation.get("variant") != inv.get("variant")
+            or result_invocation.get("run_id") != inv.get("run_id")
+            or result_invocation.get("output_relative_path") != inv.get("output_relative_path")):
+        raise RuntimeError(f"CHALLENGE_RESULT_IDENTITY_INVALID:{ordinal}")
+    runtime = result.get("runtime", {})
+    if runtime.get("authorization_sha256") != auth_sha or runtime.get("plan_sha256") != c.get("plan_sha256") or runtime.get("invocation_descriptor_sha256") != c.get("invocation_sha256"):
+        raise RuntimeError(f"CHALLENGE_RESULT_AUTH_BINDING_INVALID:{ordinal}")
+    if runtime.get("headless") is not False or runtime.get("audio_bypass") is not True or runtime.get("audio_created") is not False or runtime.get("d3_invoked") is not False or runtime.get("media_created") is not False or runtime.get("release_authority") != "NONE":
+        raise RuntimeError(f"CHALLENGE_RESULT_GOVERNANCE_INVALID:{ordinal}")
+    samples = result.get("sample_pairs", [])
+    if len(samples) != inv.get("sample_count") or result.get("counts", {}).get("sample_frames") != inv.get("sample_count") or result.get("counts", {}).get("png_images") != inv.get("sample_count") * 2:
+        raise RuntimeError(f"CHALLENGE_SAMPLE_CARDINALITY_INVALID:{ordinal}")
+    if [x.get("source_frame") for x in samples] != inv.get("sample_frames"):
+        raise RuntimeError(f"CHALLENGE_SAMPLE_FRAME_ORDER_INVALID:{ordinal}")
+    if len(samples) != len(inv.get("sample_assertions", [])):
+        raise RuntimeError(f"CHALLENGE_SAMPLE_ASSERTION_CARDINALITY_INVALID:{ordinal}")
+    from PySide6.QtGui import QImage
+    png_records = []
+    for sample in samples:
+        frame = int(sample["source_frame"])
+        for kind, field in (("NATIVE_PRE_D", "native_png_sha256"), ("COMPOSED_POST_D", "composed_png_sha256")):
+            name = f"{inv['selector']}_{inv['variant']}_F{frame:06d}_{kind}.png"
+            path = out_dir / name
+            if not path.is_file():
+                raise RuntimeError(f"CHALLENGE_CAPTURE_PNG_MISSING:{ordinal}:{name}")
+            file_sha = sha_file(path)
+            if file_sha != sample.get(field):
+                raise RuntimeError(f"CHALLENGE_CAPTURE_PNG_SHA_MISMATCH:{ordinal}:{name}")
+            img = QImage(str(path))
+            if img.isNull() or (img.width(), img.height()) != (540, 960):
+                raise RuntimeError(f"CHALLENGE_CAPTURE_PNG_DIMENSION_INVALID:{ordinal}:{name}")
+            png_records.append({"path": str(path.relative_to(root)).replace("\\", "/"), "sha256": file_sha, "bytes": path.stat().st_size, "width": 540, "height": 960, "source_frame": frame, "kind": kind})
+        if sample.get("body_pre_sha256") != sample.get("body_post_sha256"):
+            raise RuntimeError(f"CHALLENGE_NATIVE_BODY_PIXELS_CHANGED:{ordinal}:{frame}")
+        if sample.get("viewport_width") != 540 or sample.get("viewport_height") != 960:
+            raise RuntimeError(f"CHALLENGE_CAPTURE_VIEWPORT_INVALID:{ordinal}:{frame}")
+        for hkey in ("native_pixel_sha256", "composed_pixel_sha256", "body_pre_sha256", "body_post_sha256"):
+            value = sample.get(hkey)
+            if not isinstance(value, str) or len(value) != 64:
+                raise RuntimeError(f"CHALLENGE_PIXEL_HASH_MISSING:{ordinal}:{frame}:{hkey}")
+    if len(png_records) != inv.get("sample_count") * 2:
+        raise RuntimeError(f"CHALLENGE_PNG_CARDINALITY_INVALID:{ordinal}")
+    out_files = {p.name for p in out_dir.iterdir() if p.is_file()}
+    expected_files = {"INVOCATION_RESULT_V1.json"} | {r["path"].split("/")[-1] for r in png_records}
+    if out_files != expected_files:
+        raise RuntimeError(f"CHALLENGE_OUTPUT_MEMBER_SET_INVALID:{ordinal}")
+    log_text = stdout_path.read_text(encoding="utf-8", errors="replace") if stdout_path.exists() else ""
+    if "CHVIS190_INVOCATION_FINAL=PASS_TEST_ONLY_PIXEL_CAPTURE" not in log_text or "CHVIS190_AUDIO_EXPORT_HOOK=BYPASSED_D_OWNED; AUDIO=0; D3=0" not in log_text:
+        raise RuntimeError(f"CHALLENGE_GODOT_LOG_TERMINAL_MARKERS_MISSING:{ordinal}")
+    return {"ordinal": ordinal, "selector": inv["selector"], "variant": inv["variant"], "scenario_id": inv["row_id"], "output_directory": str(out_dir.relative_to(root)).replace("\\", "/"), "invocation_result_path": str(result_path.relative_to(root)).replace("\\", "/"), "invocation_result_sha256": sha_file(result_path), "authorization_sha256": auth_sha, "sample_pairs": len(samples), "png_images": len(png_records), "png_records": png_records, "godot_exit": 0, "status": "PASS_TEST_ONLY_PIXEL_CAPTURE"}
+
+
+def run_challenge(root: Path, manifest: dict[str, Any], manifest_sha: str, plan: dict[str, Any], approvals: dict[int, dict[str, Any]], run_root: Path) -> list[dict[str, Any]]:
+    logs = run_root / "PROCESS_LOGS" / "CHALLENGE"
+    logs.mkdir(parents=True, exist_ok=True)
+    results: list[dict[str, Any]] = []
+    for ordinal in range(1, 19):
+        data = approvals[ordinal]
+        c = data["candidate"]
+        auth_path = safe_rel(root, CHVIS_REL) / f"AUTHORIZATION_REQUEST_{ordinal:03d}.json"
+        auth_sha = write_json_atomic(auth_path, build_runtime_authorization(data, manifest_sha))
+        write_sidecar(auth_path, auth_sha)
+        args = list(c["process_argv_candidate"])
+        if args[0] != str(GODOT_REL) or args[6:] != c["exact_argv"]:
+            raise RuntimeError(f"CHALLENGE_EXACT_ARGV_CHANGED:{ordinal}")
+        # CHVIS197 scene is already present in the P13-approved outer argv.
+        # No late rewrite is permitted: every process argument remains exact.
+        if args[:6] != manifest["challenge"]["actual_process_argv_prefix"]:
+            raise RuntimeError(f"CHALLENGE_PROCESS_ARGV_PREFIX_DIFFERS_FROM_FINAL_MANIFEST:{ordinal}")
+        if args[6:] != c["exact_argv"]:
+            raise RuntimeError(f"CHALLENGE_USER_ARGV_DIFFERS_FROM_P13_APPROVAL:{ordinal}")
+        log_path = logs / f"{ordinal:03d}_{c['invocation_descriptor_path'].replace('.json','')}.log"
+        started = time.monotonic()
+        with log_path.open("wb") as out:
+            try:
+                completed = subprocess.run(args, cwd=str(root), stdout=out, stderr=subprocess.STDOUT, timeout=180, check=False, shell=False)
+                code = completed.returncode
+            except subprocess.TimeoutExpired:
+                raise RuntimeError(f"GODOT_TIMEOUT_180_SECONDS_STOP_FIRST_FAILURE:{ordinal}")
+        if code != 0:
+            raise RuntimeError(f"GODOT_EXIT_NONZERO:{ordinal}:{code}")
+        result = verify_challenge_result(root, ordinal, data, auth_sha, log_path)
+        result["elapsed_seconds"] = round(time.monotonic() - started, 3)
+        result["authorization_path"] = str(auth_path.relative_to(root)).replace("\\", "/")
+        results.append(result)
+        print(f"CHALLENGE_INVOCATION_PASS={ordinal}/18; {c['invocation_descriptor_path']}; PAIRS={result['sample_pairs']}; PNG={result['png_images']}", flush=True)
+    return results
+
+
+def make_qt_app():
+    from PySide6.QtWidgets import QApplication
+    app = QApplication.instance() or QApplication(["Smoke18-G4-OneShot"])
+    return app
+
+
+def save_review_png(image: Any, path: Path) -> dict[str, Any]:
+    if path.exists():
+        raise RuntimeError(f"REVIEW_SAMPLE_EXISTS_NO_OVERWRITE:{path}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not image.save(str(path), "PNG"):
+        raise RuntimeError(f"REVIEW_SAMPLE_SAVE_FAILED:{path}")
+    from PySide6.QtGui import QImage
+    check = QImage(str(path))
+    if check.isNull() or (check.width(), check.height()) != (720, 1280):
+        raise RuntimeError(f"REVIEW_SAMPLE_DIMENSION_INVALID:{path}")
+    return {"path": str(path).replace("\\", "/"), "sha256": sha_file(path), "bytes": path.stat().st_size, "width": 720, "height": 1280}
+
+
+def qimage_format_raw(image: Any, fmt: Any, width: int, height: int, bpp: int) -> bytes:
+    normalized = image.convertToFormat(fmt)
+    if normalized.isNull() or normalized.width() != width or normalized.height() != height:
+        raise RuntimeError("QIMAGE_NORMALIZATION_DIMENSIONS_INVALID")
+    stride = int(normalized.bytesPerLine())
+    row_bytes = width * bpp
+    ptr = normalized.constBits()
+    ptr.setsize(int(normalized.sizeInBytes()))
+    raw = bytes(ptr)
+    return b"".join(raw[y * stride:y * stride + row_bytes] for y in range(height))
+
+
+def row_receipt_write(root: Path, row_dir: Path, payload: dict[str, Any]) -> dict[str, Any]:
+    row_dir.mkdir(parents=True, exist_ok=True)
+    path = row_dir / "ROW_RECEIPT_V1.json"
+    digest = write_json_atomic(path, payload)
+    write_sidecar(path, digest)
+    return {"path": str(path.relative_to(root)).replace("\\", "/"), "sha256": digest, "scenario_id": payload["scenario_id"], "status": payload["row_disposition"]}
+
+
+def run_loop(root: Path, manifest: dict[str, Any], manifest_sha: str, compositor: Any, requests: dict[str, dict[str, Any]], g4_auth: dict[str, Any], run_root: Path) -> list[dict[str, Any]]:
+    from PySide6.QtGui import QImage
+    make_qt_app()
+    records: list[dict[str, Any]] = []
+    for row in manifest["loop"]["rows"]:
+        sid = row["scenario_id"]
+        req = requests[sid]
+        result_dir = run_root / "LOOP" / sid
+        review_dir = result_dir / "REVIEW_SAMPLES"
+        if result_dir.exists():
+            raise RuntimeError(f"LOOP_ROW_OUTPUT_EXISTS_NO_RETRY:{sid}")
+        result_dir.mkdir(parents=True, exist_ok=False)
+        source_manifest = safe_rel(root, row["source_manifest_path"])
+        if sha_file(source_manifest) != row["source_manifest_sha256"]:
+            raise RuntimeError(f"LOOP_SOURCE_MANIFEST_SHA_MISMATCH:{sid}")
+        lines = source_manifest.read_text(encoding="utf-8").splitlines()
+        if len(lines) != row["frame_count"]:
+            raise RuntimeError(f"LOOP_SOURCE_FRAME_CARDINALITY_INVALID:{sid}")
+        frame_entries = [json.loads(line) for line in lines]
+        if [x.get("frame_index") for x in frame_entries] != list(range(row["frame_count"])):
+            raise RuntimeError(f"LOOP_SOURCE_FRAME_ORDER_INVALID:{sid}")
+        sample_indices = sorted({0, (row["frame_count"] - 1) // 2, row["frame_count"] - 1})
+        frame_hashes_path = result_dir / "FRAME_HASHES_V1.jsonl"
+        tmp_hashes = frame_hashes_path.with_name(frame_hashes_path.name + ".tmp")
+        sample_records = []
+        source_root = source_manifest.parent
+        source_manifest_sha = row["source_manifest_sha256"]
+        from PySide6.QtCore import Qt
+        for index, entry in enumerate(frame_entries):
+            if entry.get("source_width") != 720 or entry.get("source_height") != 1280 or entry.get("source_pixel_format") != "RGB24" or entry.get("source_rgb24_bytes") != 2764800:
+                raise RuntimeError(f"LOOP_SOURCE_FRAME_METADATA_INVALID:{sid}:{index}")
+            source_png = (source_root / entry["source_png_path"]).resolve()
+            if source_root.resolve() not in source_png.parents:
+                raise RuntimeError(f"LOOP_SOURCE_PNG_ESCAPES_ROW:{sid}:{index}")
+            if not source_png.is_file():
+                raise RuntimeError(f"LOOP_SOURCE_PNG_MISSING:{sid}:{index}")
+            source_file_sha = sha_file(source_png)
+            source_image = QImage(str(source_png))
+            if source_image.isNull() or (source_image.width(), source_image.height()) != (720, 1280):
+                raise RuntimeError(f"LOOP_SOURCE_PNG_DIMENSION_INVALID:{sid}:{index}")
+            source_rgb = qimage_format_raw(source_image, QImage.Format.Format_RGB888, 720, 1280, 3)
+            source_rgba = qimage_format_raw(source_image, QImage.Format.Format_RGBA8888, 720, 1280, 4)
+            source_rgb_sha = sha_bytes(source_rgb)
+            if source_rgb_sha != entry.get("source_rgb24_sha256"):
+                raise RuntimeError(f"LOOP_SOURCE_RGB24_HASH_MISMATCH:{sid}:{index}")
+            composed = compositor.compose_loop_frame(source_image, req, sid, root, g4_auth)
+            out_image = composed["image"]
+            rgba = qimage_format_raw(out_image, QImage.Format.Format_RGBA8888, 720, 1280, 4)
+            composed_sha = sha_bytes(rgba)
+            if composed_sha != composed.get("composed_rgba8888_sha256") or len(rgba) != 720 * 1280 * 4:
+                raise RuntimeError(f"LOOP_COMPOSED_RGBA_HASH_INVALID:{sid}:{index}")
+            sample_rel = None
+            if index in sample_indices:
+                sample_path = review_dir / f"FRAME_{index:06d}.png"
+                sample = save_review_png(out_image, sample_path)
+                sample_records.append({"frame_index": index, **sample})
+                sample_rel = str(sample_path.relative_to(root)).replace("\\", "/")
+            hash_record = {
+                "schema": "C11E-SMOKE18-G4-FRAME-HASH-V1",
+                "scenario_id": sid,
+                "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+                "matrix_root_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+                "row_identity_sha256": row["row_identity_sha256"],
+                "frame_index_zero_based": index,
+                "presentation_timestamp_100ns_or_null": None,
+                "phase_or_null": None,
+                "source_reference": str(source_png.relative_to(root)).replace("\\", "/"),
+                "source_file_sha256_or_manifest_entry_sha256": source_file_sha,
+                "source_rgba8888_sha256": sha_bytes(source_rgba),
+                "composed_rgba8888_sha256": composed_sha,
+                "review_sample_png_path_or_null": sample_rel,
+            }
+            with tmp_hashes.open("ab") as f:
+                f.write(canonical_json_bytes(hash_record))
+        os.replace(tmp_hashes, frame_hashes_path)
+        frame_hashes_sha = sha_file(frame_hashes_path)
+        if len(frame_hashes_path.read_text(encoding="utf-8").splitlines()) != row["frame_count"]:
+            raise RuntimeError(f"LOOP_FRAME_HASH_JSONL_CARDINALITY_INVALID:{sid}")
+        row_payload = {
+            "schema": "C11E-SMOKE18-G4-ROW-RECEIPT-V1",
+            "scenario_id": sid,
+            "family": "visual_loop",
+            "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+            "matrix_root_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+            "row_identity_sha256": row["row_identity_sha256"],
+            "d_only_request_sha256": req["request_sha256"],
+            "source_identity": {"branch": "LSEQ_DIRECT_CAPTURE/source_frames", "source_manifest_path": row["source_manifest_path"], "source_manifest_sha256": source_manifest_sha, "frame_count": row["frame_count"], "fps": 30},
+            "timebase": {"fps": 30, "total_frames": row["frame_count"], "frame_interval": "ZERO_BASED_CONTIGUOUS"},
+            "expected_frame_count": row["frame_count"],
+            "processed_frame_count": row["frame_count"],
+            "frame_hashes_path": str(frame_hashes_path.relative_to(root)).replace("\\", "/"),
+            "frame_hashes_sha256": frame_hashes_sha,
+            "review_samples": sample_records,
+            "sample_count": len(sample_records),
+            "compositor_source_pins": manifest["pins"],
+            "preservation_checks": {"source_pngs_unchanged": True, "historical_mp4_excluded": True, "composited_frames_excluded": True, "crop": False, "stretch": False, "temporal_resampling": False, "resampler": "QImage_SmoothTransformation", "colorimetry": "UNDECLARED_NO_TRANSFORM", "music_processing": False},
+            "error_count": 0,
+            "visual_review_clearance": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "row_disposition": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW",
+        }
+        records.append(row_receipt_write(root, result_dir, row_payload))
+        print(f"LOOP_ROW_PASS={sid}; FRAMES={row['frame_count']}; SAMPLES={len(sample_records)}", flush=True)
+    return records
+
+
+def read_exact(stream, size: int) -> bytes:
+    chunks = []
+    remaining = size
+    while remaining:
+        chunk = stream.read(remaining)
+        if not chunk:
+            raise RuntimeError(f"FFMPEG_RAWVIDEO_TRUNCATED:{size - remaining}/{size}")
+        chunks.append(chunk)
+        remaining -= len(chunk)
+    return b"".join(chunks)
+
+
+def phase_sample_indices(phases: dict[str, int]) -> dict[int, str]:
+    out: dict[int, str] = {}
+    cursor = 0
+    for phase in ("PRE_ROLL", "GAME", "END_CTA"):
+        length = phases[phase]
+        for local in sorted({0, (length - 1) // 2, length - 1}):
+            out[cursor + local] = phase
+        cursor += length
+    return out
+
+
+def run_drill(root: Path, manifest: dict[str, Any], manifest_sha: str, compositor: Any, requests: dict[str, dict[str, Any]], g4_auth: dict[str, Any], run_root: Path, ffmpeg: Path) -> list[dict[str, Any]]:
+    from PySide6.QtGui import QImage
+    from PySide6.QtWidgets import QApplication
+    app = QApplication.instance() or QApplication(["Smoke18-G4-Drill"])
+    recs: list[dict[str, Any]] = []
+    for row in manifest["drill"]["rows"]:
+        sid = row["scenario_id"]
+        req = requests[sid]
+        row_dir = run_root / "DRILL" / sid
+        if row_dir.exists():
+            raise RuntimeError(f"DRILL_ROW_OUTPUT_EXISTS_NO_RETRY:{sid}")
+        review_dir = row_dir / "REVIEW_SAMPLES"
+        row_dir.mkdir(parents=True, exist_ok=False)
+        source_mp4 = safe_rel(root, row["native_mp4_path"])
+        if source_mp4.stat().st_size != row["native_mp4_bytes"] or sha_file(source_mp4) != row["native_mp4_sha256"]:
+            raise RuntimeError(f"DRILL_NATIVE_MP4_PIN_MISMATCH:{sid}")
+        e4c = safe_rel(root, row["e4c_receipt_path"])
+        if sha_file(e4c) != row["e4c_receipt_sha256"]:
+            raise RuntimeError(f"DRILL_E4C_RECEIPT_PIN_MISMATCH:{sid}")
+        if req.get("request_sha256") != row["d_only_request_sha256"]:
+            raise RuntimeError(f"DRILL_REQUEST_HASH_MANIFEST_MISMATCH:{sid}")
+        phases = row["phase_frames"]
+        sample_map = phase_sample_indices(phases)
+        frame_hashes_path = row_dir / "FRAME_HASHES_V1.jsonl"
+        tmp_hashes = frame_hashes_path.with_name(frame_hashes_path.name + ".tmp")
+        err_path = run_root / "PROCESS_LOGS" / "DRILL" / f"{sid}_ffmpeg_stderr.log"
+        err_path.parent.mkdir(parents=True, exist_ok=True)
+        argv = [
+            str(ffmpeg), "-hide_banner", "-loglevel", "error", "-nostdin", "-i", str(source_mp4),
+            "-map", "0:v:0", "-an", "-sn", "-dn", "-fps_mode", "passthrough", "-pix_fmt", "rgb24", "-f", "rawvideo", "pipe:1",
+        ]
+        template = manifest["drill"]["exact_argv_template"]
+        expected_argv = [str(ffmpeg) if token == str(FFMPEG_REL) else str(source_mp4) if token == "{native_mp4_path}" else token for token in template]
+        if argv != expected_argv:
+            raise RuntimeError(f"DRILL_FFMPEG_EXACT_ARGV_DIFFERS_FROM_MANIFEST:{sid}")
+        started = time.monotonic()
+        with err_path.open("wb") as err_file:
+            process = subprocess.Popen(argv, cwd=str(root), stdout=subprocess.PIPE, stderr=err_file, stdin=subprocess.DEVNULL, shell=False, bufsize=0)
+            if process.stdout is None:
+                raise RuntimeError(f"FFMPEG_STDOUT_PIPE_MISSING:{sid}")
+            try:
+                for frame_index in range(row["frame_count"]):
+                    raw = read_exact(process.stdout, 720 * 1280 * 3)
+                    source_image = QImage(raw, 720, 1280, 720 * 3, QImage.Format.Format_RGB888).copy()
+                    if source_image.isNull():
+                        raise RuntimeError(f"DRILL_QIMAGE_FROM_RGB24_FAILED:{sid}:{frame_index}")
+                    composed = compositor.compose_drill_frame(source_image, req, sid, frame_index, root, g4_auth)
+                    out_image = composed["image"]
+                    source_rgb = qimage_format_raw(source_image, QImage.Format.Format_RGB888, 720, 1280, 3)
+                    source_rgba = qimage_format_raw(source_image, QImage.Format.Format_RGBA8888, 720, 1280, 4)
+                    composed_rgba = qimage_format_raw(out_image, QImage.Format.Format_RGBA8888, 720, 1280, 4)
+                    if sha_bytes(composed_rgba) != composed.get("composed_rgba8888_sha256"):
+                        raise RuntimeError(f"DRILL_COMPOSED_RGBA_HASH_INVALID:{sid}:{frame_index}")
+                    phase = composed.get("phase")
+                    if phase != compositor.phase_for_drill_frame(sid, frame_index)["phase"]:
+                        raise RuntimeError(f"DRILL_PHASE_MAPPING_INVALID:{sid}:{frame_index}")
+                    sample_rel = None
+                    if frame_index in sample_map:
+                        sample_path = review_dir / f"FRAME_{frame_index:06d}.png"
+                        sample = save_review_png(out_image, sample_path)
+                        sample_rel = str(sample_path.relative_to(root)).replace("\\", "/")
+                    hash_record = {
+                        "schema": "C11E-SMOKE18-G4-FRAME-HASH-V1",
+                        "scenario_id": sid,
+                        "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+                        "matrix_root_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+                        "row_identity_sha256": row["row_identity_sha256"],
+                        "frame_index_zero_based": frame_index,
+                        "presentation_timestamp_100ns_or_null": None,
+                        "phase_or_null": phase,
+                        "source_reference": row["native_mp4_path"],
+                        "source_file_sha256_or_manifest_entry_sha256": row["native_mp4_sha256"],
+                        "source_rgba8888_sha256": sha_bytes(source_rgba),
+                        "composed_rgba8888_sha256": sha_bytes(composed_rgba),
+                        "review_sample_png_path_or_null": sample_rel,
+                    }
+                    with tmp_hashes.open("ab") as f:
+                        f.write(canonical_json_bytes(hash_record))
+                extra = process.stdout.read(1)
+                if extra:
+                    raise RuntimeError(f"FFMPEG_RAWVIDEO_EXTRA_FRAME_BYTES:{sid}")
+                process.stdout.close()
+                return_code = process.wait(timeout=60)
+                if return_code != 0:
+                    raise RuntimeError(f"FFMPEG_EXIT_NONZERO:{sid}:{return_code}")
+            except Exception:
+                process.kill()
+                process.wait()
+                raise
+        if sha_file(source_mp4) != row["native_mp4_sha256"]:
+            raise RuntimeError(f"DRILL_NATIVE_MP4_CHANGED_DURING_DECODE:{sid}")
+        os.replace(tmp_hashes, frame_hashes_path)
+        line_count = len(frame_hashes_path.read_text(encoding="utf-8").splitlines())
+        if line_count != row["frame_count"]:
+            raise RuntimeError(f"DRILL_FRAME_HASH_CARDINALITY_INVALID:{sid}")
+        pngs = sorted(review_dir.glob("*.png"))
+        if len(pngs) != 9:
+            raise RuntimeError(f"DRILL_REVIEW_SAMPLE_COUNT_INVALID:{sid}:{len(pngs)}")
+        sample_records = [{"path": str(p.relative_to(root)).replace("\\", "/"), "sha256": sha_file(p), "bytes": p.stat().st_size, "width": 720, "height": 1280} for p in pngs]
+        row_payload = {
+            "schema": "C11E-SMOKE18-G4-ROW-RECEIPT-V1",
+            "scenario_id": sid,
+            "family": "visual_drill",
+            "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+            "matrix_root_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+            "row_identity_sha256": row["row_identity_sha256"],
+            "d_only_request_sha256": req["request_sha256"],
+            "source_identity": {"native_mp4_path": row["native_mp4_path"], "native_mp4_sha256": row["native_mp4_sha256"], "native_mp4_bytes": row["native_mp4_bytes"], "e4c_receipt_sha256": row["e4c_receipt_sha256"], "decoder": "FFMPEG_VIDEO_ONLY_RGB24_STDOUT_PIPE"},
+            "timebase": {"fps": 30, "total_frames": row["frame_count"], "phase_frames": phases, "frame_interval": "ZERO_BASED_CONTIGUOUS", "pts": None},
+            "expected_frame_count": row["frame_count"],
+            "processed_frame_count": line_count,
+            "frame_hashes_path": str(frame_hashes_path.relative_to(root)).replace("\\", "/"),
+            "frame_hashes_sha256": sha_file(frame_hashes_path),
+            "review_samples": sample_records,
+            "sample_count": len(sample_records),
+            "compositor_source_pins": manifest["pins"],
+            "preservation_checks": {"source_mp4_unchanged_pre_post": True, "audio_stream_mapped": False, "audio_decoded": False, "subtitle_data_mapped": False, "native_game_frame_preserved": True, "pre_roll_reserved_title_mask_only": True, "game_body_identical": True, "end_cta_full_frame_passthrough": True, "video_file_written": False, "mux": False},
+            "error_count": 0,
+            "visual_review_clearance": "PENDING_OPERATOR_VISUAL_REVIEW_OCCLUSION",
+            "row_disposition": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW",
+        }
+        rec = row_receipt_write(root, row_dir, row_payload)
+        rec["decoder_argv"] = argv
+        rec["decoder_stderr_path"] = str(err_path.relative_to(root)).replace("\\", "/")
+        rec["elapsed_seconds"] = round(time.monotonic() - started, 3)
+        recs.append(rec)
+        print(f"DRILL_ROW_PASS={sid}; FRAMES={line_count}; SAMPLES={len(sample_records)}", flush=True)
+    return recs
+
+
+def write_challenge_row_receipts(root: Path, run_root: Path, challenge_results: list[dict[str, Any]], manifest: dict[str, Any]) -> list[dict[str, Any]]:
+    records = []
+    selectors = manifest["challenge"]["selectors"]
+    by_selector: dict[str, list[dict[str, Any]]] = {x: [] for x in selectors}
+    for result in challenge_results:
+        by_selector[result["selector"]].append(result)
+    for row in manifest["challenge"]["rows"]:
+        selector = row["selector"]
+        variants = by_selector[selector]
+        if len(variants) != 3 or {x["variant"] for x in variants} != {"A", "B_REPEAT", "C_CHANGED_MUSIC_SEED"}:
+            raise RuntimeError(f"CHALLENGE_VARIANT_CARDINALITY_INVALID:{selector}")
+        music_seeds = row.get("music_seeds", {})
+        if (set(music_seeds) != {"A", "B_REPEAT", "C_CHANGED_MUSIC_SEED"}
+                or music_seeds.get("A") != music_seeds.get("B_REPEAT")
+                or music_seeds.get("C_CHANGED_MUSIC_SEED") == music_seeds.get("A")):
+            raise RuntimeError(f"CHALLENGE_MUSIC_SEED_MATRIX_INVALID:{selector}")
+        invocation_seed_by_ordinal = {int(x["ordinal"]): x.get("music_seed_metadata_only") for x in manifest["challenge"]["invocations"]}
+        for item in variants:
+            if invocation_seed_by_ordinal.get(int(item["ordinal"])) != music_seeds.get(item["variant"]):
+                raise RuntimeError(f"CHALLENGE_MUSIC_SEED_INVOCATION_BINDING_INVALID:{selector}:{item['variant']}")
+        # Seed sensitivity control: visual pixels must be identical across A/B/C for every same sample frame.
+        from PySide6.QtGui import QImage
+        per_variant = {}
+        for item in variants:
+            samples = {}
+            for png in item["png_records"]:
+                img = QImage(str(safe_rel(root, png["path"])))
+                pixel_hash = image_rgba_hash(img, QImage)
+                samples[(png["source_frame"], png["kind"])] = pixel_hash
+            per_variant[item["variant"]] = samples
+        common = set.intersection(*(set(x) for x in per_variant.values()))
+        if len(common) == 0:
+            raise RuntimeError(f"CHALLENGE_SEED_VISUAL_COMPARISON_EMPTY:{selector}")
+        for frame_key in sorted(common):
+            hashes = {v: per_variant[v][frame_key] for v in per_variant}
+            if len(set(hashes.values())) != 1:
+                raise RuntimeError(f"CHALLENGE_VISUAL_CHANGED_WITH_MUSIC_SEED:{selector}:{frame_key}")
+        row_dir = run_root / "CHALLENGE" / row["scenario_id"]
+        payload = {
+            "schema": "C11E-SMOKE18-G4-ROW-RECEIPT-V1",
+            "scenario_id": row["scenario_id"],
+            "family": "challenge",
+            "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+            "matrix_root_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+            "row_identity_sha256": row["row_identity_sha256"],
+            "d_only_request_sha256": None,
+            "source_identity": {"selector": selector, "canonical_definition_path": row["canonical_definition_path"], "canonical_definition_sha256": row["canonical_definition_sha256"], "gameplay_seed": row["gameplay_seed"]},
+            "timebase": row["source_timebase"],
+            "expected_frame_count": row["source_timebase"]["frames"],
+            "processed_frame_count": row["source_timebase"]["frames"],
+            "frame_hashes_path": None,
+            "frame_hashes_sha256": None,
+            "review_samples": [png for item in variants for png in item["png_records"]],
+            "sample_count": sum(item["sample_pairs"] for item in variants),
+            "challenge_invocations": [{k: v for k, v in item.items() if k != "png_records"} for item in variants],
+            "preservation_checks": {"gameplay_seed_identical_A_B_C": True, "music_seed_A_B_identical_C_changed": True, "native_visual_pixel_identity_across_music_seed_variants": True, "audio_processed": False, "d3_invoked": False, "media_created": False},
+            "error_count": 0,
+            "visual_review_clearance": "PENDING_OPERATOR_VISUAL_REVIEW",
+            "row_disposition": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW",
+        }
+        records.append(row_receipt_write(root, row_dir, payload))
+    return records
+
+
+
+def verify_chvis196_controller_scene_pins(root: Path, manifest: dict[str, Any]) -> tuple[str, str]:
+    """Verify the versioned CHVIS197 files against their current manifest pins.
+
+    The chvis193_* fields are historical predecessor pins and deliberately remain
+    in the manifest; they must not be used to verify the CHVIS197 file paths.
+    """
+    controller_rel = "tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS197.gd"
+    scene_rel = "tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS197.tscn"
+    challenge = manifest.get("challenge", {})
+    if challenge.get("controller_path") != controller_rel or challenge.get("scene_path") != scene_rel:
+        raise RuntimeError("CHVIS197_VERSIONED_CONTROLLER_OR_SCENE_PATH_MISMATCH")
+    controller = safe_rel(root, controller_rel)
+    scene = safe_rel(root, scene_rel)
+    expected_controller = challenge.get("controller_sha256")
+    expected_scene = challenge.get("scene_sha256")
+    if not isinstance(expected_controller, str) or not isinstance(expected_scene, str):
+        raise RuntimeError("CHVIS197_CURRENT_CONTROLLER_OR_SCENE_PIN_MISSING")
+    actual_controller = sha_file(controller)
+    actual_scene = sha_file(scene)
+    if actual_controller != expected_controller or actual_scene != expected_scene:
+        raise RuntimeError("CHVIS197_CONTROLLER_OR_SCENE_PIN_MISMATCH")
+    return actual_controller, actual_scene
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--project-root", required=True)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--preflight-only", action="store_true", help="Run all read-only gates; do not create the one-shot marker")
+    mode.add_argument("--execute", action="store_true", help="Consume the approved CHVIS197 one-shot and run Smoke18 G4")
+    args = parser.parse_args()
+    root = Path(args.project_root).resolve()
+    if not root.is_dir() or root.name.lower() != "challengeenginev01_stateless":
+        raise RuntimeError("ACTIVE_CHECKOUT_ROOT_INVALID")
+    if Path.cwd().resolve() != root:
+        raise RuntimeError("RUN_FROM_ACTIVE_CHECKOUT_ROOT")
+    manifest, activation, manifest_sha = load_manifest_and_activation(root)
+    # Validate that the activation scope still exactly matches the P14 source receipt.
+    p14_receipt_path = safe_rel(root, CHVIS_REL / P14_RECEIPT_REL)
+    p14_receipt_sha = verify_sidecar(p14_receipt_path, manifest["pins"]["p14_receipt_sha256"])
+    p14_receipt = read_json(p14_receipt_path)
+    if p14_receipt.get("approval_id") != P14_APPROVAL_ID or p14_receipt.get("operator_approval", {}).get("one_shot_g4_approval_received") is not True:
+        raise RuntimeError("P14_SOURCE_APPROVAL_RECEIPT_INVALID")
+    if p14_receipt.get("operator_approval", {}).get("statement") != activation.get("operator_approval_statement") or not str(activation.get("operator_approval_statement", "")).strip():
+        raise RuntimeError("P14_OPERATOR_APPROVAL_SOURCE_INVALID")
+    if activation.get("p14_source_receipt_sha256") != p14_receipt_sha:
+        raise RuntimeError("P14_SOURCE_RECEIPT_LINK_MISMATCH")
+    if manifest.get("scope", {}).get("total_pixel_compositions") != 8370 or manifest.get("scope", {}).get("total_review_pngs") != 306 or manifest.get("scope", {}).get("row_receipts") != 18:
+        raise RuntimeError("G4_FINAL_SCOPE_DERIVED_TOTALS_INVALID")
+    prohibited = manifest.get("prohibited_operations", {})
+    for key in ("audio_generation", "audio_decode", "audio_playback", "wav_mutation", "d3_audio", "ffprobe", "video_encode", "mux", "dispatch", "batch_id", "g5", "release"):
+        if prohibited.get(key) is not True:
+            raise RuntimeError(f"G4_PROHIBITED_OPERATION_NOT_LOCKED:{key}")
+    p14_scope = p14_receipt.get("scope", {})
+    manifest_scope = manifest.get("scope", {})
+    required_scope_keys = (
+        "scope_id", "top_level_rows", "families", "challenge_nested_invocations",
+        "challenge_expected_processes", "challenge_expected_native_composed_sample_pairs",
+        "challenge_expected_pngs", "loop_expected_frame_compositions",
+        "loop_expected_review_pngs", "drill_expected_frame_compositions",
+        "drill_expected_review_pngs", "execution_order", "max_concurrency",
+        "failure_policy", "automatic_retries", "challenge_timeout_seconds_per_process",
+        "challenge_timeout_operator_approved",
+    )
+    for key in required_scope_keys:
+        if manifest_scope.get(key) != p14_scope.get(key):
+            raise RuntimeError(f"P14_SCOPE_DIFFERS_FROM_FINAL_MANIFEST:{key}")
+    if p14_receipt.get("operator_approval", {}).get("no_reapproval_required_for_identical_scope_after_final_manifest_binding") is not True:
+        raise RuntimeError("P14_NO_REAPPROVAL_BOUNDARY_MISSING")
+    # All one-shot output locations must be absent before any launch or pixel operation.
+    run_root = safe_rel(root, GLOBAL_ROOT_REL)
+    require_absent(run_root, "GLOBAL_G4_ROOT")
+    require_absent(safe_rel(root, CHALLENGE_RUNTIME_ROOT_REL), "CHALLENGE_RUNTIME_ROOT")
+    for path in (root / "artifacts/tests/c11e/e6_smoke18_donly_input_v3", root / "artifacts/tests/c11e/e6_challenge_visual_pixel_capture_route_prepare_only_v3"):
+        if not path.is_dir():
+            raise RuntimeError(f"REQUIRED_INSTALLED_SOURCE_DIRECTORY_MISSING:{path}")
+    # Resolve exact toolchain and Python/Qt version before authorizing any invocation.
+    godot, ffmpeg = verify_live_toolchain(root, manifest)
+    # Verify all D-only source pins and requests before any QImage/pixel operation.
+    compositor = import_compositor(root)
+    baseline = compositor.verify_baseline_sources(root)
+    verify_chvis196_controller_scene_pins(root, manifest)
+    requests = compositor.load_smoke18_binding_requests(root)
+    if len(requests) != 12:
+        raise RuntimeError("DONLY_REQUEST_COUNT_INVALID")
+    for row in manifest["loop"]["rows"] + manifest["drill"]["rows"]:
+        compositor.validate_binding_request(requests[row["scenario_id"]], row["scenario_id"])
+        if requests[row["scenario_id"]]["request_sha256"] != row["d_only_request_sha256"]:
+            raise RuntimeError(f"DONLY_REQUEST_HASH_DIFFERS_FROM_FINAL_MANIFEST:{row['scenario_id']}")
+    # Verify all Challenge descriptors/P13 bindings and no runtime auth files exist.
+    plan, approvals = verify_challenge_package(root, manifest)
+    verify_runtime_output_root_contract(root, manifest, approvals)
+    # Revalidate every challenge source envelope/config and policy before run.
+    for ordinal, data in approvals.items():
+        inv = data["invocation"]
+        env = safe_rel(root, inv["envelope_path"])
+        cfg = safe_rel(root, inv["canonical_config_path"])
+        if sha_file(env) != inv["envelope_sha256"] or sha_file(cfg) != inv["canonical_config_sha256"]:
+            raise RuntimeError(f"CHALLENGE_CONFIG_OR_ENVELOPE_HASH_MISMATCH:{ordinal}")
+        if sha_file(Path(str(env) + ".sha256")) != inv.get("envelope_sidecar_sha256"):
+            raise RuntimeError(f"CHALLENGE_ENVELOPE_SIDECAR_HASH_MISMATCH:{ordinal}")
+    # Recheck source files for every LSEQ manifest and Drill input before output creation.
+    loop_source_files = 0
+    for row in manifest["loop"]["rows"]:
+        p = safe_rel(root, row["source_manifest_path"])
+        if sha_file(p) != row["source_manifest_sha256"]:
+            raise RuntimeError(f"LOOP_SOURCE_MANIFEST_PREFLIGHT_FAIL:{row['scenario_id']}")
+        manifest_lines = p.read_text(encoding="utf-8").splitlines()
+        if len(manifest_lines) != row["frame_count"]:
+            raise RuntimeError(f"LOOP_SOURCE_FRAME_COUNT_PREFLIGHT_FAIL:{row['scenario_id']}")
+        for line_index, line in enumerate(manifest_lines):
+            entry = json.loads(line)
+            if entry.get("frame_index") != line_index:
+                raise RuntimeError(f"LOOP_SOURCE_FRAME_ORDER_PREFLIGHT_FAIL:{row['scenario_id']}:{line_index}")
+            source_png = (p.parent / entry.get("source_png_path", "")).resolve()
+            if p.parent.resolve() not in source_png.parents or not source_png.is_file() or source_png.stat().st_size <= 0:
+                raise RuntimeError(f"LOOP_SOURCE_PNG_PREFLIGHT_MISSING:{row['scenario_id']}:{line_index}")
+            loop_source_files += 1
+    if loop_source_files != 3990:
+        raise RuntimeError(f"LOOP_SOURCE_PNG_PREFLIGHT_COUNT_INVALID:{loop_source_files}")
+    for row in manifest["drill"]["rows"]:
+        p = safe_rel(root, row["native_mp4_path"])
+        e = safe_rel(root, row["e4c_receipt_path"])
+        if p.stat().st_size != row["native_mp4_bytes"] or sha_file(p) != row["native_mp4_sha256"] or sha_file(e) != row["e4c_receipt_sha256"]:
+            raise RuntimeError(f"DRILL_SOURCE_PREFLIGHT_FAIL:{row['scenario_id']}")
+    # Verify all source output paths are absent one last time, including runtime authorizations.
+    for ordinal, data in approvals.items():
+        c = data["candidate"]
+        require_absent(safe_rel(root, c["output_relative_path"]), f"CHALLENGE_OUTPUT_{ordinal:03d}")
+        auth = safe_rel(root, CHVIS_REL / f"AUTHORIZATION_REQUEST_{ordinal:03d}.json")
+        require_absent(auth, f"CHALLENGE_RUNTIME_AUTH_{ordinal:03d}")
+        require_absent(Path(str(auth) + ".sha256"), f"CHALLENGE_RUNTIME_AUTH_SIDECAR_{ordinal:03d}")
+    print("G4_PREFLIGHT=PASS; P13=18/18; P14=BOUND; DONLY=12/12; TOOLCHAIN=PINS_MATCH", flush=True)
+    if args.preflight_only:
+        print("G4_PREFLIGHT_ONLY=PASS; ONE_SHOT_MARKER_WRITES=0; GODOT_LAUNCHED=0; QIMAGE_INVOKED=0; FFMPEG_INVOKED=0; AUDIO_PROCESSED=0", flush=True)
+        return 0
+    # One-shot is now consumed. A marker prevents any same-run retry even after a failure.
+    run_root.mkdir(parents=True, exist_ok=False)
+    started_marker = run_root / "G4_ONE_SHOT_STARTED.json"
+    write_json_atomic(started_marker, {"schema": "C11E-SMOKE18-G4-ONE-SHOT-STARTED-V1", "manifest_sha256": manifest_sha, "approval_id": P14_APPROVAL_ID, "started_utc": utc_now(), "failure_policy": "STOP_FIRST_FAILURE", "same_run_retry": "PROHIBITED"})
+    run_state = {"schema": "C11E-SMOKE18-G4-RUN-STATE-V1", "manifest_sha256": manifest_sha, "status": "RUNNING", "started_utc": utc_now(), "completed_stages": [], "first_failure": None, "same_run_retry": "PROHIBITED"}
+    state_path = run_root / "G4_RUN_STATE_V1.json"
+    write_json_atomic(state_path, run_state)
+    try:
+        challenge_results = run_challenge(root, manifest, manifest_sha, plan, approvals, run_root)
+        challenge_rows = write_challenge_row_receipts(root, run_root, challenge_results, manifest)
+        run_state["completed_stages"].append("CHALLENGE_18_INVOCATIONS")
+        run_state["challenge_invocations_completed"] = len(challenge_results)
+        run_state["challenge_row_receipts"] = challenge_rows
+        run_state["last_updated_utc"] = utc_now()
+        # Replace only our own run-state file during the same authorized process.
+        replace_json_durable(state_path, run_state)
+        g4_auth = make_g4_compositor_authorization(manifest_sha, manifest)
+        loop_rows = run_loop(root, manifest, manifest_sha, compositor, requests, g4_auth, run_root)
+        run_state["completed_stages"].append("LOOP_6_ROWS_3990_FRAMES")
+        run_state["loop_row_receipts"] = loop_rows
+        run_state["last_updated_utc"] = utc_now()
+        replace_json_durable(state_path, run_state)
+        drill_rows = run_drill(root, manifest, manifest_sha, compositor, requests, g4_auth, run_root, ffmpeg)
+        run_state["completed_stages"].append("DRILL_6_ROWS_4380_FRAMES")
+        run_state["drill_row_receipts"] = drill_rows
+        run_state["status"] = "PASS_G4_VISUAL_EXECUTION_PENDING_HUMAN_REVIEW"
+        run_state["last_updated_utc"] = utc_now()
+        replace_json_durable(state_path, run_state)
+        all_receipts = challenge_rows + loop_rows + drill_rows
+        if len(all_receipts) != 18:
+            raise RuntimeError(f"G4_ROW_RECEIPT_TOTAL_INVALID:{len(all_receipts)}")
+        total_pairs = sum(x["sample_pairs"] for x in challenge_results)
+        total_challenge_pngs = sum(x["png_images"] for x in challenge_results)
+        total_loop_frames = sum(x["processed_frame_count"] for x in _receipt_payloads(root, loop_rows))
+        total_drill_frames = sum(x["processed_frame_count"] for x in _receipt_payloads(root, drill_rows))
+        global_receipt = {
+            "schema": "C11E-SMOKE18-G4-GLOBAL-RECEIPT-V1",
+            "manifest_id": RUN_ID,
+            "manifest_sha256": manifest_sha,
+            "policy_sha256": manifest["pins"]["policy_v6_sha256"],
+            "output_contract_sha256": manifest["pins"]["output_contract_v2_sha256"],
+            "matrix_file_sha256": manifest["pins"]["matrix_v5_sha256"],
+            "matrix_root_identity_sha256": manifest["pins"]["matrix_v5_root_identity_sha256"],
+            "top_level_rows": 18,
+            "challenge_invocation_results": challenge_results,
+            "challenge_row_receipts": challenge_rows,
+            "loop_row_receipts": loop_rows,
+            "drill_row_receipts": drill_rows,
+            "counts": {"challenge_processes": 18, "challenge_sample_pairs": total_pairs, "challenge_png_images": total_challenge_pngs, "loop_frames": total_loop_frames, "loop_review_pngs": 18, "drill_frames": total_drill_frames, "drill_review_pngs": 54, "total_pixel_compositions": 8370, "total_review_pngs": 306, "row_receipts": 18},
+            "failure_policy": "STOP_FIRST_FAILURE",
+            "automatic_retries": False,
+            "first_failure_or_null": None,
+            "G4_authorized": True,
+            "G5_authorized": False,
+            "E6_ACCEPTED": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+            "release_authority": "NONE",
+            "audio_processed": False,
+            "wav_mutated": False,
+            "d3_invoked": False,
+            "ffprobe_invoked": False,
+            "mux_invoked": False,
+            "video_encode_invoked": False,
+            "dispatch_invoked": False,
+            "completed_utc": utc_now(),
+        }
+        gr_path = run_root / "G4_RUN_RECEIPT_V1.json"
+        gr_sha = write_json_atomic(gr_path, global_receipt)
+        write_sidecar(gr_path, gr_sha)
+        run_state["global_receipt_path"] = str(gr_path.relative_to(root)).replace("\\", "/")
+        run_state["global_receipt_sha256"] = gr_sha
+        run_state["status"] = "PASS_G4_VISUAL_EXECUTION_PENDING_HUMAN_REVIEW"
+        run_state["last_updated_utc"] = utc_now()
+        replace_json_durable(state_path, run_state)
+        print("SMOKE18_G4_EXECUTION=PASS_G4_VISUAL_EXECUTION_PENDING_HUMAN_REVIEW", flush=True)
+        print(f"CHALLENGE_INVOCATIONS={len(challenge_results)}/18; SAMPLE_PAIRS={total_pairs}; PNG={total_challenge_pngs}", flush=True)
+        print(f"LOOP_FRAMES={total_loop_frames}/3990; REVIEW_PNG=18", flush=True)
+        print(f"DRILL_FRAMES={total_drill_frames}/4380; REVIEW_PNG=54", flush=True)
+        print(f"TOTAL_COMPOSITIONS=8370; REVIEW_PNG=306; ROW_RECEIPTS=18", flush=True)
+        print(f"G4_RUN_RECEIPT_SHA256={gr_sha}", flush=True)
+        print("G5_AUTHORIZED=FALSE; RELEASE_AUTHORITY=NONE; AUDIO_PROCESSED=0; MUX=0; FFPROBE=0", flush=True)
+        return 0
+    except Exception as exc:
+        run_state["status"] = "FAILED_STOP_FIRST_FAILURE_NO_RETRY"
+        run_state["first_failure"] = {"error": str(exc), "traceback": traceback.format_exc(), "failed_utc": utc_now()}
+        run_state["last_updated_utc"] = utc_now()
+        replace_json_durable(state_path, run_state)
+        failure_path = run_root / "G4_FAILURE_V1.json"
+        write_json_atomic(failure_path, run_state["first_failure"])
+        print(f"SMOKE18_G4_EXECUTION=FAILED_STOP_FIRST_FAILURE_NO_RETRY; {exc}", file=sys.stderr, flush=True)
+        return 20
+
+
+def _receipt_payloads(root: Path, receipts: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    result = []
+    for row in receipts:
+        path = safe_rel(root, row["path"])
+        result.append(read_json(path))
+    return result
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as error:
+        print(f"SMOKE18_G4_PREFLIGHT_OR_EXECUTION_ERROR={error}", file=sys.stderr)
+        raise

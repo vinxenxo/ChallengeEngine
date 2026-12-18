@@ -1,0 +1,52 @@
+{
+  "authorization_text_path_normalization": "FORWARD_SLASH_CANONICAL",
+  "candidate_count": 18,
+  "controller": {
+    "path": "tools/c11d/e6/C11EChallengeVisualPixelCaptureController_CHVIS196.gd",
+    "sha256": "316179cab852533ef81b3fd2df09d81d25240718144859f3a7c4df4796b01d32"
+  },
+  "execution": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "encode": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "media": 0,
+    "mux": 0,
+    "pixels": 0,
+    "png": 0,
+    "renderer": 0
+  },
+  "godot_launched": false,
+  "governance": {
+    "e6_accepted": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+    "g4": "P14_BOUND_RUNTIME_NOT_STARTED",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "invocation_count": 18,
+  "p13_approved_count": 18,
+  "p13_register": {
+    "path": "P13_APPROVAL_REGISTER_V1.json",
+    "sha256": "774c49e52d45a271d2a561952644b848dd0bcd6ef0a7dbd30e75285677caa22a"
+  },
+  "p14_one_shot_approved": true,
+  "plan": {
+    "path": "PLAN_V1.json",
+    "plan_binding_sha256": "ba7e1d77c8ff1e09c0e171a0fac498eedd42b7b7ef94ebcb6c217e7cba9fd490",
+    "sha256": "9065b7bb87acf5549d5572fdf09db6219d48232ffda123fb2047536f55c646b3"
+  },
+  "run_id": "CH196_AE73782917DE58E4E7E6C8924B1E6E55",
+  "runtime_authorization_files_created": 0,
+  "runtime_authorized": false,
+  "scene": {
+    "path": "tools/c11d/e6/C11EChallengeVisualPixelCaptureMain_CHVIS196.tscn",
+    "sha256": "b2d0fdf6b768af3de789360593049f1ff89212399de73d0e6b891d1e6fa39c68"
+  },
+  "schema": "C11E-CHVIS196-PREPARE-ONLY-RECEIPT-V1",
+  "source_run_id": "CHVIS180PREP_20261203T203720Z_AE90D82D",
+  "status": "PASS_CHVIS196_PREPARE_ONLY_P13_AND_P14_BOUND_RUNTIME_NOT_STARTED",
+  "version_guard": "GODOT_MAJOR_MINOR_PATCH_STATUS_BUILD_FIELDS_PLUS_GIT_HASH_PREFIX_PLUS_FULL_EXECUTABLE_SHA256"
+}

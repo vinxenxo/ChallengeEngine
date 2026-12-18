@@ -1,0 +1,415 @@
+{
+  "challenge_invocations": [
+    {
+      "authorization_sha256": "bb699cdad16f9821ad39a3b7523ced53783d4662ebd4933faccd62c4cad864e0",
+      "capture_imported": true,
+      "capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+      "capture_source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+      "godot_exit": 0,
+      "invocation_result_path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/INVOCATION_RESULT_V1.json",
+      "invocation_result_sha256": "ccb2e7e32819f0c4e023a2ad8fb3f46c82e3a9c3a92cae72303a4e3177031b9d",
+      "ordinal": 16,
+      "output_directory": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A",
+      "png_images": 12,
+      "sample_pairs": 6,
+      "scenario_id": "E6-CH-007",
+      "selector": "CHALLENGE_007",
+      "status": "PASS_TEST_ONLY_PIXEL_CAPTURE",
+      "variant": "A"
+    },
+    {
+      "authorization_sha256": "659a7bedfba1eb78c93036727a37153ebb80e0d2f08d6f0e5d08f5a1e8f015c0",
+      "capture_imported": true,
+      "capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+      "capture_source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+      "godot_exit": 0,
+      "invocation_result_path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/INVOCATION_RESULT_V1.json",
+      "invocation_result_sha256": "52d31800f208445fa89a2198428b21cfca6a7d2676c8a40e5c5bf5bc46e696e9",
+      "ordinal": 17,
+      "output_directory": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT",
+      "png_images": 12,
+      "sample_pairs": 6,
+      "scenario_id": "E6-CH-007",
+      "selector": "CHALLENGE_007",
+      "status": "PASS_TEST_ONLY_PIXEL_CAPTURE",
+      "variant": "B_REPEAT"
+    },
+    {
+      "authorization_sha256": "b4ef60fa6b0d9c33c6dab954dff1193718648ff67110dec316a132cf421a7788",
+      "capture_imported": true,
+      "capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+      "capture_source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+      "godot_exit": 0,
+      "invocation_result_path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/INVOCATION_RESULT_V1.json",
+      "invocation_result_sha256": "47ac2c73e1e3367aa0e577d4aefdeb7f7fd2b34163a16f38ce94cd8ad605bccc",
+      "ordinal": 18,
+      "output_directory": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED",
+      "png_images": 12,
+      "sample_pairs": 6,
+      "scenario_id": "E6-CH-007",
+      "selector": "CHALLENGE_007",
+      "status": "PASS_TEST_ONLY_PIXEL_CAPTURE",
+      "variant": "C_CHANGED_MUSIC_SEED"
+    }
+  ],
+  "d_only_request_sha256": null,
+  "error_count": 0,
+  "expected_frame_count": 600,
+  "family": "challenge",
+  "frame_hashes_path": null,
+  "frame_hashes_sha256": null,
+  "matrix_file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+  "matrix_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+  "preservation_checks": {
+    "audio_processed": false,
+    "d3_invoked": false,
+    "gameplay_seed_identical_A_B_C": true,
+    "media_created": false,
+    "music_seed_A_B_identical_C_changed": true,
+    "native_visual_pixel_identity_across_music_seed_variants": true
+  },
+  "processed_frame_count": 600,
+  "review_samples": [
+    {
+      "bytes": 29795,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000000_NATIVE_PRE_D.png",
+      "sha256": "6d4f41678e739611ee76e11bfeb98062a905becfc2dbc8cbb3ed5ea639b53113",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 29606,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000000_COMPOSED_POST_D.png",
+      "sha256": "ecdb5ddc34df5bc7e4d5a827b9b44ce1833088ddc1cdbaa2510f21ac44cc6f42",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 45400,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000089_NATIVE_PRE_D.png",
+      "sha256": "f7eb900911835d9927579b239535c4c21bd0197cf28e3771b9a20902b21703ec",
+      "source_frame": 89,
+      "width": 540
+    },
+    {
+      "bytes": 29256,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000089_COMPOSED_POST_D.png",
+      "sha256": "151c32838fe8c0c1c42d9ac2c06b5c2eae6abae0987297d0ee7bd76af75c3462",
+      "source_frame": 89,
+      "width": 540
+    },
+    {
+      "bytes": 44486,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000179_NATIVE_PRE_D.png",
+      "sha256": "b6906884d6764c9035283c2725edfccf561e5ba9510f5fafeec0dc7daf3eac82",
+      "source_frame": 179,
+      "width": 540
+    },
+    {
+      "bytes": 28254,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000179_COMPOSED_POST_D.png",
+      "sha256": "114241781141d2cc94dfbde3eff8b809efa4a90078bed2be06a1dc7bee1833e7",
+      "source_frame": 179,
+      "width": 540
+    },
+    {
+      "bytes": 29619,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000180_NATIVE_PRE_D.png",
+      "sha256": "7e196a7fe261f1ee6e84a4a7a8d43c411101a53707c92e685b9714dc44dbee6e",
+      "source_frame": 180,
+      "width": 540
+    },
+    {
+      "bytes": 14933,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000180_COMPOSED_POST_D.png",
+      "sha256": "23a74f5ea383370465356aa896e8c5c821461361698cf25b79abf4cc3a961967",
+      "source_frame": 180,
+      "width": 540
+    },
+    {
+      "bytes": 15096,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000389_NATIVE_PRE_D.png",
+      "sha256": "aa0fe7e1b7f49148274ac67e2871550894a5c17e8a6bb207516c08e255028e17",
+      "source_frame": 389,
+      "width": 540
+    },
+    {
+      "bytes": 15096,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000389_COMPOSED_POST_D.png",
+      "sha256": "aa0fe7e1b7f49148274ac67e2871550894a5c17e8a6bb207516c08e255028e17",
+      "source_frame": 389,
+      "width": 540
+    },
+    {
+      "bytes": 14485,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000599_NATIVE_PRE_D.png",
+      "sha256": "2e44dd0bc8b2249cbf2937a46f08a4fe9ae313570f03be2fdaea03c67668c054",
+      "source_frame": 599,
+      "width": 540
+    },
+    {
+      "bytes": 14485,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/016_CHALLENGE_007_A/CHALLENGE_007_A_F000599_COMPOSED_POST_D.png",
+      "sha256": "2e44dd0bc8b2249cbf2937a46f08a4fe9ae313570f03be2fdaea03c67668c054",
+      "source_frame": 599,
+      "width": 540
+    },
+    {
+      "bytes": 29795,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000000_NATIVE_PRE_D.png",
+      "sha256": "6d4f41678e739611ee76e11bfeb98062a905becfc2dbc8cbb3ed5ea639b53113",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 29606,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000000_COMPOSED_POST_D.png",
+      "sha256": "ecdb5ddc34df5bc7e4d5a827b9b44ce1833088ddc1cdbaa2510f21ac44cc6f42",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 45400,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000089_NATIVE_PRE_D.png",
+      "sha256": "f7eb900911835d9927579b239535c4c21bd0197cf28e3771b9a20902b21703ec",
+      "source_frame": 89,
+      "width": 540
+    },
+    {
+      "bytes": 29256,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000089_COMPOSED_POST_D.png",
+      "sha256": "151c32838fe8c0c1c42d9ac2c06b5c2eae6abae0987297d0ee7bd76af75c3462",
+      "source_frame": 89,
+      "width": 540
+    },
+    {
+      "bytes": 44486,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000179_NATIVE_PRE_D.png",
+      "sha256": "b6906884d6764c9035283c2725edfccf561e5ba9510f5fafeec0dc7daf3eac82",
+      "source_frame": 179,
+      "width": 540
+    },
+    {
+      "bytes": 28254,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000179_COMPOSED_POST_D.png",
+      "sha256": "114241781141d2cc94dfbde3eff8b809efa4a90078bed2be06a1dc7bee1833e7",
+      "source_frame": 179,
+      "width": 540
+    },
+    {
+      "bytes": 29619,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000180_NATIVE_PRE_D.png",
+      "sha256": "7e196a7fe261f1ee6e84a4a7a8d43c411101a53707c92e685b9714dc44dbee6e",
+      "source_frame": 180,
+      "width": 540
+    },
+    {
+      "bytes": 14933,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000180_COMPOSED_POST_D.png",
+      "sha256": "23a74f5ea383370465356aa896e8c5c821461361698cf25b79abf4cc3a961967",
+      "source_frame": 180,
+      "width": 540
+    },
+    {
+      "bytes": 15096,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000389_NATIVE_PRE_D.png",
+      "sha256": "aa0fe7e1b7f49148274ac67e2871550894a5c17e8a6bb207516c08e255028e17",
+      "source_frame": 389,
+      "width": 540
+    },
+    {
+      "bytes": 15096,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000389_COMPOSED_POST_D.png",
+      "sha256": "aa0fe7e1b7f49148274ac67e2871550894a5c17e8a6bb207516c08e255028e17",
+      "source_frame": 389,
+      "width": 540
+    },
+    {
+      "bytes": 14485,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000599_NATIVE_PRE_D.png",
+      "sha256": "2e44dd0bc8b2249cbf2937a46f08a4fe9ae313570f03be2fdaea03c67668c054",
+      "source_frame": 599,
+      "width": 540
+    },
+    {
+      "bytes": 14485,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/017_CHALLENGE_007_B_REPEAT/CHALLENGE_007_B_REPEAT_F000599_COMPOSED_POST_D.png",
+      "sha256": "2e44dd0bc8b2249cbf2937a46f08a4fe9ae313570f03be2fdaea03c67668c054",
+      "source_frame": 599,
+      "width": 540
+    },
+    {
+      "bytes": 29795,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000000_NATIVE_PRE_D.png",
+      "sha256": "6d4f41678e739611ee76e11bfeb98062a905becfc2dbc8cbb3ed5ea639b53113",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 29606,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000000_COMPOSED_POST_D.png",
+      "sha256": "ecdb5ddc34df5bc7e4d5a827b9b44ce1833088ddc1cdbaa2510f21ac44cc6f42",
+      "source_frame": 0,
+      "width": 540
+    },
+    {
+      "bytes": 45400,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000089_NATIVE_PRE_D.png",
+      "sha256": "f7eb900911835d9927579b239535c4c21bd0197cf28e3771b9a20902b21703ec",
+      "source_frame": 89,
+      "width": 540
+    },
+    {
+      "bytes": 29256,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000089_COMPOSED_POST_D.png",
+      "sha256": "151c32838fe8c0c1c42d9ac2c06b5c2eae6abae0987297d0ee7bd76af75c3462",
+      "source_frame": 89,
+      "width": 540
+    },
+    {
+      "bytes": 44486,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000179_NATIVE_PRE_D.png",
+      "sha256": "b6906884d6764c9035283c2725edfccf561e5ba9510f5fafeec0dc7daf3eac82",
+      "source_frame": 179,
+      "width": 540
+    },
+    {
+      "bytes": 28254,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000179_COMPOSED_POST_D.png",
+      "sha256": "114241781141d2cc94dfbde3eff8b809efa4a90078bed2be06a1dc7bee1833e7",
+      "source_frame": 179,
+      "width": 540
+    },
+    {
+      "bytes": 29619,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000180_NATIVE_PRE_D.png",
+      "sha256": "7e196a7fe261f1ee6e84a4a7a8d43c411101a53707c92e685b9714dc44dbee6e",
+      "source_frame": 180,
+      "width": 540
+    },
+    {
+      "bytes": 14933,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000180_COMPOSED_POST_D.png",
+      "sha256": "23a74f5ea383370465356aa896e8c5c821461361698cf25b79abf4cc3a961967",
+      "source_frame": 180,
+      "width": 540
+    },
+    {
+      "bytes": 15096,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000389_NATIVE_PRE_D.png",
+      "sha256": "aa0fe7e1b7f49148274ac67e2871550894a5c17e8a6bb207516c08e255028e17",
+      "source_frame": 389,
+      "width": 540
+    },
+    {
+      "bytes": 15096,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000389_COMPOSED_POST_D.png",
+      "sha256": "aa0fe7e1b7f49148274ac67e2871550894a5c17e8a6bb207516c08e255028e17",
+      "source_frame": 389,
+      "width": 540
+    },
+    {
+      "bytes": 14485,
+      "height": 960,
+      "kind": "NATIVE_PRE_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000599_NATIVE_PRE_D.png",
+      "sha256": "2e44dd0bc8b2249cbf2937a46f08a4fe9ae313570f03be2fdaea03c67668c054",
+      "source_frame": 599,
+      "width": 540
+    },
+    {
+      "bytes": 14485,
+      "height": 960,
+      "kind": "COMPOSED_POST_D",
+      "path": "artifacts/tests/c11e/chvis197_runtime/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/018_CHALLENGE_007_C_CHANGED_MUSIC_SEED/CHALLENGE_007_C_CHANGED_MUSIC_SEED_F000599_COMPOSED_POST_D.png",
+      "sha256": "2e44dd0bc8b2249cbf2937a46f08a4fe9ae313570f03be2fdaea03c67668c054",
+      "source_frame": 599,
+      "width": 540
+    }
+  ],
+  "row_disposition": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW",
+  "row_identity_sha256": "554d47c8a52f91f0dbcee07eca7c923dd563a645074afdc33dd439f658128ab0",
+  "sample_count": 18,
+  "scenario_id": "E6-CH-07",
+  "schema": "C11E-SMOKE18-G4-ROW-RECEIPT-V1",
+  "source_identity": {
+    "canonical_definition_path": "challenges/CHALLENGE_007.json",
+    "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+    "gameplay_seed": 7770001,
+    "selector": "CHALLENGE_007"
+  },
+  "timebase": {
+    "duration_seconds": 10,
+    "fps": 60,
+    "frames": 600
+  },
+  "visual_review_clearance": "PENDING_OPERATOR_VISUAL_REVIEW"
+}
