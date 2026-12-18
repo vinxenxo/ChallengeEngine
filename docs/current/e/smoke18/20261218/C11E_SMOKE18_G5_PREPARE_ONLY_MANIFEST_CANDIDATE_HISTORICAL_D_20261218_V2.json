@@ -1,0 +1,1573 @@
+{
+  "approval": {
+    "must_bind_exact_final_manifest_sha256": true,
+    "required": true,
+    "status": "NOT_REQUESTED_NOT_GRANTED"
+  },
+  "baseline": {
+    "archive": "ChallengeEngineV01_STATELESS_AI_WORK_20261218_221601_192_218cf029.zip",
+    "bytes": 76661427,
+    "sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e"
+  },
+  "challenge_music": {
+    "E1_contract": {
+      "path": "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+      "sha256": "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8"
+    },
+    "engine": {
+      "id": "c11d_music_engine_v5",
+      "path": "tools/c11d/d3/c11d_music_engine_v5.py",
+      "sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+      "version": "5.0"
+    },
+    "engine_spec": {
+      "path": "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+      "sha256": "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2"
+    },
+    "mastering": {
+      "method": "Preserve raw WAV; use deterministic 30-second D3.3 measurement window; FFmpeg loudnorm I=-14:TP=-1:LRA=7; resample to 48kHz stereo PCM S16LE; derive exact final-duration segment; never mux the 30-second measurement file untrimmed.",
+      "no_unapproved_dsp": [
+        "No invented fades",
+        "No ducking",
+        "No tempo adaptation",
+        "No gain defaults outside pinned D3.3 method"
+      ]
+    },
+    "mux": {
+      "audio": "AAC 192 kb/s, 48000 Hz, stereo",
+      "av_duration_delta_max_seconds": 0.15,
+      "flags": [
+        "-shortest",
+        "-movflags +faststart"
+      ],
+      "stream_count": "exactly one video and one audio",
+      "stream_map": [
+        "0:v:0",
+        "1:a:0"
+      ],
+      "video": "H.264 stream copy, no re-encode"
+    },
+    "raw_format": "PCM16 stereo WAV 22050 Hz",
+    "request_count": 18,
+    "requests": [
+      {
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 9,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 9,
+          "fps": 30,
+          "frames": 270
+        },
+        "gameplay_seed": 193847,
+        "mechanic": "key",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_001",
+        "tempo_bpm": 104,
+        "variant": "A",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 9,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 9,
+          "fps": 30,
+          "frames": 270
+        },
+        "gameplay_seed": 193847,
+        "mechanic": "key",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_001",
+        "tempo_bpm": 104,
+        "variant": "B_REPEAT",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 9,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 9,
+          "fps": 30,
+          "frames": 270
+        },
+        "gameplay_seed": 193847,
+        "mechanic": "key",
+        "music_seed": 840002,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_001",
+        "tempo_bpm": 104,
+        "variant": "C_CHANGED_MUSIC_SEED",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 10,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 10,
+          "fps": 30,
+          "frames": 300
+        },
+        "gameplay_seed": 987654,
+        "mechanic": "parking",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_002",
+        "tempo_bpm": 104,
+        "variant": "A",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 10,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 10,
+          "fps": 30,
+          "frames": 300
+        },
+        "gameplay_seed": 987654,
+        "mechanic": "parking",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_002",
+        "tempo_bpm": 104,
+        "variant": "B_REPEAT",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 10,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 10,
+          "fps": 30,
+          "frames": 300
+        },
+        "gameplay_seed": 987654,
+        "mechanic": "parking",
+        "music_seed": 840002,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_002",
+        "tempo_bpm": 104,
+        "variant": "C_CHANGED_MUSIC_SEED",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 15,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 15,
+          "fps": 30,
+          "frames": 450
+        },
+        "gameplay_seed": 314159,
+        "mechanic": "parking_v2",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_004",
+        "tempo_bpm": 104,
+        "variant": "A",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 15,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 15,
+          "fps": 30,
+          "frames": 450
+        },
+        "gameplay_seed": 314159,
+        "mechanic": "parking_v2",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_004",
+        "tempo_bpm": 104,
+        "variant": "B_REPEAT",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 15,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 15,
+          "fps": 30,
+          "frames": 450
+        },
+        "gameplay_seed": 314159,
+        "mechanic": "parking_v2",
+        "music_seed": 840002,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_004",
+        "tempo_bpm": 104,
+        "variant": "C_CHANGED_MUSIC_SEED",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 7,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 7,
+          "fps": 30,
+          "frames": 210
+        },
+        "gameplay_seed": 998877,
+        "mechanic": "hit_v1",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_005",
+        "tempo_bpm": 104,
+        "variant": "A",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 7,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 7,
+          "fps": 30,
+          "frames": 210
+        },
+        "gameplay_seed": 998877,
+        "mechanic": "hit_v1",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_005",
+        "tempo_bpm": 104,
+        "variant": "B_REPEAT",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 7,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 7,
+          "fps": 30,
+          "frames": 210
+        },
+        "gameplay_seed": 998877,
+        "mechanic": "hit_v1",
+        "music_seed": 840002,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_005",
+        "tempo_bpm": 104,
+        "variant": "C_CHANGED_MUSIC_SEED",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 9,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 9,
+          "fps": 30,
+          "frames": 270
+        },
+        "gameplay_seed": 884422,
+        "mechanic": "catch_v1",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_006",
+        "tempo_bpm": 104,
+        "variant": "A",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 9,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 9,
+          "fps": 30,
+          "frames": 270
+        },
+        "gameplay_seed": 884422,
+        "mechanic": "catch_v1",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_006",
+        "tempo_bpm": 104,
+        "variant": "B_REPEAT",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 9,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 9,
+          "fps": 30,
+          "frames": 270
+        },
+        "gameplay_seed": 884422,
+        "mechanic": "catch_v1",
+        "music_seed": 840002,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_006",
+        "tempo_bpm": 104,
+        "variant": "C_CHANGED_MUSIC_SEED",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 10,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 10,
+          "fps": 30,
+          "frames": 300
+        },
+        "gameplay_seed": 7770001,
+        "mechanic": "find_v1",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_007",
+        "tempo_bpm": 104,
+        "variant": "A",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 10,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 10,
+          "fps": 30,
+          "frames": 300
+        },
+        "gameplay_seed": 7770001,
+        "mechanic": "find_v1",
+        "music_seed": 840001,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_007",
+        "tempo_bpm": 104,
+        "variant": "B_REPEAT",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      },
+      {
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "duration_policy": "MATCH_VERIFIED_CANONICAL_PHASE_SUM",
+        "duration_seconds": 10,
+        "engine_id": "c11d_music_engine_v5",
+        "engine_version": "5.0",
+        "expected_visual_timebase": {
+          "duration_seconds": 10,
+          "fps": 30,
+          "frames": 300
+        },
+        "gameplay_seed": 7770001,
+        "mechanic": "find_v1",
+        "music_seed": 840002,
+        "planned_outputs": {
+          "d3_3_measurement_master_30s_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/d3_3_measurement_master_30s.wav",
+          "d3_receipt": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/D3_RENDER_RECEIPT.json",
+          "ffprobe_report": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/FINAL_AV_FFPROBE_REPORT.json",
+          "final_av_mp4": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/final_av.mp4",
+          "final_duration_master_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/final_duration_master.wav",
+          "mastering_qa": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/D3_3_MASTERING_QA.json",
+          "raw_d3_v5_wav": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/raw_d3_v5.wav",
+          "stderr_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/stderr.log",
+          "stdout_log": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/stdout.log"
+        },
+        "profile_id": "challenge_8bit_v1",
+        "profile_version": "1.0",
+        "selector": "CHALLENGE_007",
+        "tempo_bpm": 104,
+        "variant": "C_CHANGED_MUSIC_SEED",
+        "variation_index": 0,
+        "visual_input": {
+          "ffprobe_precondition": "At G5 runtime, before D3 invocation, confirm H.264 silent source and exact expected frames/fps/duration; stop on discrepancy.",
+          "path": null,
+          "required": "EXACT_D_COMPOSITED_SILENT_MP4_PATH_AND_SHA_MUST_BE_BOUND_FROM_ACTIVE_CHECKOUT_RECEIPT",
+          "sha256": null
+        }
+      }
+    ],
+    "selectors": [
+      {
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "canonical_phase_sum_seconds": 9,
+        "expected_review_fps": 30,
+        "expected_review_frames": 270,
+        "gameplay_seed": 193847,
+        "mechanic": "key",
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_001",
+        "source_fps": 60,
+        "source_frames": 540
+      },
+      {
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "canonical_phase_sum_seconds": 10,
+        "expected_review_fps": 30,
+        "expected_review_frames": 300,
+        "gameplay_seed": 987654,
+        "mechanic": "parking",
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_002",
+        "source_fps": 60,
+        "source_frames": 600
+      },
+      {
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "canonical_phase_sum_seconds": 15,
+        "expected_review_fps": 30,
+        "expected_review_frames": 450,
+        "gameplay_seed": 314159,
+        "mechanic": "parking_v2",
+        "reuse_disposition": "REUSE_CONDITIONAL_ANCHOR_ONLY",
+        "selector": "CHALLENGE_004",
+        "source_fps": 60,
+        "source_frames": 900
+      },
+      {
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "canonical_phase_sum_seconds": 7,
+        "expected_review_fps": 30,
+        "expected_review_frames": 210,
+        "gameplay_seed": 998877,
+        "mechanic": "hit_v1",
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_005",
+        "source_fps": 60,
+        "source_frames": 420
+      },
+      {
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "canonical_phase_sum_seconds": 9,
+        "expected_review_fps": 30,
+        "expected_review_frames": 270,
+        "gameplay_seed": 884422,
+        "mechanic": "catch_v1",
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_006",
+        "source_fps": 60,
+        "source_frames": 540
+      },
+      {
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "canonical_phase_sum_seconds": 10,
+        "expected_review_fps": 30,
+        "expected_review_frames": 300,
+        "gameplay_seed": 7770001,
+        "mechanic": "find_v1",
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_007",
+        "source_fps": 60,
+        "source_frames": 600
+      }
+    ],
+    "style_profile": {
+      "id": "challenge_8bit_v1",
+      "path": "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+      "sha256": "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de",
+      "version": "1.0"
+    },
+    "historical_visual_candidate_inventory": {
+      "G4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+      "G4_receipt_sha256": "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74",
+      "G4_receipt_fact": "video_encode_invoked=false; Challenge invocation results carry sampled PNG pairs, not a D-composited silent MP4 output binding.",
+      "CHALLENGE_004_conditional_silent_anchor": {
+        "path": "artifacts/tests/c11e/e4a6_reserved_bands_black/RECOVERY_V1_2/CHALLENGE_004_D_BLACK_BANDS_720x1280_30FPS_SILENT.mp4",
+        "sha256": "841b03531301c7e70c0e09ce3e9f536241d2072a87792e099ed7a955bef8c52f",
+        "expected_video": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 720,
+          "height": 1280,
+          "fps": "30/1",
+          "frames": 450,
+          "duration_seconds": 15,
+          "pixel_format": "yuv420p",
+          "color_range": "tv",
+          "audio_streams": 0
+        },
+        "source_receipt_path": "artifacts/tests/c11e/e4a_d_composited_av_review/RUN_20261106T070808Z-62F31F9C/C11E_E4A7_D_COMPOSITED_CHALLENGE_AV_RECEIPT.json",
+        "source_receipt_sha256": "102cf07a0b8920318c3ba211a3bd4374c3e080018486363d701f81e65613aaa0",
+        "status": "CONDITIONAL_HISTORICAL_ANCHOR_ONLY_NOT_AUTO_ACCEPTED_AS_CURRENT_E6_SILENT_INPUT"
+      },
+      "other_selectors": [
+        "CHALLENGE_001",
+        "CHALLENGE_002",
+        "CHALLENGE_005",
+        "CHALLENGE_006",
+        "CHALLENGE_007"
+      ],
+      "other_selectors_status": "FRESH_D_COMPOSITED_SILENT_VIDEO_REQUIRED; G4_CAPTURE_RECEIPTS_DO_NOT_BIND_VIDEO_FILES",
+      "active_manifest_binding": "ALL_SIX_VISUAL_INPUTS_REMAIN_NULL_UNTIL_EXACT_CURRENT_INPUTS_AND_ZERO_AUDIO_STREAMS_ARE_CONFIRMED"
+    }
+  },
+  "decision_record": {
+    "path": "docs/current/e/smoke18/20261218/C11E_SMOKE18_MUSIC_PARAMETER_DECISION_RECORD_HISTORICAL_D_20261218_V1.json",
+    "record_id": "SMOKE18_MUSIC_PARAMETER_DECISIONS_HISTORICAL_D_ADOPTED_20261218_V1",
+    "sha256": "2c9772099db5e2c9c3406d76f1addbf27e8fd4d869aee4b1aaa9680bb06984e2"
+  },
+  "drill_audio_preservation": {
+    "path_binding_status": "Historical readback binds 18 exact paths and hashes; active checkout must recheck every file byte-for-byte before manifest finalization.",
+    "readback_path": "artifacts/tests/c11e/e6_drill_audio_source_readback_v1/DRILLE6AUDIOREADBACK_20261201T205003Z_7E27E463/REPORT_V1.json",
+    "readback_sha256": "63f1b488a2563398ced1e447b711d6824e5b6c50020afeb381752693ed27d757",
+    "rows": [
+      {
+        "bytes": 4762844,
+        "channels": 2,
+        "duration_seconds": 27,
+        "frames_per_channel": 1190700,
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_A_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-01",
+        "sample_rate_hz": 44100,
+        "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+        "variant": "A"
+      },
+      {
+        "bytes": 4762844,
+        "channels": 2,
+        "duration_seconds": 27,
+        "frames_per_channel": 1190700,
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_B_repeat_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-01",
+        "sample_rate_hz": 44100,
+        "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+        "variant": "B"
+      },
+      {
+        "bytes": 4762844,
+        "channels": 2,
+        "duration_seconds": 27,
+        "frames_per_channel": 1190700,
+        "path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/qualification/family_music_C_changed_seed_840002.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-01",
+        "sample_rate_hz": 44100,
+        "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+        "variant": "C"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_A_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-02",
+        "sample_rate_hz": 44100,
+        "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+        "variant": "A"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_B_repeat_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-02",
+        "sample_rate_hz": 44100,
+        "sha256": "52f6659de16f3508d40b9add5c8073ce1f5ceef7295bb4e7399f28f4a6fc00ba",
+        "variant": "B"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/qualification/family_music_C_changed_seed_840002.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-02",
+        "sample_rate_hz": 44100,
+        "sha256": "49bb1449469441816a47737c402b23135a21107f8d328d24411fed1a3955a662",
+        "variant": "C"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_A_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-03",
+        "sample_rate_hz": 44100,
+        "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+        "variant": "A"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_B_repeat_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-03",
+        "sample_rate_hz": 44100,
+        "sha256": "bfd9229657d8e8b560985b56a0a03bfdc7cb096efca75eea3528514e2cb0652c",
+        "variant": "B"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/qualification/family_music_C_changed_seed_840002.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-03",
+        "sample_rate_hz": 44100,
+        "sha256": "8496e58181253d8687f88b9ff9e745d9807a2c2aa338854121262402ea2c8eb5",
+        "variant": "C"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_A_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-04",
+        "sample_rate_hz": 44100,
+        "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+        "variant": "A"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_B_repeat_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-04",
+        "sample_rate_hz": 44100,
+        "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+        "variant": "B"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/qualification/family_music_C_changed_seed_840002.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-04",
+        "sample_rate_hz": 44100,
+        "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+        "variant": "C"
+      },
+      {
+        "bytes": 4762844,
+        "channels": 2,
+        "duration_seconds": 27,
+        "frames_per_channel": 1190700,
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_A_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-05",
+        "sample_rate_hz": 44100,
+        "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+        "variant": "A"
+      },
+      {
+        "bytes": 4762844,
+        "channels": 2,
+        "duration_seconds": 27,
+        "frames_per_channel": 1190700,
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_B_repeat_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-05",
+        "sample_rate_hz": 44100,
+        "sha256": "e54b960c799102fb104a99ccd7b94c4a41b5b22d54665acda72106b36646f277",
+        "variant": "B"
+      },
+      {
+        "bytes": 4762844,
+        "channels": 2,
+        "duration_seconds": 27,
+        "frames_per_channel": 1190700,
+        "path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/qualification/family_music_C_changed_seed_840002.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-05",
+        "sample_rate_hz": 44100,
+        "sha256": "5e81b6426f7915c7cad4c658fc24b90cd17c870a4497f45136a53e43b71efd40",
+        "variant": "C"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_A_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-06",
+        "sample_rate_hz": 44100,
+        "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+        "variant": "A"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_B_repeat_seed_840001.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-06",
+        "sample_rate_hz": 44100,
+        "sha256": "df704f47b7c15c6651957753317a6b1c989c093f0beeedf8a3805ecac6d6d7b5",
+        "variant": "B"
+      },
+      {
+        "bytes": 4057244,
+        "channels": 2,
+        "duration_seconds": 23,
+        "frames_per_channel": 1014300,
+        "path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/qualification/family_music_C_changed_seed_840002.wav",
+        "pcm_format": "PCM_S16LE_STEREO_44100HZ",
+        "row_id": "E6-DR-06",
+        "sample_rate_hz": 44100,
+        "sha256": "ab7a245159931c0b843d37f59999c42bf9e18ca6746761969e51da0100b9d8e9",
+        "variant": "C"
+      }
+    ],
+    "source_wav_count": 18,
+    "status": "PASS_6_ROW_18_EXISTING_WAV_PCM_SOURCE_READBACK_TEST_ONLY"
+  },
+  "execution_boundary": {
+    "audio_generated": false,
+    "audio_played": false,
+    "d3_invoked": false,
+    "dispatch_authorized": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "g5_execution_authorized": false,
+    "mux_invoked": false,
+    "release_authority": "NONE",
+    "video_encode_invoked": false
+  },
+  "execution_policy": {
+    "concurrency": 1,
+    "no_overwrite": true,
+    "preserve_failure_receipt_stdout_stderr": true,
+    "runtime_marker_before_first_effect": true,
+    "same_run_retry": false,
+    "stop_first_failure": true
+  },
+  "g4_authority": {
+    "global_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+    "human_review_attestation_path": "docs/current/e/smoke18/20261218/C11E_SMOKE18_G4_HUMAN_REVIEW_OPERATOR_ATTESTATION_20261218_V1.json",
+    "reopened": false,
+    "row_receipts": [
+      {
+        "bytes": 18353,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-01/ROW_RECEIPT_V1.json",
+        "sha256": "badb59bf7856f94a956e11ad1679573056dc1cc2cebfcde6c0de2816113caf4e"
+      },
+      {
+        "bytes": 18360,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-02/ROW_RECEIPT_V1.json",
+        "sha256": "6ec8055e50515825dd090d4ef11d8f7d7befd3ef4a517ae8a9c5b61ac8fb8e4f"
+      },
+      {
+        "bytes": 32433,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-04/ROW_RECEIPT_V1.json",
+        "sha256": "bf3e53b730c7682878a687844f51b6b8b20d709a2c2c335c46135c28624dbf63"
+      },
+      {
+        "bytes": 11335,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-05/ROW_RECEIPT_V1.json",
+        "sha256": "b53bfd2e935b44d4618422f716fc3b17bc86bd49562411b0c51f3a550e318e59"
+      },
+      {
+        "bytes": 18383,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-06/ROW_RECEIPT_V1.json",
+        "sha256": "1b65fb9112d6ad76548ea31c2bb6b06f3115e0b46d3e3944acefd3e53cf4e523"
+      },
+      {
+        "bytes": 18379,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-07/ROW_RECEIPT_V1.json",
+        "sha256": "d44548ff63892102f2bbee1b57eb460f63277ce798a1baad83afa53e52709a05"
+      },
+      {
+        "bytes": 5218,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+        "sha256": "49551bc656497a40b24e6ddd6ecfcd62f08c7d801c0b487ea9c15ca209b3e887"
+      },
+      {
+        "bytes": 5218,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+        "sha256": "15effd87c4fa5a2e4f3492e95d6038d65acab8390aef5bd864cf207dc1238d68"
+      },
+      {
+        "bytes": 5218,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+        "sha256": "36860dd9fdb234ae7c07d132460ed76080043bd8dc34a757add19d1c8e9482e8"
+      },
+      {
+        "bytes": 5218,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+        "sha256": "9acc2cf584870acaa2c5daea16041f42cd9f3174281dab229ecc9af352dc2d9d"
+      },
+      {
+        "bytes": 5218,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+        "sha256": "252f29ba2f5abc62baca17137e3699a32d8b074b19e86e0a59c65a0aa347c828"
+      },
+      {
+        "bytes": 5218,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+        "sha256": "0e320b01bd399de6a464e5885a4e946835b45e41af57ae7f3a8ecef7cb3a7268"
+      },
+      {
+        "bytes": 7113,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/ROW_RECEIPT_V1.json",
+        "sha256": "c72331ca473b4df7a0c692609d39501ab1352468f14b5f40e8b95a993f99f66e"
+      },
+      {
+        "bytes": 7110,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-02/ROW_RECEIPT_V1.json",
+        "sha256": "c75af35d4b2681adcfe952d14af58c82b3001979b71a3ad53ee5c6287fc22585"
+      },
+      {
+        "bytes": 7109,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-03/ROW_RECEIPT_V1.json",
+        "sha256": "2c217f0949b3e6f523f5ce10dc511ef06af7b5184b9c1c620c5b103b8efedf9b"
+      },
+      {
+        "bytes": 7133,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-04/ROW_RECEIPT_V1.json",
+        "sha256": "affe10d85b8e23ab4a83db7c14d24dfc3bc9a3ec916f2f53f4ba111f0172ddce"
+      },
+      {
+        "bytes": 7113,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-05/ROW_RECEIPT_V1.json",
+        "sha256": "bc71f781a18e47321055ba4f0a4d5f0699f33fdf528bfb6ad6215433410b282b"
+      },
+      {
+        "bytes": 7133,
+        "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-06/ROW_RECEIPT_V1.json",
+        "sha256": "d1be82e7e9e3e852b40ec3b0a219d54bac104089509005a49d8619e94298f69b"
+      }
+    ],
+    "sha256": "2dd57711216dccd463d526e2d205f9dfa6165f0b82870f0d622e83c2c0130396"
+  },
+  "loop_audio_preservation": {
+    "C_variant_policy": "No C Loop variant is invented; preserve only the exact existing family WAVs/variants established by source receipts and D4.8 scope.",
+    "lineage_path": "docs/current/e/smoke18/20261208/C11E_LOOP_SIX_ROW_MUSIC_PROVENANCE_LEDGER_20261208_V1.json",
+    "lineage_sha256": "c25174a210ebc527509b64713f7f158c278ea099ee89b37da9b1699afb57b82b",
+    "lineage_sha256_from_snapshot": "c25174a210ebc527509b64713f7f158c278ea099ee89b37da9b1699afb57b82b",
+    "path_binding_status": "HISTORICAL_PATHS_RECOVERED_FROM_PINNED_V5_ROW_IDENTITY; ACTIVE_CHECKOUT_BYTES_MUST_BE_REHASHED",
+    "rows": [
+      {
+        "A": {
+          "bytes": 3880844,
+          "sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/fractal_bloom/A/Q5_024454_45F195_FRACTAL_BLOOM_A_family_music.wav"
+        },
+        "B": {
+          "bytes": 3880844,
+          "sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/fractal_bloom/B/Q5_024454_45F195_FRACTAL_BLOOM_B_family_music.wav"
+        },
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "music_seed": 500006,
+        "row_id": "E6-L-01",
+        "selector": "fractal_bloom/radial_bloom",
+        "source_path_binding": "HISTORICAL_PATHS_BOUND_LIVE_REHASH_PENDING",
+        "source_path_binding_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "source_path_binding_register": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json"
+      },
+      {
+        "A": {
+          "bytes": 4057244,
+          "sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/geometric_waves/A/Q5_024454_45F195_GEOMETRIC_WAVES_A_family_music.wav"
+        },
+        "B": {
+          "bytes": 4057244,
+          "sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/geometric_waves/B/Q5_024454_45F195_GEOMETRIC_WAVES_B_family_music.wav"
+        },
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "music_seed": 500001,
+        "row_id": "E6-L-02",
+        "selector": "geometric_waves/harmonic_membrane",
+        "source_path_binding": "HISTORICAL_PATHS_BOUND_LIVE_REHASH_PENDING",
+        "source_path_binding_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "source_path_binding_register": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json"
+      },
+      {
+        "A": {
+          "bytes": 3880844,
+          "sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/invisible_forces/A/Q5_024454_45F195_INVISIBLE_FORCES_A_family_music.wav"
+        },
+        "B": {
+          "bytes": 3880844,
+          "sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/invisible_forces/B/Q5_024454_45F195_INVISIBLE_FORCES_B_family_music.wav"
+        },
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "music_seed": 500021,
+        "row_id": "E6-L-03",
+        "selector": "invisible_forces/dipole_field",
+        "source_path_binding": "HISTORICAL_PATHS_BOUND_LIVE_REHASH_PENDING",
+        "source_path_binding_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "source_path_binding_register": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json"
+      },
+      {
+        "A": {
+          "bytes": 3528044,
+          "sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/living_particles/A/Q5_024454_45F195_LIVING_PARTICLES_A_family_music.wav"
+        },
+        "B": {
+          "bytes": 3528044,
+          "sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/living_particles/B/Q5_024454_45F195_LIVING_PARTICLES_B_family_music.wav"
+        },
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "music_seed": 500016,
+        "row_id": "E6-L-04",
+        "selector": "living_particles/swarm",
+        "source_path_binding": "HISTORICAL_PATHS_BOUND_LIVE_REHASH_PENDING",
+        "source_path_binding_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "source_path_binding_register": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json"
+      },
+      {
+        "A": {
+          "bytes": 4057244,
+          "sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/sacred_symmetry/A/Q5_024454_45F195_SACRED_SYMMETRY_A_family_music.wav"
+        },
+        "B": {
+          "bytes": 4057244,
+          "sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/sacred_symmetry/B/Q5_024454_45F195_SACRED_SYMMETRY_B_family_music.wav"
+        },
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "music_seed": 500011,
+        "row_id": "E6-L-05",
+        "selector": "sacred_symmetry/astrolabe",
+        "source_path_binding": "HISTORICAL_PATHS_BOUND_LIVE_REHASH_PENDING",
+        "source_path_binding_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "source_path_binding_register": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json"
+      },
+      {
+        "A": {
+          "bytes": 4057244,
+          "riff_header": {
+            "bits_per_sample": 16,
+            "block_align": 4,
+            "byte_rate": 176400,
+            "channels": 2,
+            "data_bytes": 4057200,
+            "duration_seconds": 23.0,
+            "format": "PCM",
+            "format_tag": 1,
+            "header_bytes_examined": 44,
+            "riff_chunk_size": 4057236,
+            "sample_data_decoded": false,
+            "sample_rate_hz": 44100
+          },
+          "sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874",
+          "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/native_audio/geometric/A/L22_191801_27ABF3_R02_A_native_44100.wav"
+        },
+        "B": {
+          "bytes": 4057244,
+          "riff_header": {
+            "bits_per_sample": 16,
+            "block_align": 4,
+            "byte_rate": 176400,
+            "channels": 2,
+            "data_bytes": 4057200,
+            "duration_seconds": 23.0,
+            "format": "PCM",
+            "format_tag": 1,
+            "header_bytes_examined": 44,
+            "riff_chunk_size": 4057236,
+            "sample_data_decoded": false,
+            "sample_rate_hz": 44100
+          },
+          "sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874",
+          "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/native_audio/geometric/B/L22_191801_27ABF3_R02_B_native_44100.wav"
+        },
+        "generator_family": "C11C_FAMILY_MUSIC_V4",
+        "generator_revision": "4.3.0",
+        "music_route": "PRESERVE_EXISTING_C11C_FAMILY_MUSIC",
+        "music_seed": 500002,
+        "row_id": "E6-L-06",
+        "selector": "geometric_waves/interference_plane",
+        "source_path_binding": "HISTORICAL_PATHS_BOUND_LIVE_REHASH_PENDING",
+        "source_path_binding_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "source_path_binding_register": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json"
+      }
+    ],
+    "path_binding_source": {
+      "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "binding_register_path": "docs/current/e/smoke18/20261218/C11E_SMOKE18_LOOP_AUDIO_SOURCE_PATH_BINDINGS_CHVIS207_V1.json",
+      "binding_register_status": "ADD_ONLY_EVIDENCE_REGISTER; NOT YET LIVE_REHASHED"
+    }
+  },
+  "manifest_id": "SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2",
+  "next_gate": "Rehash all 12 Loop A/B WAV paths; verify FFprobe sibling path/hash/version without invoking it; inventory Challenge MP4 candidates. Keep all six manifest visual_input path/SHA fields null until authoritative silent-video identity is proven. Then create a successor final-manifest candidate and separate preflight.",
+  "output_allowlist": {
+    "all_outputs_must_be_absent": true,
+    "all_paths_project_relative": true,
+    "challenge_outputs": [
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/A/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/B_REPEAT/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_001/C/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/A/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/B_REPEAT/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_002/C/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/A/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/B_REPEAT/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_004/C/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/A/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/B_REPEAT/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_005/C/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/A/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/B_REPEAT/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_006/C/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/A/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/B_REPEAT/stderr.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/raw_d3_v5.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/d3_3_measurement_master_30s.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/final_duration_master.wav",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/final_av.mp4",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/D3_RENDER_RECEIPT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/D3_3_MASTERING_QA.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/FINAL_AV_FFPROBE_REPORT.json",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/stdout.log",
+      "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/CHALLENGE/CHALLENGE_007/C/stderr.log"
+    ],
+    "loop_drill_mux_outputs": "NOT_BOUND: exact final visual MP4 input paths and full Loop WAV paths must be bound before final manifest.",
+    "root": "artifacts/tests/c11e/e6_g5_smoke18/SMOKE18_G5_CHVIS207_HISTORICAL_D_FIXTURE_20261218_V2/"
+  },
+  "schema": "C11E-SMOKE18-G5-PREPARE-ONLY-MANIFEST-CANDIDATE-V2",
+  "schema_version": "2.0",
+  "source_path_blockers": [
+    "No six-selector set of eligible D-composited silent Challenge MP4 input paths and SHA-256 values is bound by the representative baseline. E4A.7 CH004 artifact is an A/V MP4 and is not silently reused as a silent G5 input.",
+    "Loop lineage ledger binds A/B WAV hashes and byte counts but omits exact source paths; all paths must be resolved from active checkout and rehashed.",
+    "Drill historical readback binds all 18 A/B/C paths and hashes, but every active file must be reverified against the live checkout before final manifest.",
+    "FFprobe executable path/version/SHA-256 are not present in the G4 manifest (ffprobe_invoked=false); exact live pin is mandatory.",
+    "G5 final output paths must be checked absent on the active checkout; the representative snapshot is not sufficient to establish live path absence."
+  ],
+  "status": "CANDIDATE_ONLY_BLOCKED_NOT_FINAL_NOT_EXECUTABLE",
+  "toolchain": {
+    "ffmpeg": {
+      "bytes": 222248960,
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+      "source": "G4 manifest historical exact pin; must re-hash live executable before final manifest.",
+      "version": "ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "ffprobe": {
+      "bytes": null,
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+      "sha256": null,
+      "status": "CANDIDATE_SIBLING_PATH_DISCOVERED_FROM_PINNED_FFMPEG; LIVE_EXISTENCE_SHA_AND_VERSION_METADATA_PENDING",
+      "version": null,
+      "historical_version_reference": "FFmpeg/FFprobe 9.0 was required by the accepted E4A6 recovery runner; do not treat folder name alone as an executable SHA/version proof."
+    },
+    "godot": "Not planned in the music/audio leg; G4 visual evidence reused. Any new composition/render requires a separately enumerated input/output and toolchain pin."
+  },
+  "predecessor_manifest": {
+    "manifest_id": "SMOKE18_G5_CHVIS206_HISTORICAL_D_FIXTURE_20261218_V1",
+    "sha256": "a9a9ec8d7061d45c53b0fcdbb756895a76003d52db9d6e2ea526a6b4af0a3993"
+  }
+}

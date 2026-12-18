@@ -1,0 +1,161 @@
+{
+  "schema": "C11E-SMOKE18-LOOP-AUDIO-SOURCE-PATH-BINDINGS-CHVIS207-V1",
+  "schema_version": "1.0",
+  "status": "HISTORICAL_PATH_BINDINGS_RECOVERED_LIVE_CHECKOUT_REHASH_PENDING",
+  "created_date": "2026-12-18",
+  "authority": {
+    "baseline_snapshot": "ChallengeEngineV01_STATELESS_AI_WORK_20261218_221601_192_218cf029.zip",
+    "baseline_sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e",
+    "source_matrix_path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+    "source_matrix_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "source_matrix_status": "V5_ROW_IDENTITY_RECONCILIATION_CANDIDATE; exact per-asset paths and hashes retained as historical evidence"
+  },
+  "policy": {
+    "preserve_existing_c11c_family_music": true,
+    "no_d3_v5_for_loop": true,
+    "source_wav_mutation": false,
+    "decode_or_reencode_in_this_audit": false,
+    "A_B_pairs_expected_identical": true,
+    "active_checkout_byte_rehash_required": true
+  },
+  "rows": [
+    {
+      "row_id": "E6-L-01",
+      "selector": "radial_bloom",
+      "family_music_profile": "ORGANIC_BLOOM",
+      "music_seed": 500006,
+      "source_lineage": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "source_lineage_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "assets": [
+        {
+          "variant": "A",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/fractal_bloom/A/Q5_024454_45F195_FRACTAL_BLOOM_A_family_music.wav",
+          "bytes": 3880844,
+          "sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c"
+        },
+        {
+          "variant": "B",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/fractal_bloom/B/Q5_024454_45F195_FRACTAL_BLOOM_B_family_music.wav",
+          "bytes": 3880844,
+          "sha256": "6538086e848eff27ff019ac127d8f173e290a89451a0dba7de3f91264d6afc7c"
+        }
+      ],
+      "active_checkout_status": "PATH_AND_EXPECTED_HASH_BOUND_FROM_V5_CANDIDATE; LIVE_REHASH_PENDING"
+    },
+    {
+      "row_id": "E6-L-02",
+      "selector": "harmonic_membrane",
+      "family_music_profile": "CIRCUIT_PULSE",
+      "music_seed": 500001,
+      "source_lineage": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "source_lineage_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "assets": [
+        {
+          "variant": "A",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/geometric_waves/A/Q5_024454_45F195_GEOMETRIC_WAVES_A_family_music.wav",
+          "bytes": 4057244,
+          "sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee"
+        },
+        {
+          "variant": "B",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/geometric_waves/B/Q5_024454_45F195_GEOMETRIC_WAVES_B_family_music.wav",
+          "bytes": 4057244,
+          "sha256": "dfe29efc0a3d945d55fbb7e278252d211abfb6f56deaaec3a292258e8b17d5ee"
+        }
+      ],
+      "active_checkout_status": "PATH_AND_EXPECTED_HASH_BOUND_FROM_V5_CANDIDATE; LIVE_REHASH_PENDING"
+    },
+    {
+      "row_id": "E6-L-03",
+      "selector": "dipole_field",
+      "family_music_profile": "FLOWING_VECTOR",
+      "music_seed": 500021,
+      "source_lineage": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "source_lineage_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "assets": [
+        {
+          "variant": "A",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/invisible_forces/A/Q5_024454_45F195_INVISIBLE_FORCES_A_family_music.wav",
+          "bytes": 3880844,
+          "sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091"
+        },
+        {
+          "variant": "B",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/invisible_forces/B/Q5_024454_45F195_INVISIBLE_FORCES_B_family_music.wav",
+          "bytes": 3880844,
+          "sha256": "9bd6a27848182e5f36a10b5cec338819e1863976af689853c8b9509084d7c091"
+        }
+      ],
+      "active_checkout_status": "PATH_AND_EXPECTED_HASH_BOUND_FROM_V5_CANDIDATE; LIVE_REHASH_PENDING"
+    },
+    {
+      "row_id": "E6-L-04",
+      "selector": "swarm",
+      "family_music_profile": "ORGANIC_BLOOM",
+      "music_seed": 500016,
+      "source_lineage": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "source_lineage_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "assets": [
+        {
+          "variant": "A",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/living_particles/A/Q5_024454_45F195_LIVING_PARTICLES_A_family_music.wav",
+          "bytes": 3528044,
+          "sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666"
+        },
+        {
+          "variant": "B",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/living_particles/B/Q5_024454_45F195_LIVING_PARTICLES_B_family_music.wav",
+          "bytes": 3528044,
+          "sha256": "4aec0ee466a4f61447b4028b9a69f1600b782084fbd79d8319331f877bb6d666"
+        }
+      ],
+      "active_checkout_status": "PATH_AND_EXPECTED_HASH_BOUND_FROM_V5_CANDIDATE; LIVE_REHASH_PENDING"
+    },
+    {
+      "row_id": "E6-L-05",
+      "selector": "astrolabe",
+      "family_music_profile": "ORBITAL_RITUAL",
+      "music_seed": 500011,
+      "source_lineage": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "source_lineage_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "assets": [
+        {
+          "variant": "A",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/sacred_symmetry/A/Q5_024454_45F195_SACRED_SYMMETRY_A_family_music.wav",
+          "bytes": 4057244,
+          "sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360"
+        },
+        {
+          "variant": "B",
+          "path": "artifacts/tests/c11e/r1v_av_five_family_qualification/Q5_024454_45F195/audio/sacred_symmetry/B/Q5_024454_45F195_SACRED_SYMMETRY_B_family_music.wav",
+          "bytes": 4057244,
+          "sha256": "f22b31df53c984a2dd2046a9a4f0d425fc72025871c946d00a472ab59e89a360"
+        }
+      ],
+      "active_checkout_status": "PATH_AND_EXPECTED_HASH_BOUND_FROM_V5_CANDIDATE; LIVE_REHASH_PENDING"
+    },
+    {
+      "row_id": "E6-L-06",
+      "selector": "interference_plane",
+      "family_music_profile": "CIRCUIT_PULSE",
+      "music_seed": 500002,
+      "source_lineage": "C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "source_lineage_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "assets": [
+        {
+          "variant": "A",
+          "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/native_audio/geometric/A/L22_191801_27ABF3_R02_A_native_44100.wav",
+          "bytes": 4057244,
+          "sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874"
+        },
+        {
+          "variant": "B",
+          "path": "artifacts/tests/c11e/e4b_loop22_av/L22_191801_27ABF3/native_audio/geometric/B/L22_191801_27ABF3_R02_B_native_44100.wav",
+          "bytes": 4057244,
+          "sha256": "8f3c5276ad21cc6fb28f75cdab14fbc2877262b841348496a792eb900df6f874"
+        }
+      ],
+      "active_checkout_status": "PATH_AND_EXPECTED_HASH_BOUND_FROM_V5_CANDIDATE; LIVE_REHASH_PENDING"
+    }
+  ]
+}
