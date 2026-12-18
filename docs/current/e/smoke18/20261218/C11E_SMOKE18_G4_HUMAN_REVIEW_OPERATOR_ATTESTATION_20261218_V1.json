@@ -1,0 +1,49 @@
+{
+  "authority": "EXPLICIT_OPERATOR_STATEMENT_IN_CONVERSATION",
+  "evidence_boundary": {
+    "baseline_media_mode": "Representative",
+    "g4_receipt_original_E6_ACCEPTED_field_preserved": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+    "g4_receipt_rewritten": false,
+    "individual_image_files_rehashed_by_this_reconciliation": false,
+    "meaning": "This record documents the operator's explicit acceptance statement. It is not a cryptographic signature and does not claim that the 306 PNG files were independently re-opened during baseline reconciliation.",
+    "reviewed_png_payloads_embedded_in_baseline_snapshot": false
+  },
+  "execution_authority": {
+    "D3_invocation_authorized_by_this_record": false,
+    "G5_execution_authorized": false,
+    "audio_generation_authorized_by_this_record": false,
+    "dispatch_authority": "NONE",
+    "ffprobe_mux_encode_authorized_by_this_record": false,
+    "release_authority": "NONE"
+  },
+  "interpretation": {
+    "approval_to_continue": "EDITOR_LAYOUT_AND_FULL_MUSIC_PREPARATION",
+    "approval_to_execute_G5": false,
+    "review_pngs_attested": 306,
+    "scope": [
+      "CHALLENGE",
+      "VISUAL_LOOP",
+      "VISUAL_DRILL"
+    ],
+    "top_level_rows_attested": 18,
+    "visual_review": "OPERATOR_ATTESTED_COMPLETE_AND_ACCEPTED"
+  },
+  "operator_statement": "por fin un todo full verde pass, revision humana perfecta todo ok tienes aproved para seguir hacia smoke18 editor, layout y musica full",
+  "record_date": "2026-12-18",
+  "record_id": "SMOKE18_HUMAN_REVIEW_OPERATOR_ATTESTATION_20261218_V1",
+  "schema": "C11E-SMOKE18-OPERATOR-HUMAN-REVIEW-ATTESTATION-V1",
+  "schema_version": "1.0",
+  "technical_baseline": {
+    "challenge_capture_invocations": 18,
+    "challenge_capture_pngs": 234,
+    "challenge_sample_pairs": 117,
+    "drill_compositions": 4380,
+    "g4_manifest_id": "SMOKE18G4_20261218_CHVIS204_MANIFEST_ID_MATCH",
+    "g4_manifest_sha256": "8a23e544cc9098ec1e04e9ab61fb6eacbccc3675e6d65dcb07b0781617fb55a6",
+    "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+    "g4_receipt_sha256": "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74",
+    "loop_compositions": 3990,
+    "loop_plus_drill_compositions": 8370,
+    "total_review_pngs": 306
+  }
+}

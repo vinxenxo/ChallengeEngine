@@ -1,0 +1,145 @@
+{
+  "after_decisions": [
+    "Version this record as a new decision record; do not overwrite the source register.",
+    "Validate exact values, per-selector consistency and A/B/C determinism contracts.",
+    "Create a separate G5 prepare-only manifest with exact inputs, output allowlist, hashes, executable versions, argv, timeouts and stop-first-failure policy.",
+    "Run preflight only. No D3 invocation, audio creation, playback, FFmpeg mux/encode or FFprobe before a separately approved exact G5 one-shot."
+  ],
+  "engine_contract_path": "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+  "engine_contract_sha256": "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8",
+  "engine_path": "tools/c11d/d3/c11d_music_engine_v5.py",
+  "engine_sha256": "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1",
+  "immutable_test_matrix": {
+    "selectors": [
+      {
+        "gameplay_seed": 193847,
+        "music_seed_A": 840001,
+        "music_seed_B_REPEAT": 840001,
+        "music_seed_C_CHANGED_MUSIC_SEED": 840002,
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_001",
+        "source_duration_seconds": 9.0,
+        "source_frames": 540
+      },
+      {
+        "gameplay_seed": 987654,
+        "music_seed_A": 840001,
+        "music_seed_B_REPEAT": 840001,
+        "music_seed_C_CHANGED_MUSIC_SEED": 840002,
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_002",
+        "source_duration_seconds": 10.0,
+        "source_frames": 600
+      },
+      {
+        "gameplay_seed": 314159,
+        "music_seed_A": 840001,
+        "music_seed_B_REPEAT": 840001,
+        "music_seed_C_CHANGED_MUSIC_SEED": 840002,
+        "reuse_disposition": "REUSE_CONDITIONAL_ANCHOR_ONLY",
+        "selector": "CHALLENGE_004",
+        "source_duration_seconds": 15.0,
+        "source_frames": 900
+      },
+      {
+        "gameplay_seed": 998877,
+        "music_seed_A": 840001,
+        "music_seed_B_REPEAT": 840001,
+        "music_seed_C_CHANGED_MUSIC_SEED": 840002,
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_005",
+        "source_duration_seconds": 7.0,
+        "source_frames": 420
+      },
+      {
+        "gameplay_seed": 884422,
+        "music_seed_A": 840001,
+        "music_seed_B_REPEAT": 840001,
+        "music_seed_C_CHANGED_MUSIC_SEED": 840002,
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_006",
+        "source_duration_seconds": 9.0,
+        "source_frames": 540
+      },
+      {
+        "gameplay_seed": 7770001,
+        "music_seed_A": 840001,
+        "music_seed_B_REPEAT": 840001,
+        "music_seed_C_CHANGED_MUSIC_SEED": 840002,
+        "reuse_disposition": "FRESH_REQUIRED",
+        "selector": "CHALLENGE_007",
+        "source_duration_seconds": 10.0,
+        "source_frames": 600
+      }
+    ],
+    "source_fps": 60,
+    "triplet_invariants": {
+      "different_music_seed_for_C": true,
+      "no_gameplay_rng_consumption_or_seed_mutation": true,
+      "same_gameplay_seed_for_A_B_C": true,
+      "same_music_seed_for_A_and_B_REPEAT": true,
+      "tempo_and_duration_same_within_selector_triplet": true
+    }
+  },
+  "operator_decisions_required": {
+    "duration": {
+      "allowed_shape": [
+        "MATCH_SOURCE_DURATION",
+        "EXPLICIT_SECONDS_PER_SELECTOR",
+        "OTHER_EXPLICIT_RULE"
+      ],
+      "custom_rule_description": null,
+      "decision": null,
+      "duration_policy": null,
+      "music_duration_seconds_by_selector": {
+        "CHALLENGE_001": null,
+        "CHALLENGE_002": null,
+        "CHALLENGE_004": null,
+        "CHALLENGE_005": null,
+        "CHALLENGE_006": null,
+        "CHALLENGE_007": null
+      },
+      "source_duration_is_not_music_duration_unless_operator_explicitly_selects_match": true
+    },
+    "runtime_authority": {
+      "D3_TEST_ONLY_ONE_SHOT_APPROVAL": false,
+      "approval_must_bind_exact_final_G5_manifest_sha256": true
+    },
+    "tempo": {
+      "allowed_shape": [
+        "ONE_GLOBAL_TEMPO_BPM",
+        "EXPLICIT_PER_SELECTOR_TEMPO_BPM"
+      ],
+      "applies_to_triplet": "A_B_REPEAT_AND_C_CHANGED_MUSIC_SEED_MUST_USE_THE_SAME_TEMPO_FOR_A_GIVEN_SELECTOR",
+      "decision": null,
+      "tempo_bpm_by_selector": {
+        "CHALLENGE_001": null,
+        "CHALLENGE_002": null,
+        "CHALLENGE_004": null,
+        "CHALLENGE_005": null,
+        "CHALLENGE_006": null,
+        "CHALLENGE_007": null
+      },
+      "tempo_bpm_global": null
+    },
+    "variation_index": {
+      "operator_decision": null,
+      "proposal": 0,
+      "source": "C11E_E6_CHALLENGE_SIX_SELECTOR_PROPOSAL_20261117_V1.json"
+    }
+  },
+  "prohibited_shortcuts": [
+    "Do not infer BPM from challenge_8bit_v1.",
+    "Do not treat the D3 CLI default of 104 BPM as approval.",
+    "Do not treat the D3 CLI default duration of 4 seconds as approval.",
+    "Do not copy the historical CH004 104 BPM / fixture duration as a family-wide default.",
+    "Do not equate source duration to music duration unless the operator chooses MATCH_SOURCE_DURATION.",
+    "Do not alter gameplay seeds, canonical challenge files, timeline, RNG, C11-C WAV files or the protected anchors."
+  ],
+  "record_id": "SMOKE18_MUSIC_PARAMETER_DECISIONS_OPERATOR_V1",
+  "schema": "C11E-SMOKE18-MUSIC-OPERATOR-DECISION-RECORD-V1",
+  "schema_version": "1.0",
+  "source_register_path": "definitions/c11e/test_only/c11e_visual_editorial_pixel_seam_v1_8_0/C11E_E6_CHALLENGE_MUSIC_PARAMETER_DECISION_REGISTER_V1.json",
+  "source_register_sha256": "2840ec5c342d2ddd479d673e21f9c3ed201667c29d1a109cabc344a427ee374f",
+  "status": "PENDING_OPERATOR_DECISION"
+}
