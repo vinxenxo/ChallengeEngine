@@ -1,0 +1,283 @@
+{
+  "challenge_capture_source": {
+    "invocations": 18,
+    "png_images": 234,
+    "sample_pairs": 117,
+    "source_challenge_root": "artifacts/tests/c11e/chvis197_runtime",
+    "source_failure": "'memoryview' object has no attribute 'setsize'",
+    "source_global_root": "artifacts/tests/c11e/e6_g4_smoke18_visual_v12",
+    "source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+    "source_one_shot_status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY",
+    "source_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756"
+  },
+  "challenge_invocations_completed": 18,
+  "challenge_invocations_relaunched": 0,
+  "challenge_row_receipts": [
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-01/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-01",
+      "sha256": "badb59bf7856f94a956e11ad1679573056dc1cc2cebfcde6c0de2816113caf4e",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-02/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-02",
+      "sha256": "6ec8055e50515825dd090d4ef11d8f7d7befd3ef4a517ae8a9c5b61ac8fb8e4f",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-04/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-04",
+      "sha256": "bf3e53b730c7682878a687844f51b6b8b20d709a2c2c335c46135c28624dbf63",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-05/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-05",
+      "sha256": "b53bfd2e935b44d4618422f716fc3b17bc86bd49562411b0c51f3a550e318e59",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-06/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-06",
+      "sha256": "1b65fb9112d6ad76548ea31c2bb6b06f3115e0b46d3e3944acefd3e53cf4e523",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-07/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-CH-07",
+      "sha256": "d44548ff63892102f2bbee1b57eb460f63277ce798a1baad83afa53e52709a05",
+      "status": "PASS_G4_CHALLENGE_PIXEL_CAPTURE_PENDING_HUMAN_VISUAL_REVIEW"
+    }
+  ],
+  "completed_stages": [
+    "CHALLENGE_18_ROWS_234_PNG_REUSED_FROM_CHVIS200",
+    "LOOP_6_ROWS_3990_FRAMES_REUSED_FROM_CHVIS200",
+    "DRILL_6_ROWS_4380_FRAMES"
+  ],
+  "drill_row_receipts": [
+    {
+      "decoder_argv": [
+        "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T2-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T2_constant_S100\\VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-sn",
+        "-dn",
+        "-fps_mode",
+        "passthrough",
+        "-pix_fmt",
+        "rgb24",
+        "-f",
+        "rawvideo",
+        "pipe:1"
+      ],
+      "decoder_stderr_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/PROCESS_LOGS/DRILL/E6-DR-01_ffmpeg_stderr.log",
+      "elapsed_seconds": 119.041,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-DR-01",
+      "sha256": "c72331ca473b4df7a0c692609d39501ab1352468f14b5f40e8b95a993f99f66e",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "decoder_argv": [
+        "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PRS-T1-b3abbe94\\native_source\\pursuit\\VisualDrill_pursuit_seed_12345_T1_constant_S075\\VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-sn",
+        "-dn",
+        "-fps_mode",
+        "passthrough",
+        "-pix_fmt",
+        "rgb24",
+        "-f",
+        "rawvideo",
+        "pipe:1"
+      ],
+      "decoder_stderr_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/PROCESS_LOGS/DRILL/E6-DR-02_ffmpeg_stderr.log",
+      "elapsed_seconds": 99.263,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-02/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-DR-02",
+      "sha256": "c75af35d4b2681adcfe952d14af58c82b3001979b71a3ad53ee5c6287fc22585",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "decoder_argv": [
+        "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-SAC-T1-57fdf44b\\native_source\\saccade\\VisualDrill_saccade_seed_12345_T1_constant_S075\\VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-sn",
+        "-dn",
+        "-fps_mode",
+        "passthrough",
+        "-pix_fmt",
+        "rgb24",
+        "-f",
+        "rawvideo",
+        "pipe:1"
+      ],
+      "decoder_stderr_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/PROCESS_LOGS/DRILL/E6-DR-03_ffmpeg_stderr.log",
+      "elapsed_seconds": 100.405,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-03/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-DR-03",
+      "sha256": "2c217f0949b3e6f523f5ce10dc511ef06af7b5184b9c1c620c5b103b8efedf9b",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "decoder_argv": [
+        "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T1-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075\\VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-sn",
+        "-dn",
+        "-fps_mode",
+        "passthrough",
+        "-pix_fmt",
+        "rgb24",
+        "-f",
+        "rawvideo",
+        "pipe:1"
+      ],
+      "decoder_stderr_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/PROCESS_LOGS/DRILL/E6-DR-04_ffmpeg_stderr.log",
+      "elapsed_seconds": 116.546,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-04/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-DR-04",
+      "sha256": "affe10d85b8e23ab4a83db7c14d24dfc3bc9a3ec916f2f53f4ba111f0172ddce",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "decoder_argv": [
+        "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-TRK-T5-6239dd21\\native_source\\tracking\\VisualDrill_tracking_seed_12345_T5_constant_S150\\VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-sn",
+        "-dn",
+        "-fps_mode",
+        "passthrough",
+        "-pix_fmt",
+        "rgb24",
+        "-f",
+        "rawvideo",
+        "pipe:1"
+      ],
+      "decoder_stderr_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/PROCESS_LOGS/DRILL/E6-DR-05_ffmpeg_stderr.log",
+      "elapsed_seconds": 137.363,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-05/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-DR-05",
+      "sha256": "bc71f781a18e47321055ba4f0a4d5f0699f33fdf528bfb6ad6215433410b282b",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "decoder_argv": [
+        "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-nostdin",
+        "-i",
+        "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\production\\c11e\\E4C-PSC-T5-b342a227\\native_source\\peripheral_scan\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150\\VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "-map",
+        "0:v:0",
+        "-an",
+        "-sn",
+        "-dn",
+        "-fps_mode",
+        "passthrough",
+        "-pix_fmt",
+        "rgb24",
+        "-f",
+        "rawvideo",
+        "pipe:1"
+      ],
+      "decoder_stderr_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/PROCESS_LOGS/DRILL/E6-DR-06_ffmpeg_stderr.log",
+      "elapsed_seconds": 146.135,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-06/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-DR-06",
+      "sha256": "d1be82e7e9e3e852b40ec3b0a219d54bac104089509005a49d8619e94298f69b",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    }
+  ],
+  "first_failure": null,
+  "global_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+  "global_receipt_sha256": "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74",
+  "last_updated_utc": "2026-12-18T21:27:13Z",
+  "loop_row_receipts": [
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-01",
+      "sha256": "49551bc656497a40b24e6ddd6ecfcd62f08c7d801c0b487ea9c15ca209b3e887",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-02",
+      "sha256": "15effd87c4fa5a2e4f3492e95d6038d65acab8390aef5bd864cf207dc1238d68",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-03",
+      "sha256": "36860dd9fdb234ae7c07d132460ed76080043bd8dc34a757add19d1c8e9482e8",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-04",
+      "sha256": "9acc2cf584870acaa2c5daea16041f42cd9f3174281dab229ecc9af352dc2d9d",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-05",
+      "sha256": "252f29ba2f5abc62baca17137e3699a32d8b074b19e86e0a59c65a0aa347c828",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    },
+    {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+      "scenario_id": "E6-L-06",
+      "sha256": "0e320b01bd399de6a464e5885a4e946835b45e41af57ae7f3a8ecef7cb3a7268",
+      "status": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW"
+    }
+  ],
+  "manifest_sha256": "8a23e544cc9098ec1e04e9ab61fb6eacbccc3675e6d65dcb07b0781617fb55a6",
+  "predecessor_manifest_sha256": "9f101df8d9127cc09c94f1fcd68d22522a8dccccfefb25ab7f7119df922938c2",
+  "predecessor_run_id": "CH200_6F3C1A9D82B74E20A6D4F58C1B90E7A3",
+  "same_run_retry": "PROHIBITED",
+  "schema": "C11E-SMOKE18-G4-RUN-STATE-V1",
+  "started_utc": "2026-12-18T21:15:12Z",
+  "status": "PASS_G4_VISUAL_EXECUTION_PENDING_HUMAN_REVIEW"
+}

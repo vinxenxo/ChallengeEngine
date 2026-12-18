@@ -1,0 +1,27 @@
+{
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261218-CHVIS204",
+  "automatic_retries": false,
+  "challenge_processes_relaunched": 0,
+  "execution_order": [
+    "CHALLENGE",
+    "LOOP",
+    "DRILL"
+  ],
+  "failure_policy": "STOP_FIRST_FAILURE",
+  "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19_control/G4_EXECUTION_MANIFEST_FINAL_V1.json",
+  "final_g4_manifest_sha256": "8a23e544cc9098ec1e04e9ab61fb6eacbccc3675e6d65dcb07b0781617fb55a6",
+  "max_concurrency": 1,
+  "one_shot": true,
+  "operator_approval_received_date": "2026-12-18",
+  "operator_approval_source": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION_SAME_SCOPE_CONTINUATION",
+  "operator_approval_statement": "tienes approved para continuar con el nuevo sucesor",
+  "p14_source_receipt_path": "artifacts/tests/c11e/chvis204_resume/CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+  "p14_source_receipt_sha256": "2e3a073878af1eb00f11b939fd602b0b7aa0321f6b47946e0e92447084317ae0",
+  "predecessor_run_id": "CH200_6F3C1A9D82B74E20A6D4F58C1B90E7A3",
+  "schema": "C11E-SMOKE18-G4-FINAL-MANIFEST-BINDING-V1",
+  "schema_version": "1.0",
+  "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+  "scope_sha256": "604e29b27305b20652d65c6567a09b76c3afc632f3d773f073c531152ee9a801",
+  "source_challenge_capture_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+  "status": "APPROVED_ONE_SHOT_MANIFEST_BOUND"
+}

@@ -1,0 +1,137 @@
+{
+  "compositor_source_pins": {
+    "d910_consumer_contract_path": "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+    "d910_consumer_contract_sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+    "d_only_qimage_compositor_v3_path": "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+    "d_only_qimage_compositor_v3_sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae",
+    "d_only_semantic_recrosswalk_path": "artifacts/tests/c11e/e6_smoke18_donly_input_v3/SMOKE18DONLYV3_20261215T204500Z_4A92C0F1/D_ONLY_REQUEST_HASH_RECROSSWALK_V1.json",
+    "d_only_semantic_recrosswalk_sha256": "c2c1ee24e9e37724427ce3ea5c59e4c41fc8d0034eb889e4ba18f0c5e5326659",
+    "e4c_consumer_source_path": "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+    "e4c_consumer_source_sha256": "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8",
+    "matrix_v5_path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+    "matrix_v5_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "output_contract_v2_path": "docs/current/e/smoke18/20261210/C11E_SMOKE18_LOOP_DRILL_OUTPUT_CONTRACT_V2_20261212.json",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "p08_style_approval_path": "docs/current/e/smoke18/20261214/C11E_SMOKE18_P08_LOOP_TEXT_STYLE_APPROVAL_V1.json",
+    "p08_style_approval_sha256": "3591af634204a05e463a3e78863814022823e75e716fc26202cd107aa6b82f52",
+    "p13_register_path": "artifacts/tests/c11e/chvis197_p13/CH197_3E3B3CBA69FB4334BF0CE03C342DD756/P13_APPROVAL_REGISTER_V1.json",
+    "p13_register_sha256": "774c49e52d45a271d2a561952644b848dd0bcd6ef0a7dbd30e75285677caa22a",
+    "p14_receipt_path": "artifacts/tests/c11e/chvis204_resume/CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+    "p14_receipt_sha256": "2e3a073878af1eb00f11b939fd602b0b7aa0321f6b47946e0e92447084317ae0",
+    "policy_v6_path": "docs/current/e/smoke18/20261210/C11E_D4_8_SMOKE18_VISUAL_SUCCESSOR_POLICY_DRAFT_V6_20261212.json",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d",
+    "protected_c11c_freeze_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "protected_d48_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+  },
+  "d_only_request_sha256": "3c6d28e43da99d8630b29d31a6c7ecd00eecb388d10e16a10a162bf46e6edb08",
+  "error_count": 0,
+  "expected_frame_count": 810,
+  "family": "visual_drill",
+  "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/FRAME_HASHES_V1.jsonl",
+  "frame_hashes_sha256": "de78b4d50b2e6835a83bae1b23d54a96f65a9612e5336a263cc65c95765ac98c",
+  "matrix_file_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+  "matrix_root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+  "preservation_checks": {
+    "audio_decoded": false,
+    "audio_stream_mapped": false,
+    "end_cta_full_frame_passthrough": true,
+    "game_body_identical": true,
+    "mux": false,
+    "native_game_frame_preserved": true,
+    "pre_roll_reserved_title_mask_only": true,
+    "source_mp4_unchanged_pre_post": true,
+    "subtitle_data_mapped": false,
+    "video_file_written": false
+  },
+  "processed_frame_count": 810,
+  "review_samples": [
+    {
+      "bytes": 130105,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000000.png",
+      "sha256": "690f01ec016386fe4607eab548e3e0c20fd1d30c813ed42cb9e12e64ec103b5e",
+      "width": 720
+    },
+    {
+      "bytes": 131820,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000044.png",
+      "sha256": "820a378d65f90e5a925994a205346d3586c74a5c601620934e8cd81bdfac0b48",
+      "width": 720
+    },
+    {
+      "bytes": 129959,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000089.png",
+      "sha256": "b2082822ecda4bd9602c0ff47eb42defbf947ab8d4642ca54f2f6f59ffdd373c",
+      "width": 720
+    },
+    {
+      "bytes": 217478,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000090.png",
+      "sha256": "9bf9e64a8e0be835827a734c5ee55298bb88915353c72a27aee4f9be519a3ab3",
+      "width": 720
+    },
+    {
+      "bytes": 262962,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000404.png",
+      "sha256": "77e7dd18191c7a62d9f36b4b2663cdd6000f62e800eea9ba1d83f8d2ce3cb0ab",
+      "width": 720
+    },
+    {
+      "bytes": 297974,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000719.png",
+      "sha256": "69f85c214d4c75c35b3126a4289a86a0cdc6eb7c71ea5f6ed2ca576d63bdef93",
+      "width": 720
+    },
+    {
+      "bytes": 189949,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000720.png",
+      "sha256": "3b1a25a6a48eb88173e07954ea076a84fc1618c62a1ec0539fe941b621dc3bf1",
+      "width": 720
+    },
+    {
+      "bytes": 273784,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000764.png",
+      "sha256": "bf407e7e53e4da53442f9039bf6b5e0d2961c7f04d4dd28b27410d93f7707f45",
+      "width": 720
+    },
+    {
+      "bytes": 277143,
+      "height": 1280,
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/REVIEW_SAMPLES/FRAME_000809.png",
+      "sha256": "5bbf4f730fd292c839f4a7b6e8849d454eaa5f2b4d49da39194e9cc889497493",
+      "width": 720
+    }
+  ],
+  "row_disposition": "PASS_G4_COMPOSITION_PENDING_HUMAN_VISUAL_REVIEW",
+  "row_identity_sha256": "7084a18676f3f4e727783fd3b0ed7f40fb4449772bf0e11412cd081efc02049c",
+  "sample_count": 9,
+  "scenario_id": "E6-DR-01",
+  "schema": "C11E-SMOKE18-G4-ROW-RECEIPT-V1",
+  "source_identity": {
+    "decoder": "FFMPEG_VIDEO_ONLY_RGB24_STDOUT_PIPE",
+    "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+    "native_mp4_bytes": 1186767,
+    "native_mp4_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+    "native_mp4_sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311"
+  },
+  "timebase": {
+    "fps": 30,
+    "frame_interval": "ZERO_BASED_CONTIGUOUS",
+    "phase_frames": {
+      "END_CTA": 90,
+      "GAME": 630,
+      "PRE_ROLL": 90
+    },
+    "pts": null,
+    "total_frames": 810
+  },
+  "visual_review_clearance": "PENDING_OPERATOR_VISUAL_REVIEW_OCCLUSION"
+}

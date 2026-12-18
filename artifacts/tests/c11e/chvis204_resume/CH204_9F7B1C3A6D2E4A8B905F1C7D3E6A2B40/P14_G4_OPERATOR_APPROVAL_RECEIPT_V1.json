@@ -1,0 +1,150 @@
+{
+  "activation_boundary": {
+    "challenge_captures_reused": 18,
+    "challenge_processes_relaunched": 0,
+    "ffmpeg_invoked": false,
+    "godot_invocations_relaunched": 0,
+    "godot_invocations_reused": 18,
+    "godot_invoked": false,
+    "media_created": false,
+    "one_shot_execution_active": false,
+    "p14_approval_received": true,
+    "prior_resume_failure": "source frame must normalize to 720x1280 RGB888",
+    "prior_resume_run_id": "CH200_6F3C1A9D82B74E20A6D4F58C1B90E7A3",
+    "prior_resume_status": "FAILED_STOP_FIRST_FAILURE_NO_RETRY",
+    "qimage_compositor_compatibility": "FIVE_SETSIZE_CALLS_GUARDED; SIX_DRILL_REGION_COMPARE_CALLS_ADAPTED_IN_MEMORY (PRE_ROLL=4, GAME=2); D_ONLY_V3_SOURCE_SHA256_PINNED_AND_UNMODIFIED",
+    "qimage_invoked": false,
+    "reason": "CHVIS200 reused CHVIS197 Challenge captures and completed all six Loop rows (3990 frames, 18 review PNG), then stopped on first Drill frame. CHVIS202 fixed the six crop-region AST comparisons; its ValidateOnly, two Apply passes, and 11 tests passed, but preflight found Challenge receipt paths needed checkout-relative support. CHVIS203 corrected relative/absolute receipt path validation; its ValidateOnly, two Apply passes and 16 tests passed. Its preflight then stopped at G4_MANIFEST_ID_OR_SCOPE_INVALID before one-shot marker creation because manifest_id did not match the runner identity constant. CHVIS204 separates execution RUN_ID from MANIFEST_ID, binds the final manifest to the exact runner identity, retains safe path containment, six AST comparison adaptations and five setsize guards, and uses a fresh v19 output root. It reuses CHVIS200 Challenge and Loop evidence read-only and executes only six Drill rows (4380 frames/54 review PNG).",
+    "runtime_authorization_files_created": false,
+    "source_capture_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756"
+  },
+  "allowed_visual_operations": {
+    "challenge_captures_reused_from_chvis200": 18,
+    "challenge_row_receipt_hashing_from_existing_pngs": true,
+    "completed_challenge_invocations_imported_read_only": 18,
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decode": true,
+    "drill_ffmpeg_video_only_rgb24_stdout_pipe_decodes": 6,
+    "loop_compositions_reused_from_chvis200": 3990,
+    "new_godot_windowed_challenge_invocations": 0,
+    "proposal_only_not_yet_authorized": false,
+    "qimage_drill_frame_compositions": 4380,
+    "qimage_loop_and_drill_composition": true,
+    "qimage_loop_frame_compositions": 3990,
+    "review_pngs": 306
+  },
+  "approval_id": "P14-SMOKE18-G4-ONE-SHOT-20261218-CHVIS204",
+  "governance": {
+    "G4": "P14_APPROVED_CHVIS204_SAME_SCOPE_DRILL_ONLY_CONTINUATION_RUNTIME_HELD",
+    "e6_accepted": "0/18_PENDING_HUMAN_VISUAL_REVIEW",
+    "g4": "P14_APPROVED_CHVIS204_SAME_SCOPE_DRILL_ONLY_CONTINUATION_RUNTIME_HELD",
+    "g5": "NOT_AUTHORIZED",
+    "release_authority": "NONE"
+  },
+  "manifest_binding": {
+    "binding_state": "FINAL_MANIFEST_HASH_AND_SOURCE_RECEIPT_HASH_ARE_BOUND_IN_SEPARATE_ACTIVATION_FILE",
+    "final_g4_manifest_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19_control/G4_EXECUTION_MANIFEST_FINAL_V1.json",
+    "p14_final_binding_path": "artifacts/tests/c11e/chvis204_resume/CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40/P14_FINAL_MANIFEST_BINDING_V1.json"
+  },
+  "music_and_editorial_preservation": {
+    "colorimetry": "UNDECLARED_NO_TRANSFORM",
+    "drill_existing_music_a_b_c_identity_preserved": true,
+    "existing_wav_files_byte_identity_must_be_preserved": true,
+    "loop_capture_route": "LSEQ_DIRECT_CAPTURE_ONLY",
+    "loop_editorial_mapping": "P08_APPROVED_EXACT_RECORD_HASH_3591AF634204A05E463A3E78863814022823E75E716FC26202CD107AA6B82F52",
+    "loop_existing_music_a_b_identity_preserved": true,
+    "loop_interpolation": "QImage_SmoothTransformation",
+    "output_contract_v2_sha256": "cda5d5b71e3605eac991333bc71a2be0914b6f3a1b624704adb9fe22f33cbc5a",
+    "policy_v6_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d"
+  },
+  "operator_approval": {
+    "authority": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+    "challenge_processes_relaunched": 0,
+    "no_reapproval_required_for_identical_scope_after_final_manifest_binding": true,
+    "one_shot_g4_approval_received": true,
+    "prior_chvis192_one_shot_approval_inherited": false,
+    "prior_chvis193_one_shot_approval_inherited": false,
+    "prior_chvis197_challenge_capture_reused": true,
+    "received_date": "2026-12-18",
+    "scope_confirmation": "Same exact Smoke18 G4 visual-only aggregate scope previously explicitly approved (scope SHA-256 604e29b27305b20652d65c6567a09b76c3afc632f3d773f073c531152ee9a801): reuse completed CHVIS200 Challenge evidence (18 invocations, 117 pairs, 234 PNG, 6 row receipts) and Loop evidence (3990 frames, 6 row receipts, 18 review PNG) read-only; do not rerun or rewrite them; execute only six Drill rows (4380 visual compositions, 54 review PNG). Concurrency 1, STOP_FIRST_FAILURE, no automatic retries, no audio/G5/mux/encode/FFprobe/dispatch/release. This is the same-scope continuation within the prior P14 no-reapproval-after-final-manifest-binding boundary.",
+    "scope_confirmed": true,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "scope_sha256": "604e29b27305b20652d65c6567a09b76c3afc632f3d773f073c531152ee9a801",
+    "statement": "tienes approved para continuar con el nuevo sucesor",
+    "timestamp_precision": "DATE_ONLY_NOT_INFERRED"
+  },
+  "prohibited_operations": {
+    "audio_decode": true,
+    "audio_generation": true,
+    "audio_playback": true,
+    "batch_id": true,
+    "d3_audio": true,
+    "dispatch": true,
+    "ffprobe": true,
+    "g5": true,
+    "mux": true,
+    "release": true,
+    "video_encode": true,
+    "video_encoding": true,
+    "wav_mutation": true
+  },
+  "run_binding": {
+    "controller_sha256": "ec1f5a437e745cfa92b2a05febb1eb7f87c48f84c6cc7086e71cb63e43dd4c4b",
+    "donly_compositor_v3_sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae",
+    "p13_register_sha256": "02100826157540cfa3d0ffbf7ec1564f2fd02e382628e9e2b88c5538f8bd2519",
+    "plan_binding_sha256": "ba7e1d77c8ff1e09c0e171a0fac498eedd42b7b7ef94ebcb6c217e7cba9fd490",
+    "plan_sha256": "caf1561c3b88ae116c2e839de6b7d20a1227b1dc816ea4432033df297884ee4e",
+    "predecessor_manifest_sha256": "9f101df8d9127cc09c94f1fcd68d22522a8dccccfefb25ab7f7119df922938c2",
+    "predecessor_run_id": "CH200_6F3C1A9D82B74E20A6D4F58C1B90E7A3",
+    "qimage_guarded_setsize_calls": 5,
+    "qimage_region_compare_calls": 6,
+    "qimage_region_compare_groups": [
+      {
+        "calls": 4,
+        "phase": "PRE_ROLL"
+      },
+      {
+        "calls": 2,
+        "phase": "GAME"
+      }
+    ],
+    "run_id": "CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40",
+    "runner_path": "tools/c11d/e6/c11e_smoke18_g4_resume_runner_chvis204_v1.py",
+    "runner_sha256": "bfa38a9a1586ebfd17c6b4b294fc820b4f4265042de429a7664808c49beb22fe",
+    "scene_sha256": "dfc6cda191b3a5cc637dbbc5d19e67d09c1ca3ec139110a6cb97735e456b74a8",
+    "source_challenge_run_id": "CH197_3E3B3CBA69FB4334BF0CE03C342DD756",
+    "source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48"
+  },
+  "schema": "C11E-SMOKE18-G4-ONE-SHOT-OPERATOR-APPROVAL-RECEIPT-V2",
+  "schema_version": "2.0",
+  "scope": {
+    "automatic_retries": false,
+    "challenge_expected_native_composed_sample_pairs": 117,
+    "challenge_expected_pngs": 234,
+    "challenge_expected_processes": 18,
+    "challenge_nested_invocations": 18,
+    "challenge_timeout_operator_approved": true,
+    "challenge_timeout_seconds_per_process": 180,
+    "drill_expected_frame_compositions": 4380,
+    "drill_expected_review_pngs": 54,
+    "execution_order": [
+      "CHALLENGE",
+      "LOOP",
+      "DRILL"
+    ],
+    "failure_policy": "STOP_FIRST_FAILURE",
+    "families": {
+      "challenge": 6,
+      "visual_drill": 6,
+      "visual_loop": 6
+    },
+    "loop_expected_frame_compositions": 3990,
+    "loop_expected_review_pngs": 18,
+    "max_concurrency": 1,
+    "row_receipts": 18,
+    "scope_id": "SMOKE18_G4_VISUAL_ONLY",
+    "top_level_rows": 18,
+    "total_pixel_compositions": 8370,
+    "total_review_pngs": 306
+  },
+  "status": "APPROVED_ONE_SHOT_FINAL_MANIFEST_BOUND_RUNTIME_HELD"
+}
