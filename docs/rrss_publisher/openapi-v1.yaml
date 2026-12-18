@@ -1,0 +1,98 @@
+openapi: 3.1.0
+info:
+  title: RRSS Publisher API
+  version: 1.0.0
+  description: Independent video ingest, review and social publishing control plane. Ingest does not publish.
+servers:
+  - url: http://127.0.0.1:8787
+paths:
+  /health/live:
+    get:
+      summary: Liveness
+      responses:
+        '200': {description: Process is alive}
+  /health/ready:
+    get:
+      summary: Readiness
+      responses:
+        '200': {description: Dependencies are ready}
+        '503': {description: Dependency/configuration unavailable}
+  /api/v1/ingest/events:
+    post:
+      summary: Ingest a VideoReady event
+      description: Requires authenticated producer; 202 means persisted only, never published.
+      security: [{IngestHmac: []}]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: './schemas/video-ready-1.0.schema.json'}
+      responses:
+        '202': {description: Accepted and durably recorded}
+        '200': {description: Idempotent duplicate}
+        '400': {description: Invalid schema}
+        '401': {description: Authentication failed}
+        '409': {description: Event identity conflict}
+        '422': {description: Rights, release or media gate blocked}
+  /api/v1/assets/{asset_id}/preflight:
+    post:
+      summary: Read-only preflight of imported asset
+      security: [{BearerAuth: []}]
+      parameters:
+        - in: path
+          name: asset_id
+          required: true
+          schema: {type: string}
+      responses:
+        '200': {description: Preflight report}
+  /api/v1/publications/preview:
+    post:
+      summary: Preview content for configured accounts; no side effects
+      security: [{BearerAuth: []}]
+      responses:
+        '200': {description: Preview and capability report}
+  /api/v1/publications:
+    post:
+      summary: Create draft publication objects (not live posts)
+      security: [{BearerAuth: []}]
+      parameters:
+        - in: header
+          name: Idempotency-Key
+          required: true
+          schema: {type: string, minLength: 16}
+      responses:
+        '201': {description: Draft publications created}
+        '409': {description: Idempotency conflict}
+  /api/v1/publications/{publication_id}/approve:
+    post:
+      summary: Approve exact asset/account/copy/privacy revision
+      security: [{BearerAuth: []}]
+      parameters:
+        - in: path
+          name: publication_id
+          required: true
+          schema: {type: string, format: uuid}
+      responses:
+        '200': {description: Approval recorded}
+        '409': {description: Content changed since preview}
+        '422': {description: Policy or rights gate blocked}
+  /api/v1/publications/{publication_id}:
+    get:
+      summary: Get normalized publication status
+      security: [{BearerAuth: []}]
+      parameters:
+        - in: path
+          name: publication_id
+          required: true
+          schema: {type: string, format: uuid}
+      responses:
+        '200': {description: Publication state and provider IDs}
+components:
+  securitySchemes:
+    IngestHmac:
+      type: apiKey
+      in: header
+      name: X-CE-Signature
+    BearerAuth:
+      type: http
+      scheme: bearer

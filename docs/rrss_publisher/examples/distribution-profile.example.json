@@ -1,0 +1,36 @@
+{
+  "profile_id": "default_vertical_v1",
+  "version": 1,
+  "enabled": false,
+  "targets": [
+    {
+      "platform": "youtube",
+      "account_ref": "operator-configured-channel",
+      "privacy": "private",
+      "requires_approval": true,
+      "copy_variant": "youtube_default"
+    },
+    {
+      "platform": "instagram",
+      "account_ref": "operator-configured-professional-account",
+      "privacy": "PUBLIC_TO_FOLLOWERS_PER_ACCOUNT_POLICY",
+      "requires_approval": true,
+      "copy_variant": "instagram_reel_default"
+    },
+    {
+      "platform": "facebook",
+      "account_ref": "operator-configured-page",
+      "privacy": "PAGE_DEFAULT_EXPLICITLY_CONFIRMED",
+      "requires_approval": true,
+      "copy_variant": "facebook_reel_default"
+    },
+    {
+      "platform": "tiktok_manual",
+      "account_ref": "manual_operator_export",
+      "privacy": "MANUAL_IN_APP_SELECTION",
+      "requires_approval": true,
+      "copy_variant": "tiktok_manual_default"
+    }
+  ],
+  "notes": "Illustrative configuration only; placeholders are not valid account identifiers. The profile is disabled and does not authorize publishing."
+}

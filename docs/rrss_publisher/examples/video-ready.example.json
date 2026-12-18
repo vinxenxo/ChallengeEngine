@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "event_id": "8da0f8ab-19f2-4c80-a5bb-4a2bb35d360a",
+  "source_system": "challenge_engine_delivery_export",
+  "asset_id": "ce-drill-saccade-12345",
+  "asset_revision": 1,
+  "created_at": "2026-12-18T12:00:00Z",
+  "release_eligibility": {
+    "status": "APPROVED_FOR_DISTRIBUTION",
+    "release_receipt_id": "EXAMPLE-RELEASE-RECEIPT-001",
+    "release_receipt_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "media": {
+    "filename": "saccade-final.mp4",
+    "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "size_bytes": 12345678,
+    "mime_type": "video/mp4",
+    "duration_seconds": 23,
+    "width": 720,
+    "height": 1280,
+    "frame_rate": "30/1",
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "copy": {
+    "language": "es-ES",
+    "title": "Visual Drill — Saccade",
+    "description": "Ejercicio visual procedural.",
+    "hashtags": [
+      "#VisualDrill",
+      "#Saccade"
+    ],
+    "alt_text": null,
+    "call_to_action": null
+  },
+  "rights": {
+    "video": "CLEARED",
+    "audio": "CLEARED",
+    "territories": [
+      "ES"
+    ],
+    "valid_until": null,
+    "evidence_ref": "rights-register://EXAMPLE-001"
+  },
+  "disclosures": {
+    "ai_generated": true,
+    "paid_partnership": false,
+    "branded_content": false,
+    "platform_labels": {
+      "tiktok_ai_generated": true
+    }
+  },
+  "provenance": {
+    "generator_name": "ChallengeEngine",
+    "generator_version": "NOT_A_PIN",
+    "source_manifest_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "render_profile_id": "EXAMPLE_RELEASE_PROFILE",
+    "notes": "Fictional contract example; do not publish."
+  }
+}
