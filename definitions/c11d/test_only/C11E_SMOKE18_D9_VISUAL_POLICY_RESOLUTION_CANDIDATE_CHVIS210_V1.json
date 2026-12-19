@@ -1,0 +1,429 @@
+{
+  "schema": "C11E-SMOKE18-D9-VISUAL-POLICY-RESOLUTION-CANDIDATE-V1",
+  "schema_version": "1.0",
+  "policy_id": "C11E_SMOKE18_D9_VISUAL_MATERIALIZATION_POLICY_RESOLUTION_CHVIS210_20261219_V1",
+  "status": "DRAFT_PENDING_EXPLICIT_OPERATOR_AND_GOVERNANCE_APPROVAL_NOT_AUTHORIZED",
+  "purpose": "Propose a narrowly bounded E6 TEST_ONLY resolution for D9 silent visual materialization. Preserve D4.8 V2 byte-for-byte; do not activate any execution.",
+  "baseline": {
+    "snapshot": "ChallengeEngineV01_STATELESS_AI_WORK_20261218_221601_192_218cf029.zip",
+    "sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e",
+    "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS"
+  },
+  "protected_authority": {
+    "c11c_freeze": {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "disposition": "IMMUTABLE_UNCHANGED"
+    },
+    "d4_8_r1v_v2": {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "disposition": "IMMUTABLE_UNCHANGED; THIS CANDIDATE DOES NOT REPLACE OR EDIT IT"
+    },
+    "chvis209_plan": {
+      "path": "definitions/c11d/test_only/C11E_D9_SILENT_VIDEO_MATERIALIZATION_EXECUTION_PLAN_CHVIS209_V1.json",
+      "sha256": "5dc06fdfb073506dd71795bd604967ddb529526ba1c4ce13c5e60dfadf4553c5",
+      "disposition": "FROZEN PREDECESSOR PLAN; READ-ONLY"
+    },
+    "d910_contract": {
+      "path": "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+      "sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+      "disposition": "READ_ONLY PIN"
+    },
+    "d_only_compositor_v3": {
+      "path": "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+      "sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae",
+      "disposition": "READ_ONLY PIN"
+    },
+    "matrix_v5": {
+      "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "disposition": "READ_ONLY PIN"
+    }
+  },
+  "conflict_resolution_candidate": {
+    "conflicting_policy": "D4.8 R1V V2 explicitly forbids Smoke18/Matrix99, D3/music/PCM and FFmpeg filters/mux; its authority is limited to ten silent C11-C qualification launcher invocations.",
+    "resolution_type": "E6_SCOPED_TEST_ONLY_EXCEPTION_CANDIDATE; NOT_A_GENERAL_D4_8_SUPERSESSION",
+    "scope_if_approved": "Only the 18-row D9 silent visual materialization described in CHVIS209, with no audio, no D3, no PCM, no mux, no G5, no dispatch, no production or release authority.",
+    "original_d4_8_v2_mutated": false,
+    "d4_8_v2_superseded": false,
+    "approval_state": "PENDING_EXPLICIT_APPROVAL; NO AUTHORITY IS CREATED BY INSTALLING THIS CANDIDATE"
+  },
+  "bounded_visual_scope": {
+    "top_level_rows": 18,
+    "challenge_rows": 6,
+    "loop_rows": 6,
+    "drill_rows": 6,
+    "new_silent_video_outputs": 18,
+    "one_silent_video_shared_by_abc": true,
+    "challenge_output_frames": 1800,
+    "loop_output_frames": 3990,
+    "drill_output_frames": 4380,
+    "total_output_frames": 10170,
+    "common_output": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 720,
+      "height": 1280,
+      "fps": "30/1",
+      "pixel_format": "yuv420p",
+      "color_range": "tv",
+      "video_streams": 1,
+      "audio_streams": 0
+    },
+    "rows": [
+      {
+        "row_id": "E6-CH-01",
+        "family": "challenge",
+        "selector": "CHALLENGE_001",
+        "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+        "source_frame_count": 540,
+        "output_frame_count": 270,
+        "duration_seconds": 9,
+        "source_fps": 60,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-CH-02",
+        "family": "challenge",
+        "selector": "CHALLENGE_002",
+        "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+        "source_frame_count": 600,
+        "output_frame_count": 300,
+        "duration_seconds": 10,
+        "source_fps": 60,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-CH-04",
+        "family": "challenge",
+        "selector": "CHALLENGE_004",
+        "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+        "source_frame_count": 900,
+        "output_frame_count": 450,
+        "duration_seconds": 15,
+        "source_fps": 60,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-CH-05",
+        "family": "challenge",
+        "selector": "CHALLENGE_005",
+        "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+        "source_frame_count": 420,
+        "output_frame_count": 210,
+        "duration_seconds": 7,
+        "source_fps": 60,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-CH-06",
+        "family": "challenge",
+        "selector": "CHALLENGE_006",
+        "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+        "source_frame_count": 540,
+        "output_frame_count": 270,
+        "duration_seconds": 9,
+        "source_fps": 60,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-CH-07",
+        "family": "challenge",
+        "selector": "CHALLENGE_007",
+        "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+        "source_frame_count": 600,
+        "output_frame_count": 300,
+        "duration_seconds": 10,
+        "source_fps": 60,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-07/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-L-01",
+        "family": "visual_loop",
+        "selector": "radial_bloom",
+        "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+        "source_frame_count": 660,
+        "output_frame_count": 660,
+        "duration_seconds": 22,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-L-02",
+        "family": "visual_loop",
+        "selector": "harmonic_membrane",
+        "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-L-03",
+        "family": "visual_loop",
+        "selector": "dipole_field",
+        "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+        "source_frame_count": 660,
+        "output_frame_count": 660,
+        "duration_seconds": 22,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-L-04",
+        "family": "visual_loop",
+        "selector": "swarm",
+        "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+        "source_frame_count": 600,
+        "output_frame_count": 600,
+        "duration_seconds": 20,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-L-05",
+        "family": "visual_loop",
+        "selector": "astrolabe",
+        "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-L-06",
+        "family": "visual_loop",
+        "selector": "interference_plane",
+        "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-DR-01",
+        "family": "visual_drill",
+        "selector": "tracking/tier-2",
+        "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+        "source_frame_count": 810,
+        "output_frame_count": 810,
+        "duration_seconds": 27,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-DR-02",
+        "family": "visual_drill",
+        "selector": "pursuit/tier-1",
+        "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-DR-03",
+        "family": "visual_drill",
+        "selector": "saccade/tier-1",
+        "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-DR-04",
+        "family": "visual_drill",
+        "selector": "peripheral_scan/tier-1",
+        "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-DR-05",
+        "family": "visual_drill",
+        "selector": "tracking/tier-5",
+        "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+        "source_frame_count": 810,
+        "output_frame_count": 810,
+        "duration_seconds": 27,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      },
+      {
+        "row_id": "E6-DR-06",
+        "family": "visual_drill",
+        "selector": "peripheral_scan/tier-5",
+        "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+        "source_frame_count": 690,
+        "output_frame_count": 690,
+        "duration_seconds": 23,
+        "source_fps": 30,
+        "output_fps": "30/1",
+        "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+      }
+    ],
+    "reuse_rules": {
+      "challenge": "All six selectors require fresh D9 capture, including CHALLENGE_004; no historic CH004 anchor waiver.",
+      "loop": "LSEQ_DIRECT_CAPTURE/source_frames only; never historical MP4 or composited_frames as input.",
+      "drill": "Six exact E4C native MP4 inputs, video-only decode; no Media Foundation; keep original WAV bytes untouched."
+    },
+    "review_assets": {
+      "existing_png_count": 306,
+      "status": "PENDING_0_OF_18_HUMAN_REVIEW; PRESERVE EXACTLY; DO NOT REGENERATE OR REPEAT G4"
+    },
+    "a_b_c": "A/B/C share the same one silent visual file per row; 54 visual copies are prohibited."
+  },
+  "challenge_timebase_mapping_candidate": {
+    "source_fps": 60,
+    "output_fps": 30,
+    "cardinality": "output_frames = source_frames / 2",
+    "candidate_rule": "For zero-based output_frame_index k, select source_frame_index = 2 * output_frame_index (even-index/first-of-pair). No interpolation, duplication, blending, or extrapolation.",
+    "candidate_status": "HISTORICAL_PRECEDENT_SUPPORTED_NOT_YET_ADOPTED_FOR_ALL_SIX_SELECTORS",
+    "historical_precedent": {
+      "document": "C11E_E4A6_LIVE_ROOT_PIXEL_CAPTURE_PLAN_20261105_V2.md",
+      "scope": "CHALLENGE_004 only; source 60fps 900 frames to 30fps 450 frames.",
+      "boundary_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          89,
+          178
+        ],
+        [
+          90,
+          180
+        ],
+        [
+          299,
+          598
+        ],
+        [
+          300,
+          600
+        ],
+        [
+          389,
+          778
+        ],
+        [
+          390,
+          780
+        ],
+        [
+          449,
+          898
+        ]
+      ],
+      "interpretation": "All eight documented delivery/source boundary pairs are consistent with source_index=2*delivery_index; they ground a candidate, not an automatic policy expansion."
+    },
+    "required_before_one_shot": "Pin the same rule for all six selected selectors in the adapter manifest, test cardinality/boundaries/phase starts and ends, then obtain explicit approval. Do not silently adopt it from the historical CH004 precedent."
+  },
+  "candidate_toolchain": {
+    "godot": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "bytes": 179589128,
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "version": "4.7.1.stable.mono.official.a13da4feb",
+      "status": "CANDIDATE_PIN; EXACT D9 ARGV/PROCESS COUNT NOT FROZEN"
+    },
+    "ffmpeg": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "bytes": 222248960,
+      "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+      "version": "9.0 family; CLI NOT INVOKED",
+      "status": "CANDIDATE_PIN; EXACT ENCODE/DECODE ARGV/PROCESS COUNT NOT FROZEN"
+    },
+    "ffprobe": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+      "bytes": 222044160,
+      "sha256": "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+      "version": "9.0 family; CLI NOT INVOKED",
+      "status": "CANDIDATE_PIN; READ-ONLY CLI USE STILL REQUIRES ONE-SHOT AUTH"
+    },
+    "python": "3.13.14",
+    "pyside6": "6.11.2"
+  },
+  "candidate_permitted_operations_if_approved": [
+    "Six fresh Challenge D9 full-frame source captures at canonical 60fps timebases, after exact selector/scene/envelope/argv pins.",
+    "Six Loop LSEQ_DIRECT_CAPTURE source-frame reads and D-only QImage composition; exact all-frame G4 RGBA8888 hash parity.",
+    "Six Drill native E4C MP4 video-only decode and D-only QImage composition; exact all-frame G4 RGBA8888 hash parity.",
+    "Eighteen silent H.264 output encodes and read-only FFprobe verification of one video stream, zero audio streams, profile, geometry, fps, pixel format, range, frame count and duration.",
+    "Write fresh D9 per-row and aggregate receipts under the exact CHVIS209 test-only output root."
+  ],
+  "explicitly_forbidden_operations": [
+    "D3 or any music generation; PCM/WAV/AAC read, generation, modification or re-encoding.",
+    "Audio decode, audio filtering, audio mux, stream-copy mux, or any final A/V output.",
+    "G5 execution, production dispatch, BatchId reservation/consumption, producer launch, production renderer activation, release/promotion.",
+    "Changing C11-C protected code, canonical gameplay definitions, RNG, binders, protected manifests, D4.8 V2, D9.10 contract or compositor V3.",
+    "Re-running G4, regenerating the 306 review PNGs, repeating human review, changing WAV bytes, using historic MP4 as Loop input, or using Media Foundation for Drill."
+  ],
+  "execution_and_authorization": {
+    "policy_approved": false,
+    "d9_one_shot_authorization_exists": false,
+    "execution_authorized": false,
+    "exact_process_counts": "UNBOUND; MUST BE EMITTED BY A TESTED PREPARE_ONLY EXECUTION ADAPTER",
+    "exact_argv": "UNBOUND; MUST BE PINNED BY A TESTED PREPARE_ONLY EXECUTION ADAPTER",
+    "timeouts_concurrency_stop_rules": "UNBOUND; MUST BE PINNED BY A TESTED PREPARE_ONLY EXECUTION ADAPTER",
+    "output_root": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1",
+    "output_root_must_be_absent_before_authorization": true,
+    "one_shot": "separate, exact SHA-bound D9 authorization required after adapter, tests, and policy review",
+    "release_authority": "NONE"
+  },
+  "remaining_blockers": [
+    "Implement a PREPARE_ONLY D9 executor/command manifest; do not launch processes.",
+    "Resolve and test the six-selector Challenge Movie Maker/D9 launch seam with exact scene, config, envelope, seed, timebase and argv pins.",
+    "Explicitly adopt or reject the even-index 60-to-30 mapping candidate for all six Challenge selectors.",
+    "Bind exact FFmpeg decode/encode filter and color-range argv; do not infer or inherit command-line flags by analogy.",
+    "Freeze exact process counts, timeouts, max concurrency, stop-first-failure, allowed output/log roots and partial-output behavior.",
+    "Obtain explicit approval of the E6-scoped exception candidate and then a separate D9 one-shot authorization.",
+    "Human visual review remains pending 0/18; keep all 306 PNG files byte-identical."
+  ],
+  "governance": {
+    "execution_mode": "PREPARE_ONLY",
+    "runtime_invocations": {
+      "godot": 0,
+      "ffmpeg": 0,
+      "ffprobe": 0,
+      "d3": 0,
+      "audio": 0,
+      "mux": 0,
+      "dispatch": 0
+    },
+    "project_writes_by_policy_candidate": 0,
+    "g5_authorized": false,
+    "production_authority": "NONE",
+    "release_authority": "NONE",
+    "d4_8_v2_mutation": false,
+    "c11c_freeze_mutation": false
+  },
+  "record_sha256": "1124f635bd7cf7d059a8751bf11023922e87eac12989872f3f2a29350f939c1f"
+}

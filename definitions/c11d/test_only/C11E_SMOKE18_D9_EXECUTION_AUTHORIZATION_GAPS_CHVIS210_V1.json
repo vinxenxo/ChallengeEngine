@@ -1,0 +1,72 @@
+{
+  "schema": "C11E-CHVIS210-D9-AUTHORIZATION-READINESS-GAPS-V1",
+  "status": "BLOCKED_PREPARE_ONLY_EXECUTION_ADAPTER_AND_GOVERNANCE_APPROVAL_PENDING",
+  "policy_candidate_path": "definitions/c11d/test_only/C11E_SMOKE18_D9_VISUAL_POLICY_RESOLUTION_CANDIDATE_CHVIS210_V1.json",
+  "policy_candidate_sha256": "21b7bf7c619454f13db092475b4f79ce7bbd57382f8d1c9986e9e1f9a22e051b",
+  "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+  "gaps": [
+    {
+      "id": "GAP-01",
+      "area": "D9_EXECUTOR",
+      "status": "OPEN",
+      "required": "Implement and test a PREPARE_ONLY adapter that emits exact per-row plans; no process launch API reachable in this mode."
+    },
+    {
+      "id": "GAP-02",
+      "area": "CHALLENGE_CAPTURE",
+      "status": "OPEN",
+      "required": "Pin exact six selector scene/config/envelope bindings, user args, command args, expected source AVI metadata and no-write behavior."
+    },
+    {
+      "id": "GAP-03",
+      "area": "CHALLENGE_TIMEBASE",
+      "status": "PROPOSAL_ONLY",
+      "required": "Adopt or reject output_frame k -> source_frame 2*k; test all six rows and phase boundaries."
+    },
+    {
+      "id": "GAP-04",
+      "area": "FFMPEG_PIPELINE",
+      "status": "OPEN",
+      "required": "Bind exact video-only decode and silent H.264 encode argv, color range/pixel conversion behavior, outputs and process counts."
+    },
+    {
+      "id": "GAP-05",
+      "area": "FFPROBE_QA",
+      "status": "OPEN",
+      "required": "Bind exact probe argv and assertions for every source and all 18 output videos."
+    },
+    {
+      "id": "GAP-06",
+      "area": "GOVERNANCE",
+      "status": "PENDING_EXPLICIT_APPROVAL",
+      "required": "Approve a narrow E6 visual-only exception candidate that resolves D4.8 V2 conflict without modifying D4.8 V2."
+    },
+    {
+      "id": "GAP-07",
+      "area": "ONE_SHOT",
+      "status": "NOT_CREATED",
+      "required": "Create a separate exact hash-bound D9 one-shot authorization after GAP-01..06 close."
+    },
+    {
+      "id": "GAP-08",
+      "area": "HUMAN_REVIEW",
+      "status": "PENDING_0_OF_18",
+      "required": "Preserve exactly 306 existing PNG files; human review must later be performed once and recorded against exact hashes."
+    }
+  ],
+  "blocked_operations": [
+    "GODOT",
+    "FFMPEG",
+    "FFPROBE",
+    "D3",
+    "AUDIO",
+    "PCM",
+    "MUX",
+    "G5",
+    "DISPATCH"
+  ],
+  "execution_authorized": false,
+  "project_writes": 0,
+  "release_authority": "NONE",
+  "record_sha256": "d5d53b0e378ee022cb59b84485a2e344692e93d058eb9e805e9f0484e9622a4c"
+}
