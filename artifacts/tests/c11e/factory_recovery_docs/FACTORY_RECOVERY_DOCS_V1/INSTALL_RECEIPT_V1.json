@@ -1,0 +1,342 @@
+{
+    "schema":  "C11DE-FACTORY-RECOVERY-DOCUMENT-INSTALL-RECEIPT-V1",
+    "package_id":  "C11DE_FACTORY_RECOVERY_DOCS_20261219_V1",
+    "package_sha256":  "a5bd8a85f832dad1071ce90b385ae9cfd0b48137cd67c3eac8506c9e77bf9e20",
+    "package_manifest_sha256":  "34f8ff8d9ab54e3a464546b7a9949493ce311f8e5b8e6320102d14f5a9febb64",
+    "operation":  "ADD_ONLY_DOCUMENTATION_AND_CONTINUITY_PROMPTS",
+    "payload_count":  9,
+    "protected_source_pins":  [
+                                  {
+                                      "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                                      "bytes":  796318,
+                                      "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+                                  },
+                                  {
+                                      "path":  "tools/prototypes/c11c_bulk/run_c11c_challenge_production.ps1",
+                                      "bytes":  18191,
+                                      "sha256":  "c3fed414912f50efed1687e258c48c5e85c08989a473ed12c38dc9784db171d5"
+                                  },
+                                  {
+                                      "path":  "tools/prototypes/c11c_bulk/run_c11c_production.ps1",
+                                      "bytes":  11039,
+                                      "sha256":  "21e60e7bb1e493735b4b726c66e6adf3d77395ab1b98bdb0a21b1bd02bead2dc"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-producer/run_visual_drill_production.ps1",
+                                      "bytes":  17066,
+                                      "sha256":  "ad6a7f0a6ce87804363810123f76ff0765b1582426cb2c8f69f6864ec3a0c808"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-producer/main.py",
+                                      "bytes":  125111,
+                                      "sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-producer/c11e_production_service.py",
+                                      "bytes":  86687,
+                                      "sha256":  "e5dbf9baa72d4c066ff8ba24006df954700d72a5b0f11f9f88aec653e84dce87"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-producer/c11e_production_cli.py",
+                                      "bytes":  4867,
+                                      "sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+                                      "bytes":  26627,
+                                      "sha256":  "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+                                      "bytes":  14167,
+                                      "sha256":  "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+                                      "bytes":  54949,
+                                      "sha256":  "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d9/c11e_e4c_drill_execution.py",
+                                      "bytes":  53851,
+                                      "sha256":  "b7cbf7bd97f76f4c2e339840fc694d3f5b0e50186ba2456e45ff00e585751abe"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d9/c11e_e4c_drill_visual_composition_consumer.py",
+                                      "bytes":  79200,
+                                      "sha256":  "d5cd8e24c0cfdd83ec035b006c76468ed637d6babf5f0a9fcca8a93817ba1aa8"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d9/c11e_e4b_loop22_av_qualification_v2.py",
+                                      "bytes":  39047,
+                                      "sha256":  "9da24610922bb0c0a8694da743ae383386e86e3926d592b550b6ba6f5b1787c9"
+                                  },
+                                  {
+                                      "path":  "tools/c11d/d3/c11d_music_engine_v5.py",
+                                      "bytes":  5256,
+                                      "sha256":  "03ae7e2997796e0c67ca15c8886b1e5b290791a142b6631a572d1cba6eba4eb1"
+                                  },
+                                  {
+                                      "path":  "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+                                      "bytes":  16267,
+                                      "sha256":  "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f"
+                                  },
+                                  {
+                                      "path":  "definitions/c11e/music/C11E_E3_2_D3_V5_E1_MUSIC_CONTRACT_V1.json",
+                                      "bytes":  1943,
+                                      "sha256":  "12c59ce2a2135a49ce0d5968a29905a1e5890743507db1ee0039da1374efcfe8"
+                                  },
+                                  {
+                                      "path":  "definitions/c11d/music/C11D_MUSIC_ENGINE_V5_SPEC_V1.json",
+                                      "bytes":  3313,
+                                      "sha256":  "8970f4e93c878285b727697f3d269f5ee464b6029fe79eabc5fcbf4245e9dbf2"
+                                  },
+                                  {
+                                      "path":  "definitions/c11d/music/C11D_CHALLENGE_8BIT_STYLE_PROFILE_V1.json",
+                                      "bytes":  2818,
+                                      "sha256":  "0c877cbe6e1c288890da31fc4481a58e1051749b45a50b2290cbef5d1120d2de"
+                                  },
+                                  {
+                                      "path":  "profiles/presentation/c11c_visual_music_profiles.json",
+                                      "bytes":  7038,
+                                      "sha256":  "b78706c5a9adbf1581d925f522b76cc3419983177de213734cc79996af5cbf58"
+                                  },
+                                  {
+                                      "path":  "tools/prototypes/c11c_common/C11CSafeAmbient.py",
+                                      "bytes":  1739,
+                                      "sha256":  "c376fd44a3115f0d800213d95e28143363748e16c7b5800369fcadbf237fb02c"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261214/C11E_SMOKE18_P08_LOOP_TEXT_STYLE_APPROVAL_V1.json",
+                                      "bytes":  14889,
+                                      "sha256":  "3591af634204a05e463a3e78863814022823e75e716fc26202cd107aa6b82f52"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-producer/self_test.py",
+                                      "bytes":  14094,
+                                      "sha256":  "84e8eabd5098e0d4cb194fa9f50e00e2f68c4516592285668399f35069c25a90"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-producer/test_producer_gui_contract.py",
+                                      "bytes":  5936,
+                                      "sha256":  "729185bc80866b564407ed06c3a4d8bc96082e09e123ac77f143bbc60a6c857f"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-test/test_powershell_parse.py",
+                                      "bytes":  2375,
+                                      "sha256":  "9376f740c448fa7a8e501687a5cc7ed93ae3747282dc94f487041e2b3a14e4e0"
+                                  },
+                                  {
+                                      "path":  "c11c-suite/c11c-test/test_d9_test_integration.py",
+                                      "bytes":  10011,
+                                      "sha256":  "665b52ad6567ca5f3ed18022f94a1524b880cc4d60059f5e7c902c261520c1d0"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillMovieCaptureContractTest.gd",
+                                      "bytes":  2386,
+                                      "sha256":  "e98f3f0da7ee849bb069df81327bbd476f646cd9e94d520a506eba8cbc5d97f5"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillSocialDeliveryContractTest.gd",
+                                      "bytes":  3541,
+                                      "sha256":  "b0e11262c2bd8c4719f8368530fca0782080f1e59beb4a06b36c3e1bea0b84f2"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillEndCTAContractTest.gd",
+                                      "bytes":  7973,
+                                      "sha256":  "398394277a4a400bc9f82ac56410c3a0546fb98f4f6d1caa08457226d9cf240c"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillCountdownContractTest.gd",
+                                      "bytes":  6702,
+                                      "sha256":  "c270da9fc58057ca15ce5e942917bc0898a8ae09e11a5e9b6999b1448aa7ad39"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillTypographyContractTest.gd",
+                                      "bytes":  4922,
+                                      "sha256":  "353104e6883603494196955f4454af190d9cb0e116943a40089c557d932745d6"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillSeedVariationContractTest.gd",
+                                      "bytes":  9554,
+                                      "sha256":  "762fcbeffa0c23fbdfa474393ddbf937c6d850dc561bdfc230fea31b31544a2e"
+                                  },
+                                  {
+                                      "path":  "tests/C11CVisualDrillReviewEnvelopePathContractTest.gd",
+                                      "bytes":  2461,
+                                      "sha256":  "4c1dcb029cb10019aea63024b5473dfba0d50793cef6c16ec21dbcc68d4339c7"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_PROGRAM_CHARTER_20261030_V3.md",
+                                      "bytes":  6948,
+                                      "sha256":  "f2fdde6ea51e4d52c76b78f5f03fe2ed5ec7cd693e55fbee9b6e3e01902af1b5"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_PRODUCT_SCOPE_PRESENTATION_EDITORIAL_MUSIC_20261030_V1.md",
+                                      "bytes":  3728,
+                                      "sha256":  "392b03e504046036e18040039e2831b0df4af748f535161b131c856a324908c1"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E5_FULL_PHASE_CLOSEOUT_20261116_V1.md",
+                                      "bytes":  6805,
+                                      "sha256":  "c19b3b9994bd6d03ee5b00459b663262a9e1b4300ab70859e793e80577e3a9b1"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E5_CROSS_FAMILY_AV_CLOSEOUT_20261116_V1.md",
+                                      "bytes":  7653,
+                                      "sha256":  "520515803ceb44bde830f99c6fa9b413015d0fecd4c36c60c845128054cbb760"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E5_QT_GUI_RUNTIME_ACCEPTANCE_20261116_V1.md",
+                                      "bytes":  7991,
+                                      "sha256":  "4238bf1b0f8bc9a5e4c5b57248442609462753e1f10a7ac18ca63768b8e62af0"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E4C_DRILL_VISUAL_CONSUMER_SPEC_20261116_V34.md",
+                                      "bytes":  68744,
+                                      "sha256":  "d46922e7e3437e43aea0014ea0d9c9615b5bbc4ba00aced6936cbed288d37464"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E4C_DRILL_EXECUTION_PLAN_20261116_V59.md",
+                                      "bytes":  1865,
+                                      "sha256":  "1426f94371f743ce1d51b871b566607df4a612c2a6511f80be3fd493aa16fcea"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E4B_LOOP_SHARED_SERVICE_INTEGRATION_REVIEW_20261107_V3.md",
+                                      "bytes":  1893,
+                                      "sha256":  "ed17c190bf12e2d109938de4d9061be6f78b2cd3e82628795fac309e612574eb"
+                                  },
+                                  {
+                                      "path":  "docs/history/c11e/C11E_E4B_LOOP22_OPERATOR_ACCEPTANCE_CLOSEOUT_20261109_V2.md",
+                                      "bytes":  1042,
+                                      "sha256":  "f9a09d34d04ea4bd92eb70cf3668b9da093542f8a94c0a391861805f841d1dd3"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261218/C11E_SMOKE18_PHASE_STATE_AND_NEXT_ACTIONS_20261218_V10.md",
+                                      "bytes":  4106,
+                                      "sha256":  "2a72b1c8c72ddc8de794939df15b8c15e442798be474f3fd945e8223064b85ee"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261218/C11E_SMOKE18_EVIDENCE_LEDGER_V31_20261218.md",
+                                      "bytes":  5804,
+                                      "sha256":  "bc350385d3dfee3750f7cf1dfbb0bc7751bad01bf12a9e48c2d408328c6dfb35"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261218/C11E_SMOKE18_LESSONS_LEARNED_AND_FAILURE_RCA_20261218_V1.md",
+                                      "bytes":  6706,
+                                      "sha256":  "2b02cdf4c50cabf9cb088d7a2a8e5b21bf19ce7e2d38fcc66297140d9312ba07"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261218/C11D_TO_C11E_FULL_FAMILY_ROADMAP_V175_20261218.md",
+                                      "bytes":  6152,
+                                      "sha256":  "9777ca61298085fbccb0e0fae5aafd7ca27ce25c93d0777b1e50d209ad3c6d50"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261218/C11E_SMOKE18_AUTHORITY_AND_IMMUTABLE_ANCHORS_20261218_V1.md",
+                                      "bytes":  4407,
+                                      "sha256":  "a937244427eaae2d5264d854b3c32b5495b84a5f996d3a752ec3f37403ace4ee"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/smoke18/20261218/C11E_SMOKE18_EDITOR_LAYOUT_MUSIC_PREFLIGHT_G5_GATE_20261218_V1.md",
+                                      "bytes":  7010,
+                                      "sha256":  "3a19d0231af6555e6d89f9373e267e7aba459af7cb61bf3eca85d2f71720765f"
+                                  },
+                                  {
+                                      "path":  "docs/history/c11e/C11E_E4A6_LIVE_CHALLENGE_CONSUMER_RUNTIME_CLOSEOUT_20261105_V1.md",
+                                      "bytes":  2904,
+                                      "sha256":  "7140a846767e2ea4bf7dd16fdf4e37b5fd54e9f83032e97bf1fcfab8d1daef62"
+                                  },
+                                  {
+                                      "path":  "docs/history/c11e/C11E_E4A6_LIVE_PIXEL_CAPTURE_POSTMORTEM_20261105_V10.md",
+                                      "bytes":  5934,
+                                      "sha256":  "aae9f27ad3d1f971fba9f66105a7626c6ba4f8a8ae25b5b6616c73c127528778"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11E_E4A7_D_COMPOSITED_CHALLENGE_AV_PLAN_20261106_V3.md",
+                                      "bytes":  4727,
+                                      "sha256":  "cb498f260f8f1ab5a1165b29ae5c372bb975c4563abbde49b022d140d000a831"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_START_HERE_20261129_V3.md",
+                                      "bytes":  2126,
+                                      "sha256":  "a24d1e74c896b6658c9e6d8436e63a6479a83669f6e95ae213a32bf0e9851dd0"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_REORGANIZATION_POLICY_20261129_V3.md",
+                                      "bytes":  3663,
+                                      "sha256":  "9311cd5e6248c9c67d619189b4139c40c383946282c4f7c0d78054c20445dfb1"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_REORG_HANDOVER_20261129_V3.md",
+                                      "bytes":  2454,
+                                      "sha256":  "0e113c68513f3ad0e74274b67a8facb481ff807875d126caeac64ae5beed55a4"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_REORG_RETENTION_REGISTER_20261129_V3.md",
+                                      "bytes":  4419,
+                                      "sha256":  "168792a48a0768c09ab4f03d0959d92cdea60ab98c114539af1c7b5bddf15a94"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_REORG_SUPERSESSION_20261129_V3.md",
+                                      "bytes":  1280,
+                                      "sha256":  "c91c0494d36a7a31cc767dc96a6373e400fa9f0f36d4d24e9ce5ed3668dccfce"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_CATALOG_20261129_V3.md",
+                                      "bytes":  601001,
+                                      "sha256":  "1f2278abc835cc5edcc94861d676fc553f30e77d4e771516c495ec5193aa007e"
+                                  },
+                                  {
+                                      "path":  "docs/current/e/C11DE_DOCUMENTATION_REORGANIZATION_MAP_20261129_V3.md",
+                                      "bytes":  64149,
+                                      "sha256":  "02d1e49ec664adf1f4ee1d55288df483484982fd9dce80bd8f0836ae0e573496"
+                                  }
+                              ],
+    "payloads":  [
+                     {
+                         "path":  "docs/current/e/smoke18/20261219/C11DE_ARCHITECTURE_RECOVERY_MILESTONE_20261219_V1.md",
+                         "bytes":  22960,
+                         "sha256":  "a675aeda960a882cc5be30e94ab88d3efbe13de7a23badedc20093cefa1030ae"
+                     },
+                     {
+                         "path":  "docs/current/e/smoke18/20261219/C11DE_REUSE_MATRIX_AND_DOCUMENT_RECONCILIATION_20261219_V1.md",
+                         "bytes":  15566,
+                         "sha256":  "0b8dd343ccffe3092981d4641ee15029a30ca4cd9d42c61f8c3b7c7b7a5fdffa"
+                     },
+                     {
+                         "path":  "docs/current/e/smoke18/20261219/C11DE_SINGLE_FACTORY_ROADMAP_20261219_V176.md",
+                         "bytes":  9468,
+                         "sha256":  "655241d3fb2959b6c7d89521f52545f7ba30d82d20fce6084de83bd311f89ef2"
+                     },
+                     {
+                         "path":  "docs/current/e/smoke18/20261219/INDEX.md",
+                         "bytes":  2453,
+                         "sha256":  "71892db2f7b888f67c73c7b8f2e18b2e72984990249926a09e367ceccf8e611b"
+                     },
+                     {
+                         "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261219_V61.md",
+                         "bytes":  3432,
+                         "sha256":  "b45e8d9c27cbb955b237948a14f1afa3486af47e487775f2d57c65c744252d82"
+                     },
+                     {
+                         "path":  "prompts/C11E_FIRST_PROMPT_20261219_V53.md",
+                         "bytes":  2698,
+                         "sha256":  "401c8c0717c7ce65bdbbd711eb8e2f1287c37b59ac4e03da4d0480236cc962d2"
+                     },
+                     {
+                         "path":  "prompts/C11E_MASTER_HANDOVER_20261219_V67.md",
+                         "bytes":  7450,
+                         "sha256":  "697a7627f8fc57551dcfbff3253e773b77964885140fd3c192ce57e7aad2c043"
+                     },
+                     {
+                         "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261219_V293.md",
+                         "bytes":  2391,
+                         "sha256":  "f60c977f89411323caaf198ae26753cefa0aef534bf6ff2ecaa5b5dff40f15fa"
+                     },
+                     {
+                         "path":  "prompts/README_C11E_PROMPT_ENTRYPOINTS_20261219_V5.md",
+                         "bytes":  902,
+                         "sha256":  "1b12f543baf1244f6dbab70ecd093e0ec2090cb0905fbd83518b88488deb0dd9"
+                     }
+                 ]
+}
