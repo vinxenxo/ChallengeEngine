@@ -1,0 +1,290 @@
+{
+  "schema": "C11E-SMOKE18-D9-EXECUTION-ADAPTER-CONTRACT-CHVIS212-V1",
+  "schema_version": "1.0",
+  "contract_id": "C11E_SMOKE18_D9_EXECUTION_ADAPTER_CONTRACT_CHVIS212_20261219_V1",
+  "status": "PREPARE_ONLY_ADAPTER_IMPLEMENTATION_CANDIDATE; MEDIA_EXECUTION_BLOCKED",
+  "purpose": "Emit a deterministic row-level D9 preparation manifest and receipt from current CHVIS209/CHVIS210/Matrix V5/Challenge V4 bindings, while refusing to emit or execute media process argv until the PCM-safe Challenge route, family argv, QA argv, governance approval and one-shot authorization are closed.",
+  "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "baseline_snapshot_sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e",
+  "protected_pins": [
+    {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "disposition": "IMMUTABLE_NO_WRITE"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "disposition": "IMMUTABLE_NO_WRITE_NO_SUPERSESSION"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+      "sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+      "disposition": "READ_ONLY"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+      "sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae",
+      "disposition": "READ_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "disposition": "READ_ONLY_NOT_FROZEN"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_D9_SILENT_VIDEO_MATERIALIZATION_EXECUTION_PLAN_CHVIS209_V1.json",
+      "sha256": "5dc06fdfb073506dd71795bd604967ddb529526ba1c4ce13c5e60dfadf4553c5",
+      "disposition": "READ_ONLY_PREDECESSOR"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_VISUAL_POLICY_RESOLUTION_CANDIDATE_CHVIS210_V1.json",
+      "sha256": "21b7bf7c619454f13db092475b4f79ce7bbd57382f8d1c9986e9e1f9a22e051b",
+      "disposition": "READ_ONLY_UNAPPROVED_CANDIDATE"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_AUTHORIZATION_GAPS_CHVIS210_V1.json",
+      "sha256": "106781ed223b93200a813628129d2a9d1f9fbad87cdb73382cb8f5a5380789ab",
+      "disposition": "READ_ONLY_PREDECESSOR_GAP_REGISTER"
+    },
+    {
+      "path": "definitions/c11d/test_only/references/C11E_SMOKE18_CHALLENGE_RUNTIME_DESCRIPTOR_RECONCILIATION_V4_20261210.json",
+      "sha256": "2eb31bbf03900c697ad1a9c7528950a1e93778c91cb98a78805f3783caa64861",
+      "disposition": "DATA_REFERENCE_COPY_ONLY_NOT_RUNTIME_AUTHORITY"
+    }
+  ],
+  "row_contract": {
+    "top_level_rows": 18,
+    "per_family": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "silent_video_outputs": 18,
+    "video_shared_by_abc_per_row": true,
+    "output_frames": {
+      "challenge": 1800,
+      "visual_loop": 3990,
+      "visual_drill": 4380,
+      "total": 10170
+    }
+  },
+  "challenge_capture": {
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "probe_variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ],
+    "current_envelopes": "18/18 exact live SHA-256 + sidecar checks required by CHVIS212 preflight; one logical visual source per selector; A/B/C are sub-probes, not new top-level rows.",
+    "historical_capture_route": {
+      "source": "E4A.6 Movie Maker CHALLENGE_004 only",
+      "status": "BLOCKED_NOT_REUSABLE_FOR_CHVIS210_NO_PCM_SCOPE",
+      "reason": "Historical source AVI unexpectedly contains PCM S16LE 48 kHz stereo even though audio export was disabled and --audio-output was omitted. The PCM track was later measured as silent and discarded for the review MP4, but CHVIS210 scope explicitly forbids PCM creation/read/processing. This route cannot be reused or generalized under current candidate policy."
+    },
+    "replacement_capture_route": {
+      "status": "NOT_IMPLEMENTED_OR_PROVEN",
+      "requirement": "A fresh Challenge capture mechanism must demonstrate zero audio/PCM streams at the raw source boundary, not merely omit audio from a later output. Its exact scene/config/envelope/user args, project-write boundary, timing, capture completeness and process bounds must be tested before it can enter any one-shot."
+    },
+    "godot_command_template": null,
+    "godot_process_count": null,
+    "godot_timeout_seconds": null,
+    "runtime_authorized": false
+  },
+  "challenge_timebase_candidate": {
+    "source_fps": 60,
+    "output_fps": 30,
+    "rule_candidate": "zero_based_source_frame_index = 2 * zero_based_output_frame_index",
+    "status": "PROPOSAL_ONLY_NOT_ADOPTED",
+    "e4a6_precedent": {
+      "document": "C11E_E4A6_LIVE_ROOT_PIXEL_CAPTURE_PLAN_20261105_V2.md",
+      "sha256": "81a68de2b0afbefa5f50fe5ace39ddf3198686de81b8cc390fc7fb05cfde3f0d",
+      "scope": "CHALLENGE_004 only",
+      "boundary_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          89,
+          178
+        ],
+        [
+          90,
+          180
+        ],
+        [
+          299,
+          598
+        ],
+        [
+          300,
+          600
+        ],
+        [
+          389,
+          778
+        ],
+        [
+          390,
+          780
+        ],
+        [
+          449,
+          898
+        ]
+      ]
+    },
+    "per_selector_phase_source_frames": {
+      "CHALLENGE_001": {
+        "HOOK": 0,
+        "GAME": 420,
+        "REVEAL": 0,
+        "CTA": 120
+      },
+      "CHALLENGE_002": {
+        "HOOK": 180,
+        "GAME": 420,
+        "REVEAL": 0,
+        "CTA": 0
+      },
+      "CHALLENGE_004": {
+        "HOOK": 180,
+        "GAME": 420,
+        "REVEAL": 180,
+        "CTA": 120
+      },
+      "CHALLENGE_005": {
+        "HOOK": 0,
+        "GAME": 420,
+        "REVEAL": 0,
+        "CTA": 0
+      },
+      "CHALLENGE_006": {
+        "HOOK": 0,
+        "GAME": 420,
+        "REVEAL": 0,
+        "CTA": 120
+      },
+      "CHALLENGE_007": {
+        "HOOK": 180,
+        "GAME": 420,
+        "REVEAL": 0,
+        "CTA": 0
+      }
+    },
+    "constraint": "The adapter proves only arithmetic/cardinality and phase-boundary consistency. It does not choose, authorize or emit an FFmpeg frame-selection filter. Zero-duration phases remain zero; no fallback, interpolation, duplication or synthetic frames."
+  },
+  "family_execution_contracts": {
+    "challenge": {
+      "capture": "BLOCKED_PCM_LEAK_NO_PCM_FREE_ROUTE",
+      "encode_argv": null,
+      "ffprobe_argv": null,
+      "exact_process_count": null
+    },
+    "visual_loop": {
+      "source": "LSEQ_DIRECT_CAPTURE/source_frames only",
+      "composition": "D-only QImage_SmoothTransformation",
+      "colorimetry": "UNDECLARED",
+      "encode_argv": null,
+      "ffprobe_argv": null,
+      "exact_process_count": null
+    },
+    "visual_drill": {
+      "source": "six pinned E4C native gameplay MP4 inputs, video-only decode",
+      "decoder_policy": "VIDEO_ONLY_NO_AUDIO_STREAM_MAPPED",
+      "encode_argv": null,
+      "ffprobe_argv": null,
+      "exact_process_count": null,
+      "media_foundation": "PROHIBITED"
+    }
+  },
+  "global_execution_contract": {
+    "godot_argv": null,
+    "ffmpeg_decode_argv": null,
+    "ffmpeg_encode_argv": null,
+    "ffprobe_argv": null,
+    "process_counts": null,
+    "timeouts": null,
+    "max_concurrency": null,
+    "working_directories": null,
+    "log_allowlist": null,
+    "stop_first_failure": "REQUIRED_FOR_ANY_FUTURE_AUTHORIZED_RUN_BUT_NOT_YET_FROZEN",
+    "automatic_retries": false,
+    "batch_id": "NOT_RESERVED_NOT_CONSUMED",
+    "runtime_invocations": {
+      "GODOT": 0,
+      "FFMPEG": 0,
+      "FFPROBE": 0,
+      "D3": 0,
+      "AUDIO": 0,
+      "PCM": 0,
+      "MUX": 0,
+      "G5": 0,
+      "DISPATCH": 0
+    }
+  },
+  "required_gates": [
+    "CHALLENGE_PCM_FREE_CAPTURE_ROUTE_IMPLEMENTED_AND_VALIDATED",
+    "ALL_18_CURRENT_CHALLENGE_ENVELOPES_AND_SIDECARS_LIVE_REHASHED",
+    "CHALLENGE_60_TO_30_POLICY_EXPLICITLY_ADOPTED_OR_REJECTED_BY_AUTHORITY",
+    "LOOP_AND_DRILL_EXACT_DECODE/ENCODE_ARGV_AND_PROCESS_BOUNDS_PINNED",
+    "FFPROBE_EXACT_QA_ARGV_AND_ASSERTIONS_PINNED",
+    "E6_SCOPED_EXCEPTION_EXPLICITLY_APPROVED_WITH_D4_8_V2_UNCHANGED",
+    "SEPARATE_EXACT_SHA256_BOUND_D9_ONE_SHOT_APPROVED",
+    "HUMAN_REVIEW_0_OF_18_CLOSED_LATER_WITHOUT_REGENERATING_306_PNG"
+  ],
+  "governance": {
+    "policy_approved": false,
+    "d4_8_v2_modified": false,
+    "d4_8_v2_superseded": false,
+    "d9_one_shot_created": false,
+    "execution_authorized": false,
+    "g4_repeat_authorized": false,
+    "g5_authorized": false,
+    "release_authority": "NONE"
+  },
+  "source_reference_pins": [
+    {
+      "name": "C11E_CURRENT_AUTHORITY_20261105_V59.md",
+      "sha256": "8e906928250318ef6f65b5d0d4a0805ea44e9a89ce01116c26f457113f6f4caa",
+      "fact": "E4A.6 Movie Maker AVI unexpectedly contained PCM S16LE 48 kHz stereo although audio export was disabled."
+    },
+    {
+      "name": "README_RUN_C11E_E4A6_LIVE_PIXEL_POSTPROCESS_V3.txt",
+      "sha256": "abcf263c2cf1e34b6e0ea3c6c3123911ac3fbe5e70e4f803444a2d1d472fb66b",
+      "fact": "historical E4A.6 postprocess measured and discarded that PCM only for the output review video; does not make the raw capture PCM-free."
+    },
+    {
+      "name": "CHALLENGE_SIX_SELECTOR_PREPARE_ONLY_DESIGN_RECONCILIATION_20261201_V2.md",
+      "sha256": "4cabeb864a34691e56d88eac65983b52b5fde93571b1840ec9aa5c88c6afa867",
+      "fact": "six selector frame/phase table and 18 A/B/C nested probes; source_frame=2*k remains proposal context."
+    },
+    {
+      "name": "C11E_E6_SMOKE18_DRILL_EDITORIAL_CONSUMER_CONTRACT_20261130_V1.md",
+      "sha256": "592e38ad470f0745f975b6bb79e86e513131f1370c0f5b8169838b83d66ecf71",
+      "fact": "E4C QImage consumer and exact family boundaries; no invented color or normalization flags."
+    },
+    {
+      "name": "README_C11E_E6_CHALLENGE_CAPTURE_ROUTE_AUDIT_V1.md",
+      "sha256": "4396596bb5d3e602b3469ed95321338eb3f5085b1500eded27a54d72a19bec98",
+      "fact": "historical static route audit does not establish a six-selector MovieWriter orchestrator."
+    }
+  ],
+  "record_sha256": "b35bcec755ba1aa6a19f350eb218ea573e0e54d7abddab815693f737e062e8a3",
+  "chvis209_plan_identity": {
+    "path": "definitions/c11d/test_only/C11E_D9_SILENT_VIDEO_MATERIALIZATION_EXECUTION_PLAN_CHVIS209_V1.json",
+    "file_sha256": "5dc06fdfb073506dd71795bd604967ddb529526ba1c4ce13c5e60dfadf4553c5",
+    "canonical_record_sha256": "df007c77430033f6ca6736807855da34e2b1123d5fbbe6a060df98d38fc694c2",
+    "hash_domains": "DISTINCT; FILE_SHA256_IS_NOT_THE_EMBEDDED_CANONICAL_RECORD_SHA256",
+    "regression_fixture": "tests/c11d/e6/fixtures/C11E_D9_SILENT_VIDEO_MATERIALIZATION_EXECUTION_PLAN_CHVIS209_V1.fixture.json",
+    "regression_fixture_sha256": "5dc06fdfb073506dd71795bd604967ddb529526ba1c4ce13c5e60dfadf4553c5"
+  }
+}

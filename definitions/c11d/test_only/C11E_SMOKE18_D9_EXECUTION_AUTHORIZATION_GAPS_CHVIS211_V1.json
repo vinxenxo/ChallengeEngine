@@ -1,0 +1,76 @@
+{
+  "schema": "C11E-CHVIS211-D9-EXECUTION-READINESS-GAPS-V1",
+  "status": "PREPARE_ONLY_ADAPTER_IMPLEMENTED; MEDIA_EXECUTION_BLOCKED_PCM_SAFE_CHALLENGE_ROUTE_AND_ARGV_AND_GOVERNANCE_OPEN",
+  "predecessor_gap_register": {
+    "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_AUTHORIZATION_GAPS_CHVIS210_V1.json",
+    "sha256": "106781ed223b93200a813628129d2a9d1f9fbad87cdb73382cb8f5a5380789ab"
+  },
+  "contract_path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_ADAPTER_CONTRACT_CHVIS211_V1.json",
+  "contract_sha256": "6e190acb55a778d88c846bf26fc572ba84be3386b911ecffb8bad4adf86b34a0",
+  "gaps": [
+    {
+      "id": "GAP-01",
+      "area": "PREPARE_ONLY_ADAPTER",
+      "status": "CLOSED_BUILDER_ONLY",
+      "evidence": "CHVIS211 emits deterministic six-family-row manifests with 18 row records; no process-launch API, argv or execution branch is present. This does not close media executor readiness."
+    },
+    {
+      "id": "GAP-02",
+      "area": "CHALLENGE_CAPTURE",
+      "status": "BLOCKED_PCM_LEAK_NO_SAFE_ROUTE",
+      "evidence": "E4A.6 Movie Maker source AVI contains PCM S16LE stereo 48 kHz despite audio disabled; CHVIS210 candidate forbids PCM. No alternative PCM-free six-selector capture route has been implemented/proven. Godot argv/process count remain null."
+    },
+    {
+      "id": "GAP-03",
+      "area": "CHALLENGE_TIMEBASE",
+      "status": "PROPOSAL_ONLY_ARITHMETIC_RECONCILED",
+      "evidence": "source=2*k has cardinality/phase-boundary arithmetic consistent for all six selector phase tables; rule remains not adopted and no FFmpeg filter is emitted."
+    },
+    {
+      "id": "GAP-04",
+      "area": "FFMPEG_PIPELINE",
+      "status": "OPEN_EXACT_ARGV_AND_PROCESS_BOUNDS_UNBOUND",
+      "evidence": "Loop colorimetry remains UNDECLARED; Drill must use the exact accepted E4C video-only path; no verified common decode/encode argv and process counts have been pinned in CHVIS211."
+    },
+    {
+      "id": "GAP-05",
+      "area": "FFPROBE_QA",
+      "status": "OPEN_EXACT_ARGV_AND_ASSERTIONS_UNBOUND",
+      "evidence": "FFprobe binary pin is retained but no command argv, probe invocation count, timeout or QA wrapper is emitted/authorized."
+    },
+    {
+      "id": "GAP-06",
+      "area": "GOVERNANCE",
+      "status": "PENDING_EXPLICIT_APPROVAL",
+      "evidence": "CHVIS210 visual-only E6 exception candidate remains draft; D4.8 V2 unchanged and still binding."
+    },
+    {
+      "id": "GAP-07",
+      "area": "ONE_SHOT",
+      "status": "NOT_CREATED",
+      "evidence": "No exact hash-bound D9 one-shot; runtime flags false."
+    },
+    {
+      "id": "GAP-08",
+      "area": "HUMAN_REVIEW",
+      "status": "PENDING_0_OF_18",
+      "evidence": "306 PNG package preserved; no regeneration or repeated review."
+    }
+  ],
+  "blocked_operations": [
+    "GODOT",
+    "FFMPEG",
+    "FFPROBE",
+    "D3",
+    "AUDIO",
+    "PCM",
+    "MUX",
+    "G5",
+    "DISPATCH"
+  ],
+  "execution_authorized": false,
+  "media_created": false,
+  "project_media_writes": 0,
+  "release_authority": "NONE",
+  "record_sha256": "b8c3a2dc0d8cf7e9a78b05c8f8dea677992ef0b3f558a90e5ccd9e0a905ac93c"
+}

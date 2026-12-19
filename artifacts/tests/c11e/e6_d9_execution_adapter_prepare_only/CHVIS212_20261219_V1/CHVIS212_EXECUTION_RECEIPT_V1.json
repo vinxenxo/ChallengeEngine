@@ -1,0 +1,30 @@
+{
+  "schema": "C11E-CHVIS212-D9-PREPARE-ONLY-RECEIPT-V1",
+  "run_id": "CHVIS212_20261219_V1",
+  "status": "PASS_PREPARE_ONLY_PLAN; MEDIA_EXECUTION_BLOCKED",
+  "manifest_path": "artifacts/tests/c11e/e6_d9_execution_adapter_prepare_only/CHVIS212_20261219_V1/CHVIS212_EXECUTION_MANIFEST_V1.json",
+  "manifest_sha256": "c6c5bb5c5201a93ca7c24873e986996064629d49762b849c80fe3f41e3defd91",
+  "rows": 18,
+  "challenge_envelopes_rehashed": 18,
+  "challenge_definitions_rehashed": 6,
+  "output_frames": {
+    "challenge": 1800,
+    "visual_loop": 3990,
+    "visual_drill": 4380,
+    "total": 10170
+  },
+  "runtime_invocations": {
+    "GODOT": 0,
+    "FFMPEG": 0,
+    "FFPROBE": 0,
+    "D3": 0,
+    "AUDIO": 0,
+    "PCM": 0,
+    "MUX": 0,
+    "G5": 0,
+    "DISPATCH": 0
+  },
+  "execution_authorized": false,
+  "media_created": false,
+  "release_authority": "NONE"
+}

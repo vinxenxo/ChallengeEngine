@@ -1,0 +1,1200 @@
+{
+  "schema": "C11E-CHVIS212-D9-PREPARE-ONLY-EXECUTION-MANIFEST-V1",
+  "schema_version": "1.0",
+  "run_id": "CHVIS212_20261219_V1",
+  "status": "PASS_PREPARE_ONLY_PLAN; MEDIA_EXECUTION_BLOCKED",
+  "baseline": {
+    "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "snapshot_sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e"
+  },
+  "inputs": [
+    {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "bytes": 796318,
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "bytes": 12996,
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+      "bytes": 16267,
+      "sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f",
+      "status": "PASS"
+    },
+    {
+      "path": "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+      "bytes": 54949,
+      "sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae",
+      "status": "PASS"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "bytes": 267793,
+      "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_D9_SILENT_VIDEO_MATERIALIZATION_EXECUTION_PLAN_CHVIS209_V1.json",
+      "bytes": 59406,
+      "sha256": "5dc06fdfb073506dd71795bd604967ddb529526ba1c4ce13c5e60dfadf4553c5",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_VISUAL_POLICY_RESOLUTION_CANDIDATE_CHVIS210_V1.json",
+      "bytes": 19556,
+      "sha256": "21b7bf7c619454f13db092475b4f79ce7bbd57382f8d1c9986e9e1f9a22e051b",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_AUTHORIZATION_GAPS_CHVIS210_V1.json",
+      "bytes": 2584,
+      "sha256": "106781ed223b93200a813628129d2a9d1f9fbad87cdb73382cb8f5a5380789ab",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_ADAPTER_CONTRACT_CHVIS212_V1.json",
+      "bytes": 11288,
+      "sha256": "6178b664c285b8bd822e8e5765573abb99b296b6521b197b29170c0c61ddba92",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_AUTHORIZATION_GAPS_CHVIS212_V1.json",
+      "bytes": 4232,
+      "sha256": "efdcffe018a47dd77046acf4b275dc39b278504d7648d434f91f8abeaf21c68c",
+      "status": "PASS"
+    },
+    {
+      "path": "definitions/c11d/test_only/references/C11E_SMOKE18_CHALLENGE_RUNTIME_DESCRIPTOR_RECONCILIATION_V4_20261210.json",
+      "bytes": 153946,
+      "sha256": "2eb31bbf03900c697ad1a9c7528950a1e93778c91cb98a78805f3783caa64861",
+      "status": "PASS"
+    },
+    {
+      "path": "LIVE_CHALLENGE_DEFINITIONS",
+      "count": 6,
+      "status": "PASS"
+    },
+    {
+      "path": "LIVE_CHALLENGE_ENVELOPES_AND_SIDECARS",
+      "count": 18,
+      "status": "PASS"
+    }
+  ],
+  "chvis209_plan_identity": {
+    "file_sha256": "5dc06fdfb073506dd71795bd604967ddb529526ba1c4ce13c5e60dfadf4553c5",
+    "canonical_record_sha256": "df007c77430033f6ca6736807855da34e2b1123d5fbbe6a060df98d38fc694c2",
+    "comparison": "SEPARATE_HASH_DOMAINS_VERIFIED"
+  },
+  "row_counts": {
+    "challenge": 6,
+    "visual_loop": 6,
+    "visual_drill": 6
+  },
+  "output_frames": {
+    "challenge": 1800,
+    "visual_loop": 3990,
+    "visual_drill": 4380,
+    "total": 10170
+  },
+  "challenge_groups": [
+    {
+      "row_id": "E6-CH-01",
+      "selector": "CHALLENGE_001",
+      "gameplay_seed": 193847,
+      "source_timebase": {
+        "fps": 60,
+        "frames": 540,
+        "duration_seconds": 9
+      },
+      "canonical_definition": {
+        "path": "challenges/CHALLENGE_001.json",
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea"
+      },
+      "one_visual_output": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "expected_output_frames": 270,
+      "expected_output_duration_seconds": 9,
+      "linked_probe_count": 3,
+      "linked_probe_variants": [
+        "A",
+        "B_REPEAT",
+        "C_CHANGED_MUSIC_SEED"
+      ],
+      "linked_probe_envelopes": [
+        {
+          "variant": "A",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "6cb484a6e6ca51f3e801e74695833e807aade72c54f01ba4a9ac9d7018a26d2b",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "B_REPEAT",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "a0945682a3610a4c48827babf942d489a5adea87bb9580490a259738c2b18d8e",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "efda04ccee9019cbace822964eb0629663a5bdfa06c888eb008cce2ca88f653b",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "music_seed_metadata": 840002,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "7c403082681099be1b63d01973511ea7f79f7e8d15d89115a3b0c555a56028e3",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "153d12fb6eec804f116564ad0aeb6fb77e18caf11bad7ca5922de6519b9c0022",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        }
+      ],
+      "abc_visual_projection_equality": "NOT_RECOMPUTED_HERE; REQUIRES VISUAL-PROJECTION-SPECIFIC SEMANTIC CONTRACT",
+      "challenge_capture_disposition": "BLOCKED_PCM_LEAK_NO_PCM_FREE_CAPTURE_ROUTE",
+      "historical_movie_maker_command": null,
+      "candidate_timebase_projection": {
+        "source_phase_frames": {
+          "HOOK": 0,
+          "GAME": 420,
+          "REVEAL": 0,
+          "CTA": 120
+        },
+        "candidate_output_phase_frames": {
+          "HOOK": 0,
+          "GAME": 210,
+          "REVEAL": 0,
+          "CTA": 60
+        },
+        "status": "ARITHMETIC_ONLY_PROPOSAL_NOT_ADOPTED"
+      },
+      "output_video_contract": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 270,
+        "duration_seconds": 9,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-CH-02",
+      "selector": "CHALLENGE_002",
+      "gameplay_seed": 987654,
+      "source_timebase": {
+        "fps": 60,
+        "frames": 600,
+        "duration_seconds": 10
+      },
+      "canonical_definition": {
+        "path": "challenges/CHALLENGE_002.json",
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160"
+      },
+      "one_visual_output": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "expected_output_frames": 300,
+      "expected_output_duration_seconds": 10,
+      "linked_probe_count": 3,
+      "linked_probe_variants": [
+        "A",
+        "B_REPEAT",
+        "C_CHANGED_MUSIC_SEED"
+      ],
+      "linked_probe_envelopes": [
+        {
+          "variant": "A",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "2c477978f7edaf77cded373aedf4cf3f7ad74eb93740dd894d61287bfc69602b",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "3ff1fe95c0b090d495b11a4abe2f9916886dc9a64e8914091dad1cdcca133acd",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "B_REPEAT",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "80195369e9de754eb4cfe916ea3f1af138af743ba67f63d33197c3f9d66f3d0b",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "63ef763c9ebe35221b353669f1691880f402be975e007e1e4067434926989863",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "music_seed_metadata": 840002,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "550927061931aa5e67c0be341c00428966e39eb01b5f3eb9a1c012734dcdb06f",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        }
+      ],
+      "abc_visual_projection_equality": "NOT_RECOMPUTED_HERE; REQUIRES VISUAL-PROJECTION-SPECIFIC SEMANTIC CONTRACT",
+      "challenge_capture_disposition": "BLOCKED_PCM_LEAK_NO_PCM_FREE_CAPTURE_ROUTE",
+      "historical_movie_maker_command": null,
+      "candidate_timebase_projection": {
+        "source_phase_frames": {
+          "HOOK": 180,
+          "GAME": 420,
+          "REVEAL": 0,
+          "CTA": 0
+        },
+        "candidate_output_phase_frames": {
+          "HOOK": 90,
+          "GAME": 210,
+          "REVEAL": 0,
+          "CTA": 0
+        },
+        "status": "ARITHMETIC_ONLY_PROPOSAL_NOT_ADOPTED"
+      },
+      "output_video_contract": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 300,
+        "duration_seconds": 10,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-CH-04",
+      "selector": "CHALLENGE_004",
+      "gameplay_seed": 314159,
+      "source_timebase": {
+        "fps": 60,
+        "frames": 900,
+        "duration_seconds": 15
+      },
+      "canonical_definition": {
+        "path": "challenges/CHALLENGE_004.json",
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71"
+      },
+      "one_visual_output": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "expected_output_frames": 450,
+      "expected_output_duration_seconds": 15,
+      "linked_probe_count": 3,
+      "linked_probe_variants": [
+        "A",
+        "B_REPEAT",
+        "C_CHANGED_MUSIC_SEED"
+      ],
+      "linked_probe_envelopes": [
+        {
+          "variant": "A",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "67cd1de1a554afb47144560e6f347233a10717a04533e7ce51f793c29209a0d9",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "07f7875ebb172bb5fdf65b0354947cb4d077b1b93e1af6988fa72085600404a9",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "B_REPEAT",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "cdc186e59a7e7c559b38aa52896abf0ccfca9003348c56a623a1c6d3a04bf31e",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "734674ccbae5a1989d5a40cd18710689740bb97e17279f4c84d04dda121301f5",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "music_seed_metadata": 840002,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "2fbbdd83a9f5f7ba9f47422cd82313a5cca39aacba7f7dc63148c35e3daa3e28",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "f6f31dc1fb39ada94be9f6d0e1e9ad746db43127ae9f36da344a4f9f88e4bd27",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        }
+      ],
+      "abc_visual_projection_equality": "NOT_RECOMPUTED_HERE; REQUIRES VISUAL-PROJECTION-SPECIFIC SEMANTIC CONTRACT",
+      "challenge_capture_disposition": "BLOCKED_PCM_LEAK_NO_PCM_FREE_CAPTURE_ROUTE",
+      "historical_movie_maker_command": null,
+      "candidate_timebase_projection": {
+        "source_phase_frames": {
+          "HOOK": 180,
+          "GAME": 420,
+          "REVEAL": 180,
+          "CTA": 120
+        },
+        "candidate_output_phase_frames": {
+          "HOOK": 90,
+          "GAME": 210,
+          "REVEAL": 90,
+          "CTA": 60
+        },
+        "status": "ARITHMETIC_ONLY_PROPOSAL_NOT_ADOPTED"
+      },
+      "output_video_contract": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 450,
+        "duration_seconds": 15,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-CH-05",
+      "selector": "CHALLENGE_005",
+      "gameplay_seed": 998877,
+      "source_timebase": {
+        "fps": 60,
+        "frames": 420,
+        "duration_seconds": 7
+      },
+      "canonical_definition": {
+        "path": "challenges/CHALLENGE_005.json",
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30"
+      },
+      "one_visual_output": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "expected_output_frames": 210,
+      "expected_output_duration_seconds": 7,
+      "linked_probe_count": 3,
+      "linked_probe_variants": [
+        "A",
+        "B_REPEAT",
+        "C_CHANGED_MUSIC_SEED"
+      ],
+      "linked_probe_envelopes": [
+        {
+          "variant": "A",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "3458b0c6c5a8a9ec4dd2ee6c228db2de3580c6fd659cb952cd324abfd6e19eb2",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "B_REPEAT",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "94e0d669e444da02a0c04b548f3385fbbc248cdfd1d9df44a7f4dcbf0a88e488",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "music_seed_metadata": 840002,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "26d8b665e753ff284a2b98bf0927bccef38c4034a5048a1183f7c5b7dd617375",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        }
+      ],
+      "abc_visual_projection_equality": "NOT_RECOMPUTED_HERE; REQUIRES VISUAL-PROJECTION-SPECIFIC SEMANTIC CONTRACT",
+      "challenge_capture_disposition": "BLOCKED_PCM_LEAK_NO_PCM_FREE_CAPTURE_ROUTE",
+      "historical_movie_maker_command": null,
+      "candidate_timebase_projection": {
+        "source_phase_frames": {
+          "HOOK": 0,
+          "GAME": 420,
+          "REVEAL": 0,
+          "CTA": 0
+        },
+        "candidate_output_phase_frames": {
+          "HOOK": 0,
+          "GAME": 210,
+          "REVEAL": 0,
+          "CTA": 0
+        },
+        "status": "ARITHMETIC_ONLY_PROPOSAL_NOT_ADOPTED"
+      },
+      "output_video_contract": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 210,
+        "duration_seconds": 7,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-CH-06",
+      "selector": "CHALLENGE_006",
+      "gameplay_seed": 884422,
+      "source_timebase": {
+        "fps": 60,
+        "frames": 540,
+        "duration_seconds": 9
+      },
+      "canonical_definition": {
+        "path": "challenges/CHALLENGE_006.json",
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694"
+      },
+      "one_visual_output": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "expected_output_frames": 270,
+      "expected_output_duration_seconds": 9,
+      "linked_probe_count": 3,
+      "linked_probe_variants": [
+        "A",
+        "B_REPEAT",
+        "C_CHANGED_MUSIC_SEED"
+      ],
+      "linked_probe_envelopes": [
+        {
+          "variant": "A",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "9486eb8e47298260fe8bc15d20567162dc8cb73a9331173e394a8ce0007445da",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "70637ef3f8a4f584d45fd65b0ceb088fb934a3fd3d66a64fff624f829ac3d724",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "B_REPEAT",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "658bd88069974dd1b5c86a381df9996f3d570622986f637eac7ff9a0b8f6db0b",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "aa82b75d760d7ee7e436fa0e809678501aeaff9b627e7c9129f0f49109f08d9b",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "music_seed_metadata": 840002,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "b26b7329d4a94f2a365e0d65984da4371068b58d194ccd0f84388fefb7dba366",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "e4f02fc54d9ab448413fb5a8ddecf771804a6e85cb415cf6b943063066ec8073",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        }
+      ],
+      "abc_visual_projection_equality": "NOT_RECOMPUTED_HERE; REQUIRES VISUAL-PROJECTION-SPECIFIC SEMANTIC CONTRACT",
+      "challenge_capture_disposition": "BLOCKED_PCM_LEAK_NO_PCM_FREE_CAPTURE_ROUTE",
+      "historical_movie_maker_command": null,
+      "candidate_timebase_projection": {
+        "source_phase_frames": {
+          "HOOK": 0,
+          "GAME": 420,
+          "REVEAL": 0,
+          "CTA": 120
+        },
+        "candidate_output_phase_frames": {
+          "HOOK": 0,
+          "GAME": 210,
+          "REVEAL": 0,
+          "CTA": 60
+        },
+        "status": "ARITHMETIC_ONLY_PROPOSAL_NOT_ADOPTED"
+      },
+      "output_video_contract": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 270,
+        "duration_seconds": 9,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-CH-07",
+      "selector": "CHALLENGE_007",
+      "gameplay_seed": 7770001,
+      "source_timebase": {
+        "fps": 60,
+        "frames": 600,
+        "duration_seconds": 10
+      },
+      "canonical_definition": {
+        "path": "challenges/CHALLENGE_007.json",
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61"
+      },
+      "one_visual_output": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-07/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "expected_output_frames": 300,
+      "expected_output_duration_seconds": 10,
+      "linked_probe_count": 3,
+      "linked_probe_variants": [
+        "A",
+        "B_REPEAT",
+        "C_CHANGED_MUSIC_SEED"
+      ],
+      "linked_probe_envelopes": [
+        {
+          "variant": "A",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "f5b11c166a0af8f8171fe4a81c17a4cbb699dba699d7f382b8b786c89ff9e82e",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "98f8de210cd41a24b6fa03913e77f1487ebfba71fdf3de6a7fed1c31b664280b",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "B_REPEAT",
+          "music_seed_metadata": 840001,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "a275462646d4a326ed1774a650affe9dc6e21fc0fd9a184060aaf31580ee9ea8",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "0a7e10552d9e196ac04545db2024e47ea10ed9f7ba3b4b552c11504cc62a8c91",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        },
+        {
+          "variant": "C_CHANGED_MUSIC_SEED",
+          "music_seed_metadata": 840002,
+          "envelope_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+          "envelope_sha256": "b7db5bd742479bf11ae5c8d55254ea29e47928ec653945c3120ec114412d4de4",
+          "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+          "sidecar_sha256": "7d403d83739386d9d0ed05df9d10833704d3115037f2860a10babc8281010c8e",
+          "live_rehash_status": "REQUIRED_BY_PREFLIGHT"
+        }
+      ],
+      "abc_visual_projection_equality": "NOT_RECOMPUTED_HERE; REQUIRES VISUAL-PROJECTION-SPECIFIC SEMANTIC CONTRACT",
+      "challenge_capture_disposition": "BLOCKED_PCM_LEAK_NO_PCM_FREE_CAPTURE_ROUTE",
+      "historical_movie_maker_command": null,
+      "candidate_timebase_projection": {
+        "source_phase_frames": {
+          "HOOK": 180,
+          "GAME": 420,
+          "REVEAL": 0,
+          "CTA": 0
+        },
+        "candidate_output_phase_frames": {
+          "HOOK": 90,
+          "GAME": 210,
+          "REVEAL": 0,
+          "CTA": 0
+        },
+        "status": "ARITHMETIC_ONLY_PROPOSAL_NOT_ADOPTED"
+      },
+      "output_video_contract": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 300,
+        "duration_seconds": 10,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "runtime_authorized": false
+    }
+  ],
+  "loop_rows": [
+    {
+      "row_id": "E6-L-01",
+      "selector": "radial_bloom",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+        "source_frame_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+        "source_frame_manifest_bytes": 245850,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "49551bc656497a40b24e6ddd6ecfcd62f08c7d801c0b487ea9c15ca209b3e887",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "e4a0fb85766dad67250e8645b91a1bc8f3d17dcda2ff5a793a4c23cfff6c7c60",
+        "frame_hashes_lines": 660
+      },
+      "source_frames": 660,
+      "expected_output_frames": 660,
+      "expected_output_duration_seconds": 22,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "SOURCE_PNG_MANIFEST_READ; EXACT_QIMAGE_COMPOSITION_HASH_PARITY_REQUIRED",
+      "colorimetry": "UNDECLARED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-L-02",
+      "selector": "harmonic_membrane",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+        "source_frame_manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f",
+        "source_frame_manifest_bytes": 257040,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "15effd87c4fa5a2e4f3492e95d6038d65acab8390aef5bd864cf207dc1238d68",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "f4a2a2def0ef438055c1d9713523394bf719f23ef6bad7a17559e30306ad64b8",
+        "frame_hashes_lines": 690
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "SOURCE_PNG_MANIFEST_READ; EXACT_QIMAGE_COMPOSITION_HASH_PARITY_REQUIRED",
+      "colorimetry": "UNDECLARED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-L-03",
+      "selector": "dipole_field",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+        "source_frame_manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb",
+        "source_frame_manifest_bytes": 245850,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "36860dd9fdb234ae7c07d132460ed76080043bd8dc34a757add19d1c8e9482e8",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "a7602a5e2987a907c307d60a5989b16ee133fa10948e8bff1de7ed58bd596188",
+        "frame_hashes_lines": 660
+      },
+      "source_frames": 660,
+      "expected_output_frames": 660,
+      "expected_output_duration_seconds": 22,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "SOURCE_PNG_MANIFEST_READ; EXACT_QIMAGE_COMPOSITION_HASH_PARITY_REQUIRED",
+      "colorimetry": "UNDECLARED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-L-04",
+      "selector": "swarm",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+        "source_frame_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+        "source_frame_manifest_bytes": 223470,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "9acc2cf584870acaa2c5daea16041f42cd9f3174281dab229ecc9af352dc2d9d",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "1034495eb757b543f3e25957fc0ca771b42883caf0c38851d219288a3a66d819",
+        "frame_hashes_lines": 600
+      },
+      "source_frames": 600,
+      "expected_output_frames": 600,
+      "expected_output_duration_seconds": 20,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "SOURCE_PNG_MANIFEST_READ; EXACT_QIMAGE_COMPOSITION_HASH_PARITY_REQUIRED",
+      "colorimetry": "UNDECLARED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-L-05",
+      "selector": "astrolabe",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+        "source_frame_manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+        "source_frame_manifest_bytes": 257040,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "252f29ba2f5abc62baca17137e3699a32d8b074b19e86e0a59c65a0aa347c828",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "f5e7c30deee308a087c35db10260b3e58182a491b7a3a1c09e323a87534d16a2",
+        "frame_hashes_lines": 690
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "SOURCE_PNG_MANIFEST_READ; EXACT_QIMAGE_COMPOSITION_HASH_PARITY_REQUIRED",
+      "colorimetry": "UNDECLARED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-L-06",
+      "selector": "interference_plane",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+        "source_frame_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+        "source_frame_manifest_bytes": 257040,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "0e320b01bd399de6a464e5885a4e946835b45e41af57ae7f3a8ecef7cb3a7268",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "abb8b29a5f53f5944feb3a12cfd609538d9b8b50945ab02fd42c1062aa7b63bc",
+        "frame_hashes_lines": 690
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "SOURCE_PNG_MANIFEST_READ; EXACT_QIMAGE_COMPOSITION_HASH_PARITY_REQUIRED",
+      "colorimetry": "UNDECLARED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    }
+  ],
+  "drill_rows": [
+    {
+      "row_id": "E6-DR-01",
+      "selector": "tracking/tier-2",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_reference_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "native_source_mp4_bytes": 1186767,
+        "native_source_mp4_sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "c72331ca473b4df7a0c692609d39501ab1352468f14b5f40e8b95a993f99f66e",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "de78b4d50b2e6835a83bae1b23d54a96f65a9612e5336a263cc65c95765ac98c",
+        "frame_hashes_lines": 810,
+        "video_file_written": false
+      },
+      "source_frames": 810,
+      "expected_output_frames": 810,
+      "expected_output_duration_seconds": 27,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "E4C_NATIVE_MP4_VIDEO_ONLY; NO AUDIO STREAM MAPPED; MEDIA FOUNDATION PROHIBITED",
+      "colorimetry": "E4C_ACCEPTED_PIPELINE_REFERENCE_ONLY; EXACT ARGV STILL TO BE PINNED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-DR-02",
+      "selector": "pursuit/tier-1",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_reference_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "native_source_mp4_bytes": 1303237,
+        "native_source_mp4_sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "e4c_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-02/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "c75af35d4b2681adcfe952d14af58c82b3001979b71a3ad53ee5c6287fc22585",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-02/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "7038a247021cd6bcb8b9ea22d949e48dca3f1b5d1e73d64ba310074e7f942279",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "E4C_NATIVE_MP4_VIDEO_ONLY; NO AUDIO STREAM MAPPED; MEDIA FOUNDATION PROHIBITED",
+      "colorimetry": "E4C_ACCEPTED_PIPELINE_REFERENCE_ONLY; EXACT ARGV STILL TO BE PINNED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-DR-03",
+      "selector": "saccade/tier-1",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_reference_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "native_source_mp4_bytes": 567777,
+        "native_source_mp4_sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "e4c_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-03/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "2c217f0949b3e6f523f5ce10dc511ef06af7b5184b9c1c620c5b103b8efedf9b",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-03/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "b03a487a4250567ccfa8deda4ea106862427289dabe998b47d5c51e04be7ac81",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "E4C_NATIVE_MP4_VIDEO_ONLY; NO AUDIO STREAM MAPPED; MEDIA FOUNDATION PROHIBITED",
+      "colorimetry": "E4C_ACCEPTED_PIPELINE_REFERENCE_ONLY; EXACT ARGV STILL TO BE PINNED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-DR-04",
+      "selector": "peripheral_scan/tier-1",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_reference_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "native_source_mp4_bytes": 597310,
+        "native_source_mp4_sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "e4c_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-04/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "affe10d85b8e23ab4a83db7c14d24dfc3bc9a3ec916f2f53f4ba111f0172ddce",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-04/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "03e8c7b2c06e45c94567ea5e86b11485ea48e03c052a0f5f1ce85424ff7b27b3",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "E4C_NATIVE_MP4_VIDEO_ONLY; NO AUDIO STREAM MAPPED; MEDIA FOUNDATION PROHIBITED",
+      "colorimetry": "E4C_ACCEPTED_PIPELINE_REFERENCE_ONLY; EXACT ARGV STILL TO BE PINNED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-DR-05",
+      "selector": "tracking/tier-5",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_reference_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "native_source_mp4_bytes": 1294684,
+        "native_source_mp4_sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "e4c_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-05/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "bc71f781a18e47321055ba4f0a4d5f0699f33fdf528bfb6ad6215433410b282b",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-05/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "e5f8731e65d2042c5155eb07ca43f2932771c88b359fe446127897b11e84bf11",
+        "frame_hashes_lines": 810,
+        "video_file_written": false
+      },
+      "source_frames": 810,
+      "expected_output_frames": 810,
+      "expected_output_duration_seconds": 27,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "E4C_NATIVE_MP4_VIDEO_ONLY; NO AUDIO STREAM MAPPED; MEDIA FOUNDATION PROHIBITED",
+      "colorimetry": "E4C_ACCEPTED_PIPELINE_REFERENCE_ONLY; EXACT ARGV STILL TO BE PINNED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    },
+    {
+      "row_id": "E6-DR-06",
+      "selector": "peripheral_scan/tier-5",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_reference_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "native_source_mp4_bytes": 602821,
+        "native_source_mp4_sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "e4c_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-06/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "d1be82e7e9e3e852b40ec3b0a219d54bac104089509005a49d8619e94298f69b",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-06/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "fd63b072b27ab15a41271a47d432774452455fc8e4b915c992a3d7255d178e68",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_frames": 690,
+      "expected_output_frames": 690,
+      "expected_output_duration_seconds": 23,
+      "output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "decode_policy": "E4C_NATIVE_MP4_VIDEO_ONLY; NO AUDIO STREAM MAPPED; MEDIA FOUNDATION PROHIBITED",
+      "colorimetry": "E4C_ACCEPTED_PIPELINE_REFERENCE_ONLY; EXACT ARGV STILL TO BE PINNED",
+      "exact_encode_argv": null,
+      "exact_decode_argv": null,
+      "exact_process_count": null,
+      "runtime_authorized": false
+    }
+  ],
+  "output_contract": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 720,
+    "height": 1280,
+    "fps": "30/1",
+    "pixel_format": "yuv420p",
+    "color_range": "tv",
+    "video_streams": 1,
+    "audio_streams": 0
+  },
+  "output_root": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1",
+  "challenge_pcm_safety": {
+    "historical_e4a6_movie_maker_avi_pcm_stream": "PCM_S16LE_48KHZ_STEREO_OBSERVED_WHEN_AUDIO_EXPORT_DISABLED",
+    "policy_disposition": "BLOCKED; DO NOT USE MOVIE MAKER ROUTE UNDER CHVIS210 NO_PCM SCOPE",
+    "raw_source_zero_audio_proof_required": true,
+    "pcm_free_alternative_capture_route": "NOT_IMPLEMENTED_NOT_PROVEN",
+    "godot_argv": null,
+    "godot_process_count": null
+  },
+  "timebase_policy": {
+    "candidate_rule": "source_index=2*output_index",
+    "status": "PROPOSAL_ONLY_NOT_ADOPTED",
+    "no_filter_emitted": true
+  },
+  "execution_contract": {
+    "godot_argv": null,
+    "ffmpeg_decode_argv": null,
+    "ffmpeg_encode_argv": null,
+    "ffprobe_argv": null,
+    "process_counts": null,
+    "timeouts": null,
+    "max_concurrency": null,
+    "stop_first_failure": "REQUIRED_BUT_NOT_FROZEN",
+    "execution_schedule": [],
+    "no_external_process_apis": true
+  },
+  "review": {
+    "human_visual_review": "PENDING_0_OF_18",
+    "existing_png_count": 306,
+    "regenerate_png": false,
+    "repeat_g4": false
+  },
+  "governance": {
+    "d4_8_v2_modified": false,
+    "d4_8_v2_superseded": false,
+    "policy_approved": false,
+    "d9_one_shot_created": false,
+    "execution_authorized": false,
+    "g5_authorized": false,
+    "release_authority": "NONE"
+  },
+  "runtime_invocations": {
+    "GODOT": 0,
+    "FFMPEG": 0,
+    "FFPROBE": 0,
+    "D3": 0,
+    "AUDIO": 0,
+    "PCM": 0,
+    "MUX": 0,
+    "G5": 0,
+    "DISPATCH": 0
+  },
+  "record_sha256": "6d96da465774992552e3481fe983bf96420948b0ef2691ad7b958350b0d5073f",
+  "live_challenge_rehash": {
+    "canonical_definitions": {
+      "challenges/CHALLENGE_001.json": {
+        "sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "bytes": 1085
+      },
+      "challenges/CHALLENGE_002.json": {
+        "sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "bytes": 1218
+      },
+      "challenges/CHALLENGE_004.json": {
+        "sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "bytes": 1543
+      },
+      "challenges/CHALLENGE_005.json": {
+        "sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "bytes": 917
+      },
+      "challenges/CHALLENGE_006.json": {
+        "sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "bytes": 1097
+      },
+      "challenges/CHALLENGE_007.json": {
+        "sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "bytes": 1388
+      }
+    },
+    "envelopes_and_sidecars": [
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "be8ef0d780cf2a886473953d14b9d13603f4f1df220c1461919c952cdc1ae802",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "6cb484a6e6ca51f3e801e74695833e807aade72c54f01ba4a9ac9d7018a26d2b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "a0945682a3610a4c48827babf942d489a5adea87bb9580490a259738c2b18d8e",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "efda04ccee9019cbace822964eb0629663a5bdfa06c888eb008cce2ca88f653b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "7c403082681099be1b63d01973511ea7f79f7e8d15d89115a3b0c555a56028e3",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_001_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "153d12fb6eec804f116564ad0aeb6fb77e18caf11bad7ca5922de6519b9c0022",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2c477978f7edaf77cded373aedf4cf3f7ad74eb93740dd894d61287bfc69602b",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "3ff1fe95c0b090d495b11a4abe2f9916886dc9a64e8914091dad1cdcca133acd",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "80195369e9de754eb4cfe916ea3f1af138af743ba67f63d33197c3f9d66f3d0b",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "63ef763c9ebe35221b353669f1691880f402be975e007e1e4067434926989863",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "c38763138c537db50a325ca4e6f63b4e2ed527b2aa2e4b828d2e0d0aaa517eab",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_002_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "550927061931aa5e67c0be341c00428966e39eb01b5f3eb9a1c012734dcdb06f",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "67cd1de1a554afb47144560e6f347233a10717a04533e7ce51f793c29209a0d9",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "07f7875ebb172bb5fdf65b0354947cb4d077b1b93e1af6988fa72085600404a9",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "cdc186e59a7e7c559b38aa52896abf0ccfca9003348c56a623a1c6d3a04bf31e",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "734674ccbae5a1989d5a40cd18710689740bb97e17279f4c84d04dda121301f5",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2fbbdd83a9f5f7ba9f47422cd82313a5cca39aacba7f7dc63148c35e3daa3e28",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_004_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "f6f31dc1fb39ada94be9f6d0e1e9ad746db43127ae9f36da344a4f9f88e4bd27",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "6b53d44918d5faf26a28d93b13694cc727459dcb5ffaf892f757c078096b0be3",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "3458b0c6c5a8a9ec4dd2ee6c228db2de3580c6fd659cb952cd324abfd6e19eb2",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "2a6c69ad0a7bba8d74810718978642fa86b93691e6877e0f7cfb500ddd0754df",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "94e0d669e444da02a0c04b548f3385fbbc248cdfd1d9df44a7f4dcbf0a88e488",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "08a75cf9c2da100daafa336ac66a3f94548fd8a1da26e0bbcc9b9bbb835b78d1",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_005_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "26d8b665e753ff284a2b98bf0927bccef38c4034a5048a1183f7c5b7dd617375",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "9486eb8e47298260fe8bc15d20567162dc8cb73a9331173e394a8ce0007445da",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "70637ef3f8a4f584d45fd65b0ceb088fb934a3fd3d66a64fff624f829ac3d724",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "658bd88069974dd1b5c86a381df9996f3d570622986f637eac7ff9a0b8f6db0b",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "aa82b75d760d7ee7e436fa0e809678501aeaff9b627e7c9129f0f49109f08d9b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "b26b7329d4a94f2a365e0d65984da4371068b58d194ccd0f84388fefb7dba366",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_006_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "e4f02fc54d9ab448413fb5a8ddecf771804a6e85cb415cf6b943063066ec8073",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "f5b11c166a0af8f8171fe4a81c17a4cbb699dba699d7f382b8b786c89ff9e82e",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_A_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "98f8de210cd41a24b6fa03913e77f1487ebfba71fdf3de6a7fed1c31b664280b",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "a275462646d4a326ed1774a650affe9dc6e21fc0fd9a184060aaf31580ee9ea8",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_B_REPEAT_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "0a7e10552d9e196ac04545db2024e47ea10ed9f7ba3b4b552c11504cc62a8c91",
+        "status": "PASS"
+      },
+      {
+        "path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json",
+        "sha256": "b7db5bd742479bf11ae5c8d55254ea29e47928ec653945c3120ec114412d4de4",
+        "sidecar_path": "artifacts/tests/c11e/e6_challenge_editorial_binding_prepare_only/E6CHEDITORIALBIND_20261119T074340Z_361029B4/envelopes/CHALLENGE_007_C_CHANGED_MUSIC_SEED_E6_BOUND_D_ENVELOPE_V1.json.sha256",
+        "sidecar_sha256": "7d403d83739386d9d0ed05df9d10833704d3115037f2860a10babc8281010c8e",
+        "status": "PASS"
+      }
+    ]
+  },
+  "output_targets_absent": {
+    "count": 18,
+    "paths": [
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-07/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4"
+    ],
+    "status": "PASS"
+  }
+}

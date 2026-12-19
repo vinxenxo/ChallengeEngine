@@ -1,0 +1,1215 @@
+{
+  "schema": "C11E-SMOKE18-D9-SILENT-VIDEO-MATERIALIZATION-EXECUTION-PLAN-V1",
+  "schema_version": "1.0",
+  "plan_id": "SMOKE18_CHVIS209_D9_SILENT_VIDEO_MATERIALIZATION_PLAN_20261219_V1",
+  "status": "PREPARE_ONLY_18_ROW_MATERIALIZATION_PLAN_READY_EXECUTION_NOT_AUTHORIZED",
+  "baseline": {
+    "snapshot": "ChallengeEngineV01_STATELESS_AI_WORK_20261218_221601_192_218cf029.zip",
+    "sha256": "ad70d3e47d07e2fe701154d2a30e4441eb9e9fe55239e03b156bfda7e5b91f7e",
+    "active_checkout": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS"
+  },
+  "authority_pins": {
+    "chvis208_visual_matrix": {
+      "path": "docs/current/e/smoke18/20261219/C11E_SMOKE18_D9_SILENT_VISUAL_SOURCE_MATERIALIZATION_MATRIX_CHVIS208_V1.json",
+      "sha256": "da85f364cd1322f5491bcf7d823efcf9e4e107087919f73281fc6bbef26686ab"
+    },
+    "chvis208_g5_candidate_v3": {
+      "path": "docs/current/e/smoke18/20261219/C11E_SMOKE18_G5_PREPARE_ONLY_MANIFEST_CANDIDATE_HISTORICAL_D_20261219_V3.json",
+      "sha256": "ce442f0d0963735b993e10e2443aec3c3ab158eb97771c409d80d5c8857fc9a8"
+    },
+    "chvis208_ffprobe_pin": {
+      "path": "docs/current/e/smoke18/20261219/C11E_SMOKE18_FFPROBE_BINARY_PIN_CHVIS208_V1.json",
+      "sha256": "aab48cd313a405962b29e02650d175a66504184bbe640cf9190a02e1979611b8"
+    },
+    "matrix_v5": {
+      "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "root_identity_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9"
+    },
+    "p14_g4_approval_receipt": {
+      "path": "artifacts/tests/c11e/chvis204_resume/CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+      "sha256": "2e3a073878af1eb00f11b939fd602b0b7aa0321f6b47946e0e92447084317ae0"
+    },
+    "g4_run_receipt": {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+      "sha256": "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74"
+    },
+    "d9_challenge_capture_plan": {
+      "path": "artifacts/tests/c11e/e6_d9_capture_orchestration_prepare_only/E6CAPPLAN_20261118T082416Z_68342FCD/E6_D9_CAPTURE_ORCHESTRATION_PREPARE_ONLY_MANIFEST_V1.json",
+      "sha256": "144470d16a222a1f01f0b7a9edec699af18d18bac614f7db938021e1acc0db2d"
+    },
+    "d9_challenge_capture_receipt": {
+      "path": "artifacts/tests/c11e/e6_d9_capture_orchestration_prepare_only/E6CAPPLAN_20261118T082416Z_68342FCD/E6_D9_CAPTURE_ORCHESTRATION_PREPARE_ONLY_RECEIPT_V1.json",
+      "sha256": "2233fcda43861d7c2bf1d933f1270b84976d315b6f2439bb46d1d2e237653b74"
+    },
+    "d910_composition_contract": {
+      "path": "definitions/c11d/production/C11E_SMOKE18_D9_10_D_ONLY_COMPOSITION_CONSUMER_V1.json",
+      "sha256": "af0afedf24589c95fd423c7acec1f959b30de3ac4e3d818dc5b8ee264b39a11f"
+    },
+    "d_only_qimage_compositor_v3": {
+      "path": "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+      "sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae"
+    },
+    "c11c_freeze": {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+    },
+    "d4_8_protected_policy": {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+    },
+    "e4a7_ch004_historical_receipt": {
+      "path": "artifacts/tests/c11e/e4a_d_composited_av_review/RUN_20261106T070808Z-62F31F9C/C11E_E4A7_D_COMPOSITED_CHALLENGE_AV_RECEIPT.json",
+      "sha256": "102cf07a0b8920318c3ba211a3bd4374c3e080018486363d701f81e65613aaa0"
+    },
+    "ffmpeg_binary": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "bytes": 222248960,
+      "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+      "version": "ffmpeg version 9.0-full_build-www.gyan.dev"
+    },
+    "ffprobe_binary": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+      "bytes": 222044160,
+      "sha256": "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+      "version": "ffmpeg version 9.0-full_build-www.gyan.dev",
+      "version_attestation": "WINGET_RELEASE_DIRECTORY_PLUS_HISTORICAL_E4A7_BANNER; NO CLI IN THIS PHASE"
+    }
+  },
+  "output_root": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1",
+  "counting_contract": {
+    "top_level_rows": 18,
+    "challenge_rows": 6,
+    "loop_rows": 6,
+    "drill_rows": 6,
+    "fresh_silent_video_outputs": 18,
+    "one_silent_video_shared_by_abc": true,
+    "challenge_output_frames": 1800,
+    "loop_output_frames": 3990,
+    "drill_output_frames": 4380,
+    "total_output_frames": 10170,
+    "source_frames_challenge_60fps": 3600,
+    "source_frames_loop_30fps": 3990,
+    "source_frames_drill_30fps": 4380
+  },
+  "common_silent_video_contract": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 720,
+    "height": 1280,
+    "fps": "30/1",
+    "pixel_format": "yuv420p",
+    "color_range": "tv",
+    "video_streams": 1,
+    "audio_streams": 0
+  },
+  "challenge_timebase_policy": {
+    "source_fps": 60,
+    "review_output_fps": 30,
+    "review_frames_are_exactly_half_of_source_frames": true,
+    "status": "TIMEBASE_PAIRING_KNOWN; EXACT_60_TO_30_FRAME_SELECTION_AND_ENCODER_ARGV_MUST_BE_EXPLICITLY_PINNED_BY_EXECUTION_ADAPTER_BEFORE_AUTHORIZATION",
+    "do_not_infer_ffmpeg_fps_filter_or_drop_pattern": true
+  },
+  "materialization_groups": {
+    "challenge": "6 fresh D9 full-frame captures, including CHALLENGE_004; historical anchor is not consumed.",
+    "visual_loop": "6 LSEQ_DIRECT_CAPTURE frame streams; no historical MP4 or composited_frames input; D-only QImage per frame and exact all-frame hash parity.",
+    "visual_drill": "6 exact E4C native MP4 video-only decode inputs; D-only QImage per frame and exact all-frame hash parity; no Media Foundation.",
+    "shared_visual_source": "Each of 18 silent videos is shared by the row A/B/C probes; do not generate 54 copies."
+  },
+  "runtime_and_governance": {
+    "execution_authorized": false,
+    "runtime_commands_emitted": false,
+    "d9_capture_authorized": false,
+    "godot_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "video_encode_invoked": false,
+    "d3_invoked": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "dispatch_invoked": false,
+    "project_writes": 0,
+    "g5_execution_authorized": false,
+    "release_authority": "NONE",
+    "p14_g4_approval_scope": "G4 visual capture only; it is not an authorization for new D9 full-frame capture, FFmpeg encode, or FFprobe.",
+    "d4_8_status": "PROTECTED_POLICY_NOT_SUPERSEDED; D3/PCM/AUDIO/MUX REMAIN BLOCKED",
+    "human_visual_review": "PENDING_0/18; PRESERVE_306_EXISTING_PNGS; DO_NOT_REGENERATE_OR_REPEAT_G4",
+    "silent_visual_materialization": "REQUIRES_SEPARATE_EXACT_SHA_BOUND_D9_ONE_SHOT_AUTHORIZATION",
+    "g5_audio_mux": "REQUIRES_SEPARATE_SUPERSEDING_E6_POLICY_AND_FINAL_G5_ONE_SHOT_AUTHORIZATION"
+  },
+  "execution_order": [
+    "S0_REVALIDATE_ALL_PINNED_SOURCES_AND_ABSENT_OUTPUT_ROOT",
+    "S1_CHALLENGE_6_FRESH_D9_FULL_FRAME_CAPTURES; CH004_FRESH_CAPTURE_REQUIRED_NO_HISTORICAL_REUSE",
+    "S2_LOOP_6_LSEQ_SOURCE_FRAME_READS_AND_D_ONLY_QIMAGE_COMPOSITION",
+    "S3_DRILL_6_VIDEO_ONLY_NATIVE_MP4_DECODE_AND_D_ONLY_QIMAGE_COMPOSITION",
+    "S4_COMPARE_ALL_8370_LOOP_AND_DRILL_COMPOSED_RGBA8888_FRAME_HASHES_TO_G4_LEDGERS",
+    "S5_APPLY_APPROVED_60_TO_30_CHALLENGE_TIMEBASE_MAPPING_AND_CREATE_18_SILENT_H264_OUTPUTS",
+    "S6_PROBE_EACH_OUTPUT_FOR_EXACT_VIDEO_METADATA_AND_ZERO_AUDIO; FFPROBE ONLY AFTER D9 AUTHORIZATION",
+    "S7_WRITE_ROW_RECEIPTS_AND_CROSS_FAMILY_MATERIALIZATION_RECEIPT; NO G4 OR HUMAN REVIEW RECORD MUTATION"
+  ],
+  "rows": [
+    {
+      "row_id": "E6-CH-01",
+      "family": "challenge",
+      "selector": "CHALLENGE_001",
+      "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+      "source_method": "FRESH_D9_FULL_FRAME_SELECTOR_CAPTURE; THEN_SILENT_REVIEW_VIDEO_MATERIALIZATION",
+      "source_identity": {
+        "canonical_definition_path": "challenges/CHALLENGE_001.json",
+        "canonical_definition_sha256": "ec8925fa5b4ab996a791c8cf7f5b139470774720f57880c5b01b2d0aa5b57bea",
+        "gameplay_seed": 193847,
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-01/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "badb59bf7856f94a956e11ad1679573056dc1cc2cebfcde6c0de2816113caf4e",
+        "g4_capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+        "g4_sample_png_records": 36,
+        "g4_invocations": 3
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_001/D_COMPOSITED_SOURCE",
+      "source_timebase": {
+        "fps": 60,
+        "frames": 540,
+        "duration_seconds": 9
+      },
+      "source_frame_count": 540,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 270,
+        "duration_seconds": 9,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 270,
+      "expected_output_duration_seconds": 9,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "preserve_existing_g4_sample_png_hashes": true,
+        "match_existing_composed_sample_png_identities": true,
+        "full_frame_capture_source_frames": 540,
+        "output_frames": 270,
+        "challenge_60_to_30_review_timebase_policy": "MUST_BE_EXPLICITLY_PINNED_IN_SEPARATE_D9_EXECUTION_AUTHORIZATION; DO_NOT_INFER_FILTER_OR_FRAME_SELECTION"
+      },
+      "challenge_capture_plan": {
+        "scenario_id": "E6-CH-001",
+        "logical_capture_id": "CHALLENGE_001_D_COMPOSITED_SOURCE",
+        "planned_evidence_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_001/D_COMPOSITED_SOURCE",
+        "capture_authorized": false,
+        "path_status": "PROPOSED_NOT_CREATED",
+        "reuse_disposition": "FRESH_SOURCE_CAPTURE_REQUIRED_NO_ACCEPTED_E6_CHALLENGE_AV_REUSE",
+        "shared_by_probe_labels": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      }
+    },
+    {
+      "row_id": "E6-CH-02",
+      "family": "challenge",
+      "selector": "CHALLENGE_002",
+      "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+      "source_method": "FRESH_D9_FULL_FRAME_SELECTOR_CAPTURE; THEN_SILENT_REVIEW_VIDEO_MATERIALIZATION",
+      "source_identity": {
+        "canonical_definition_path": "challenges/CHALLENGE_002.json",
+        "canonical_definition_sha256": "db5d70a28c460e986e785c6787447529372ac5ea3b5a7ff0507667decbe2a160",
+        "gameplay_seed": 987654,
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-02/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "6ec8055e50515825dd090d4ef11d8f7d7befd3ef4a517ae8a9c5b61ac8fb8e4f",
+        "g4_capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+        "g4_sample_png_records": 36,
+        "g4_invocations": 3
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_002/D_COMPOSITED_SOURCE",
+      "source_timebase": {
+        "fps": 60,
+        "frames": 600,
+        "duration_seconds": 10
+      },
+      "source_frame_count": 600,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 300,
+        "duration_seconds": 10,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 300,
+      "expected_output_duration_seconds": 10,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "preserve_existing_g4_sample_png_hashes": true,
+        "match_existing_composed_sample_png_identities": true,
+        "full_frame_capture_source_frames": 600,
+        "output_frames": 300,
+        "challenge_60_to_30_review_timebase_policy": "MUST_BE_EXPLICITLY_PINNED_IN_SEPARATE_D9_EXECUTION_AUTHORIZATION; DO_NOT_INFER_FILTER_OR_FRAME_SELECTION"
+      },
+      "challenge_capture_plan": {
+        "scenario_id": "E6-CH-002",
+        "logical_capture_id": "CHALLENGE_002_D_COMPOSITED_SOURCE",
+        "planned_evidence_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_002/D_COMPOSITED_SOURCE",
+        "capture_authorized": false,
+        "path_status": "PROPOSED_NOT_CREATED",
+        "reuse_disposition": "FRESH_SOURCE_CAPTURE_REQUIRED_NO_ACCEPTED_E6_CHALLENGE_AV_REUSE",
+        "shared_by_probe_labels": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      }
+    },
+    {
+      "row_id": "E6-CH-04",
+      "family": "challenge",
+      "selector": "CHALLENGE_004",
+      "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+      "source_method": "FRESH_D9_FULL_FRAME_SELECTOR_CAPTURE; THEN_SILENT_REVIEW_VIDEO_MATERIALIZATION",
+      "source_identity": {
+        "canonical_definition_path": "challenges/CHALLENGE_004.json",
+        "canonical_definition_sha256": "6a674c02c2d8831a872691954f1cc40e2492193f9b136f60656730a7be686b71",
+        "gameplay_seed": 314159,
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-04/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "bf3e53b730c7682878a687844f51b6b8b20d709a2c2c335c46135c28624dbf63",
+        "g4_capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+        "g4_sample_png_records": 72,
+        "g4_invocations": 3
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_004/D_COMPOSITED_SOURCE",
+      "source_timebase": {
+        "fps": 60,
+        "frames": 900,
+        "duration_seconds": 15
+      },
+      "source_frame_count": 900,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 450,
+        "duration_seconds": 15,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 450,
+      "expected_output_duration_seconds": 15,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "preserve_existing_g4_sample_png_hashes": true,
+        "match_existing_composed_sample_png_identities": true,
+        "full_frame_capture_source_frames": 900,
+        "output_frames": 450,
+        "challenge_60_to_30_review_timebase_policy": "MUST_BE_EXPLICITLY_PINNED_IN_SEPARATE_D9_EXECUTION_AUTHORIZATION; DO_NOT_INFER_FILTER_OR_FRAME_SELECTION"
+      },
+      "challenge_capture_plan": {
+        "scenario_id": "E6-CH-004",
+        "logical_capture_id": "CHALLENGE_004_D_COMPOSITED_SOURCE",
+        "planned_evidence_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_004/D_COMPOSITED_SOURCE",
+        "capture_authorized": false,
+        "path_status": "PROPOSED_NOT_CREATED",
+        "reuse_disposition": "FRESH_SOURCE_CAPTURE_REQUIRED_HISTORICAL_SOURCE_PIN_DIVERGENCE_NO_WAIVER",
+        "shared_by_probe_labels": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      }
+    },
+    {
+      "row_id": "E6-CH-05",
+      "family": "challenge",
+      "selector": "CHALLENGE_005",
+      "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+      "source_method": "FRESH_D9_FULL_FRAME_SELECTOR_CAPTURE; THEN_SILENT_REVIEW_VIDEO_MATERIALIZATION",
+      "source_identity": {
+        "canonical_definition_path": "challenges/CHALLENGE_005.json",
+        "canonical_definition_sha256": "e173736fcbb0e340cd250be1111fa9d38489934d55cc0e0c93835c66f9596e30",
+        "gameplay_seed": 998877,
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-05/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "b53bfd2e935b44d4618422f716fc3b17bc86bd49562411b0c51f3a550e318e59",
+        "g4_capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+        "g4_sample_png_records": 18,
+        "g4_invocations": 3
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_005/D_COMPOSITED_SOURCE",
+      "source_timebase": {
+        "fps": 60,
+        "frames": 420,
+        "duration_seconds": 7
+      },
+      "source_frame_count": 420,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 210,
+        "duration_seconds": 7,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 210,
+      "expected_output_duration_seconds": 7,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "preserve_existing_g4_sample_png_hashes": true,
+        "match_existing_composed_sample_png_identities": true,
+        "full_frame_capture_source_frames": 420,
+        "output_frames": 210,
+        "challenge_60_to_30_review_timebase_policy": "MUST_BE_EXPLICITLY_PINNED_IN_SEPARATE_D9_EXECUTION_AUTHORIZATION; DO_NOT_INFER_FILTER_OR_FRAME_SELECTION"
+      },
+      "challenge_capture_plan": {
+        "scenario_id": "E6-CH-005",
+        "logical_capture_id": "CHALLENGE_005_D_COMPOSITED_SOURCE",
+        "planned_evidence_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_005/D_COMPOSITED_SOURCE",
+        "capture_authorized": false,
+        "path_status": "PROPOSED_NOT_CREATED",
+        "reuse_disposition": "FRESH_SOURCE_CAPTURE_REQUIRED_NO_ACCEPTED_E6_CHALLENGE_AV_REUSE",
+        "shared_by_probe_labels": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      }
+    },
+    {
+      "row_id": "E6-CH-06",
+      "family": "challenge",
+      "selector": "CHALLENGE_006",
+      "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+      "source_method": "FRESH_D9_FULL_FRAME_SELECTOR_CAPTURE; THEN_SILENT_REVIEW_VIDEO_MATERIALIZATION",
+      "source_identity": {
+        "canonical_definition_path": "challenges/CHALLENGE_006.json",
+        "canonical_definition_sha256": "2d7d7397cbb0a2109f300859a5d7c0830ded0553522a5120f61750f5bc0b5694",
+        "gameplay_seed": 884422,
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-06/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "1b65fb9112d6ad76548ea31c2bb6b06f3115e0b46d3e3944acefd3e53cf4e523",
+        "g4_capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+        "g4_sample_png_records": 36,
+        "g4_invocations": 3
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_006/D_COMPOSITED_SOURCE",
+      "source_timebase": {
+        "fps": 60,
+        "frames": 540,
+        "duration_seconds": 9
+      },
+      "source_frame_count": 540,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 270,
+        "duration_seconds": 9,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 270,
+      "expected_output_duration_seconds": 9,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "preserve_existing_g4_sample_png_hashes": true,
+        "match_existing_composed_sample_png_identities": true,
+        "full_frame_capture_source_frames": 540,
+        "output_frames": 270,
+        "challenge_60_to_30_review_timebase_policy": "MUST_BE_EXPLICITLY_PINNED_IN_SEPARATE_D9_EXECUTION_AUTHORIZATION; DO_NOT_INFER_FILTER_OR_FRAME_SELECTION"
+      },
+      "challenge_capture_plan": {
+        "scenario_id": "E6-CH-006",
+        "logical_capture_id": "CHALLENGE_006_D_COMPOSITED_SOURCE",
+        "planned_evidence_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_006/D_COMPOSITED_SOURCE",
+        "capture_authorized": false,
+        "path_status": "PROPOSED_NOT_CREATED",
+        "reuse_disposition": "FRESH_SOURCE_CAPTURE_REQUIRED_NO_ACCEPTED_E6_CHALLENGE_AV_REUSE",
+        "shared_by_probe_labels": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      }
+    },
+    {
+      "row_id": "E6-CH-07",
+      "family": "challenge",
+      "selector": "CHALLENGE_007",
+      "source_mode": "CHALLENGE_FULL_FRAME_CAPTURE_REQUIRED",
+      "source_method": "FRESH_D9_FULL_FRAME_SELECTOR_CAPTURE; THEN_SILENT_REVIEW_VIDEO_MATERIALIZATION",
+      "source_identity": {
+        "canonical_definition_path": "challenges/CHALLENGE_007.json",
+        "canonical_definition_sha256": "269f9588e5a6b7d253e2e944440cc41dc3a9db8967775ffa819edebe729a3a61",
+        "gameplay_seed": 7770001,
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/CHALLENGE/E6-CH-07/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "d44548ff63892102f2bbee1b57eb460f63277ce798a1baad83afa53e52709a05",
+        "g4_capture_source_manifest_sha256": "1b16496eae4ab375243a822ca5a5b37f916eb85e911300fbc7a0e378dff0cf48",
+        "g4_sample_png_records": 36,
+        "g4_invocations": 3
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_007/D_COMPOSITED_SOURCE",
+      "source_timebase": {
+        "fps": 60,
+        "frames": 600,
+        "duration_seconds": 10
+      },
+      "source_frame_count": 600,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "frames": 300,
+        "duration_seconds": 10,
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 300,
+      "expected_output_duration_seconds": 10,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/CHALLENGE/E6-CH-07/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "preserve_existing_g4_sample_png_hashes": true,
+        "match_existing_composed_sample_png_identities": true,
+        "full_frame_capture_source_frames": 600,
+        "output_frames": 300,
+        "challenge_60_to_30_review_timebase_policy": "MUST_BE_EXPLICITLY_PINNED_IN_SEPARATE_D9_EXECUTION_AUTHORIZATION; DO_NOT_INFER_FILTER_OR_FRAME_SELECTION"
+      },
+      "challenge_capture_plan": {
+        "scenario_id": "E6-CH-007",
+        "logical_capture_id": "CHALLENGE_007_D_COMPOSITED_SOURCE",
+        "planned_evidence_path": "artifacts/tests/c11e/e6_challenge_capture/CHALLENGE_007/D_COMPOSITED_SOURCE",
+        "capture_authorized": false,
+        "path_status": "PROPOSED_NOT_CREATED",
+        "reuse_disposition": "FRESH_SOURCE_CAPTURE_REQUIRED_NO_ACCEPTED_E6_CHALLENGE_AV_REUSE",
+        "shared_by_probe_labels": [
+          "A",
+          "B_REPEAT",
+          "C_CHANGED_MUSIC_SEED"
+        ]
+      }
+    },
+    {
+      "row_id": "E6-L-01",
+      "family": "visual_loop",
+      "selector": "radial_bloom",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_method": "LSEQ_DIRECT_CAPTURE_SOURCE_FRAMES_ONLY; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+        "source_frame_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de",
+        "source_frame_manifest_bytes": 245850,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "49551bc656497a40b24e6ddd6ecfcd62f08c7d801c0b487ea9c15ca209b3e887",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-01/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "e4a0fb85766dad67250e8645b91a1bc8f3d17dcda2ff5a793a4c23cfff6c7c60",
+        "frame_hashes_lines": 660
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 22,
+        "frames": 660
+      },
+      "source_frame_count": 660,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 660,
+        "duration_seconds": 22,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 660,
+      "expected_output_duration_seconds": 22,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 660,
+        "revalidate_every_source_png_against_g4_source_file_sha256": true,
+        "historical_mp4_reuse": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "composited_frames_manifest": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "colorimetry": "UNDECLARED_NO_TRANSFORM"
+      }
+    },
+    {
+      "row_id": "E6-L-02",
+      "family": "visual_loop",
+      "selector": "harmonic_membrane",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_method": "LSEQ_DIRECT_CAPTURE_SOURCE_FRAMES_ONLY; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+        "source_frame_manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f",
+        "source_frame_manifest_bytes": 257040,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "15effd87c4fa5a2e4f3492e95d6038d65acab8390aef5bd864cf207dc1238d68",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-02/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "f4a2a2def0ef438055c1d9713523394bf719f23ef6bad7a17559e30306ad64b8",
+        "frame_hashes_lines": 690
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "revalidate_every_source_png_against_g4_source_file_sha256": true,
+        "historical_mp4_reuse": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "composited_frames_manifest": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "colorimetry": "UNDECLARED_NO_TRANSFORM"
+      }
+    },
+    {
+      "row_id": "E6-L-03",
+      "family": "visual_loop",
+      "selector": "dipole_field",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_method": "LSEQ_DIRECT_CAPTURE_SOURCE_FRAMES_ONLY; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+        "source_frame_manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb",
+        "source_frame_manifest_bytes": 245850,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "36860dd9fdb234ae7c07d132460ed76080043bd8dc34a757add19d1c8e9482e8",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-03/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "a7602a5e2987a907c307d60a5989b16ee133fa10948e8bff1de7ed58bd596188",
+        "frame_hashes_lines": 660
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 22,
+        "frames": 660
+      },
+      "source_frame_count": 660,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 660,
+        "duration_seconds": 22,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 660,
+      "expected_output_duration_seconds": 22,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 660,
+        "revalidate_every_source_png_against_g4_source_file_sha256": true,
+        "historical_mp4_reuse": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "composited_frames_manifest": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "colorimetry": "UNDECLARED_NO_TRANSFORM"
+      }
+    },
+    {
+      "row_id": "E6-L-04",
+      "family": "visual_loop",
+      "selector": "swarm",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_method": "LSEQ_DIRECT_CAPTURE_SOURCE_FRAMES_ONLY; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+        "source_frame_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b",
+        "source_frame_manifest_bytes": 223470,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "9acc2cf584870acaa2c5daea16041f42cd9f3174281dab229ecc9af352dc2d9d",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-04/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "1034495eb757b543f3e25957fc0ca771b42883caf0c38851d219288a3a66d819",
+        "frame_hashes_lines": 600
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 20,
+        "frames": 600
+      },
+      "source_frame_count": 600,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 600,
+        "duration_seconds": 20,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 600,
+      "expected_output_duration_seconds": 20,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 600,
+        "revalidate_every_source_png_against_g4_source_file_sha256": true,
+        "historical_mp4_reuse": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "composited_frames_manifest": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "colorimetry": "UNDECLARED_NO_TRANSFORM"
+      }
+    },
+    {
+      "row_id": "E6-L-05",
+      "family": "visual_loop",
+      "selector": "astrolabe",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_method": "LSEQ_DIRECT_CAPTURE_SOURCE_FRAMES_ONLY; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+        "source_frame_manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541",
+        "source_frame_manifest_bytes": 257040,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "252f29ba2f5abc62baca17137e3699a32d8b074b19e86e0a59c65a0aa347c828",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-05/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "f5e7c30deee308a087c35db10260b3e58182a491b7a3a1c09e323a87534d16a2",
+        "frame_hashes_lines": 690
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "revalidate_every_source_png_against_g4_source_file_sha256": true,
+        "historical_mp4_reuse": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "composited_frames_manifest": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "colorimetry": "UNDECLARED_NO_TRANSFORM"
+      }
+    },
+    {
+      "row_id": "E6-L-06",
+      "family": "visual_loop",
+      "selector": "interference_plane",
+      "source_mode": "LSEQ_DIRECT_CAPTURE_SOURCE_PNGS",
+      "source_method": "LSEQ_DIRECT_CAPTURE_SOURCE_FRAMES_ONLY; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "source_frame_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+        "source_frame_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f",
+        "source_frame_manifest_bytes": 257040,
+        "branch": "LSEQ_DIRECT_CAPTURE",
+        "canonical_input": "source_frames",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "0e320b01bd399de6a464e5885a4e946835b45e41af57ae7f3a8ecef7cb3a7268",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v15/LOOP/E6-L-06/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "abb8b29a5f53f5944feb3a12cfd609538d9b8b50945ab02fd42c1062aa7b63bc",
+        "frame_hashes_lines": 690
+      },
+      "source_reference_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/LOOP/E6-L-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "revalidate_every_source_png_against_g4_source_file_sha256": true,
+        "historical_mp4_reuse": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "composited_frames_manifest": "FORBIDDEN_REFERENCE_ONLY_NOT_FEED",
+        "colorimetry": "UNDECLARED_NO_TRANSFORM"
+      }
+    },
+    {
+      "row_id": "E6-DR-01",
+      "family": "visual_drill",
+      "selector": "tracking/tier-2",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_method": "PINNED_NATIVE_MP4_VIDEO_ONLY_DECODE; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+        "native_source_mp4_bytes": 1186767,
+        "native_source_mp4_sha256": "f171860769f109f8512035e24a30f1f6d02f36dc9982f984fa10a4a18eb2c311",
+        "e4c_receipt_sha256": "f95e9b4e787f1b4f7db79b92428324f6de662ade55b260c7692d4440e2967ee7",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "c72331ca473b4df7a0c692609d39501ab1352468f14b5f40e8b95a993f99f66e",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-01/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "de78b4d50b2e6835a83bae1b23d54a96f65a9612e5336a263cc65c95765ac98c",
+        "frame_hashes_lines": 810,
+        "video_file_written": false
+      },
+      "source_reference_path": "artifacts/production/c11e/E4C-TRK-T2-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T2_constant_S100/VisualDrill_tracking_seed_12345_T2_constant_S100.mp4",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 27,
+        "frames": 810,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        }
+      },
+      "source_frame_count": 810,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 810,
+        "duration_seconds": 27,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 810,
+      "expected_output_duration_seconds": 27,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-01/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 810,
+        "native_source_decode_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "original_family_wav": "PRESERVE_BYTES; NEVER INPUT TO VISUAL MATERIALIZATION"
+      }
+    },
+    {
+      "row_id": "E6-DR-02",
+      "family": "visual_drill",
+      "selector": "pursuit/tier-1",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_method": "PINNED_NATIVE_MP4_VIDEO_ONLY_DECODE; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+        "native_source_mp4_bytes": 1303237,
+        "native_source_mp4_sha256": "8e3cd26e7e3655667c31aa48087c1cef16e91a18f5ffac3da229499874faa649",
+        "e4c_receipt_sha256": "57206b4560b917c7a7fe5e738c5afd5d900d293e01c99fcd554f0926acc6eee7",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-02/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "c75af35d4b2681adcfe952d14af58c82b3001979b71a3ad53ee5c6287fc22585",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-02/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "7038a247021cd6bcb8b9ea22d949e48dca3f1b5d1e73d64ba310074e7f942279",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_reference_path": "artifacts/production/c11e/E4C-PRS-T1-b3abbe94/native_source/pursuit/VisualDrill_pursuit_seed_12345_T1_constant_S075/VisualDrill_pursuit_seed_12345_T1_constant_S075.mp4",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-02/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "native_source_decode_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "original_family_wav": "PRESERVE_BYTES; NEVER INPUT TO VISUAL MATERIALIZATION"
+      }
+    },
+    {
+      "row_id": "E6-DR-03",
+      "family": "visual_drill",
+      "selector": "saccade/tier-1",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_method": "PINNED_NATIVE_MP4_VIDEO_ONLY_DECODE; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+        "native_source_mp4_bytes": 567777,
+        "native_source_mp4_sha256": "1851497e408a823786875b65bb0220fd22b0bcc169ec24d804da1d74caa0a2c8",
+        "e4c_receipt_sha256": "930ba103153fbca0226a0b7abd1226b46dfd3c2e523204e83e6cb39f1282e606",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-03/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "2c217f0949b3e6f523f5ce10dc511ef06af7b5184b9c1c620c5b103b8efedf9b",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-03/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "b03a487a4250567ccfa8deda4ea106862427289dabe998b47d5c51e04be7ac81",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_reference_path": "artifacts/production/c11e/E4C-SAC-T1-57fdf44b/native_source/saccade/VisualDrill_saccade_seed_12345_T1_constant_S075/VisualDrill_saccade_seed_12345_T1_constant_S075.mp4",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-03/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "native_source_decode_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "original_family_wav": "PRESERVE_BYTES; NEVER INPUT TO VISUAL MATERIALIZATION"
+      }
+    },
+    {
+      "row_id": "E6-DR-04",
+      "family": "visual_drill",
+      "selector": "peripheral_scan/tier-1",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_method": "PINNED_NATIVE_MP4_VIDEO_ONLY_DECODE; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+        "native_source_mp4_bytes": 597310,
+        "native_source_mp4_sha256": "5d24f15cfb85f0a1359b402d13a18a5d9afbbf023497abd66afc32bb434b8d24",
+        "e4c_receipt_sha256": "eb290666163df0e89daac9c683a95a39c38d536c5da735def15cd3a19964083b",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-04/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "affe10d85b8e23ab4a83db7c14d24dfc3bc9a3ec916f2f53f4ba111f0172ddce",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-04/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "03e8c7b2c06e45c94567ea5e86b11485ea48e03c052a0f5f1ce85424ff7b27b3",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_reference_path": "artifacts/production/c11e/E4C-PSC-T1-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075/VisualDrill_peripheral_scan_seed_12345_T1_constant_S075.mp4",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-04/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "native_source_decode_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "original_family_wav": "PRESERVE_BYTES; NEVER INPUT TO VISUAL MATERIALIZATION"
+      }
+    },
+    {
+      "row_id": "E6-DR-05",
+      "family": "visual_drill",
+      "selector": "tracking/tier-5",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_method": "PINNED_NATIVE_MP4_VIDEO_ONLY_DECODE; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+        "native_source_mp4_bytes": 1294684,
+        "native_source_mp4_sha256": "d6b14b31f26156ed0f513f58f34e3752b6d460da63bb0da1600fb8e8f302f738",
+        "e4c_receipt_sha256": "6e55dc3fd4fc13745347cc641d29103fbfb7fa90dee932910f920703690c3c61",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-05/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "bc71f781a18e47321055ba4f0a4d5f0699f33fdf528bfb6ad6215433410b282b",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-05/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "e5f8731e65d2042c5155eb07ca43f2932771c88b359fe446127897b11e84bf11",
+        "frame_hashes_lines": 810,
+        "video_file_written": false
+      },
+      "source_reference_path": "artifacts/production/c11e/E4C-TRK-T5-6239dd21/native_source/tracking/VisualDrill_tracking_seed_12345_T5_constant_S150/VisualDrill_tracking_seed_12345_T5_constant_S150.mp4",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 27,
+        "frames": 810,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 630,
+          "PRE_ROLL": 90
+        }
+      },
+      "source_frame_count": 810,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 810,
+        "duration_seconds": 27,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 810,
+      "expected_output_duration_seconds": 27,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-05/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 810,
+        "native_source_decode_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "original_family_wav": "PRESERVE_BYTES; NEVER INPUT TO VISUAL MATERIALIZATION"
+      }
+    },
+    {
+      "row_id": "E6-DR-06",
+      "family": "visual_drill",
+      "selector": "peripheral_scan/tier-5",
+      "source_mode": "E4C_NATIVE_SOURCE_MP4_VIDEO_ONLY",
+      "source_method": "PINNED_NATIVE_MP4_VIDEO_ONLY_DECODE; D_ONLY_QIMAGE_COMPOSE_EACH_FRAME; MATCH_EVERY_G4_RGBA8888_DIGEST; SILENT_H264_MATERIALIZE",
+      "source_identity": {
+        "native_source_mp4_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+        "native_source_mp4_bytes": 602821,
+        "native_source_mp4_sha256": "9510e16b369c72881e78fb5c77314e88cdf134cfc5aa532e0c87b6e8875d2bf9",
+        "e4c_receipt_sha256": "5644ffa386c2d1388e7dd657cb566c796a87de93b22c28db84197dbb8ad3a224",
+        "decoder_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "g4_receipt_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-06/ROW_RECEIPT_V1.json",
+        "g4_receipt_sha256": "d1be82e7e9e3e852b40ec3b0a219d54bac104089509005a49d8619e94298f69b",
+        "frame_hashes_path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/DRILL/E6-DR-06/FRAME_HASHES_V1.jsonl",
+        "frame_hashes_sha256": "fd63b072b27ab15a41271a47d432774452455fc8e4b915c992a3d7255d178e68",
+        "frame_hashes_lines": 690,
+        "video_file_written": false
+      },
+      "source_reference_path": "artifacts/production/c11e/E4C-PSC-T5-b342a227/native_source/peripheral_scan/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150/VisualDrill_peripheral_scan_seed_12345_T5_constant_S150.mp4",
+      "source_timebase": {
+        "fps": 30,
+        "duration_seconds": 23,
+        "frames": 690,
+        "phase_frames": {
+          "END_CTA": 90,
+          "GAME": 510,
+          "PRE_ROLL": 90
+        }
+      },
+      "source_frame_count": 690,
+      "output_video": {
+        "codec": "h264",
+        "profile": "High",
+        "width": 720,
+        "height": 1280,
+        "fps": "30/1",
+        "pixel_format": "yuv420p",
+        "color_range": "tv",
+        "audio_streams": 0,
+        "one_video_stream": true,
+        "frame_count": "exact per row below",
+        "duration": "exact per row below",
+        "frames": 690,
+        "duration_seconds": 23,
+        "video_streams": 1
+      },
+      "expected_output_frame_count": 690,
+      "expected_output_duration_seconds": 23,
+      "planned_output_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/CHVIS209_20261219_V1/DRILL/E6-DR-06/D_COMPOSITED_SILENT_720x1280_30FPS.mp4",
+      "a_b_c_share_one_visual_source": true,
+      "historical_audio_not_included": true,
+      "identity_gate": {
+        "compare_every_composed_rgba8888_sha256_to_g4_ledger": true,
+        "expected_frame_hash_count": 690,
+        "native_source_decode_policy": "VIDEO_ONLY; NO AUDIO STREAM MAPPED",
+        "original_family_wav": "PRESERVE_BYTES; NEVER INPUT TO VISUAL MATERIALIZATION"
+      }
+    }
+  ],
+  "unresolved_execution_contracts": [
+    "Challenge 60fps-to-30fps exact frame selection/filter mapping and FFmpeg encoder argv are not pinned in an accepted D9 execution contract.",
+    "No D9 silent-video materialization one-shot authorization exists in the supplied predecessor chain.",
+    "D4.8 V2 remains protected and blocks D3/audio/PCM/mux; no superseding E6 policy exists.",
+    "Human review remains pending 0/18; the 306 existing PNG files must be preserved and reviewed exactly once."
+  ],
+  "record_sha256": "df007c77430033f6ca6736807855da34e2b1123d5fbbe6a060df98d38fc694c2"
+}
