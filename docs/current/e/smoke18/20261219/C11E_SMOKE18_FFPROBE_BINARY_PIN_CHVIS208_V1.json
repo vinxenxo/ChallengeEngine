@@ -1,0 +1,48 @@
+{
+  "schema": "C11E-SMOKE18-FFPROBE-BINARY-PIN-V1",
+  "schema_version": "1.0",
+  "pin_id": "SMOKE18_FFPROBE_PIN_CHVIS208_20261219_V1",
+  "binary": {
+    "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+    "bytes": 222044160,
+    "sha256": "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+    "version": "9.0-full_build-www.gyan.dev",
+    "file_version_info": {
+      "file_version": null,
+      "product_version": null,
+      "status": "EMPTY_IN_GETVERSIONINFO; NOT USED AS VERSION CLAIM"
+    },
+    "package_release_directory": "ffmpeg-9.0-full_build",
+    "version_attestation_method": "VERSIONED_WINGET_PACKAGE_DIRECTORY_PLUS_HISTORICAL_E4A7_ACCEPTED_FFPROBE_BANNER; EXACT_LIVE_BINARY_IDENTITY_PINNED_BY_BYTES_AND_SHA256",
+    "live_cli_banner_obtained": false,
+    "ffprobe_invoked_for_this_pin": false
+  },
+  "historical_banner_evidence": {
+    "receipt_path": "artifacts/tests/c11e/e4a_d_composited_av_review/RUN_20261106T070808Z-62F31F9C/C11E_E4A7_D_COMPOSITED_CHALLENGE_AV_RECEIPT.json",
+    "receipt_sha256": "102cf07a0b8920318c3ba211a3bd4374c3e080018486363d701f81e65613aaa0",
+    "recorded_ffprobe_banner": "ffprobe version 9.0-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "release_family": "9.0-full_build-www.gyan.dev"
+  },
+  "active_checkout_observation": {
+    "source": "Operator supplied CHVIS207 active-checkout read-only audit output",
+    "path_found": true,
+    "bytes": 222044160,
+    "sha256": "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+    "file_version_info_file_version": "",
+    "file_version_info_product_version": "",
+    "binary_invoked": false
+  },
+  "sibling_ffmpeg": {
+    "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+    "bytes": 222248960,
+    "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+    "version": "ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "live_rehash_status": "PASS_PATH_SHA_REPORTED_BY_CHVIS207_AUDIT"
+  },
+  "status": "CANDIDATE_BINARY_IDENTITY_PINNED_VERSION_FAMILY_CORROBORATED_NOT_RUNTIME_AUTHORIZATION",
+  "governance": {
+    "does_not_authorize_ffprobe_invocation": true,
+    "does_not_authorize_ffmpeg_invocation": true,
+    "does_not_authorize_encode_mux_or_g5": true
+  }
+}
