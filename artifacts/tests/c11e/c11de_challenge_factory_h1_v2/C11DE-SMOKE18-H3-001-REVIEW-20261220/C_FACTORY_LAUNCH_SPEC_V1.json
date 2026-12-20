@@ -1,0 +1,147 @@
+{
+  "audio_enabled": false,
+  "c_launcher": {
+    "derivation": {
+      "audio_contract": "C11C -NoSound; FFmpeg -map 0:v:0 -an; final ffprobe requires zero audio streams",
+      "changes": [
+        {
+          "after_sha256": "b7ec64cd6529048b0bade1ad75e448fefb11251f348c866908737880e2db1344",
+          "anchor": "PARAMETER_BLOCK",
+          "before_sha256": "d32d8bd58231cd8f7d9233b7084effa337e17ba1768fa1d6ace8dad3ee6d2389"
+        },
+        {
+          "after_sha256": "d4dc40ad78093fc885359d8eec8bc10599587372f4f8c65d5dc9411c31b105e1",
+          "anchor": "PROJECT_ROOT_AND_RUNTIME_AUTHORIZATION",
+          "before_sha256": "b0653b138f16b8ba5013c118780c77475a6aa0c6a94da996a7510c3a47f38707"
+        },
+        {
+          "after_sha256": "e3ea8f393ea6b7831d34e02770e05c9c73ca9071e5a887c0d375f1cb03e5505a",
+          "anchor": "SOURCE_TO_DELIVERY_TIMEBASE",
+          "before_sha256": "0c6816d9dc3d3c864cfab0e8a3f93673fcd56dc1729f2f0ca096c1d13dffa0d0"
+        },
+        {
+          "after_sha256": "5c7f042b95f37e109351ab6b1aa965eb6a6b71ff9259782448453d5e8482452d",
+          "anchor": "DELIVERY_GOP",
+          "before_sha256": "7ef01ea8ebf6034ebb2e0cfb3c6ade1dbc67d1c74bebd6fec402d1ed9294d576"
+        },
+        {
+          "after_sha256": "88de13c3198e93a67cbb86da07ace7ef0dfe4367486b36ca54ca4750d4591715",
+          "anchor": "GODOT_ENVELOPE_ARGUMENT",
+          "before_sha256": "873dcb00effbd034067b4bb08d26cf4ebabc50e46291283a398e9c483f482ac3"
+        },
+        {
+          "after_sha256": "86b0c024219a1deecdc4d280def8976c2a34d15b616c43bcf2a6517454131d16",
+          "anchor": "EXACT_EVEN_FRAME_DECIMATION_DELIVERY_FPS_AND_TV_RANGE",
+          "before_sha256": "7f40b4de5f029c00f60f9aeb7e5ee49ff7110f94824ae051b0bff5681550ea16"
+        },
+        {
+          "after_sha256": "1bf5ef1d5455d90a88822e64bc78d440abf3f0ea27b786eac7b29dcb0058c4d9",
+          "anchor": "FINAL_VIDEO_FPS_AND_FRAME_QC",
+          "before_sha256": "93f989975637bdf94af3c72e62cf46babe46845ec963db80718eed70d7bc2c0b"
+        },
+        {
+          "after_sha256": "31865be0f2203c975f1a1806b16e3c4c9809d47bd17baf91cf8187c8f0af6e63",
+          "anchor": "SILENT_MP4_ZERO_AUDIO_ASSERTION",
+          "before_sha256": "9193078a233a0f078801adc014ade4723e0187f2afe8831e4cfbec9268acc58f"
+        },
+        {
+          "after_sha256": "54083209451e4dfb678b8ed13c5b95e732faab0734f34eedbac2888367083388",
+          "anchor": "FINAL_PIXEL_AND_COLOR_RANGE_QC",
+          "before_sha256": "5fc04775937adef2e1384cfccf9ed6d6db72a9896a3e3eb70af5d65dfb2a112e"
+        },
+        {
+          "after_sha256": "bb19a74484e7fa3cfe332ea1f223a76d8196708b6614adbf237c008f4cea67d6",
+          "anchor": "PRODUCTION_MANIFEST_FRAME_MAPPING",
+          "before_sha256": "47d01c3330029924a1c30544aa715c3454f692280f99d2b82c1a3489915364e9"
+        },
+        {
+          "after_sha256": "9ce34648a773574ef2adcb8d52da9e280133db69bf8bef8715cc12623a84e99a",
+          "anchor": "PRODUCTION_MANIFEST_DELIVERY_TIMEBASE",
+          "before_sha256": "ce4ac0c2418fd0c825685a0f5e2807460d30789c85d0966da1880fee4ca1ed90"
+        }
+      ],
+      "delivery_fps": 30,
+      "derived_launcher_sha256": "ad04ccafbf907fccd5a61571ea4f8778751cbbd441110e60b617808564fbd4a1",
+      "ffmpeg_filter_contract": "select=not(mod(n\\,2)),setpts=N/(30*TB),scale=<width>:<height>:flags=lanczos",
+      "original_c_launcher_modified": false,
+      "persistent_second_runner": false,
+      "runtime_execution": "NOT_INVOKED_PREPARE_ONLY",
+      "source_fps": 60,
+      "source_launcher_path": "tools/prototypes/c11c_bulk/run_c11c_challenge_production.ps1",
+      "source_launcher_sha256": "c3fed414912f50efed1687e258c48c5e85c08989a473ed12c38dc9784db171d5",
+      "source_to_output_frame_mapping": "source_index=2*output_index",
+      "temporary_derivative_only": true,
+      "transform_id": "C11C_CHALLENGE_LAUNCHER_TEMPORARY_DERIVATION_H1_V2"
+    },
+    "derived_script_path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-001-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2.ps1",
+    "derived_script_sha256": "ad04ccafbf907fccd5a61571ea4f8778751cbbd441110e60b617808564fbd4a1",
+    "path": "tools/prototypes/c11c_bulk/run_c11c_challenge_production.ps1",
+    "sha256": "c3fed414912f50efed1687e258c48c5e85c08989a473ed12c38dc9784db171d5"
+  },
+  "challenge_id": "CHALLENGE_001",
+  "delivery": {
+    "audio_streams": 0,
+    "codec": "h264",
+    "color_range": "tv",
+    "fps": 30,
+    "frames": 270,
+    "pixel_format": "yuv420p",
+    "profile": "high",
+    "resolution": "720x1280"
+  },
+  "delivery_profile": "REVIEW_720",
+  "e1_intent_sha256": "ea2126eb7dcbb63e5d5b2a2795a6fad893c0ca389a9d1d05de200b2c1be62c50",
+  "e1_planned_output_root": "artifacts/production/c11e/C11DE-SMOKE18-H3-001-REVIEW-20261220",
+  "envelope_path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-001-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+  "envelope_sha256": "7fb5b3e78c46bdb53461f8f32f085ff03fd64020a8cc78304990751570194130",
+  "execution_boundary": {
+    "audio_generated": false,
+    "d3_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "godot_invoked": false,
+    "media_created": false,
+    "mux_invoked": false,
+    "release_authority": "NONE"
+  },
+  "ffmpeg_filter_contract": "select=not(mod(n\\,2)),setpts=N/(30*TB),scale=<width>:<height>:flags=lanczos",
+  "frame_mapping": "source_index=2*output_index",
+  "gameplay_seed": 193847,
+  "godot_args_contract": [
+    "--write-movie",
+    "--fixed-fps 60",
+    "--quit-after <source_frames>",
+    "--config=<C launcher effective config>",
+    "--c11e-editorial-envelope=<bound envelope>"
+  ],
+  "godot_scene": "Main.tscn",
+  "music_seed": 840001,
+  "request_id": "C11DE-SMOKE18-H3-001-REVIEW-20261220",
+  "review_runtime_output_root": "artifacts/tests/c11de_challenge_factory_h1_v2_runtime/C11DE-SMOKE18-H3-001-REVIEW-20261220",
+  "runner_parameters": [
+    "-ChallengeId",
+    "CHALLENGE_001",
+    "-Seed",
+    "193847",
+    "-DeliveryProfile",
+    "REVIEW_720",
+    "-OutputRoot",
+    "artifacts/tests/c11de_challenge_factory_h1_v2_runtime/C11DE-SMOKE18-H3-001-REVIEW-20261220",
+    "-NoSound",
+    "-C11EEditorialEnvelope",
+    "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\c11de_challenge_factory_h1_v2\\C11DE-SMOKE18-H3-001-REVIEW-20261220\\D_EDITORIAL_ENVELOPE_V1.json",
+    "-C11ERuntimeAuthorizationFile",
+    "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\authorizations\\c11de_challenge_h1_v2\\C11DE-SMOKE18-H3-001-REVIEW-20261220.json"
+  ],
+  "runtime_authorization_file": "artifacts/authorizations/c11de_challenge_h1_v2/C11DE-SMOKE18-H3-001-REVIEW-20261220.json",
+  "runtime_authorization_required": true,
+  "runtime_authorization_template": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-001-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V1.json",
+  "schema": "C11DE-CHALLENGE-C-FACTORY-H1-V2-LAUNCH-SPEC",
+  "source": {
+    "fps": 60,
+    "frames": 540,
+    "movie_writer": "C11C_GODOT_MOVIE_MAKER",
+    "resolution": "540x960"
+  },
+  "status": "PREPARED_NOT_DISPATCHED"
+}

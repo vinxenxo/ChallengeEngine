@@ -1,0 +1,54 @@
+{
+  "c11c_freeze_manifest_modified": false,
+  "challenge_id": "CHALLENGE_007",
+  "delivery_frames": 300,
+  "generadormaestro_modified": false,
+  "media_created": false,
+  "metadata_files": 14,
+  "original_c_launcher_modified": false,
+  "payload_entries": [
+    {
+      "bytes": 7447,
+      "path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-007-REVIEW-20261220/E1_INTENT_V1.json",
+      "sha256": "0040815b83e8fa5aec08331faa9d8a36056fc99dc7dbd34b9ed389e7b029929b"
+    },
+    {
+      "bytes": 14536,
+      "path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-007-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+      "sha256": "1a426a55f7cf6d39b4ccb484e70d60d1f350e84fe07024f34156687e5aee2417"
+    },
+    {
+      "bytes": 7121,
+      "path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-007-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V1.json",
+      "sha256": "5e29e757e8b0731ffde66d8b1bbde74aa0a058d1d9d48526099aa85b9bb69993"
+    },
+    {
+      "bytes": 25107,
+      "path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-007-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2.ps1",
+      "sha256": "ad04ccafbf907fccd5a61571ea4f8778751cbbd441110e60b617808564fbd4a1"
+    },
+    {
+      "bytes": 3288,
+      "path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-007-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V1.json",
+      "sha256": "0fd4b78d91d886425890a6861d58fed3419e6b6402b4030b26abe374889f06cd"
+    },
+    {
+      "bytes": 1187,
+      "path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2/C11DE-SMOKE18-H3-007-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V1.json",
+      "sha256": "e7481b6c575c663cb021ac16397cee7f8c59d581374a21bac7106dc5566b8200"
+    }
+  ],
+  "release_authority": "NONE",
+  "request_id": "C11DE-SMOKE18-H3-007-REVIEW-20261220",
+  "runtime_invocations": {
+    "audio": 0,
+    "d3": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "mux": 0
+  },
+  "schema": "C11DE-CHALLENGE-C-FACTORY-H1-V2-PREPARE-RECEIPT",
+  "source_frames": 600,
+  "status": "PASS_PREPARE_ONLY_RUNTIME_HELD"
+}
