@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "ch004_prepare_skipped": 1,
+    "ch004_r4_2_canary_rehashed": false,
+    "prepare_only_new": 0,
+    "selectors": 6,
+    "validate_only_pass": 6
+  },
+  "media_created": false,
+  "mode": "ValidateOnly",
+  "release_authority": "NONE",
+  "rows": [
+    {
+      "prepare_only": "NOT_REQUESTED",
+      "selector": "CHALLENGE_001",
+      "status": "PASS_VALIDATE_ONLY"
+    },
+    {
+      "prepare_only": "NOT_REQUESTED",
+      "selector": "CHALLENGE_002",
+      "status": "PASS_VALIDATE_ONLY"
+    },
+    {
+      "prepare_only": "SKIPPED_CH004_CANARY_REUSE",
+      "selector": "CHALLENGE_004",
+      "status": "VALIDATED_R3_ROUTE;R4_2_CANARY_REUSE_BY_SCOPE_NOT_REHASHED"
+    },
+    {
+      "prepare_only": "NOT_REQUESTED",
+      "selector": "CHALLENGE_005",
+      "status": "PASS_VALIDATE_ONLY"
+    },
+    {
+      "prepare_only": "NOT_REQUESTED",
+      "selector": "CHALLENGE_006",
+      "status": "PASS_VALIDATE_ONLY"
+    },
+    {
+      "prepare_only": "NOT_REQUESTED",
+      "selector": "CHALLENGE_007",
+      "status": "PASS_VALIDATE_ONLY"
+    }
+  ],
+  "runtime_invocations": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "mux": 0
+  },
+  "schema": "C11DE-H3-CHALLENGE-PREPARE-BATCH-RECEIPT-V1",
+  "status": "PASS_VALIDATE_ONLY_6_OF_6"
+}

@@ -1,0 +1,134 @@
+{
+  "authority": "Operator-approved Smoke18 Challenge TEST_ONLY music decisions and frozen Matrix V5 selectors/seeds/durations; H1 route preparation only.",
+  "created_date": "2026-12-20",
+  "engine": "D3_V5 / challenge_8bit_v1 (metadata only; not invoked)",
+  "governance": {
+    "audio_generated": false,
+    "ch004_r4_2_canary_reused_not_reexecuted": true,
+    "challenge_visual_preparation_only": true,
+    "challenge_visual_runtime_authorized": false,
+    "d3_invoked": false,
+    "ffmpeg_invoked": false,
+    "ffprobe_invoked": false,
+    "godot_invoked": false,
+    "human_visual_review_already_accepted_306_pngs_reused": true,
+    "mux_invoked": false,
+    "no_g4_or_png_review_repeat": true,
+    "release_authority": "NONE"
+  },
+  "nested_challenge_music_probe_requests": 18,
+  "nested_probe_variant_rule": "A and B_REPEAT share music_seed=840001; C_CHANGED_MUSIC_SEED uses 840002; gameplay seed is invariant within each selector triplet.",
+  "probe_variants": [
+    {
+      "music_seed": 840001,
+      "variant": "A"
+    },
+    {
+      "music_seed": 840001,
+      "variant": "B_REPEAT"
+    },
+    {
+      "music_seed": 840002,
+      "variant": "C_CHANGED_MUSIC_SEED"
+    }
+  ],
+  "rows": [
+    {
+      "delivery_fps": 30,
+      "delivery_frames": 270,
+      "duration_seconds": 9,
+      "gameplay_seed": 193847,
+      "music_seed": 840001,
+      "request_id": "C11DE-SMOKE18-H3-001-REVIEW-20261220",
+      "request_path": "tools/c11d/e6/fixtures/smoke18_h3/challenge_001.json",
+      "request_sha256": "d7a7a95adac0d17f6556bf8d56055918b4831bc12fb26bbc791ae79e787c54df",
+      "runtime_authorized": false,
+      "scope": "H1_REVIEW_PREPARATION_ONLY_NOT_FINAL_EDITORIAL_OR_MEDIA",
+      "selector": "CHALLENGE_001",
+      "source_fps": 60,
+      "source_frames": 540
+    },
+    {
+      "delivery_fps": 30,
+      "delivery_frames": 300,
+      "duration_seconds": 10,
+      "gameplay_seed": 987654,
+      "music_seed": 840001,
+      "request_id": "C11DE-SMOKE18-H3-002-REVIEW-20261220",
+      "request_path": "tools/c11d/e6/fixtures/smoke18_h3/challenge_002.json",
+      "request_sha256": "4a9a1959c6810caa468e770ef76ecdb2d9f9416771e6e20024f30dd414426de3",
+      "runtime_authorized": false,
+      "scope": "H1_REVIEW_PREPARATION_ONLY_NOT_FINAL_EDITORIAL_OR_MEDIA",
+      "selector": "CHALLENGE_002",
+      "source_fps": 60,
+      "source_frames": 600
+    },
+    {
+      "delivery_fps": 30,
+      "delivery_frames": 450,
+      "duration_seconds": 15,
+      "gameplay_seed": 314159,
+      "music_seed": 840001,
+      "request_id": "C11DE-SMOKE18-H3-004-REVIEW-20261220",
+      "request_path": "tools/c11d/e6/fixtures/smoke18_h3/challenge_004.json",
+      "request_sha256": "5710480b9005807a05b9df19856e70a5f482de0a3d11bf16c93b753f4d5e6296",
+      "runtime_authorized": false,
+      "scope": "H1_REVIEW_PREPARATION_ONLY_NOT_FINAL_EDITORIAL_OR_MEDIA",
+      "selector": "CHALLENGE_004",
+      "source_fps": 60,
+      "source_frames": 900
+    },
+    {
+      "delivery_fps": 30,
+      "delivery_frames": 210,
+      "duration_seconds": 7,
+      "gameplay_seed": 998877,
+      "music_seed": 840001,
+      "request_id": "C11DE-SMOKE18-H3-005-REVIEW-20261220",
+      "request_path": "tools/c11d/e6/fixtures/smoke18_h3/challenge_005.json",
+      "request_sha256": "3483f1eebe5196c9e322f198db4f51b03836b15f20dce7eeff10cfeb2241a347",
+      "runtime_authorized": false,
+      "scope": "H1_REVIEW_PREPARATION_ONLY_NOT_FINAL_EDITORIAL_OR_MEDIA",
+      "selector": "CHALLENGE_005",
+      "source_fps": 60,
+      "source_frames": 420
+    },
+    {
+      "delivery_fps": 30,
+      "delivery_frames": 270,
+      "duration_seconds": 9,
+      "gameplay_seed": 884422,
+      "music_seed": 840001,
+      "request_id": "C11DE-SMOKE18-H3-006-REVIEW-20261220",
+      "request_path": "tools/c11d/e6/fixtures/smoke18_h3/challenge_006.json",
+      "request_sha256": "8e6dfd297221ccec1a052a180a6bac51af1deb749a18027b9d3751ff9f8e320a",
+      "runtime_authorized": false,
+      "scope": "H1_REVIEW_PREPARATION_ONLY_NOT_FINAL_EDITORIAL_OR_MEDIA",
+      "selector": "CHALLENGE_006",
+      "source_fps": 60,
+      "source_frames": 540
+    },
+    {
+      "delivery_fps": 30,
+      "delivery_frames": 300,
+      "duration_seconds": 10,
+      "gameplay_seed": 7770001,
+      "music_seed": 840001,
+      "request_id": "C11DE-SMOKE18-H3-007-REVIEW-20261220",
+      "request_path": "tools/c11d/e6/fixtures/smoke18_h3/challenge_007.json",
+      "request_sha256": "e064bea15df48077270444cf5ade800939dc13035d28cd45e59498a64ed976a8",
+      "runtime_authorized": false,
+      "scope": "H1_REVIEW_PREPARATION_ONLY_NOT_FINAL_EDITORIAL_OR_MEDIA",
+      "selector": "CHALLENGE_007",
+      "source_fps": 60,
+      "source_frames": 600
+    }
+  ],
+  "schema": "C11DE-H3-CHALLENGE-PREPARE-MATRIX-V1",
+  "status": "CANDIDATE_PREPARE_ONLY_NO_RUNTIME_AUTHORITY",
+  "tempo_bpm": 104,
+  "top_level_smoke18_challenge_rows": 6,
+  "variation_index": 0,
+  "version": "1.0",
+  "visual_request_music_seed": 840001
+}

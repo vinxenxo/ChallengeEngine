@@ -1,0 +1,142 @@
+{
+  "schema": "C11E-H1-V2-R4-LEGACY-FAILURE-RECONCILIATION-V1_2",
+  "date": "2026-12-20",
+  "evidence_zip": {
+    "name": "SMOKE18_H2H3H4_V2_TEST_FAILURE_EVIDENCE_20261220.zip",
+    "bytes": 8790,
+    "sha256": "d921ef9af56a99e737fc7f765df3d68f6dd09cb431a13dccf422c9562f250900",
+    "zip_crc": "PASS"
+  },
+  "observed_run": {
+    "total_tests": 98,
+    "failures": 1,
+    "errors": 13,
+    "exit_code": 1
+  },
+  "legacy_r4": {
+    "module_path": "tools/c11d/e6/c11de_challenge_c_factory_h1_v2_r4.py",
+    "module_sha256": "3f344626cf67b251c644a3e2dd118b540e7968eeeed5c2796e06ac391b80e953",
+    "test_path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2_r4.py",
+    "test_sha256": "2f5bea00312f1b1ba9ce8172193080437417de92a9738ae1863e233d771ee70b",
+    "test_methods": 20,
+    "failures_in_legacy_module": 14,
+    "key_error_gameplay_seed": 13,
+    "namespace_assertion_mismatch": 1,
+    "stale_expression": "base_prepared[\"intent\"][\"request\"][\"gameplay_seed\"]",
+    "current_expression": "base_prepared[\"intent\"][\"seed_domains\"][\"gameplay\"][\"value\"]",
+    "decision": "RETAIN_UNMODIFIED; EXCLUDE_LEGACY_TEST_MODULE_FROM_CURRENT_SCOPE"
+  },
+  "successors": {
+    "r4_1": {
+      "module_sha256": "c7b2915b02320927267774a72432dc1e54b3183d191f3b549ad283b8be369296",
+      "test_sha256": "eebcf2d35cc5665ef6adfa9503799d984f9fd972c7067f16e67fade9c3518a12",
+      "tests_passed": 20
+    },
+    "r4_2": {
+      "module_sha256": "9a9f34dd5a5707fb71a2b0654796d24898bb90abd4a48548a5d26b65179c1069",
+      "test_sha256": "055916d637f9d0822f2a34e0f53ae809ea98dd45a4997faade1179a80d1670d9",
+      "tests_passed": 21
+    }
+  },
+  "current_test_scope": [
+    {
+      "path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2.py",
+      "tests": 15
+    },
+    {
+      "path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2_r4_1.py",
+      "tests": 20
+    },
+    {
+      "path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2_r4_2.py",
+      "tests": 21
+    },
+    {
+      "path": "tests/c11de/test_c11de_family_dispatcher_h2_v1.py",
+      "tests": 11
+    },
+    {
+      "path": "tests/c11de/test_c11de_h2_h3_package_v1.py",
+      "tests": 7
+    },
+    {
+      "path": "tests/c11de/test_c11de_h4_source_inventory_preflight_v1.py",
+      "tests": 4
+    }
+  ],
+  "current_scope_total": 78,
+  "status": "RECONCILIATION_ONLY_ACTIVE_CHECKOUT_PREFLIGHT_PENDING",
+  "runtime": {
+    "godot": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "d3": 0,
+    "audio": 0,
+    "mux": 0,
+    "media_created": false,
+    "release_authority": "NONE"
+  },
+  "runner_successor": "SMOKE18_H2_H3_H4_CONTINUE_V3_1_OPERATOR_BUNDLE_20261220",
+  "v3_static_defect": {
+    "variable": "$h4Receipt",
+    "status": "UNDECLARED_IN_V3",
+    "correction": "V3_1_DECLARED_AND_ADDED_TO_OUTPUT_COLLISION_GUARD"
+  },
+  "current_scope_test_sources": [
+    {
+      "path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2.py",
+      "count": 15,
+      "sha256": "7dca7424beb1859e048860be49436db8846534fa94a36e3ce4637fa1a804a48a"
+    },
+    {
+      "path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2_r4_1.py",
+      "count": 20,
+      "sha256": "eebcf2d35cc5665ef6adfa9503799d984f9fd972c7067f16e67fade9c3518a12"
+    },
+    {
+      "path": "tests/c11de/test_c11de_challenge_c_factory_h1_v2_r4_2.py",
+      "count": 21,
+      "sha256": "055916d637f9d0822f2a34e0f53ae809ea98dd45a4997faade1179a80d1670d9"
+    },
+    {
+      "path": "tests/c11de/test_c11de_family_dispatcher_h2_v1.py",
+      "count": 11,
+      "sha256": "752b6c8ea3c0f2f5ea74d3c53314f5acdd6bfd6f447e63dc8839c6dbbdb69a9e"
+    },
+    {
+      "path": "tests/c11de/test_c11de_h2_h3_package_v1.py",
+      "count": 7,
+      "sha256": "6e908843dfc584e810dcabe76aad7c7d7bfbeed03416f5ee34a29661c2d21a9d"
+    },
+    {
+      "path": "tests/c11de/test_c11de_h4_source_inventory_preflight_v1.py",
+      "count": 4,
+      "sha256": "06dc127530a3e4c9662756fb2ef25a3e3a34f33023b3a14074e30099732f6907"
+    }
+  ],
+  "current_scope_test_count": 78,
+  "v3_1_h4_receipt_guard": "DECLARED; INCLUDED_IN_OUTPUT_COLLISION_CHECK",
+  "v3_1_active_tool_pins": {
+    "tools/c11d/e6/c11de_family_dispatcher_h2_v1.py": "36f7b866a079ada7753b0d6c865d99796b05e95bdcd21623e442dab84a63b597",
+    "tools/c11d/e6/c11de_h2_active_route_preflight_v1.py": "841929227ae558cc96a32b58dc03136cad9ef3909b1d1771ff2fa4a7e3640d66",
+    "tools/c11d/e6/c11de_h3_challenge_prepare_batch_v1.py": "0ef493144ebc0a677fc64ab69fbebd05d5917ceacca65afeec3688b9662d9962",
+    "tools/c11d/e6/c11de_h4_source_inventory_preflight_v1.py": "94cda24eaea97cb40eaf83d5f35ff114d273e75e737b69b00d94373679d52889",
+    "tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_preparation_v1_8.py": "2325a6cf14f1b322126bddc2b2f812fd9d402d2269fed93e97d050ec414d44d3"
+  },
+  "v3_1_protected_project_pins": 15,
+  "v3_1_preserved_pins": {
+    "D4_8_V2": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "MATRIX_V5": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "G4_EXECUTION_MANIFEST": "8a23e544cc9098ec1e04e9ab61fb6eacbccc3675e6d65dcb07b0781617fb55a6",
+    "G4_RUN_RECEIPT": "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74",
+    "G4_HUMAN_REVIEW_ATTESTATION": "2dd57711216dccd463d526e2d205f9dfa6165f0b82870f0d622e83c2c0130396"
+  },
+  "v3_1_incident": {
+    "runner": "RUN_SMOKE18_H2_H3_H4_CONTINUE_V3_1_20261220.ps1",
+    "failure": "BUNDLE_FILE_MISSING",
+    "detail": "The runner hard-coded V3 manifest names while the ZIP contains V3_1 manifest names.",
+    "project_writes": 0,
+    "preflight_processes_started": 0,
+    "corrective_successor": "V3.2 dynamic manifest binding"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "C11DE_H2_H3_H4_SOURCE_PIN_LEDGER_V2",
+  "schema_version": 2,
+  "created_date": "2026-12-20",
+  "status": "STAGING_VERIFIED_ACTIVE_CHECKOUT_PENDING",
+  "scope": "ADD_ONLY_H2_H3_H4_PREPARATION",
+  "protected_contracts": {
+    "c11c_freeze_manifest": {
+      "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+      "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+      "mutate": false
+    },
+    "d4_8_r1v_policy_v2": {
+      "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+      "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "mutate": false
+    },
+    "smoke18_matrix_v5": {
+      "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+      "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+      "mutate": false
+    },
+    "g4_final_manifest": {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19_control/G4_EXECUTION_MANIFEST_FINAL_V1.json",
+      "sha256": "8a23e544cc9098ec1e04e9ab61fb6eacbccc3675e6d65dcb07b0781617fb55a6",
+      "mutate": false
+    },
+    "g4_run_receipt": {
+      "path": "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+      "sha256": "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74",
+      "mutate": false
+    },
+    "g4_human_review_attestation": {
+      "path": "docs/current/e/smoke18/20261218/C11E_SMOKE18_G4_HUMAN_REVIEW_OPERATOR_ATTESTATION_20261218_V1.json",
+      "sha256": "2dd57711216dccd463d526e2d205f9dfa6165f0b82870f0d622e83c2c0130396",
+      "mutate": false
+    }
+  },
+  "h2_route_candidate": {
+    "path": "tools/c11d/e6/c11de_family_dispatcher_h2_v1.py",
+    "sha256": "36f7b866a079ada7753b0d6c865d99796b05e95bdcd21623e442dab84a63b597",
+    "wired_into_gui_or_cli": false,
+    "runtime_dispatch_enabled": false,
+    "staging_source_pins": {
+      "challenge": "3/3_PASS",
+      "visual_loops": "6/6_PASS",
+      "visual_drills": "4/4_PASS",
+      "total": "13/13_PASS"
+    },
+    "shared_e1_service_expected_sha256": "e5dbf9baa72d4c066ff8ba24006df954700d72a5b0f11f9f88aec653e84dce87"
+  },
+  "h3_challenge_prepare_only": {
+    "batch_path": "tools/c11d/e6/c11de_h3_challenge_prepare_batch_v1.py",
+    "batch_sha256": "0ef493144ebc0a677fc64ab69fbebd05d5917ceacca65afeec3688b9662d9962",
+    "matrix_path": "tools/c11d/e6/fixtures/smoke18_h3/C11DE_H3_CHALLENGE_PREPARE_MATRIX_V1.json",
+    "matrix_sha256": "64b1766c612d31d957936913934c077b8937bfd50f156d51cce962ce3161c4c0",
+    "validate_only": "6/6_PASS_STAGING",
+    "prepare_only": "5/5_PASS_STAGING",
+    "metadata_files_per_prepared_selector": 14,
+    "ch004": "SKIPPED_TO_REUSE_R4_2_CANARY_NOT_REHASHED_BY_BATCH",
+    "runtime_invocations": 0,
+    "media_created": 0
+  },
+  "h4_source_inventory": {
+    "path": "tools/c11d/e6/c11de_h4_source_inventory_preflight_v1.py",
+    "sha256": "94cda24eaea97cb40eaf83d5f35ff114d273e75e737b69b00d94373679d52889",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "g4_manifest_sha256": "8a23e544cc9098ec1e04e9ab61fb6eacbccc3675e6d65dcb07b0781617fb55a6",
+    "staging_status": "PARTIAL_EXPECTED_INCOMPLETE_SNAPSHOT",
+    "verified_hash_records": 22,
+    "missing_expected_hash_records": 34,
+    "loop_source_png": "0/3990_PRESENT_IN_REPRESENTATIVE_SNAPSHOT",
+    "active_checkout_audit": "NOT_YET_RUN"
+  },
+  "loop_l4_v1_8_successor": {
+    "path": "tools/c11d/d9/c11e_e6_l4_loop_six_selector_capture_preparation_v1_8.py",
+    "parent_v1_7_sha256": "91e9124098b2d2e7b976407215f105cd098a27bd6a083084d4d396470c0eb889",
+    "sha256": "2325a6cf14f1b322126bddc2b2f812fd9d402d2269fed93e97d050ec414d44d3",
+    "change": "COUNT_L3_NEGATIVE_CONTROLS_LIST_AND_REQUIRE_9_REJECTED_AS_EXPECTED",
+    "v1_7_mutated": false,
+    "prepare_only_staging": "BLOCKED_REPRESENTATIVE_SNAPSHOT_MISSING_PINNED_SOURCE_FRAME_PNG"
+  },
+  "staging_verification": {
+    "python_unittest_count": 37,
+    "python_unittest_status": "PASS_37_OF_37",
+    "h2_route_preflight": "PASS_3_FAMILIES_13_PINS",
+    "h3_validate_only": "PASS_6_OF_6",
+    "h3_prepare_only": "PASS_5_OF_5_METADATA_ONLY",
+    "h4_representative_snapshot": "PARTIAL_EXPECTED_INCOMPLETE_SNAPSHOT",
+    "powershell_51_ast": "NOT_RUN_IN_ASSISTANT_STAGING_MUST_BE_VERIFIED_BY_OPERATOR_RUNNER"
+  },
+  "execution_boundary": {
+    "godot": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "d3": 0,
+    "audio_processing": 0,
+    "mux": 0,
+    "video_encode": 0,
+    "dispatch": 0,
+    "batch_id": 0,
+    "project_writes_in_staging_audit": 0,
+    "release_authority": "NONE",
+    "smoke18_acceptance": "0/18"
+  }
+}
