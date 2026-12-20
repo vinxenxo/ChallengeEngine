@@ -1,0 +1,21 @@
+﻿{
+    "schema":  "C11DE-H2-APPLY-PROGRESS-V1",
+    "status":  "FAILED_AFTER_ONE_SHOT_APPLY_BEGAN_STOP_NO_RETRY",
+    "candidate_manifest_sha256":  "5edf693ea7692ca5de6c24220bce4f9e7c113a7f2a1ad6e422ee5828f7eac02f",
+    "candidate_zip_sha256":  "2bb08ba9a5aab01fc7d92af72357da03e228bef42e80b9e29f8ea1d622d7ec27",
+    "validation_receipt_sha256":  "a0fda49d340672676068c69b163df83fee8ee952f84836ff7e6a83a2e5573de1",
+    "approval_text":  "APPROVED_H2_GUI_CLI_REPLACE_ONLY: main.py 86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393 -\u003e b92abb4f37a805a3760addc316d6063c9f8c8ce37b38d669940fd6be041a03b4; c11e_production_cli.py 3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a -\u003e 5a43a1173f11c7e61c687d0d86b77b9646130cf300240d051d5517de97f1ed64; ADD_ONLY manifest targets; E1 service and H2 resolver unchanged; PREPARE_ONLY only; no runtime or media.",
+    "source_replacements":  [
+
+                            ],
+    "add_only_installs":  [
+
+                          ],
+    "runtime_invocations":  0,
+    "adapter_invocations":  0,
+    "media_created":  false,
+    "audio_generated":  false,
+    "mux_invoked":  false,
+    "release_authority":  "NONE",
+    "failure":  "Excepción al llamar a \"Replace\" con los argumentos \"4\": \"La ruta de acceso no tiene un formato válido.\""
+}
