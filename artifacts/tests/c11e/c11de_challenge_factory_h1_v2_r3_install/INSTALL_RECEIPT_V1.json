@@ -1,0 +1,143 @@
+{
+    "schema":  "C11DE_OVERLAY_INSTALL_RECEIPT_V1",
+    "package_id":  "C11DE_CHALLENGE_C_FACTORY_H1_V2_CODE_OVERLAY_R3_20261220",
+    "package_sha256":  "17af46b71928014dc22455c260f75619e02b72e79892f3278632f14bfebae853",
+    "package_manifest_sha256":  "5d5c8158b3d40decb989f8c7022bc94f1e4b4c52c4726aeaab356f6eee59cf48",
+    "status":  "PASS_INSTALLED_FINAL_STATE",
+    "runtime":  "NOT_INVOKED",
+    "media_created":  false,
+    "members":  [
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/C11DE_ARCHITECTURE_RECOVERY_MILESTONE_20261220_V2.md",
+                        "operation":  "Add",
+                        "sha256":  "addec1316959e63a5076d2a41b5762cb9aaa33548ad44f1e8d4b2c007ba0cc1a",
+                        "size_bytes":  11521
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/C11DE_H1_V1_FAILURES_AND_H1_V2_CORRECTIVE_RECORD_20261220_V1.md",
+                        "operation":  "Add",
+                        "sha256":  "4e006ff4506177f7955110b8144404ccae7ce3ef5d4ebaf676c98493f33f732a",
+                        "size_bytes":  3299
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/C11DE_H1_V2_INSTALLER_REPAIR_R3_20261220_V1.md",
+                        "operation":  "Add",
+                        "sha256":  "38e2dfa7ed70210258c40c0a988f1fb9dc57f3f832250cb51b53fb6cac23babb",
+                        "size_bytes":  4575
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/C11DE_H1_V2_OPERATOR_INSTALL_GUIDE_20261220_V2.md",
+                        "operation":  "Add",
+                        "sha256":  "0f071ac5f8eeb95038c1eb5fad06f199549e45252ffac0901adec8b84d0f5b31",
+                        "size_bytes":  2112
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/C11DE_REUSE_MATRIX_AND_DOCUMENT_RECONCILIATION_20261220_V2.md",
+                        "operation":  "Add",
+                        "sha256":  "ef6fadf0432b65af951bd6ee2ea50114bb500b7d7f7ab88857e4f6b331713614",
+                        "size_bytes":  2689
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/C11DE_SINGLE_FACTORY_ROADMAP_20261220_V178.md",
+                        "operation":  "Add",
+                        "sha256":  "6a92ab2cd6feb728928ef653921198ae18f06bf710e15824b8bf9a0ba2c92d32",
+                        "size_bytes":  5318
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220/INDEX.md",
+                        "operation":  "Add",
+                        "sha256":  "b74c9cc5db108059352093c9ca0f2469205851ac6cbd2096c65483a4036befcf",
+                        "size_bytes":  1765
+                    },
+                    {
+                        "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261220_V63.md",
+                        "operation":  "Add",
+                        "sha256":  "548d31fe6af29ccdf7bbc7b98ad215d77e7d1f8be54f3ecaad28dd45af76468b",
+                        "size_bytes":  1887
+                    },
+                    {
+                        "path":  "prompts/C11E_FIRST_PROMPT_20261220_V55.md",
+                        "operation":  "Add",
+                        "sha256":  "a049bb640587b29556a402984b9c82d322b1b7ac9aa110a2dbfb843760b8aa82",
+                        "size_bytes":  1848
+                    },
+                    {
+                        "path":  "prompts/C11E_MASTER_HANDOVER_20261220_V69.md",
+                        "operation":  "Add",
+                        "sha256":  "2676e9ab1ce11037a86f07e7fa947a42f74edd1e2d73af0941e4d0e7f26d6e58",
+                        "size_bytes":  3519
+                    },
+                    {
+                        "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261220_V295.md",
+                        "operation":  "Add",
+                        "sha256":  "f0b11c4ced3c4998056dae02985a8d7d4616cc833308f7c2a84ab1615586ecae",
+                        "size_bytes":  1677
+                    },
+                    {
+                        "path":  "prompts/README_C11E_PROMPT_ENTRYPOINTS_20261220_V7.md",
+                        "operation":  "Add",
+                        "sha256":  "7e645f1162cd32fb71a113c8d94f07c5a196e80f0b212521759c0f85ec69f5d3",
+                        "size_bytes":  543
+                    },
+                    {
+                        "path":  "tests/c11de/test_c11de_challenge_c_factory_h1_v2.py",
+                        "operation":  "Add",
+                        "sha256":  "7dca7424beb1859e048860be49436db8846534fa94a36e3ce4637fa1a804a48a",
+                        "size_bytes":  14097
+                    },
+                    {
+                        "path":  "tools/c11d/d9/c11e_e4a6_challenge_live_editorial_envelope.py",
+                        "operation":  "Replace",
+                        "sha256":  "5d17a5a1db21ae7bd89c0599233ae58d8a86eb89142415d8a211664e0d5c2a41",
+                        "size_bytes":  15222
+                    },
+                    {
+                        "path":  "tools/c11d/d9/c11e_e6_challenge_consumer_contract_v1.py",
+                        "operation":  "Replace",
+                        "sha256":  "4ad18b4627914ecafe9137b69c23e8e221c2109a764369319c13e8f93fd8f7f4",
+                        "size_bytes":  39231
+                    },
+                    {
+                        "path":  "tools/c11d/e6/c11de_challenge_c_factory_h1_v2.py",
+                        "operation":  "Add",
+                        "sha256":  "2f5df412207ceb6c3428161914ee790ca41d51fa6c7f95da2d12643587aa066c",
+                        "size_bytes":  34918
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2/C11DE_H1_REVIEW_001_REQUEST_V1.json",
+                        "operation":  "Add",
+                        "sha256":  "b3435d795172379c921232cd8549a9e9de2b54503c6ff172c2325025c28e585d",
+                        "size_bytes":  904
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2/C11DE_H1_REVIEW_002_REQUEST_V1.json",
+                        "operation":  "Add",
+                        "sha256":  "2023dce68506614984424e23dff717060b03c789f63cca5c7e6775ce4792e697",
+                        "size_bytes":  904
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2/C11DE_H1_REVIEW_004_REQUEST_V1.json",
+                        "operation":  "Add",
+                        "sha256":  "64307774301e828b0541adf2dbe721a806e9ec5a3ee0c9855efe99366290910a",
+                        "size_bytes":  904
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2/C11DE_H1_REVIEW_005_REQUEST_V1.json",
+                        "operation":  "Add",
+                        "sha256":  "76fa26d4956fe6c2fce34a0c4ff97e6f563ac3801599a0a73c26f8a95da7f80f",
+                        "size_bytes":  904
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2/C11DE_H1_REVIEW_006_REQUEST_V1.json",
+                        "operation":  "Add",
+                        "sha256":  "53f992d68427d62f94ba8231e574315cc30299002a27f08cf6097badbcf3499e",
+                        "size_bytes":  904
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2/C11DE_H1_REVIEW_007_REQUEST_V1.json",
+                        "operation":  "Add",
+                        "sha256":  "38f3ed5ab86fd98e91651d92cdeebf513719fcc48fc76f182088d356b3a5a30e",
+                        "size_bytes":  904
+                    }
+                ]
+}

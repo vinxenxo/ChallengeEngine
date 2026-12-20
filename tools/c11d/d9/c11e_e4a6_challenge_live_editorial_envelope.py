@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[3]
 SCHEMA = "C11E-CHALLENGE-LIVE-EDITORIAL-ENVELOPE-V1"
 POLICY_REL = Path("definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json")
 LAYOUT_REL = Path("docs/current/d/D1.5_PLATFORM_LAYOUT_TEMPLATE_CONTRACT.md")
-CHALLENGE_REL = Path("challenges/CHALLENGE_004.json")
+ALLOWED_CHALLENGE_IDS = ("CHALLENGE_001", "CHALLENGE_002", "CHALLENGE_004", "CHALLENGE_005", "CHALLENGE_006", "CHALLENGE_007")
 POLICY_SHA256 = "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5"
 LAYOUT_SHA256 = "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461"
 EXPECTED_FIELDS = ("title", "subtitle", "player_name", "challenge_label", "call_to_action", "language")
@@ -135,8 +135,11 @@ def _validate_intent(intent: Mapping[str, Any]) -> None:
     if not isinstance(request, Mapping) or request.get("content_type") != "challenges":
         raise EnvelopeError("E1 request content type is not Challenge")
     selection = request.get("selection")
-    if not isinstance(selection, Mapping) or selection.get("content_type") != "challenges" or selection.get("variant_id") != "CHALLENGE_004":
-        raise EnvelopeError("E1 selector is not CHALLENGE_004")
+    if not isinstance(selection, Mapping) or selection.get("content_type") != "challenges":
+        raise EnvelopeError("E1 selector is not a Challenge")
+    variant_id = selection.get("variant_id")
+    if not isinstance(variant_id, str) or variant_id not in ALLOWED_CHALLENGE_IDS:
+        raise EnvelopeError(f"E1 selector is outside the Smoke18 Challenge set: {variant_id}")
     identity = intent.get("identity")
     if not isinstance(identity, Mapping):
         raise EnvelopeError("E1 identity is missing")
@@ -174,7 +177,10 @@ def _frames(duration: Any, fps: int, label: str) -> int:
 
 def build_envelope(root: Path, intent: Mapping[str, Any]) -> dict[str, Any]:
     _validate_intent(intent)
-    challenge = load_json(root / CHALLENGE_REL)
+    selection = intent["request"]["selection"]
+    selected_challenge_id = str(selection.get("variant_id", ""))
+    challenge_rel = Path("challenges") / f"{selected_challenge_id}.json"
+    challenge = load_json(root / challenge_rel)
     policy = load_json(root / POLICY_REL)
     policy_sha = sha256_file(root / POLICY_REL)
     layout_sha = sha256_file(root / LAYOUT_REL)
@@ -185,8 +191,7 @@ def build_envelope(root: Path, intent: Mapping[str, Any]) -> dict[str, Any]:
     if policy.get("schema") != "C11E-E4A-CHALLENGE-EDITORIAL-PRESENTATION-POLICY-APPROVAL-V1" or policy.get("status") != "APPROVED_BY_OPERATOR_FOR_CHALLENGE_SEMANTIC_MAPPING":
         raise EnvelopeError("E4A approval policy schema/status mismatch")
     challenge_id = str(challenge.get("challenge_id", challenge.get("id", "")))
-    selection = intent["request"]["selection"]
-    if challenge_id != str(selection.get("variant_id", "")):
+    if challenge_id != selected_challenge_id:
         raise EnvelopeError("Challenge source and E1 selector identities differ")
     video = challenge.get("video")
     if not isinstance(video, Mapping):
