@@ -21,7 +21,6 @@ from c11d_gui_request import (
     resolve_delivery_profile_data,
 )
 
-from c11e_production_service import prepare_c11e_production_intent
 
 from PySide6.QtCore import QProcess, Qt
 from PySide6.QtGui import QFont, QTextCursor
@@ -64,6 +63,51 @@ if DELIVERY_FILE.exists():
     DELIVERY_CONFIG = json.loads(DELIVERY_FILE.read_text(encoding="utf-8"))
 else:
     DELIVERY_CONFIG = {"standard_default": "MASTER_1080", "profiles": {}}
+
+
+def _load_h2_family_dispatcher_module():
+    """Load the pinned H2 route resolver; it remains prepare-only."""
+    module_path = PROJECT / "tools" / "c11d" / "e6" / "c11de_family_dispatcher_h2_v1.py"
+    if not module_path.is_file() or module_path.is_symlink():
+        raise RuntimeError(f"H2 family dispatcher is missing or unsafe: {module_path}")
+    try:
+        resolved = module_path.resolve(strict=True)
+        resolved.relative_to(PROJECT.resolve(strict=True))
+    except (ValueError, FileNotFoundError) as exc:
+        raise RuntimeError("H2 family dispatcher escapes the active project root") from exc
+    expected_sha256 = "36f7b866a079ada7753b0d6c865d99796b05e95bdcd21623e442dab84a63b597"
+    actual_sha256 = hashlib.sha256(resolved.read_bytes()).hexdigest()
+    if actual_sha256 != expected_sha256:
+        raise RuntimeError(f"H2 family dispatcher SHA-256 mismatch: {actual_sha256}")
+    spec = importlib.util.spec_from_file_location("c11de_h2_family_dispatcher_gui", resolved)
+    if spec is None or spec.loader is None:
+        raise RuntimeError(f"Unable to load H2 family dispatcher: {module_path}")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def _assert_h2_route_plan_integrity(plan: dict[str, Any], dispatcher: Any) -> None:
+    if not isinstance(plan, dict):
+        raise RuntimeError("H2 route plan must be a JSON object")
+    supplied = plan.get("plan_sha256")
+    unsigned = dict(plan)
+    unsigned.pop("plan_sha256", None)
+    if not isinstance(supplied, str) or dispatcher.canonical_hash(unsigned) != supplied:
+        raise RuntimeError("H2 route-plan self-hash mismatch")
+    if plan.get("status") != "ROUTE_RESOLVED_PREPARE_ONLY_RUNTIME_HELD":
+        raise RuntimeError("H2 route plan is not fail-closed PREPARE_ONLY")
+    governance = plan.get("governance", {})
+    for key in (
+        "dispatch_authorized", "adapter_invoked", "renderer_input_emitted",
+        "renderer_dispatch_invoked", "godot_invoked", "ffmpeg_invoked",
+        "ffprobe_invoked", "d3_invoked", "audio_generated", "mux_invoked", "media_created",
+    ):
+        if governance.get(key) is not False:
+            raise RuntimeError(f"H2 route plan crossed fail-closed boundary: {key}")
+    if governance.get("release_authority") != "NONE":
+        raise RuntimeError("H2 route plan release authority must remain NONE")
 
 
 def _load_universal_producer_module():
@@ -1102,9 +1146,16 @@ class MainWindow(QMainWindow):
                 "production_override": production_override,
                 "provenance": {"source_revision": "C11D-D9.10-PRODUCER-0.11.1", "request_origin": "GUI"},
             }
-            e1_prepared = prepare_c11e_production_intent(
-                raw_request, PROJECT, request_origin="GUI", resolver_module=D9_UNIVERSAL
+            h2_dispatcher = _load_h2_family_dispatcher_module()
+            h2_gui_result = h2_dispatcher.prepare_family_route(
+                raw_request, PROJECT, origin="GUI"
             )
+            e1_prepared = h2_gui_result["prepared"]
+            e1_validation = h2_gui_result["validation"]
+            gui_route_plan = h2_gui_result["route_plan"]
+            _assert_h2_route_plan_integrity(gui_route_plan, h2_dispatcher)
+            if e1_validation.get("status") != "PASS_E1_PREPARATION_ONLY":
+                raise RuntimeError("C11-E E1 validation did not pass before H2 routing")
             e1_intent = e1_prepared["intent"]
             result = e1_prepared["resolver_result"]
             loop_family_stage_contract = None
@@ -1162,6 +1213,13 @@ class MainWindow(QMainWindow):
                 raise RuntimeError("C11-E shared production CLI failed: " + e_cli_run.stderr.strip())
             e_cli_payload = json.loads(e_cli_run.stdout)
             e_cli_intent = e_cli_payload["intent"]
+            cli_route_plan = e_cli_payload.get("route_plan")
+            _assert_h2_route_plan_integrity(cli_route_plan, h2_dispatcher)
+            h2_route_parity = h2_dispatcher.validate_gui_cli_parity(
+                gui_route_plan, cli_route_plan
+            )
+            if h2_route_parity.get("status") != "PASS_H2_GUI_CLI_ROUTE_PARITY_PREPARE_ONLY":
+                raise RuntimeError("H2 GUI/CLI semantic route parity failed")
             e1_parity_checks = {
                 "semantic_intent_hash_equal": e1_intent["identity"]["intent_hash"] == e_cli_intent["identity"]["intent_hash"],
                 "request_hash_equal": e1_intent["identity"]["request_hash"] == e_cli_intent["identity"]["request_hash"],
@@ -1227,7 +1285,54 @@ class MainWindow(QMainWindow):
                 "release_authority": "NONE",
             }
             parity["e1_shared_service"] = e1_parity
-            parity["status"] = "PASS" if parity["status"] == "PASS" and e1_parity["status"] == "PASS" else "FAIL"
+            parity["h2_family_route"] = {
+                "schema": "C11DE-H2-GUI-CLI-ROUTE-PARITY-RECEIPT-V1",
+                "status": h2_route_parity["status"],
+                "semantic_route_equal": h2_route_parity["semantic_route_equal"],
+                "gui_route_plan_sha256": gui_route_plan["plan_sha256"],
+                "cli_route_plan_sha256": cli_route_plan["plan_sha256"],
+                "content_type": gui_route_plan["content_type"],
+                "selection_key": gui_route_plan["selection_key"],
+                "gui_request_origin": "GUI",
+                "cli_request_origin": "CLI",
+                "adapter_invoked": False,
+                "runtime_invocations": 0,
+                "media_created": False,
+                "release_authority": "NONE",
+            }
+            parity["status"] = (
+                "PASS"
+                if parity["status"] == "PASS"
+                and e1_parity["status"] == "PASS"
+                and h2_route_parity["status"] == "PASS_H2_GUI_CLI_ROUTE_PARITY_PREPARE_ONLY"
+                else "FAIL"
+            )
+            write_json(run_root / "h2_gui_route_plan.json", gui_route_plan)
+            write_json(run_root / "h2_cli_route_plan.json", cli_route_plan)
+            write_json(run_root / "h2_gui_cli_route_parity.json", parity["h2_family_route"])
+            h2_route_receipt = {
+                "schema": "C11DE-H2-FAMILY-DISPATCH-RECEIPT-V1",
+                "status": h2_route_parity["status"],
+                "request_id": request_id,
+                "content_type": gui_route_plan["content_type"],
+                "selection_key": gui_route_plan["selection_key"],
+                "gui_route_plan_sha256": gui_route_plan["plan_sha256"],
+                "cli_route_plan_sha256": cli_route_plan["plan_sha256"],
+                "source_pin_count_gui": len(gui_route_plan["source_pins"]),
+                "source_pin_count_cli": len(cli_route_plan["source_pins"]),
+                "adapter_invoked": False,
+                "renderer_input_emitted": False,
+                "renderer_dispatch_invoked": False,
+                "godot_invoked": False,
+                "ffmpeg_invoked": False,
+                "ffprobe_invoked": False,
+                "d3_invoked": False,
+                "audio_generated": False,
+                "mux_invoked": False,
+                "media_created": False,
+                "release_authority": "NONE",
+            }
+            write_json(run_root / "h2_family_dispatch_receipt.json", h2_route_receipt)
             write_json(run_root / "canonical_request.json", result["canonical_request"])
             write_json(run_root / "editorial_resolution.json", result["editorial_resolution"])
             write_json(run_root / "universal_plan.json", result["plan"])

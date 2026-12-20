@@ -1,0 +1,161 @@
+﻿{
+    "source_replacements":  [
+                                {
+                                    "file_replace_backup_sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393",
+                                    "preimage_backup_sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393",
+                                    "baseline_sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393",
+                                    "status":  "PASS_REPLACED_ATOMIC_WITH_BACKUP",
+                                    "preimage_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\main.py.preimage.bak",
+                                    "path":  "c11c-suite/c11c-producer/main.py",
+                                    "candidate_sha256":  "b92abb4f37a805a3760addc316d6063c9f8c8ce37b38d669940fd6be041a03b4",
+                                    "file_replace_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\main.py.FileReplaceBackup.bak"
+                                },
+                                {
+                                    "file_replace_backup_sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+                                    "preimage_backup_sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+                                    "baseline_sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+                                    "status":  "PASS_REPLACED_ATOMIC_WITH_BACKUP",
+                                    "preimage_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\c11e_production_cli.py.preimage.bak",
+                                    "path":  "c11c-suite/c11c-producer/c11e_production_cli.py",
+                                    "candidate_sha256":  "5a43a1173f11c7e61c687d0d86b77b9646130cf300240d051d5517de97f1ed64",
+                                    "file_replace_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\c11e_production_cli.py.FileReplaceBackup.bak"
+                                }
+                            ],
+    "approval_text":  "APPROVED_H2_GUI_CLI_REPLACE_ONLY: main.py 86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393 -\u003e b92abb4f37a805a3760addc316d6063c9f8c8ce37b38d669940fd6be041a03b4; c11e_production_cli.py 3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a -\u003e 5a43a1173f11c7e61c687d0d86b77b9646130cf300240d051d5517de97f1ed64; ADD_ONLY manifest targets; E1 service and H2 resolver unchanged; PREPARE_ONLY only; no runtime or media.",
+    "candidate_manifest_sha256":  "5edf693ea7692ca5de6c24220bce4f9e7c113a7f2a1ad6e422ee5828f7eac02f",
+    "candidate_zip_sha256":  "2bb08ba9a5aab01fc7d92af72357da03e228bef42e80b9e29f8ea1d622d7ec27",
+    "backup_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups",
+    "validation_receipt_path":  "C:\\Users\\vinxe\\Downloads\\SMOKE18_H2_GUI_CLI_WIRING_CANDIDATE_V1\\operator_validation\\H2_GUI_CLI_WIRING_VALIDATE_ONLY_RECEIPT_V1.json",
+    "validation_receipt_sha256":  "a0fda49d340672676068c69b163df83fee8ee952f84836ff7e6a83a2e5573de1",
+    "d3_invoked":  false,
+    "recovery_mode":  "FINALIZED_AFTER_COMMIT_COMPLETE_RECEIPT_CONSTRUCTION_FAILURE",
+    "status":  "PASS_APPLIED_PREPARE_ONLY_RUNTIME_HELD",
+    "media_created":  false,
+    "renderer_input_emitted":  false,
+    "post_pins":  [
+                      {
+                          "path":  "c11c-suite/c11c-producer/main.py",
+                          "sha256":  "b92abb4f37a805a3760addc316d6063c9f8c8ce37b38d669940fd6be041a03b4",
+                          "role":  "REPLACEMENT_POSTIMAGE"
+                      },
+                      {
+                          "path":  "c11c-suite/c11c-producer/c11e_production_cli.py",
+                          "sha256":  "5a43a1173f11c7e61c687d0d86b77b9646130cf300240d051d5517de97f1ed64",
+                          "role":  "REPLACEMENT_POSTIMAGE"
+                      },
+                      {
+                          "path":  "c11c-suite/c11c-producer/c11e_production_service.py",
+                          "sha256":  "e5dbf9baa72d4c066ff8ba24006df954700d72a5b0f11f9f88aec653e84dce87",
+                          "role":  "IMMUTABLE_DEPENDENCY"
+                      },
+                      {
+                          "path":  "tools/c11d/e6/c11de_family_dispatcher_h2_v1.py",
+                          "sha256":  "36f7b866a079ada7753b0d6c865d99796b05e95bdcd21623e442dab84a63b597",
+                          "role":  "IMMUTABLE_DEPENDENCY"
+                      },
+                      {
+                          "path":  "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+                          "sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+                          "sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+                          "sha256":  "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "artifacts/tests/c11e/e6_g4_smoke18_visual_v19/G4_RUN_RECEIPT_V1.json",
+                          "sha256":  "bae21f1e849ac90c984485366bc9cbf26643ca6056b2010cb1f57c66eb81fd74",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "artifacts/tests/c11e/chvis204_resume/CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40/P14_FINAL_MANIFEST_BINDING_V1.json",
+                          "sha256":  "e988232df9456f5a9992e24827ab40c8df33a166811edbdb3a7cbc1a370465b3",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "artifacts/tests/c11e/chvis204_resume/CH204_9F7B1C3A6D2E4A8B905F1C7D3E6A2B40/P14_G4_OPERATOR_APPROVAL_RECEIPT_V1.json",
+                          "sha256":  "2e3a073878af1eb00f11b939fd602b0b7aa0321f6b47946e0e92447084317ae0",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "artifacts/tests/c11e/c11de_h1_v2_r4_2_code/INSTALL_RECEIPT_V1.json",
+                          "sha256":  "794326f474e7ea59e2d6e40acc8c5ff6c8bedc66dd9259a4123b067983a27cac",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "artifacts/tests/c11e/c11de_h1_v2_r4_2_docs/INSTALL_RECEIPT_V1.json",
+                          "sha256":  "cccbdf750f2b8d74d710aec746e98d86b0fcc9c9bc908e88211007d0263b55a5",
+                          "role":  "PROTECTED_PIN"
+                      },
+                      {
+                          "path":  "artifacts/tests/c11de_challenge_factory_h1_v2_r4_2_runtime/C11DE-H1-V2-R4-2-CH004-REVIEW/CHALLENGE_004/C11DE_H1_V2_R4_2_CH004_CANARY_RECEIPT_V1.json",
+                          "sha256":  "905ed43a5f4f994a77dee17412cfb814c77db36cfc303efb43d428b0e6359d2a",
+                          "role":  "PROTECTED_PIN"
+                      }
+                  ],
+    "output_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1",
+    "ffprobe_invoked":  false,
+    "audio_generated":  false,
+    "runtime_invocations":  0,
+    "ffmpeg_invoked":  false,
+    "candidate_id":  "SMOKE18_H2_GUI_CLI_WIRING_20261220_V1",
+    "godot_invoked":  false,
+    "renderer_dispatch_invoked":  false,
+    "adapter_invocations":  0,
+    "original_failed_progress_sha256":  "16062576bf5809824243645398c2b2130d39abff6ead5670a7caa5be0bf822d7",
+    "active_checkout_writes":  "TWO_SOURCE_REPLACEMENTS_PLUS_EIGHT_ADD_ONLY_AND_RECOVERY_EVIDENCE_AND_BACKUPS;FINALIZER_ONLY_ADDED_RECEIPTS",
+    "recovery_journal_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\H2_APPLY_RECOVERY_PROGRESS_V1.json",
+    "original_failed_progress_current_sha256":  "d5379330211f22921efab56224b3df51ff32699de9f7a791003a1b06ad845669",
+    "schema":  "C11DE-H2-GUI-CLI-WIRING-APPLY-RECEIPT-V1",
+    "release_authority":  "NONE",
+    "recovery_journal_sha256_before_finalization":  "66a18af003cd175f6e245c5a96b6208f7d6063593c63d580cf6dc51f46e48ffb",
+    "add_only_installs":  [
+                              {
+                                  "path":  "docs/current/e/smoke18/20261220_h2_gui_cli_wiring/C11DE_H2_GUI_CLI_WIRING_CANDIDATE_V1.md",
+                                  "sha256":  "e84e2139c1145e1300f3b920ebfcba0d8bbaafa3625a30227412b8e13309792a",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "docs/current/e/smoke18/20261220_h2_gui_cli_wiring/C11DE_SINGLE_FACTORY_ROADMAP_20261220_V182_H2_GUI_CLI_CANDIDATE.md",
+                                  "sha256":  "a6d812397b474bdd40e9e3a57fae73a8b8c8efed739e7a40565a6dd9432a6e6b",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "tests/c11de/test_c11de_h2_gui_cli_wiring_v1.py",
+                                  "sha256":  "62612695442c458b15c734e2497e89bdda8ecec63c2b295d123a4e02f889758c",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_MASTER_HANDOVER_20261220_V73_H2.md",
+                                  "sha256":  "f93ddb89b18468bfb4846fd3dabcf80bd39c82840faea837175d3d7db24b547b",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261220_V67_H2.md",
+                                  "sha256":  "3add72e89f4ed875183f15e42a266f24e02def7c36ee97ae7e9fb6e51e7a6fd8",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_FIRST_PROMPT_20261220_V59_H2.md",
+                                  "sha256":  "c06c3de6ffe2d3208cdbfd147cee5de0f37ca47039fd27faa23708b1c7151c51",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261220_V299_H2.md",
+                                  "sha256":  "d51e368e2194b8d8dd2d483afda7766ce989e725fd100ca697185a9a0d2ebebf",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/README_C11E_PROMPT_ENTRYPOINTS_20261220_V11_H2.md",
+                                  "sha256":  "8ca5569c93b3d9ff04d7585a262ccc0ec491bdf342731d381c1e959716cf0a0a",
+                                  "status":  "PASS_ADDED"
+                              }
+                          ],
+    "mux_invoked":  false
+}

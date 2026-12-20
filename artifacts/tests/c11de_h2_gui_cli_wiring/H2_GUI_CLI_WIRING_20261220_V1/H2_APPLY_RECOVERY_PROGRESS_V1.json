@@ -1,0 +1,82 @@
+﻿{
+    "schema":  "C11DE-H2-APPLY-RECOVERY-PROGRESS-V1",
+    "status":  "PASS_RECOVERED_APPLY_PREPARE_ONLY_RUNTIME_HELD",
+    "original_progress_sha256":  "16062576bf5809824243645398c2b2130d39abff6ead5670a7caa5be0bf822d7",
+    "original_progress_failure":  "Excepción al llamar a \"Replace\" con los argumentos \"4\": \"La ruta de acceso no tiene un formato válido.\"",
+    "candidate_manifest_sha256":  "5edf693ea7692ca5de6c24220bce4f9e7c113a7f2a1ad6e422ee5828f7eac02f",
+    "candidate_zip_sha256":  "2bb08ba9a5aab01fc7d92af72357da03e228bef42e80b9e29f8ea1d622d7ec27",
+    "validation_receipt_sha256":  "a0fda49d340672676068c69b163df83fee8ee952f84836ff7e6a83a2e5573de1",
+    "recovery_strategy":  "RETRY_ATOMIC_REPLACE_WITH_EXPLICIT_VALID_BACKUP_DESTINATION_AND_REUSE_VERIFIED_STAGING",
+    "source_replacements":  [
+                                {
+                                    "path":  "c11c-suite/c11c-producer/main.py",
+                                    "baseline_sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393",
+                                    "candidate_sha256":  "b92abb4f37a805a3760addc316d6063c9f8c8ce37b38d669940fd6be041a03b4",
+                                    "preimage_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\main.py.preimage.bak",
+                                    "preimage_backup_sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393",
+                                    "file_replace_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\main.py.FileReplaceBackup.bak",
+                                    "file_replace_backup_sha256":  "86eeca0c3fc37105c1202295db3f27e6dc249f4eafdcb48c5709cd2d76164393",
+                                    "status":  "PASS_REPLACED_ATOMIC_WITH_BACKUP"
+                                },
+                                {
+                                    "path":  "c11c-suite/c11c-producer/c11e_production_cli.py",
+                                    "baseline_sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+                                    "candidate_sha256":  "5a43a1173f11c7e61c687d0d86b77b9646130cf300240d051d5517de97f1ed64",
+                                    "preimage_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\c11e_production_cli.py.preimage.bak",
+                                    "preimage_backup_sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+                                    "file_replace_backup_path":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_h2_gui_cli_wiring\\H2_GUI_CLI_WIRING_20261220_V1\\backups\\c11e_production_cli.py.FileReplaceBackup.bak",
+                                    "file_replace_backup_sha256":  "3e530e535accc31455207d1e8e3253140c95b390348b4ee252ec8b5ee140869a",
+                                    "status":  "PASS_REPLACED_ATOMIC_WITH_BACKUP"
+                                }
+                            ],
+    "add_only_installs":  [
+                              {
+                                  "path":  "docs/current/e/smoke18/20261220_h2_gui_cli_wiring/C11DE_H2_GUI_CLI_WIRING_CANDIDATE_V1.md",
+                                  "sha256":  "e84e2139c1145e1300f3b920ebfcba0d8bbaafa3625a30227412b8e13309792a",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "docs/current/e/smoke18/20261220_h2_gui_cli_wiring/C11DE_SINGLE_FACTORY_ROADMAP_20261220_V182_H2_GUI_CLI_CANDIDATE.md",
+                                  "sha256":  "a6d812397b474bdd40e9e3a57fae73a8b8c8efed739e7a40565a6dd9432a6e6b",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "tests/c11de/test_c11de_h2_gui_cli_wiring_v1.py",
+                                  "sha256":  "62612695442c458b15c734e2497e89bdda8ecec63c2b295d123a4e02f889758c",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_MASTER_HANDOVER_20261220_V73_H2.md",
+                                  "sha256":  "f93ddb89b18468bfb4846fd3dabcf80bd39c82840faea837175d3d7db24b547b",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261220_V67_H2.md",
+                                  "sha256":  "3add72e89f4ed875183f15e42a266f24e02def7c36ee97ae7e9fb6e51e7a6fd8",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_FIRST_PROMPT_20261220_V59_H2.md",
+                                  "sha256":  "c06c3de6ffe2d3208cdbfd147cee5de0f37ca47039fd27faa23708b1c7151c51",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261220_V299_H2.md",
+                                  "sha256":  "d51e368e2194b8d8dd2d483afda7766ce989e725fd100ca697185a9a0d2ebebf",
+                                  "status":  "PASS_ADDED"
+                              },
+                              {
+                                  "path":  "prompts/README_C11E_PROMPT_ENTRYPOINTS_20261220_V11_H2.md",
+                                  "sha256":  "8ca5569c93b3d9ff04d7585a262ccc0ec491bdf342731d381c1e959716cf0a0a",
+                                  "status":  "PASS_ADDED"
+                              }
+                          ],
+    "runtime_invocations":  0,
+    "adapter_invocations":  0,
+    "media_created":  false,
+    "release_authority":  "NONE",
+    "failure":  "Los tipos de argumentos no coinciden",
+    "apply_receipt_sha256":  "605e877299dc23013d9338b099332634200719c39dde88d9d99877f0ecf1f7c6",
+    "recovery_receipt_sha256":  "5398762a4c9524eb67dcdd69d108fa7e910374f29ddcc07fa30a9b7ba8329765",
+    "finalization_mode":  "RECEIPT_ONLY_AFTER_COMMIT_COMPLETE"
+}

@@ -2,15 +2,57 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import importlib.util
 import json
 import sys
 from pathlib import Path
 
-from c11e_production_service import (
-    C11EProductionServiceError,
-    prepare_c11e_production_intent,
-    validate_c11e_production_intent,
-)
+from c11e_production_service import C11EProductionServiceError
+
+
+def _load_h2_family_dispatcher(root: Path):
+    module_path = root / "tools" / "c11d" / "e6" / "c11de_family_dispatcher_h2_v1.py"
+    if not module_path.is_file() or module_path.is_symlink():
+        raise C11EProductionServiceError(f"H2 family dispatcher is missing or unsafe: {module_path}")
+    try:
+        resolved = module_path.resolve(strict=True)
+        resolved.relative_to(root.resolve(strict=True))
+    except (ValueError, FileNotFoundError) as exc:
+        raise C11EProductionServiceError("H2 family dispatcher escapes the active project root") from exc
+    expected_sha256 = "36f7b866a079ada7753b0d6c865d99796b05e95bdcd21623e442dab84a63b597"
+    actual_sha256 = hashlib.sha256(resolved.read_bytes()).hexdigest()
+    if actual_sha256 != expected_sha256:
+        raise C11EProductionServiceError(f"H2 family dispatcher SHA-256 mismatch: {actual_sha256}")
+    spec = importlib.util.spec_from_file_location("c11de_h2_family_dispatcher_cli", resolved)
+    if spec is None or spec.loader is None:
+        raise C11EProductionServiceError(f"Unable to load H2 family dispatcher: {module_path}")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def _assert_h2_route_plan_integrity(plan: dict, dispatcher) -> None:
+    if not isinstance(plan, dict):
+        raise C11EProductionServiceError("H2 route plan must be a JSON object")
+    supplied = plan.get("plan_sha256")
+    unsigned = dict(plan)
+    unsigned.pop("plan_sha256", None)
+    if not isinstance(supplied, str) or dispatcher.canonical_hash(unsigned) != supplied:
+        raise C11EProductionServiceError("H2 route-plan self-hash mismatch")
+    if plan.get("status") != "ROUTE_RESOLVED_PREPARE_ONLY_RUNTIME_HELD":
+        raise C11EProductionServiceError("H2 route plan is not fail-closed PREPARE_ONLY")
+    governance = plan.get("governance", {})
+    for key in (
+        "dispatch_authorized", "adapter_invoked", "renderer_input_emitted",
+        "renderer_dispatch_invoked", "godot_invoked", "ffmpeg_invoked",
+        "ffprobe_invoked", "d3_invoked", "audio_generated", "mux_invoked", "media_created",
+    ):
+        if governance.get(key) is not False:
+            raise C11EProductionServiceError(f"H2 route plan crossed fail-closed boundary: {key}")
+    if governance.get("release_authority") != "NONE":
+        raise C11EProductionServiceError("H2 route plan release authority must remain NONE")
 
 
 def _write_utf8(stream, value: str) -> None:
@@ -64,13 +106,20 @@ def main(argv: list[str] | None = None) -> int:
                     "release_authority": "NONE",
                 }, ensure_ascii=False) + "\n")
             return 0 if execution.get("status") == "PASS_E4C_DRILL_SINGLE_SELECTOR_A_V_QUALIFICATION" else 2
-        prepared = prepare_c11e_production_intent(raw, root, request_origin=args.origin)
-        validation = validate_c11e_production_intent(prepared["intent"], root)
+        h2_dispatcher = _load_h2_family_dispatcher(root)
+        routed = h2_dispatcher.prepare_family_route(raw, root, origin=args.origin)
+        prepared = routed["prepared"]
+        validation = routed["validation"]
+        route_plan = routed["route_plan"]
+        _assert_h2_route_plan_integrity(route_plan, h2_dispatcher)
+        if validation.get("status") != "PASS_E1_PREPARATION_ONLY":
+            raise C11EProductionServiceError("E1 validation did not pass before H2 routing")
         payload = {
             "schema": "C11-E-PRODUCTION-CLI-RESULT-V1",
             "status": "PASS_E1_PREPARATION_ONLY",
             "intent": prepared["intent"],
             "validation": validation,
+            "route_plan": route_plan,
             "execution_boundary": prepared["intent"]["execution_boundary"],
         }
         rendered = json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
@@ -88,6 +137,8 @@ def main(argv: list[str] | None = None) -> int:
                 "request_hash": prepared["intent"]["identity"]["request_hash"],
                 "editorial_hash": prepared["intent"]["identity"]["editorial_hash"],
                 "plan_hash": prepared["intent"]["identity"]["plan_hash"],
+                "h2_route_status": route_plan["status"],
+                "h2_route_plan_sha256": route_plan["plan_sha256"],
                 "renderer": False,
                 "media_created": False,
                 "release_authority": "NONE",
