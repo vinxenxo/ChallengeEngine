@@ -1,0 +1,44 @@
+{
+    "schema":  "C11DE-H1-V2-R4-INSTALL-RECEIPT-V1",
+    "status":  "PASS_INSTALLED_FINAL_STATE",
+    "package_id":  "C11DE_H1_V2_R4_CODE_ADD_ONLY_20261220",
+    "package_sha256":  "349da5d7728a8d147c8bdd88ccaf257886935b05be571c131d6151ca004d689a",
+    "manifest_sha256":  "f19fee61cd6e9c070a752fac6deac96968bbc5989b4ce6f17a3358a844a8e3da",
+    "members":  [
+                    {
+                        "path":  "tools/c11d/e6/c11de_challenge_c_factory_h1_v2_r4.py",
+                        "sha256":  "3f344626cf67b251c644a3e2dd118b540e7968eeeed5c2796e06ac391b80e953",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "tools/c11d/e6/fixtures/h1_v2_r4/C11DE_H1_V2_R4_CH004_REVIEW_REQUEST_V1.json",
+                        "sha256":  "b233c396fa487dd29567142741a82530add05fd0e1bbc3b5ca46b414f221133b",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "tests/c11de/test_c11de_challenge_c_factory_h1_v2_r4.py",
+                        "sha256":  "2f5bea00312f1b1ba9ce8172193080437417de92a9738ae1863e233d771ee70b",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "tools/c11d/e6/CREATE_C11DE_H1_V2_R4_CH004_RUNTIME_AUTHORIZATION.ps1",
+                        "sha256":  "7c7f144f8c6aeceed48d8f6a306852ea20db05452009d962c009114c71790f0c",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "tools/c11d/e6/RUN_C11DE_H1_V2_R4_CH004_CANARY.ps1",
+                        "sha256":  "4704c5af545debfe5536e2a4be58ffae33b8c5bed981b6c3676f839bac6ea034",
+                        "operation":  "ADD_ONLY"
+                    }
+                ],
+    "runtime":  "NOT_INVOKED",
+    "media_created":  false,
+    "runtime_invocations":  {
+                                "godot":  0,
+                                "ffmpeg":  0,
+                                "ffprobe":  0,
+                                "d3":  0,
+                                "audio":  0,
+                                "mux":  0
+                            }
+}

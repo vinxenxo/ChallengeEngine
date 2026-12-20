@@ -1,0 +1,114 @@
+{
+  "changes": [
+    {
+      "after_sha256": "697a50ff327ded19b98cfb070f7424fd25330088234ab9c4bb891b96a9c73a32",
+      "anchor": "PINNED_GODOT_RESOLUTION",
+      "before_sha256": "e01414f06b50606a39868e90fde130a630065bb4e808aa431bea7d41067ef75a"
+    },
+    {
+      "after_sha256": "0723261f1692a78896c0e903fc589c57eebfebe5a9390b6ed1db0f8312628bb3",
+      "anchor": "RUNTIME_AUTH_SCHEMA_V2",
+      "before_sha256": "2b2a8f28ab18717a001e75436e4f65863c50715bedd3ac7cf8fde57a17e20536"
+    },
+    {
+      "after_sha256": "31038e003a05faa98a6a7f05a77bd9134167daea3176b4dd7d054ab493238256",
+      "anchor": "EXPLICIT_RUNTIME_AUTHORIZATION_BOOLEAN",
+      "before_sha256": "9949017083af2df71686573f9460771554546fb4c19e2133079f0455c0d64c69"
+    },
+    {
+      "after_sha256": "b791f92d1c5127f4206144c21d2591e73b44da277b45a6be1fc07b7a12d572b2",
+      "anchor": "R4_1_REVIEW_RUNTIME_OUTPUT_ROOT",
+      "before_sha256": "d907d0f3ec2d0b1df6d2e2fc9c0c0ed020ce536ed954d3a6380e43d7bb76eb50"
+    },
+    {
+      "after_sha256": "dd732af3c580583daa81fb111020ecaafe7c905ca8ac003ac9d29953612967dc",
+      "anchor": "RUNTIME_TOOLCHAIN_TIMEOUT_AND_APPROVAL_GUARD",
+      "before_sha256": "06cf8c5687cefd24a39a7fa9cfd950201b2953e76914ff607e60dacbc6d8947c"
+    },
+    {
+      "after_sha256": "87b6c37081d23905058d6d6223654e5cbb6f850e1cec7a4188ffbcf587bf2ad3",
+      "anchor": "BOUNDED_GODOT_FFMPEG_FFPROBE_PROCESS_HELPERS",
+      "before_sha256": "b7be49b13f21fb63bce7cdda5875ca6f4004f88687565b5d860a346f569f71a1"
+    },
+    {
+      "after_sha256": "b02e71507346ab7f13b3d3f2d913684a379cc479e6465fb30caee7c5b8bcb5c9",
+      "anchor": "BOUNDED_FFMPEG_FINAL_VIDEO",
+      "before_sha256": "bfc9e64ba1f622c1bd9caae3d3a0fe8b260d36b6e523a8118c7da0449b283f2c"
+    },
+    {
+      "after_sha256": "592bdb41096c153c6b3d3db27043f376063883faa68ac586c7f903fe65e5ec75",
+      "anchor": "BOUNDED_FFPROBE_FINAL_QC",
+      "before_sha256": "55eaa4b1cd6fe39882c2fe1bb90a875a20d4b4720e03829e6768dae9d5c20d72"
+    },
+    {
+      "after_sha256": "7ee87fe31a3d601d24408666689d072dd22e995e1dbd941244911a961cbd6d9f",
+      "anchor": "EXACT_SOURCE_VIDEO_STREAM_CARDINALITY",
+      "before_sha256": "a42d8e8de66b82c4763f090d1a8a2bb60811aab4f4c7351a0937e40b8b0da9a7"
+    },
+    {
+      "after_sha256": "1ff577e2d214d7c81fe6de86625ba2c1c3fc844df9d6f303a564c8b72e216768",
+      "anchor": "FINAL_H264_PROFILE_AND_DURATION_QC",
+      "before_sha256": "bff04ee1217c47ffaa2097a8cc4e5a7cf4fe8521ca9c9b3084d51b2d31fded53"
+    },
+    {
+      "after_sha256": "066d51721b12c4cbe02891132f4968abb625e8e69c17c4fe327e9a2bbb29b73a",
+      "anchor": "EXACT_FINAL_STREAM_CARDINALITY",
+      "before_sha256": "efe323ebc74df40d8deb69cb5200f2d6cc88038f3aecd5453f49005c54522e36"
+    },
+    {
+      "after_sha256": "3e43cbc1889ab7f281f2fa97cd4873a8a4dcdfc994471e5edf01c3ceda84ed7e",
+      "anchor": "EXACT_RUNTIME_PROCESS_COUNTS",
+      "before_sha256": "c58a2dd0ddf115796f4c2f3819bce70c2a6141097f485bdaa815341c0e7135a9"
+    },
+    {
+      "after_sha256": "b522105f7e4ca60aa02e7b22dfe413c391341731b9dce19ac80a1cd7eb54f964",
+      "anchor": "PRESERVE_ALL_NATIVE_TOOL_LOGS",
+      "before_sha256": "4ba37eeb232d3ba318f86cc2eb23579234d391b66d9f1224e627e93d9abba2c5"
+    },
+    {
+      "after_sha256": "200233e0249d8ab72843589fd2e1c4a73af2e0acfddaed72fd4540f3f4ddfb11",
+      "anchor": "MANIFEST_PIXEL_RANGE_AND_PROFILE",
+      "before_sha256": "c4b752db0497797d8a4196b507d943f52175645fd5935a4a2bb25afe949865e8"
+    },
+    {
+      "after_sha256": "592908d0b72b75bc8233ae69d3dd16dc953f5edd690cb38ea09bdac7a92aa15c",
+      "anchor": "RUNTIME_TOOLCHAIN_MANIFEST_EVIDENCE",
+      "before_sha256": "1ed741409614c958a5ef6bc7fd9d6d23d52082654ef42aeaa0dc8ebc15cb0829"
+    }
+  ],
+  "derived_path": "artifacts/tests/c11e/c11de_challenge_factory_h1_v2_r4_1/C11DE-H1-V2-R4-1-CH004-REVIEW/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_1.ps1",
+  "derived_sha256": "79622f72fcc7868b11706f14f2887fea6cce0769ea47b7923c9843149456ea0b",
+  "original_c_freeze_manifest_modified": false,
+  "original_c_launcher_modified": false,
+  "process_counts": {
+    "ffmpeg": 1,
+    "ffprobe": 2,
+    "godot": 1
+  },
+  "schema": "C11DE-CHALLENGE-C-FACTORY-H1-V2-R4_1-C-LAUNCHER-DIFF",
+  "source_path": "tools/prototypes/c11c_bulk/run_c11c_challenge_production.ps1",
+  "source_sha256": "c3fed414912f50efed1687e258c48c5e85c08989a473ed12c38dc9784db171d5",
+  "temporary_derivative_only": true,
+  "timeouts_seconds": {
+    "ffmpeg": 900,
+    "ffprobe": 120,
+    "godot": 900
+  },
+  "toolchain": {
+    "ffmpeg": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+      "version": "9.0-full_build"
+    },
+    "ffprobe": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+      "sha256": "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+      "version": "9.0-full_build"
+    },
+    "godot": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "version": "4.7.1-stable-mono"
+    }
+  }
+}

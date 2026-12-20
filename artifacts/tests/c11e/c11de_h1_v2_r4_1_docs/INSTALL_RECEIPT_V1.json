@@ -1,0 +1,64 @@
+{
+    "schema":  "C11DE-H1-V2-R4_1-INSTALL-RECEIPT-V1",
+    "status":  "PASS_INSTALLED_FINAL_STATE",
+    "package_id":  "C11DE_H1_V2_R4_1_DOCUMENTATION_ONLY_20261220",
+    "package_sha256":  "f346889fd95dc4ec9b7784c557b9f3ecf0fb7f83645531685f4ee5b7af65cfb8",
+    "manifest_sha256":  "998e02ed94ee67cc6b366e14619d500f3a085b5cb59982fc985295510230d72b",
+    "members":  [
+                    {
+                        "path":  "docs/current/e/smoke18/20261220_r4_1/C11DE_H1_V2_R4_1_RUNTIME_HARDENING_AND_CH004_CANARY.md",
+                        "sha256":  "3386e3d07ef67f58a8298eb30b59360030bea2fad9f74cfd1d4b6dbe64dc274d",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220_r4_1/C11DE_H1_V2_R4_1_CANARY_OPERATOR_RUNBOOK.md",
+                        "sha256":  "ac61994ed87fdb80b18a210c76df85717cc5a72160acebf57590f295b7c9c806",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220_r4_1/C11DE_SINGLE_FACTORY_ROADMAP_20261220_V180.md",
+                        "sha256":  "0eba2ffd957ffa45b214a6f37b8d541f660fb6fd9a86b9f241379861950e2ad6",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "docs/current/e/smoke18/20261220_r4_1/INDEX.md",
+                        "sha256":  "f392d9a450249b43b971b1f856d545a161adc6d9d7a08f17c7f14fa17e5274b9",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "prompts/C11E_MASTER_HANDOVER_20261220_V71.md",
+                        "sha256":  "07c958a568c4847ba4abc6ceb327253a6a15b12d2b042669a2f513b8ed64b9b2",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261220_V65.md",
+                        "sha256":  "a6866817c208ae8091084c29317d10e8cef207b28362315bc49a38ea9478c4d4",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "prompts/C11E_FIRST_PROMPT_20261220_V57.md",
+                        "sha256":  "09e2b52d723431483903139b0ef72df3c9f1a18b5d0d0ae0d27cf4b2ea6e314f",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261220_V297.md",
+                        "sha256":  "c84dc1be350468a1ca20c6409fdb1c5f959f1a4174edb3144f32dd11192ef781",
+                        "operation":  "ADD_ONLY"
+                    },
+                    {
+                        "path":  "prompts/README_C11E_PROMPT_ENTRYPOINTS_20261220_V9.md",
+                        "sha256":  "a23d053216326588f72fca28c7d9f34be3148efe08c31daec69843932bcdb55a",
+                        "operation":  "ADD_ONLY"
+                    }
+                ],
+    "runtime":  "NOT_INVOKED",
+    "media_created":  false,
+    "runtime_invocations":  {
+                                "godot":  0,
+                                "ffmpeg":  0,
+                                "ffprobe":  0,
+                                "d3":  0,
+                                "audio":  0,
+                                "mux":  0
+                            }
+}
