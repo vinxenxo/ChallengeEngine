@@ -1,0 +1,12 @@
+[project]
+name = "rrss-publisher"
+version = "0.1.0"
+description = "Independent, approval-gated video distribution control plane"
+requires-python = ">=3.13"
+dependencies = ["fastapi>=0.140,<0.141", "pydantic>=2.13,<2.14", "uvicorn>=0.51,<0.52"]
+
+[project.scripts]
+rrss-publisher = "rrss_publisher.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["../../tests/rrss_publisher"]
