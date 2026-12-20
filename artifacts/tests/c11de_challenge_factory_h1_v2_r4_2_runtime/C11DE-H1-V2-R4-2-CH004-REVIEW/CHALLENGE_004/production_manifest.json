@@ -1,0 +1,67 @@
+{
+    "schema":  "C11-C-CHALLENGE-PRODUCTION-V3",
+    "revision":  "2.17.8",
+    "status":  "CONTRACT_SAFE_ADDITIVE_WRAPPER_PENDING_SMOKE",
+    "challenge_id":  "CHALLENGE_004",
+    "seed":  314159,
+    "mechanic":  "parking_v2",
+    "delivery_profile":  "REVIEW_720",
+    "standard_delivery_profile":  "MASTER_1080",
+    "profile_alias":  "",
+    "simulation_canvas":  "1080x1920",
+    "logical_presentation":  "540x960",
+    "source_movie_resolution":  "540x960",
+    "delivery_resolution":  "720x1280",
+    "delivery_scale_filter":  "scale=720:1280:flags=lanczos",
+    "delivery_frame_selection_filter":  "select=not(mod(n\\,2)),setpts=N/(30*TB)",
+    "source_to_delivery_frame_mapping":  "source_index=2*output_index",
+    "color_range":  "tv",
+    "physical_resolution":  "720x1280",
+    "fps":  30,
+    "source_fps":  60,
+    "duration_seconds":  15,
+    "frames":  450,
+    "source_frames":  900,
+    "timing_source":  "hook_duration+game_duration+(optional)reveal_duration+cta_duration",
+    "legacy_total_duration_ignored":  true,
+    "gop_seconds":  3,
+    "closed_gop_encoder_contract":  true,
+    "video_codec":  "h264",
+    "pixel_format":  "yuv420p",
+    "video_profile":  "high",
+    "audio_present":  false,
+    "product":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11de_challenge_factory_h1_v2_r4_2_runtime\\C11DE-H1-V2-R4-2-CH004-REVIEW\\CHALLENGE_004\\CHALLENGE_004_seed_314159.mp4",
+    "source_definition":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\challenges\\CHALLENGE_004.json",
+    "asset_paths":  {
+                        "background_path":  "res://assets/c6/garage_background.svg",
+                        "target_path":  "res://assets/c6/parking_target.svg",
+                        "object_path":  "res://assets/c6/car.svg"
+                    },
+    "c11de_runtime_toolchain":  {
+                                    "ffmpeg":  {
+                                                   "path":  "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+                                                   "sha256":  "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+                                                   "version":  "9.0-full_build"
+                                               },
+                                    "ffprobe":  {
+                                                    "path":  "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+                                                    "sha256":  "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+                                                    "version":  "9.0-full_build"
+                                                },
+                                    "godot":  {
+                                                  "path":  "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+                                                  "sha256":  "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+                                                  "version":  "4.7.1-stable-mono"
+                                              }
+                                },
+    "c11de_runtime_timeouts_seconds":  {
+                                           "ffmpeg":  900,
+                                           "ffprobe":  120,
+                                           "godot":  900
+                                       },
+    "c11de_runtime_process_counts":  {
+                                         "FFMPEG":  1,
+                                         "GODOT":  1,
+                                         "FFPROBE":  2
+                                     }
+}
