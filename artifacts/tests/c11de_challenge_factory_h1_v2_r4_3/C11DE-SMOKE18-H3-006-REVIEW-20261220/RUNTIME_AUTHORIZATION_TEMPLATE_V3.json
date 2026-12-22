@@ -1,0 +1,79 @@
+{
+  "approval_note": "NOT_APPROVED_TEMPLATE_ONLY. Runtime requires both this row-specific SHA-bound authorization and a separately operator+governance-approved CHVIS210 policy approval record. No auth file is created by R4.3 PrepareOnly.",
+  "approval_status": "NOT_APPROVED",
+  "approval_text": "",
+  "audio_enabled": false,
+  "challenge_frame_mapping": "source_index=2*output_index",
+  "challenge_id": "CHALLENGE_006",
+  "challenge_timebase_mapping_status": "NOT_APPROVED_POLICY_CANDIDATE_ONLY",
+  "d3_enabled": false,
+  "d4_8_policy_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+  "d9_one_shot_approval_file_sha256": null,
+  "d9_one_shot_approval_relative_path": "artifacts/authorizations/c11de_smoke18_d9_visual_policy/D9_ONE_SHOT_APPROVAL_V1.json",
+  "d9_one_shot_manifest_relative_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/SMOKE18_D9_ONE_SHOT_MANIFEST_V1.json",
+  "d9_one_shot_manifest_sha256": null,
+  "delivery_fps": 30,
+  "delivery_frames": 270,
+  "delivery_profile": "REVIEW_720",
+  "derived_launcher_sha256": "f10e8c60c047f55bad8f4527cb12f92ad31dab16f7974a8b90393d187803f89b",
+  "e1_intent_file_sha256": "985544fde0689f8474da4f32c22b8f59e44d0f14c730942326fd8d74b7a8d6c0",
+  "e1_intent_relative_path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/E1_INTENT_V1.json",
+  "e1_intent_sha256": "2601d859eb7ebb6b67d39df423eea20ff22bd9ee233596fcda6bbcf1865be595",
+  "envelope_sha256": "4252e25b3a428dd4edfe2ccee09747b4783e55d6c5914e278c8f5dcce4ce1693",
+  "forbidden_process_counts": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "mux": 0,
+    "production": 0
+  },
+  "gameplay_seed": 884422,
+  "music_seed": 840001,
+  "mux_enabled": false,
+  "operator_approved_at_utc": null,
+  "output_root": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3_runtime/C11DE-SMOKE18-H3-006-REVIEW-20261220",
+  "process_counts": {
+    "ffmpeg": 1,
+    "ffprobe": 2,
+    "godot": 1
+  },
+  "project_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "release_authority": "NONE",
+  "request_id": "C11DE-SMOKE18-H3-006-REVIEW-20261220",
+  "required_approval_text": "AUTHORIZE_C11DE_H1_V2_R4_3_SMOKE18_CHALLENGE_SELECTOR_ONLY|C11DE-SMOKE18-H3-006-REVIEW-20261220|GAMEPLAY_SEED=884422;MUSIC_SEED=840001|2601d859eb7ebb6b67d39df423eea20ff22bd9ee233596fcda6bbcf1865be595|985544fde0689f8474da4f32c22b8f59e44d0f14c730942326fd8d74b7a8d6c0|4252e25b3a428dd4edfe2ccee09747b4783e55d6c5914e278c8f5dcce4ce1693|5c86e67dce9e1dbc8625bcfb76e79af8a8a1b2be7058986110d0974b9926bea3|8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d|05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740|51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b|GODOT=1|FFMPEG=1|FFPROBE=2|TIMEOUT_SECONDS=900,900,120|AUDIO=0|D3=0|MUX=0|RELEASE=NONE|POLICY_APPROVAL_SHA256=__POLICY_APPROVAL_SHA256__",
+  "runtime_authorized": false,
+  "runtime_scopes": [
+    "GODOT_MOVIE_MAKER",
+    "FFMPEG_FINAL_VIDEO",
+    "FFPROBE_FINAL_QC"
+  ],
+  "schema": "C11DE-CHALLENGE-RUNTIME-AUTHORIZATION-V3",
+  "source_fps": 60,
+  "source_frames": 540,
+  "source_launcher_sha256": "c3fed414912f50efed1687e258c48c5e85c08989a473ed12c38dc9784db171d5",
+  "timeouts_seconds": {
+    "ffmpeg": 900,
+    "ffprobe": 120,
+    "godot": 900
+  },
+  "toolchain": {
+    "ffmpeg": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffmpeg.exe",
+      "sha256": "05f4251bce9293c2ab492cb17ca7724a0ffd0d06c881ba2ee83b82a89c2fc740",
+      "version": "9.0-full_build"
+    },
+    "ffprobe": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0-full_build\\bin\\ffprobe.exe",
+      "sha256": "51e0780cd881f83749b029ed716cbb841c2eac6289f418050f2f2961b158896b",
+      "version": "9.0-full_build"
+    },
+    "godot": {
+      "path": "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+      "sha256": "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+      "version": "4.7.1-stable-mono"
+    }
+  },
+  "visual_policy_approval_file_sha256": null,
+  "visual_policy_approval_relative_path": "artifacts/authorizations/c11de_smoke18_d9_visual_policy/CHVIS210_APPROVAL_V1.json",
+  "visual_policy_candidate_sha256": "21b7bf7c619454f13db092475b4f79ce7bbd57382f8d1c9986e9e1f9a22e051b"
+}

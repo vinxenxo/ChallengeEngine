@@ -1,0 +1,658 @@
+{
+  "matrix": {
+    "baseline": {
+      "snapshot_sha256": "3314951cba1e071e668d96850839e58214fd62007607c343debbd8fb1805eb51"
+    },
+    "counts": {
+      "ch004_metadata_prepares_in_memory": 1,
+      "delivery_frames": 1800,
+      "new_h3_prepares_repeated": 0,
+      "phase_boundaries_checked": 48,
+      "phase_boundaries_odd": 0,
+      "selectors": 6,
+      "source_frames": 3600
+    },
+    "media_created": false,
+    "policy": {
+      "challenge_timebase_mapping": "source_index=2*output_index",
+      "challenge_timebase_mapping_status": "PROPOSAL_ONLY_VERIFIED_ALL_SIX_NOT_ADOPTED",
+      "chvis210_candidate_sha256": "21b7bf7c619454f13db092475b4f79ce7bbd57382f8d1c9986e9e1f9a22e051b",
+      "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+      "d9_one_shot_approval_relative_path": "artifacts/authorizations/c11de_smoke18_d9_visual_policy/D9_ONE_SHOT_APPROVAL_V1.json",
+      "d9_one_shot_manifest_relative_path": "artifacts/tests/c11e/e6_d9_silent_video_materialization/SMOKE18_D9_ONE_SHOT_MANIFEST_V1.json",
+      "execution_authorized": false,
+      "policy_status": "DRAFT_PENDING_EXPLICIT_OPERATOR_AND_GOVERNANCE_APPROVAL_NOT_AUTHORIZED",
+      "separate_exact_d9_one_shot_required": true,
+      "separate_policy_approval_required": true
+    },
+    "release_authority": "NONE",
+    "rows": [
+      {
+        "delivery_frames": 270,
+        "derived_launcher_sha256": "c266e2ee2932c6335d995bd977fc44cbf1e5aaf242b1d2d2edecb97b5ca44f2f",
+        "envelope_sha256": "7fb5b3e78c46bdb53461f8f32f085ff03fd64020a8cc78304990751570194130",
+        "intent_sha256": "ea2126eb7dcbb63e5d5b2a2795a6fad893c0ca389a9d1d05de200b2c1be62c50",
+        "odd_phase_boundaries": 0,
+        "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220",
+        "request_id": "C11DE-SMOKE18-H3-001-REVIEW-20261220",
+        "runtime_authorized": false,
+        "selector": "CHALLENGE_001",
+        "source_frames": 540,
+        "source_phase_count": 4,
+        "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+        "status": "PASS_METADATA_AND_DERIVED_LAUNCHER_PREPARED_IN_MEMORY"
+      },
+      {
+        "delivery_frames": 300,
+        "derived_launcher_sha256": "2f301d07b4b0b73dbdb418aded72a0bc53ec3e0b205fea0acef67d1b0222ec8d",
+        "envelope_sha256": "440e46524606fffe9c5ca88ea7ba5a01880821e05800ba1d84859fe704f38a9b",
+        "intent_sha256": "e36f275cc552626e8ca1bfd0209836022764a9f6c3ab09c672f5c44d69f30f36",
+        "odd_phase_boundaries": 0,
+        "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220",
+        "request_id": "C11DE-SMOKE18-H3-002-REVIEW-20261220",
+        "runtime_authorized": false,
+        "selector": "CHALLENGE_002",
+        "source_frames": 600,
+        "source_phase_count": 4,
+        "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+        "status": "PASS_METADATA_AND_DERIVED_LAUNCHER_PREPARED_IN_MEMORY"
+      },
+      {
+        "delivery_frames": 450,
+        "derived_launcher_sha256": "b4f32f4b8f2f74ecca606ef6db4d5537e7c7f088d39f7d5919dac559e2b2b822",
+        "envelope_sha256": "0a972ab86846eed67fcc48850ce14b852a64b6a6b44d03a06ec318fc386f42d3",
+        "intent_sha256": "925b84c85d12c46879f5b89fb60f00bebf917b82b521fa1b40d171902cce63bf",
+        "odd_phase_boundaries": 0,
+        "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220",
+        "request_id": "C11DE-SMOKE18-H3-004-REVIEW-20261220",
+        "runtime_authorized": false,
+        "selector": "CHALLENGE_004",
+        "source_frames": 900,
+        "source_phase_count": 4,
+        "source_preparation": "CH004_SMOKE18_H3_PREPARE_IN_MEMORY_CANARY_NOT_REEXECUTED",
+        "status": "PASS_METADATA_AND_DERIVED_LAUNCHER_PREPARED_IN_MEMORY"
+      },
+      {
+        "delivery_frames": 210,
+        "derived_launcher_sha256": "422bc2c2544150fd8405607a687ea6383764b186fd18aaec99b0a3f857506767",
+        "envelope_sha256": "32cfd48bff2a377e994151009c03746cfa44e8722a294244220c495be5d5e63d",
+        "intent_sha256": "50e6eaf80c016e8c2cae5cfe4019a357dbc35fa5a2a939d735cd3b5f6aca8212",
+        "odd_phase_boundaries": 0,
+        "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220",
+        "request_id": "C11DE-SMOKE18-H3-005-REVIEW-20261220",
+        "runtime_authorized": false,
+        "selector": "CHALLENGE_005",
+        "source_frames": 420,
+        "source_phase_count": 4,
+        "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+        "status": "PASS_METADATA_AND_DERIVED_LAUNCHER_PREPARED_IN_MEMORY"
+      },
+      {
+        "delivery_frames": 270,
+        "derived_launcher_sha256": "f10e8c60c047f55bad8f4527cb12f92ad31dab16f7974a8b90393d187803f89b",
+        "envelope_sha256": "4252e25b3a428dd4edfe2ccee09747b4783e55d6c5914e278c8f5dcce4ce1693",
+        "intent_sha256": "2601d859eb7ebb6b67d39df423eea20ff22bd9ee233596fcda6bbcf1865be595",
+        "odd_phase_boundaries": 0,
+        "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220",
+        "request_id": "C11DE-SMOKE18-H3-006-REVIEW-20261220",
+        "runtime_authorized": false,
+        "selector": "CHALLENGE_006",
+        "source_frames": 540,
+        "source_phase_count": 4,
+        "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+        "status": "PASS_METADATA_AND_DERIVED_LAUNCHER_PREPARED_IN_MEMORY"
+      },
+      {
+        "delivery_frames": 300,
+        "derived_launcher_sha256": "7689ce30c0d28bfe63b9cefdf01b5ea62f86ee6aa8727e1879668e8f7f49c845",
+        "envelope_sha256": "1a426a55f7cf6d39b4ccb484e70d60d1f350e84fe07024f34156687e5aee2417",
+        "intent_sha256": "13a499d3eb177a39e7953fad373b9c8ae3f99cdda7fd2056fd8b4341f3df0934",
+        "odd_phase_boundaries": 0,
+        "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220",
+        "request_id": "C11DE-SMOKE18-H3-007-REVIEW-20261220",
+        "runtime_authorized": false,
+        "selector": "CHALLENGE_007",
+        "source_frames": 600,
+        "source_phase_count": 4,
+        "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+        "status": "PASS_METADATA_AND_DERIVED_LAUNCHER_PREPARED_IN_MEMORY"
+      }
+    ],
+    "runtime_authorization_files_created": 0,
+    "runtime_invocations": {
+      "audio": 0,
+      "d3": 0,
+      "dispatch": 0,
+      "ffmpeg": 0,
+      "ffprobe": 0,
+      "godot": 0,
+      "mux": 0
+    },
+    "schema": "C11DE-H1-V2-R4_3-SMOKE18-CHALLENGE-PREPARE-ONLY-MATRIX-V1",
+    "source_pins": [
+      {
+        "bytes": 34918,
+        "path": "tools/c11d/e6/c11de_challenge_c_factory_h1_v2.py",
+        "sha256": "2f5df412207ceb6c3428161914ee790ca41d51fa6c7f95da2d12643587aa066c"
+      },
+      {
+        "bytes": 39693,
+        "path": "tools/c11d/e6/c11de_challenge_c_factory_h1_v2_r4_2.py",
+        "sha256": "9a9f34dd5a5707fb71a2b0654796d24898bb90abd4a48548a5d26b65179c1069"
+      },
+      {
+        "bytes": 12996,
+        "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+        "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+      },
+      {
+        "bytes": 796318,
+        "path": "release/C11C_FREEZE_PACKAGE_MANIFEST.json",
+        "sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
+      },
+      {
+        "bytes": 19556,
+        "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_VISUAL_POLICY_RESOLUTION_CANDIDATE_CHVIS210_V1.json",
+        "sha256": "21b7bf7c619454f13db092475b4f79ce7bbd57382f8d1c9986e9e1f9a22e051b"
+      },
+      {
+        "bytes": 2584,
+        "path": "definitions/c11d/test_only/C11E_SMOKE18_D9_EXECUTION_AUTHORIZATION_GAPS_CHVIS210_V1.json",
+        "sha256": "106781ed223b93200a813628129d2a9d1f9fbad87cdb73382cb8f5a5380789ab"
+      },
+      {
+        "bytes": 39767,
+        "path": "GeneradorMaestro.gd",
+        "sha256": "d42782e8f5bb94ff0ede653a1c4624dc91541cc8203abf136b09a8fc288a7d82"
+      },
+      {
+        "bytes": 1086,
+        "path": "Main.tscn",
+        "sha256": "5271714b9a5c31aeda1d7347347f1429ca37a48c081e59e6ec42383626731de7"
+      },
+      {
+        "bytes": 86687,
+        "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+        "sha256": "e5dbf9baa72d4c066ff8ba24006df954700d72a5b0f11f9f88aec653e84dce87"
+      },
+      {
+        "bytes": 19047,
+        "path": "core/presentation/C11CVisualEditorialLayer.gd",
+        "sha256": "f8f718c067a4d7a088cc16f244cc40209e7183bec93e44d8cb66eb6dd404cf7d"
+      },
+      {
+        "bytes": 4200,
+        "path": "definitions/c11d/production/C11E_E4A_CHALLENGE_EDITORIAL_PRESENTATION_POLICY_APPROVAL_V1.json",
+        "sha256": "764629384896a255cf992da89fa427c19f60f9b2e623b81ad17d909674b466b5"
+      },
+      {
+        "bytes": 2907,
+        "path": "docs/current/d/D1.5_PLATFORM_LAYOUT_TEMPLATE_CONTRACT.md",
+        "sha256": "3a8e7bfc13a369acaf9d5abe9583f3e93e0990a3b1262b8a839e81ee873c6461"
+      },
+      {
+        "bytes": 26627,
+        "path": "tools/c11d/d9/C11EChallengeLiveEditorialConsumer.gd",
+        "sha256": "c0fb83b941f0e2f4d69714cf34dcdd9d791ef7652ca66d23b68c47ca180638dc"
+      },
+      {
+        "bytes": 14167,
+        "path": "tools/c11d/d9/c11e_challenge_editorial_presentation_adapter.gd",
+        "sha256": "d17568882eb63ba2eb48649cb9cd46edafe122d72c0c5ed29275e79b8d6d5846"
+      },
+      {
+        "bytes": 15222,
+        "path": "tools/c11d/d9/c11e_e4a6_challenge_live_editorial_envelope.py",
+        "sha256": "5d17a5a1db21ae7bd89c0599233ae58d8a86eb89142415d8a211664e0d5c2a41"
+      },
+      {
+        "bytes": 18191,
+        "path": "tools/prototypes/c11c_bulk/run_c11c_challenge_production.ps1",
+        "sha256": "c3fed414912f50efed1687e258c48c5e85c08989a473ed12c38dc9784db171d5"
+      }
+    ],
+    "status": "PASS_SIX_SELECTOR_RUNTIME_HARDENED_METADATA_CANDIDATE_POLICY_HELD"
+  },
+  "media_created": false,
+  "release_authority": "NONE",
+  "rows": [
+    {
+      "derived_launcher_sha256": "c266e2ee2932c6335d995bd977fc44cbf1e5aaf242b1d2d2edecb97b5ca44f2f",
+      "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220",
+      "payload_entries": [
+        {
+          "bytes": 7442,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/E1_INTENT_V1.json",
+          "sha256": "ab39cbbf63c4262e69760965d828ddd5b45e4cd4b220840ab2dc4ad8eccdf4bf"
+        },
+        {
+          "bytes": 84,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/E1_INTENT_V1.json.sha256",
+          "sha256": "80eb20b0a242996e489f1016fdfb5f466a13d684c016d2b6ab2287eeff407935"
+        },
+        {
+          "bytes": 14515,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+          "sha256": "7fb5b3e78c46bdb53461f8f32f085ff03fd64020a8cc78304990751570194130"
+        },
+        {
+          "bytes": 95,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json.sha256",
+          "sha256": "b3e9ecd396a1a9deea783d5867128e62ab61d95695c65ebb527759ecade96c32"
+        },
+        {
+          "bytes": 12584,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json",
+          "sha256": "832b61d888125afddab765d0b28d1b336fa1560e6a7d006215da1997b1ae7710"
+        },
+        {
+          "bytes": 101,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json.sha256",
+          "sha256": "550403a100f03b174c2c9d8ddac2ba04e18b5a64e00929e699e6991701614f43"
+        },
+        {
+          "bytes": 43144,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1",
+          "sha256": "c266e2ee2932c6335d995bd977fc44cbf1e5aaf242b1d2d2edecb97b5ca44f2f"
+        },
+        {
+          "bytes": 113,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1.sha256",
+          "sha256": "dc66f2da772085999b467674cc01ee5b8874102b4138ba9b9d105808647b8772"
+        },
+        {
+          "bytes": 947,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json",
+          "sha256": "ad36019e1ad2d273588d2e28bbea2c60b3cb19b4b07511736ce6316d992879b5"
+        },
+        {
+          "bytes": 108,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json.sha256",
+          "sha256": "74f313843c9dd8703aecbed7faf63c7ec68d7a60df68e6d71beae6232e99db36"
+        },
+        {
+          "bytes": 4568,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json",
+          "sha256": "f43d33a891aa582bcfba6ae6cca671844ef084b1fc8001b40129fe6c23c09ed8"
+        },
+        {
+          "bytes": 105,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-001-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json.sha256",
+          "sha256": "c93533dff03c8e7efd13c0ba871dfe4f524d2eeeab98bce2bf91d40a0c40126e"
+        }
+      ],
+      "request_id": "C11DE-SMOKE18-H3-001-REVIEW-20261220",
+      "selector": "CHALLENGE_001",
+      "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+      "status": "PASS_PREPARE_ONLY_VERIFIED",
+      "write_policy": "CREATE_IF_ABSENT_ATOMIC_OR_VERIFY_IDENTICAL"
+    },
+    {
+      "derived_launcher_sha256": "2f301d07b4b0b73dbdb418aded72a0bc53ec3e0b205fea0acef67d1b0222ec8d",
+      "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220",
+      "payload_entries": [
+        {
+          "bytes": 7446,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/E1_INTENT_V1.json",
+          "sha256": "d9dbece4e7ca800646412c635a965609ed62c8be5e5fff271c65e12b6df68afb"
+        },
+        {
+          "bytes": 84,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/E1_INTENT_V1.json.sha256",
+          "sha256": "d362c0f93ac757710440a1d4728bb4a7072bb61d57d5fa287b7a1d82db2cb367"
+        },
+        {
+          "bytes": 14535,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+          "sha256": "440e46524606fffe9c5ca88ea7ba5a01880821e05800ba1d84859fe704f38a9b"
+        },
+        {
+          "bytes": 95,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json.sha256",
+          "sha256": "e60e06d14835c38eae1a00926c14187c13cd23a347e76fae2cd1de6581eefe4e"
+        },
+        {
+          "bytes": 12596,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json",
+          "sha256": "1b8c196f0f7137d0be4920cc7c33d9def8922e09654051bcab83a4b0ff08ebe0"
+        },
+        {
+          "bytes": 101,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json.sha256",
+          "sha256": "b842b1f76476b1de51eb06208db1c07fe19c5f2617589bf32b935b7b7c4f9146"
+        },
+        {
+          "bytes": 43144,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1",
+          "sha256": "2f301d07b4b0b73dbdb418aded72a0bc53ec3e0b205fea0acef67d1b0222ec8d"
+        },
+        {
+          "bytes": 113,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1.sha256",
+          "sha256": "1a22140af10e9544b01c44706b1408d87c55ab65a593b4551d31fc4100b30ac0"
+        },
+        {
+          "bytes": 947,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json",
+          "sha256": "6b2d2d071d9764bf8a753485030385cdfe4c8a031ed823ff8dd299accabf5691"
+        },
+        {
+          "bytes": 108,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json.sha256",
+          "sha256": "2402ed8998b61bc1387c22c9f7ee524e5c7bf35e056a31d5b097a9ff4849ccdd"
+        },
+        {
+          "bytes": 4568,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json",
+          "sha256": "47c237313c028a4f075af072964f4119573874df9230b4a63d9869fbbe53e34a"
+        },
+        {
+          "bytes": 105,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-002-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json.sha256",
+          "sha256": "af176c0200615fc56275123ca12473f85f40c15f51193628fa5e95b061c7f2f8"
+        }
+      ],
+      "request_id": "C11DE-SMOKE18-H3-002-REVIEW-20261220",
+      "selector": "CHALLENGE_002",
+      "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+      "status": "PASS_PREPARE_ONLY_VERIFIED",
+      "write_policy": "CREATE_IF_ABSENT_ATOMIC_OR_VERIFY_IDENTICAL"
+    },
+    {
+      "derived_launcher_sha256": "b4f32f4b8f2f74ecca606ef6db4d5537e7c7f088d39f7d5919dac559e2b2b822",
+      "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220",
+      "payload_entries": [
+        {
+          "bytes": 7450,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/E1_INTENT_V1.json",
+          "sha256": "ff2bff632c638454deb12005853bc6f60d0b3788223121cb3eeada04e66df47b"
+        },
+        {
+          "bytes": 84,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/E1_INTENT_V1.json.sha256",
+          "sha256": "902e95de2c5c39c3a07638d9a1d029d4477c7406012431bb4fb813bb5b49afb5"
+        },
+        {
+          "bytes": 14539,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+          "sha256": "0a972ab86846eed67fcc48850ce14b852a64b6a6b44d03a06ec318fc386f42d3"
+        },
+        {
+          "bytes": 95,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json.sha256",
+          "sha256": "9f86507584458dd267742f2a667beb31ff12d2a52e95007cd8bb6580219e8aea"
+        },
+        {
+          "bytes": 12628,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json",
+          "sha256": "5d125f2e4c3961913242745a94a955867078c4e694f18ca57071b23bdfdeed3b"
+        },
+        {
+          "bytes": 101,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json.sha256",
+          "sha256": "ba02d44f299ff3ab68b9545033106e2b7759f7a1c117e5d5050e4fb528bb6ef1"
+        },
+        {
+          "bytes": 43144,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1",
+          "sha256": "b4f32f4b8f2f74ecca606ef6db4d5537e7c7f088d39f7d5919dac559e2b2b822"
+        },
+        {
+          "bytes": 113,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1.sha256",
+          "sha256": "681493abce74578d2470800196001919df9dc105893b84daa4564eba11277bf1"
+        },
+        {
+          "bytes": 947,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json",
+          "sha256": "39cd993679ba873ef59874e09b6b2c23d177659f8ea5503e26180b4467acff8f"
+        },
+        {
+          "bytes": 108,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json.sha256",
+          "sha256": "27eb87bfdaa446c99e802b10ed627dc6cc806c0ad7487f344f9a355f5e98f120"
+        },
+        {
+          "bytes": 4568,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json",
+          "sha256": "1459a1405fc11b6aa166ef36a9ca6af21afe25e75b2961e30c1dc4fdb17d9c2a"
+        },
+        {
+          "bytes": 105,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-004-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json.sha256",
+          "sha256": "6a2c60ff1fec05ee03aa409b56cf3aaf8a8d1f856b2cc5d9f05857741f5f8f21"
+        }
+      ],
+      "request_id": "C11DE-SMOKE18-H3-004-REVIEW-20261220",
+      "selector": "CHALLENGE_004",
+      "source_preparation": "CH004_SMOKE18_H3_PREPARE_IN_MEMORY_CANARY_NOT_REEXECUTED",
+      "status": "PASS_PREPARE_ONLY_VERIFIED",
+      "write_policy": "CREATE_IF_ABSENT_ATOMIC_OR_VERIFY_IDENTICAL"
+    },
+    {
+      "derived_launcher_sha256": "422bc2c2544150fd8405607a687ea6383764b186fd18aaec99b0a3f857506767",
+      "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220",
+      "payload_entries": [
+        {
+          "bytes": 7444,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/E1_INTENT_V1.json",
+          "sha256": "bda8ce1008d641fcf11bceff49ed1861be5625f81ee9f4a9da185d417e90fb0e"
+        },
+        {
+          "bytes": 84,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/E1_INTENT_V1.json.sha256",
+          "sha256": "5acc77f844ed94e67c921103bf86b715c791b2c436cd5254f0994f59d070efe3"
+        },
+        {
+          "bytes": 14517,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+          "sha256": "32cfd48bff2a377e994151009c03746cfa44e8722a294244220c495be5d5e63d"
+        },
+        {
+          "bytes": 95,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json.sha256",
+          "sha256": "056e5bc0d8d61beb1417411895a0bd106bfb74b46e1901f82fde06ea7102e508"
+        },
+        {
+          "bytes": 12576,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json",
+          "sha256": "d006f44470fcfad587a5f815e091bde9fe3d3fc6b7849e2314db5d829e7d3135"
+        },
+        {
+          "bytes": 101,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json.sha256",
+          "sha256": "4791c586cd2b5ec3c4a14776d6f3f1e008565a69103198e21bcaa96ccc92c7f8"
+        },
+        {
+          "bytes": 43144,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1",
+          "sha256": "422bc2c2544150fd8405607a687ea6383764b186fd18aaec99b0a3f857506767"
+        },
+        {
+          "bytes": 113,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1.sha256",
+          "sha256": "917425e38441ca1f10625f700bd8e39bc8f1563ed2a4e0cdafc5220fd85e426e"
+        },
+        {
+          "bytes": 947,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json",
+          "sha256": "8d97d02459950c23e824d7535bb2d33d746fa0a140d38745c17016c61166eba2"
+        },
+        {
+          "bytes": 108,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json.sha256",
+          "sha256": "6505d5cf8e26d65fcacc5f176b5e7d363c18d73bb6581f6da77b240ad463fbbe"
+        },
+        {
+          "bytes": 4568,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json",
+          "sha256": "f596fce88c866d19db8e1665ce4dac1f6356c0f34be865924f4ebaa7b424c1e9"
+        },
+        {
+          "bytes": 105,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-005-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json.sha256",
+          "sha256": "f82b16c4d84cfa8e0d7dc9a596de20b4d7586189de72194c067c5e6d66db9b7e"
+        }
+      ],
+      "request_id": "C11DE-SMOKE18-H3-005-REVIEW-20261220",
+      "selector": "CHALLENGE_005",
+      "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+      "status": "PASS_PREPARE_ONLY_VERIFIED",
+      "write_policy": "CREATE_IF_ABSENT_ATOMIC_OR_VERIFY_IDENTICAL"
+    },
+    {
+      "derived_launcher_sha256": "f10e8c60c047f55bad8f4527cb12f92ad31dab16f7974a8b90393d187803f89b",
+      "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220",
+      "payload_entries": [
+        {
+          "bytes": 7447,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/E1_INTENT_V1.json",
+          "sha256": "985544fde0689f8474da4f32c22b8f59e44d0f14c730942326fd8d74b7a8d6c0"
+        },
+        {
+          "bytes": 84,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/E1_INTENT_V1.json.sha256",
+          "sha256": "8abec2d93eca8fe41896e0c3838d075e454d577a9ac5350b9db667a86d30dc5b"
+        },
+        {
+          "bytes": 14520,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+          "sha256": "4252e25b3a428dd4edfe2ccee09747b4783e55d6c5914e278c8f5dcce4ce1693"
+        },
+        {
+          "bytes": 95,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json.sha256",
+          "sha256": "16007adcf3ffce11dbd9ab429b7bdac5f5d6c65063241f1b52ebf03765bb797c"
+        },
+        {
+          "bytes": 12584,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json",
+          "sha256": "0e0461e8601a565adfa35e10db745218e0241e48580f506284752ad0a3c4337c"
+        },
+        {
+          "bytes": 101,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json.sha256",
+          "sha256": "cd4b5d36ec70c1bacbb08e7b6fdf335e513e711870692feb0b8b282990112144"
+        },
+        {
+          "bytes": 43144,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1",
+          "sha256": "f10e8c60c047f55bad8f4527cb12f92ad31dab16f7974a8b90393d187803f89b"
+        },
+        {
+          "bytes": 113,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1.sha256",
+          "sha256": "cccd6bc3860de77c1912be28b80d3ed76c7246a0963d565f68b2758c01467079"
+        },
+        {
+          "bytes": 947,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json",
+          "sha256": "8f473abfd53df2baa402bdb94ba9db4ddde806d29a2f7a8c20ebea313d98ed76"
+        },
+        {
+          "bytes": 108,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json.sha256",
+          "sha256": "f122e114a75a26b71f73710b503589f7705a12898498be372f4dbf55d07d5a71"
+        },
+        {
+          "bytes": 4568,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json",
+          "sha256": "16694ec91470211c1e2ffb8bc6d6bc41b6d83d3045c8a6d09917504f1aa6ccde"
+        },
+        {
+          "bytes": 105,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-006-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json.sha256",
+          "sha256": "673f3bd9a6e0a9b996afdf10733e44a27e43bce36c730dab8f1fea92491c186d"
+        }
+      ],
+      "request_id": "C11DE-SMOKE18-H3-006-REVIEW-20261220",
+      "selector": "CHALLENGE_006",
+      "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+      "status": "PASS_PREPARE_ONLY_VERIFIED",
+      "write_policy": "CREATE_IF_ABSENT_ATOMIC_OR_VERIFY_IDENTICAL"
+    },
+    {
+      "derived_launcher_sha256": "7689ce30c0d28bfe63b9cefdf01b5ea62f86ee6aa8727e1879668e8f7f49c845",
+      "output_relative": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220",
+      "payload_entries": [
+        {
+          "bytes": 7447,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/E1_INTENT_V1.json",
+          "sha256": "0040815b83e8fa5aec08331faa9d8a36056fc99dc7dbd34b9ed389e7b029929b"
+        },
+        {
+          "bytes": 84,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/E1_INTENT_V1.json.sha256",
+          "sha256": "d955c5c60578b4a1bb6d1be3c2a5a83b6b93ccf5be0bd114dcea09b6ee72db6c"
+        },
+        {
+          "bytes": 14536,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json",
+          "sha256": "1a426a55f7cf6d39b4ccb484e70d60d1f350e84fe07024f34156687e5aee2417"
+        },
+        {
+          "bytes": 95,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/D_EDITORIAL_ENVELOPE_V1.json.sha256",
+          "sha256": "5f278431aa41569a05291b28cb2a3f47635e92bd935d0e22b3ac784125aee158"
+        },
+        {
+          "bytes": 12598,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json",
+          "sha256": "0f3397fdddb2b0302e7351d7d8181a796271bdef841138022e19edf20a9a3fd8"
+        },
+        {
+          "bytes": 101,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/C_FACTORY_LAUNCH_SPEC_V2_R4_3.json.sha256",
+          "sha256": "1b6b8544c16dc4605cef69ee44e58453f4d24fdcf3b334380f4b4da14fcda0dd"
+        },
+        {
+          "bytes": 43145,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1",
+          "sha256": "7689ce30c0d28bfe63b9cefdf01b5ea62f86ee6aa8727e1879668e8f7f49c845"
+        },
+        {
+          "bytes": 113,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DERIVED_H1_V2_R4_3.ps1.sha256",
+          "sha256": "b68ed5f9437c08f572b8d425e0b79096c7db86d9e9fe0e8444e0ed66779836a0"
+        },
+        {
+          "bytes": 947,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json",
+          "sha256": "1d7bac24179f8b8c8b5365e17cc2865c31e0d2ffe15f0ac05130f0f0e38d33f8"
+        },
+        {
+          "bytes": 108,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/C11C_CHALLENGE_LAUNCHER_DIFF_V2_R4_3.json.sha256",
+          "sha256": "2f63c595759135b1bc10899384b2e75f8c597d3236683bc1c5122b5083b57084"
+        },
+        {
+          "bytes": 4570,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json",
+          "sha256": "f311f2f98c6734b9f18fcf9e80a7b4cf0686527218748466cc7824674e6709fc"
+        },
+        {
+          "bytes": 105,
+          "path": "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/C11DE-SMOKE18-H3-007-REVIEW-20261220/RUNTIME_AUTHORIZATION_TEMPLATE_V3.json.sha256",
+          "sha256": "cce7840f714c6e60ee95f69ba68d558b6d0b309c7f3c525aa4b7252f4d67b3ef"
+        }
+      ],
+      "request_id": "C11DE-SMOKE18-H3-007-REVIEW-20261220",
+      "selector": "CHALLENGE_007",
+      "source_preparation": "REUSED_ACCEPTED_H3_PREPARE_ONLY_NO_RERUN",
+      "status": "PASS_PREPARE_ONLY_VERIFIED",
+      "write_policy": "CREATE_IF_ABSENT_ATOMIC_OR_VERIFY_IDENTICAL"
+    }
+  ],
+  "runtime_authorization_files_created": 0,
+  "runtime_invocations": {
+    "audio": 0,
+    "d3": 0,
+    "dispatch": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "godot": 0,
+    "mux": 0
+  },
+  "schema": "C11DE-H1-V2-R4_3-SMOKE18-CHALLENGE-PREPARE-ONLY-RECEIPT-V1",
+  "status": "PASS_PREPARE_ONLY_6_OF_6_RUNTIME_AND_POLICY_HELD"
+}

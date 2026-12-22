@@ -1,0 +1,37 @@
+{
+    "schema":  "C11DE-H1-R4_3-SMOKE18-CHALLENGE-OPERATOR-PREPARE-ONLY-RECEIPT-V1",
+    "status":  "PASS_ACTIVE_CHECKOUT_PREPARE_ONLY_COMPLETE_RUNTIME_HELD",
+    "project_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "python_version":  "Python 3.13.14",
+    "python_sha256":  "ef8f51028ac5329641985112f8efb1c2d4c47c86b8011ddf7e6fae21e2b4e5a1",
+    "candidate_module_sha256":  "da5ec39cc1b3e9c6e493fe327d79431a9db4a45b42684305a7a5f2f1a97dd20c",
+    "master_receipt_path":  "artifacts/tests/c11de_challenge_factory_h1_v2_r4_3/R4_3_SMOKE18_CHALLENGE_PREPARE_ONLY_RECEIPT_V1.json",
+    "master_receipt_sha256":  "b24ece04b960812fc3e3b1ea92bb00c2767aea7c6fcdb242e34d8ebc8d794d1c",
+    "rows":  [
+                 "CHALLENGE_001",
+                 "CHALLENGE_002",
+                 "CHALLENGE_004",
+                 "CHALLENGE_005",
+                 "CHALLENGE_006",
+                 "CHALLENGE_007"
+             ],
+    "source_pins":  16,
+    "phase_boundaries_checked":  48,
+    "generated_launcher_ps51_ast":  6,
+    "payloads_sha_verified":  72,
+    "add_only_install_targets":  9,
+    "h3_prepare_reused":  5,
+    "ch004_prepare":  "IN_MEMORY_ONLY_CANARY_NOT_RERUN",
+    "runtime_invocations":  {
+                                "audio":  0,
+                                "d3":  0,
+                                "dispatch":  0,
+                                "ffmpeg":  0,
+                                "ffprobe":  0,
+                                "godot":  0,
+                                "mux":  0
+                            },
+    "media_created":  false,
+    "runtime_authorization_files_created":  0,
+    "release_authority":  "NONE"
+}
