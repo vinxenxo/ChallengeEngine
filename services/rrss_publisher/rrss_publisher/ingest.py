@@ -34,30 +34,33 @@ def _probe(settings: Settings, video: Path) -> dict[str, Any]:
 def ingest(settings: Settings, video: Path, manifest_path: Path) -> dict[str, Any]:
     video = video.resolve()
     if not video.is_file() or video.suffix.lower() != ".mp4": raise ContractError("video must be an existing .mp4 file")
-    if any(part.lower() in {"test", "tests", "temp", "tmp", "review", "evidence", "artifacts"} for part in video.parts): raise ContractError("source path is not eligible for explicit import")
+    if video.is_relative_to(settings.checkout_root):
+        raise ContractError("explicit imports may not source files from this checkout; export the approved deliverable first")
     manifest = load_and_validate(manifest_path); payload_hash = canonical_hash(manifest)
     conn = connect(settings.database_path)
-    existing = conn.execute("SELECT payload_sha256, outcome FROM ingest_events WHERE event_id=?", (manifest["event_id"],)).fetchone()
-    if existing:
-        if existing["payload_sha256"] != payload_hash: raise ContractError("event_id conflicts with a different payload")
-        return {"status": "duplicate", "event_id": manifest["event_id"], "outcome": existing["outcome"]}
-    settings.storage_root.mkdir(parents=True, exist_ok=True)
-    stage = settings.storage_root / ".staging" / manifest["event_id"]
-    stage.parent.mkdir(parents=True, exist_ok=True); shutil.copy2(video, stage)
-    actual_hash, actual_size = _hash(stage)
-    if actual_hash != manifest["media"]["sha256"] or actual_size != manifest["media"]["size_bytes"]:
-        stage.unlink(missing_ok=True); raise ContractError("source bytes do not match declared hash and size")
-    probe = _probe(settings, stage)
-    destination = settings.storage_root / "assets" / actual_hash[:2] / f"{actual_hash}.mp4"
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    if destination.exists(): stage.unlink(missing_ok=True)
-    else: stage.replace(destination)
-    now = _utc()
     try:
-        with conn:
-            conn.execute("INSERT INTO assets VALUES(?,?,?,?,?,?,?,?,?)", (manifest["asset_id"], manifest["asset_revision"], actual_hash, actual_size, str(destination), json.dumps(manifest, sort_keys=True), json.dumps(probe, sort_keys=True), "READY_FOR_REVIEW", now))
+        existing = conn.execute("SELECT payload_sha256, outcome FROM ingest_events WHERE event_id=?", (manifest["event_id"],)).fetchone()
+        if existing:
+            if existing["payload_sha256"] != payload_hash: raise ContractError("event_id conflicts with a different payload")
+            return {"status": "duplicate", "event_id": manifest["event_id"], "outcome": existing["outcome"]}
+        settings.storage_root.mkdir(parents=True, exist_ok=True)
+        stage = settings.storage_root / ".staging" / manifest["event_id"]
+        stage.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            shutil.copyfile(video, stage); actual_hash, actual_size = _hash(stage)
+            if actual_hash != manifest["media"]["sha256"] or actual_size != manifest["media"]["size_bytes"]: raise ContractError("source bytes do not match declared hash and size")
+            probe = _probe(settings, stage); destination = settings.storage_root / "assets" / actual_hash[:2] / f"{actual_hash}.mp4"; destination.parent.mkdir(parents=True, exist_ok=True)
+            if not destination.exists(): stage.replace(destination)
+            else: stage.unlink(missing_ok=True)
+            now = _utc(); conn.execute("BEGIN IMMEDIATE")
+            conn.execute("INSERT OR IGNORE INTO blobs VALUES(?,?,?,?)", (actual_hash, actual_size, str(destination), now))
+            conn.execute("INSERT INTO assets VALUES(?,?,?,?,?,?,?,?)", (manifest["asset_id"], manifest["asset_revision"], actual_hash, json.dumps(manifest, sort_keys=True), json.dumps(probe, sort_keys=True), "READY_FOR_REVIEW", now))
             conn.execute("INSERT INTO ingest_events VALUES(?,?,?,?,?,?)", (manifest["event_id"], payload_hash, manifest["asset_id"], manifest["asset_revision"], "accepted", now))
-            conn.execute("INSERT INTO audit_events(action,subject,detail_json,created_at) VALUES(?,?,?,?)", ("ASSET_INGESTED", f"{manifest['asset_id']}:{manifest['asset_revision']}", json.dumps({"sha256": actual_hash}), now))
-    except Exception:
-        raise
-    return {"status": "accepted", "asset_id": manifest["asset_id"], "revision": manifest["asset_revision"], "sha256": actual_hash, "state": "READY_FOR_REVIEW", "probe": probe}
+            conn.execute("INSERT INTO audit_events(action,subject,detail_json,created_at) VALUES(?,?,?,?)", ("ASSET_INGESTED", f"{manifest['asset_id']}:{manifest['asset_revision']}", json.dumps({"sha256": actual_hash}), now)); conn.execute("COMMIT")
+        except Exception:
+            if conn.in_transaction: conn.execute("ROLLBACK")
+            stage.unlink(missing_ok=True)
+            raise
+        return {"status": "accepted", "asset_id": manifest["asset_id"], "revision": manifest["asset_revision"], "sha256": actual_hash, "state": "READY_FOR_REVIEW", "probe": probe}
+    finally:
+        conn.close()
