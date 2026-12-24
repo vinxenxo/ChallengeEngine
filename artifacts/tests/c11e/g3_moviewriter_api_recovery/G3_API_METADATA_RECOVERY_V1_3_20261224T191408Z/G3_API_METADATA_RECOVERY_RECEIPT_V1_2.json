@@ -1,0 +1,58 @@
+{
+    "schema":  "C11E-G3-API-METADATA-RECOVERY-RECEIPT-V1_3",
+    "status":  "BLOCKED",
+    "started_utc":  "2026-12-24T19:14:08.1648006Z",
+    "ended_utc":  "2026-12-24T19:14:10.9627437Z",
+    "project_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+    "evidence_root":  "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS\\artifacts\\tests\\c11e\\g3_moviewriter_api_recovery\\G3_API_METADATA_RECOVERY_V1_3_20261224T191408Z",
+    "godot_executable":  "C:\\Users\\vinxe\\AppData\\Local\\Microsoft\\WinGet\\Packages\\GodotEngine.GodotEngine.Mono_Microsoft.Winget.Source_8wekyb3d8bbwe\\Godot_v4.7.1-stable_mono_win64\\godot.exe",
+    "godot_bytes":  179589128,
+    "godot_sha256":  "8ec33ba6a6a953226170cda2a56a58810f6617261a71d6bd6d6ba7cce5e7b79d",
+    "godot_version_stdout":  "4.7.1.stable.mono.official.a13da4feb",
+    "protected_pins":  {
+                           "c11c_manifest_sha256":  "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+                           "d4_8_v2_sha256":  "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07"
+                       },
+    "commands":  [
+                     "--headless --version",
+                     "--headless --dump-extension-api --dump-gdextension-interface-json --dump-gdextension-interface"
+                 ],
+    "dump_exit_code":  0,
+    "outputs":  [
+                    {
+                        "file":  "extension_api.json",
+                        "bytes":  6965431,
+                        "sha256":  "0607a5695052f05eeaacac736a2aa68439e05f93e61a1f8e694d889a83cf32ff"
+                    },
+                    {
+                        "file":  "gdextension_interface.json",
+                        "bytes":  328021,
+                        "sha256":  "7d8c0a039d9743eb8ebf88681ae0c641d8d3aa5ffca11081745a84da803e09a1"
+                    },
+                    {
+                        "file":  "gdextension_interface.h",
+                        "bytes":  142425,
+                        "sha256":  "640b48188708ba0016f8d7ace9e0e1d3279a41fa1226c59ff3193b15538bd254"
+                    }
+                ],
+    "moviewriter_methods":  [
+
+                            ],
+    "error":  "No se encuentra la propiedad \u0027arguments\u0027 en este objeto. Compruebe que existe.",
+    "boundaries":  {
+                       "project_opened":  false,
+                       "scene_opened":  false,
+                       "project_runtime":  false,
+                       "gdextension_compiled":  false,
+                       "gdextension_loaded":  false,
+                       "movie_capture":  false,
+                       "ffmpeg":  false,
+                       "ffprobe":  false,
+                       "audio_generated":  false,
+                       "pcm_artifact":  false,
+                       "mux":  false,
+                       "project_source_files_changed":  false,
+                       "checkout_evidence_written":  true,
+                       "only_new_evidence_folder":  true
+                   }
+}
