@@ -49,7 +49,8 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-APP_VERSION = "0.12.0-E3"
+APP_VERSION = "0.13.0-E1B1"
+E4C_AV_EXECUTION_AUTHORIZED = False
 ROOT = Path(__file__).resolve().parent
 PROJECT = Path(os.environ.get("C11C_PROJECT_ROOT", ROOT.parents[1])).resolve()
 SCHEMA = json.loads((ROOT / "producer_schema.json").read_text(encoding="utf-8"))
@@ -65,49 +66,34 @@ else:
     DELIVERY_CONFIG = {"standard_default": "MASTER_1080", "profiles": {}}
 
 
-def _load_h2_family_dispatcher_module():
-    """Load the pinned H2 route resolver; it remains prepare-only."""
-    module_path = PROJECT / "tools" / "c11d" / "e6" / "c11de_family_dispatcher_h2_v1.py"
+def _load_e1_production_service_module():
+    """Load the coordinated, hash-pinned E1 service; E1 owns binding creation."""
+    module_path = ROOT / "c11e_production_service.py"
     if not module_path.is_file() or module_path.is_symlink():
-        raise RuntimeError(f"H2 family dispatcher is missing or unsafe: {module_path}")
+        raise RuntimeError(f"E1 production service is missing or unsafe: {module_path}")
     try:
         resolved = module_path.resolve(strict=True)
         resolved.relative_to(PROJECT.resolve(strict=True))
     except (ValueError, FileNotFoundError) as exc:
-        raise RuntimeError("H2 family dispatcher escapes the active project root") from exc
-    expected_sha256 = "36f7b866a079ada7753b0d6c865d99796b05e95bdcd21623e442dab84a63b597"
+        raise RuntimeError("E1 production service escapes the active project root") from exc
     actual_sha256 = hashlib.sha256(resolved.read_bytes()).hexdigest()
-    if actual_sha256 != expected_sha256:
-        raise RuntimeError(f"H2 family dispatcher SHA-256 mismatch: {actual_sha256}")
-    spec = importlib.util.spec_from_file_location("c11de_h2_family_dispatcher_gui", resolved)
+    if actual_sha256 != EXPECTED_E1_SERVICE_SHA256:
+        raise RuntimeError(f"E1 production service SHA-256 mismatch: {actual_sha256}")
+    spec = importlib.util.spec_from_file_location("c11de_e1_production_service_gui_v1", resolved)
     if spec is None or spec.loader is None:
-        raise RuntimeError(f"Unable to load H2 family dispatcher: {module_path}")
+        raise RuntimeError(f"Unable to load pinned E1 production service: {module_path}")
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
+    try:
+        spec.loader.exec_module(module)
+    except Exception:
+        sys.modules.pop(spec.name, None)
+        raise
     return module
 
 
-def _assert_h2_route_plan_integrity(plan: dict[str, Any], dispatcher: Any) -> None:
-    if not isinstance(plan, dict):
-        raise RuntimeError("H2 route plan must be a JSON object")
-    supplied = plan.get("plan_sha256")
-    unsigned = dict(plan)
-    unsigned.pop("plan_sha256", None)
-    if not isinstance(supplied, str) or dispatcher.canonical_hash(unsigned) != supplied:
-        raise RuntimeError("H2 route-plan self-hash mismatch")
-    if plan.get("status") != "ROUTE_RESOLVED_PREPARE_ONLY_RUNTIME_HELD":
-        raise RuntimeError("H2 route plan is not fail-closed PREPARE_ONLY")
-    governance = plan.get("governance", {})
-    for key in (
-        "dispatch_authorized", "adapter_invoked", "renderer_input_emitted",
-        "renderer_dispatch_invoked", "godot_invoked", "ffmpeg_invoked",
-        "ffprobe_invoked", "d3_invoked", "audio_generated", "mux_invoked", "media_created",
-    ):
-        if governance.get(key) is not False:
-            raise RuntimeError(f"H2 route plan crossed fail-closed boundary: {key}")
-    if governance.get("release_authority") != "NONE":
-        raise RuntimeError("H2 route plan release authority must remain NONE")
+EXPECTED_E1_SERVICE_SHA256 = "9a104d03e8d1fc62240430f080d73815330bee0d7bc001d367cc1879c2f6cfa7"
+E1_SERVICE = _load_e1_production_service_module()
 
 
 def _load_universal_producer_module():
@@ -1146,16 +1132,20 @@ class MainWindow(QMainWindow):
                 "production_override": production_override,
                 "provenance": {"source_revision": "C11D-D9.10-PRODUCER-0.11.1", "request_origin": "GUI"},
             }
-            h2_dispatcher = _load_h2_family_dispatcher_module()
-            h2_gui_result = h2_dispatcher.prepare_family_route(
-                raw_request, PROJECT, origin="GUI"
+            e1_prepared = E1_SERVICE.prepare_c11e_production_intent(
+                raw_request, PROJECT, request_origin="GUI"
             )
-            e1_prepared = h2_gui_result["prepared"]
-            e1_validation = h2_gui_result["validation"]
-            gui_route_plan = h2_gui_result["route_plan"]
-            _assert_h2_route_plan_integrity(gui_route_plan, h2_dispatcher)
+            e1_validation = E1_SERVICE.validate_c11e_production_intent(
+                e1_prepared["intent"], PROJECT
+            )
             if e1_validation.get("status") != "PASS_E1_PREPARATION_ONLY":
-                raise RuntimeError("C11-E E1 validation did not pass before H2 routing")
+                raise RuntimeError("C11-E E1 validation did not pass before family binding")
+            gui_family_binding = e1_prepared.get("family_adapter_binding")
+            gui_binding_validation = e1_prepared.get("family_adapter_binding_validation")
+            if not isinstance(gui_family_binding, dict) or gui_family_binding.get("status") != "FAMILY_ADAPTER_BOUND_PREPARE_ONLY_NOT_DISPATCHED":
+                raise RuntimeError("E1 did not return a PREPARE_ONLY family-adapter binding")
+            if not isinstance(gui_binding_validation, dict) or gui_binding_validation.get("status") != "PASS_FAMILY_ADAPTER_BINDING_PREPARE_ONLY":
+                raise RuntimeError("E1 family-adapter binding validation did not pass")
             e1_intent = e1_prepared["intent"]
             result = e1_prepared["resolver_result"]
             loop_family_stage_contract = None
@@ -1213,13 +1203,17 @@ class MainWindow(QMainWindow):
                 raise RuntimeError("C11-E shared production CLI failed: " + e_cli_run.stderr.strip())
             e_cli_payload = json.loads(e_cli_run.stdout)
             e_cli_intent = e_cli_payload["intent"]
-            cli_route_plan = e_cli_payload.get("route_plan")
-            _assert_h2_route_plan_integrity(cli_route_plan, h2_dispatcher)
-            h2_route_parity = h2_dispatcher.validate_gui_cli_parity(
-                gui_route_plan, cli_route_plan
+            cli_family_binding = e_cli_payload.get("family_adapter_binding")
+            cli_binding_validation = e_cli_payload.get("family_adapter_binding_validation")
+            if not isinstance(cli_family_binding, dict) or not isinstance(cli_binding_validation, dict):
+                raise RuntimeError("E1 CLI did not return the family-adapter binding and validation")
+            if cli_binding_validation.get("status") != "PASS_FAMILY_ADAPTER_BINDING_PREPARE_ONLY":
+                raise RuntimeError("E1 CLI family-adapter binding validation failed")
+            family_binding_parity = E1_SERVICE.validate_c11e_family_adapter_binding_gui_cli_parity(
+                gui_family_binding, cli_family_binding, PROJECT
             )
-            if h2_route_parity.get("status") != "PASS_H2_GUI_CLI_ROUTE_PARITY_PREPARE_ONLY":
-                raise RuntimeError("H2 GUI/CLI semantic route parity failed")
+            if family_binding_parity.get("status") != "PASS_E1_GUI_CLI_FAMILY_BINDING_PARITY_PREPARE_ONLY":
+                raise RuntimeError("E1 GUI/CLI family-adapter binding parity failed")
             e1_parity_checks = {
                 "semantic_intent_hash_equal": e1_intent["identity"]["intent_hash"] == e_cli_intent["identity"]["intent_hash"],
                 "request_hash_equal": e1_intent["identity"]["request_hash"] == e_cli_intent["identity"]["request_hash"],
@@ -1241,6 +1235,7 @@ class MainWindow(QMainWindow):
                     if content_type in ("visual_loops", "visual_drills")
                     else e1_intent.get("d9_boundary_preparation") is None and e_cli_intent.get("d9_boundary_preparation") is None
                 ),
+                "family_adapter_binding_parity_pass": family_binding_parity.get("status") == "PASS_E1_GUI_CLI_FAMILY_BINDING_PARITY_PREPARE_ONLY",
             }
             e1_parity = {
                 "schema": "C11-E-E1-GUI-CLI-SHARED-SERVICE-PARITY-V1",
@@ -1248,6 +1243,9 @@ class MainWindow(QMainWindow):
                 "checks": e1_parity_checks,
                 "gui_intent_sha256": e1_intent["intent_sha256"],
                 "cli_intent_sha256": e_cli_intent["intent_sha256"],
+                "gui_family_adapter_binding_sha256": gui_family_binding["binding_sha256"],
+                "cli_family_adapter_binding_sha256": cli_family_binding["binding_sha256"],
+                "family_adapter_binding_parity": family_binding_parity["status"],
                 "semantic_intent_hash": e1_intent["identity"]["intent_hash"],
                 "renderer": False,
                 "production_execution": False,
@@ -1285,16 +1283,14 @@ class MainWindow(QMainWindow):
                 "release_authority": "NONE",
             }
             parity["e1_shared_service"] = e1_parity
-            parity["h2_family_route"] = {
-                "schema": "C11DE-H2-GUI-CLI-ROUTE-PARITY-RECEIPT-V1",
-                "status": h2_route_parity["status"],
-                "semantic_route_equal": h2_route_parity["semantic_route_equal"],
-                "gui_route_plan_sha256": gui_route_plan["plan_sha256"],
-                "cli_route_plan_sha256": cli_route_plan["plan_sha256"],
-                "content_type": gui_route_plan["content_type"],
-                "selection_key": gui_route_plan["selection_key"],
-                "gui_request_origin": "GUI",
-                "cli_request_origin": "CLI",
+            parity["e1_family_adapter_binding"] = {
+                "schema": family_binding_parity["schema"],
+                "status": family_binding_parity["status"],
+                "semantic_binding_equal": family_binding_parity["semantic_binding_equal"],
+                "gui_binding_sha256": gui_family_binding["binding_sha256"],
+                "cli_binding_sha256": cli_family_binding["binding_sha256"],
+                "content_type": gui_family_binding["content_type"],
+                "selector": gui_family_binding["selection"],
                 "adapter_invoked": False,
                 "runtime_invocations": 0,
                 "media_created": False,
@@ -1304,35 +1300,12 @@ class MainWindow(QMainWindow):
                 "PASS"
                 if parity["status"] == "PASS"
                 and e1_parity["status"] == "PASS"
-                and h2_route_parity["status"] == "PASS_H2_GUI_CLI_ROUTE_PARITY_PREPARE_ONLY"
+                and family_binding_parity["status"] == "PASS_E1_GUI_CLI_FAMILY_BINDING_PARITY_PREPARE_ONLY"
                 else "FAIL"
             )
-            write_json(run_root / "h2_gui_route_plan.json", gui_route_plan)
-            write_json(run_root / "h2_cli_route_plan.json", cli_route_plan)
-            write_json(run_root / "h2_gui_cli_route_parity.json", parity["h2_family_route"])
-            h2_route_receipt = {
-                "schema": "C11DE-H2-FAMILY-DISPATCH-RECEIPT-V1",
-                "status": h2_route_parity["status"],
-                "request_id": request_id,
-                "content_type": gui_route_plan["content_type"],
-                "selection_key": gui_route_plan["selection_key"],
-                "gui_route_plan_sha256": gui_route_plan["plan_sha256"],
-                "cli_route_plan_sha256": cli_route_plan["plan_sha256"],
-                "source_pin_count_gui": len(gui_route_plan["source_pins"]),
-                "source_pin_count_cli": len(cli_route_plan["source_pins"]),
-                "adapter_invoked": False,
-                "renderer_input_emitted": False,
-                "renderer_dispatch_invoked": False,
-                "godot_invoked": False,
-                "ffmpeg_invoked": False,
-                "ffprobe_invoked": False,
-                "d3_invoked": False,
-                "audio_generated": False,
-                "mux_invoked": False,
-                "media_created": False,
-                "release_authority": "NONE",
-            }
-            write_json(run_root / "h2_family_dispatch_receipt.json", h2_route_receipt)
+            write_json(run_root / "e1_family_adapter_binding_gui.json", gui_family_binding)
+            write_json(run_root / "e1_family_adapter_binding_cli.json", cli_family_binding)
+            write_json(run_root / "e1_family_adapter_binding_parity.json", family_binding_parity)
             write_json(run_root / "canonical_request.json", result["canonical_request"])
             write_json(run_root / "editorial_resolution.json", result["editorial_resolution"])
             write_json(run_root / "universal_plan.json", result["plan"])
@@ -1352,6 +1325,10 @@ class MainWindow(QMainWindow):
                 "status": "PASS_E1_PREPARATION_ONLY" if e1_parity["status"] == "PASS" else "FAIL",
                 "request_id": request_id,
                 "intent_sha256": e1_intent["intent_sha256"],
+                "family_adapter_binding_sha256": gui_family_binding["binding_sha256"],
+                "family_adapter_binding_status": gui_family_binding["status"],
+                "family_adapter_binding_validation": gui_binding_validation["status"],
+                "family_adapter_binding_parity": family_binding_parity["status"],
                 "request_hash": e1_intent["identity"]["request_hash"],
                 "editorial_hash": e1_intent["identity"]["editorial_hash"],
                 "plan_hash": e1_intent["identity"]["plan_hash"],
@@ -1402,13 +1379,16 @@ class MainWindow(QMainWindow):
             self.d9_parity_view.setPlainText(json.dumps(parity, ensure_ascii=False, indent=2))
             self.d9_e1_view.setPlainText(json.dumps({
                 "intent": e1_intent,
+                "family_adapter_binding": gui_family_binding,
+                "family_adapter_binding_validation": gui_binding_validation,
+                "family_adapter_binding_parity": family_binding_parity,
                 "loop_family_stage_contract": loop_family_stage_contract,
                 "drill_family_stage_contract": drill_family_stage_contract,
                 "drill_dynamic_request_binding_preview": drill_dynamic_binding_preview,
                 "gui_cli_parity": e1_parity,
                 "receipt": e1_receipt,
             }, ensure_ascii=False, indent=2))
-            self.d9_evidence_label.setText(f"D9.9/D9.10/D9.13 + C11-E E1 · GUI/CLI={e1_parity['status']} · {run_root} · lifecycle={lifecycle_receipt['lifecycle_id']}")
+            self.d9_evidence_label.setText(f"D9.9/D9.10/D9.13 + C11-E E1B1 binding · GUI/CLI={e1_parity['status']} · {run_root} · lifecycle={lifecycle_receipt['lifecycle_id']}")
             self.d9_output_tabs.setCurrentWidget(self.d9_e1_view if e1_parity["status"] == "PASS" else self.d9_parity_view)
             if parity["status"] != "PASS":
                 raise AssertionError("D9.9 GUI/CLI request or plan identity mismatch")
@@ -1421,29 +1401,18 @@ class MainWindow(QMainWindow):
             if not self.e3_last_intent_path.is_file():
                 self.e3_last_intent_path = None
                 raise FileNotFoundError("E1 intent file was not written after GUI/CLI parity PASS")
-            _editorial = e1_intent.get("editorial", {})
-            _has_visible_editorial = isinstance(_editorial, dict) and any(
-                isinstance(_editorial.get(_key), str)
-                and _editorial[_key].strip()
-                and _editorial[_key].strip().casefold() != "unknown"
-                for _key in ("title", "subtitle", "call_to_action")
-            )
-            if (
-                content_type == "visual_drills"
-                and raw_request["mode"] == "PRODUCTION"
-                and raw_request["audio_enabled"] is True
-                and raw_request["personalization_enabled"] is True
-                and raw_request["delivery_profile_id"] == "REVIEW_720"
-                and _has_visible_editorial
-                and self.e4c_last_request_path is not None
-            ):
-                self.d9_drill_execute_button.setEnabled(True)
+            self.d9_drill_execute_button.setEnabled(False)  # E1B1: legacy A/V requires separate authorization.
         except Exception as exc:
             self.statusBar().showMessage("D9.9 universal plan failed; no product was created.")
             QMessageBox.warning(self, "C11-D Editorial Universal", str(exc))
 
     def _run_e4c_drill_av_qualification(self) -> None:
-        """Execute the E4C D-owned Drill consumer through the shared E1 route."""
+        """Legacy E4C A/V entrypoint; held until a separate one-shot authorization."""
+        if not E4C_AV_EXECUTION_AUTHORIZED:
+            self.d9_drill_execute_button.setEnabled(False)
+            self.d9_e1_view.appendPlainText("\nE4C_DRILL_AV_EXECUTION=BLOCKED_SEPARATE_AUTHORIZATION_REQUIRED\n")
+            self.statusBar().showMessage("E4C Drill A/V remains blocked; E1B1 binding is PREPARE_ONLY")
+            return
         request_path = self.e4c_last_request_path
         if request_path is None or not request_path.is_file():
             QMessageBox.warning(self, "C11-E E4C Drill", "No existe una petición Drill E1 validada. Ejecuta primero RESOLVER + PLAN.")

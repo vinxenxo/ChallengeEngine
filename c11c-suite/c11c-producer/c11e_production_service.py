@@ -22,7 +22,7 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 SERVICE_SCHEMA = "C11-E-PRODUCTION-INTENT-V1"
-SERVICE_VERSION = "0.4.0-E4C"
+SERVICE_VERSION = "0.5.0-E1B1"
 EXPECTED_C11C_MANIFEST_SHA256 = "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
 EXPECTED_C11C_MANIFEST_BYTES = 796318
 SUPPORTED_CONTENT_TYPES = ("challenges", "visual_loops", "visual_drills")
@@ -145,6 +145,51 @@ def _load_d9_boundary_module(root: Path, module_name: str):
         sys.modules.pop(module_name, None)
         raise
     return module
+
+
+FAMILY_ADAPTER_BINDING_REL = "tools/c11d/e6/c11de_e1_family_adapter_binding_v1.py"
+FAMILY_ADAPTER_BINDING_SHA256 = "fe533734fc118efbbcaec18a2c26578ab66a2683c2de5521efb904a273c0b37f"
+
+
+def _load_family_adapter_binding_module(root: Path):
+    """Load the pinned declarative binding helper; never load a family adapter."""
+    module_path = root / Path(*PurePosixPath(FAMILY_ADAPTER_BINDING_REL).parts)
+    if not module_path.is_file() or module_path.is_symlink():
+        raise C11EProductionServiceError(f"E1 family-binding helper is missing or unsafe: {module_path}")
+    try:
+        resolved = module_path.resolve(strict=True)
+        resolved.relative_to(root.resolve(strict=True))
+    except (ValueError, FileNotFoundError) as exc:
+        raise C11EProductionServiceError("E1 family-binding helper escapes the project root") from exc
+    actual_sha256 = _sha256_bytes(resolved.read_bytes())
+    if actual_sha256 != FAMILY_ADAPTER_BINDING_SHA256:
+        raise C11EProductionServiceError(f"E1 family-binding helper SHA-256 mismatch: {actual_sha256}")
+    module_name = "c11de_e1_family_adapter_binding_v1_pinned"
+    existing = sys.modules.get(module_name)
+    if existing is not None:
+        return existing
+    spec = importlib.util.spec_from_file_location(module_name, resolved)
+    if spec is None or spec.loader is None:
+        raise C11EProductionServiceError(f"Cannot load E1 family-binding helper: {module_path}")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[module_name] = module
+    try:
+        spec.loader.exec_module(module)
+    except Exception:
+        sys.modules.pop(module_name, None)
+        raise
+    return module
+
+
+def validate_c11e_family_adapter_binding_gui_cli_parity(
+    gui_binding: Mapping[str, Any],
+    cli_binding: Mapping[str, Any],
+    project_root: Path | str | None = None,
+) -> dict[str, Any]:
+    """E1-owned semantic parity validation for the adjacent GUI/CLI bindings."""
+    root = _root(project_root)
+    module = _load_family_adapter_binding_module(root)
+    return module.validate_gui_cli_binding_parity(gui_binding, cli_binding)
 
 
 LOOP_OPERATOR_DECISION_REL = "docs/current/e/C11E_E4B_OPERATOR_POLICY_DECISION_RECORD_20261106_V1.json"
@@ -1159,7 +1204,21 @@ def prepare_c11e_production_intent(
     if drill_boundary_preparation is not None:
         intent["d9_boundary_preparation"] = drill_boundary_preparation
     intent["intent_sha256"] = sha256(intent)
-    return {"intent": intent, "resolver_result": resolved}
+    # The binding is an adjacent E1 result. It never mutates the sealed intent's
+    # historical family_adapter.status and never imports or invokes a family adapter.
+    binding_module = _load_family_adapter_binding_module(root)
+    family_adapter_binding = binding_module.build_family_adapter_binding(intent, root)
+    family_adapter_binding_validation = binding_module.validate_family_adapter_binding(
+        family_adapter_binding, intent, root
+    )
+    if family_adapter_binding_validation.get("status") != "PASS_FAMILY_ADAPTER_BINDING_PREPARE_ONLY":
+        raise C11EProductionServiceError("E1 family-adapter binding validation did not pass")
+    return {
+        "intent": intent,
+        "resolver_result": resolved,
+        "family_adapter_binding": family_adapter_binding,
+        "family_adapter_binding_validation": family_adapter_binding_validation,
+    }
 
 
 def validate_c11e_production_intent(
