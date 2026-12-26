@@ -1,0 +1,57 @@
+{
+  "schema": "C11DE_E1B1_POSTINSTALL_CLOSEOUT_OVERLAY_MANIFEST_V1",
+  "overlay_id": "C11DE_E1B1_POSTINSTALL_CLOSEOUT_20261226_V1",
+  "operation": "ADD_ONLY_DOCUMENTATION_ONLY",
+  "project_writes_authorized": false,
+  "runtime_changes": false,
+  "members": [
+    {
+      "path": "PAYLOAD_SHA256.txt",
+      "bytes": 856,
+      "sha256": "ad3a92cec2490e7b39237bf22696ad62c84d7c8e8b677212e6e4daf8223a1bca",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "README_OPERATOR_ES.md",
+      "bytes": 1398,
+      "sha256": "b49399dec32e41b04b45da1c364b77ae9e6809cad5580780ff8bd8ce2ee81819",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/C11E_MASTER_HANDOVER_20261226_V91_E1B1_POSTINSTALL_CLOSEOUT.md",
+      "bytes": 6708,
+      "sha256": "09e3a03902f942f75058b754f2cad69903aa9d9fa0692dc084f61df6c5595c1a",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261226_e1_binding/C11DE_E1B1_POSTINSTALL_LIVE_AUDIT_CLOSEOUT_V1.md",
+      "bytes": 1787,
+      "sha256": "96f23afaf1ee57a7a56abf7d935891f1a90e9425ef7439a843fc3f025fb2dd82",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "docs/current/e/smoke18/20261226_e1_binding/C11DE_E1_PREPARE_ONLY_SERVICE_INTEGRATION_TEST_PLAN_V1.md",
+      "bytes": 5167,
+      "sha256": "9a1dfcdaf6a0ff00fd4f555e71f14bc5a1b0349afb8556aa16e758f853ead7ac",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "manifests/BUILD_VALIDATION_RECEIPT.json",
+      "bytes": 572,
+      "sha256": "ddfb266aaed2fb3f2e7ffaa0f6b01d3c2251ceb241f76359aa3dfeafe1409dd9",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "prompts/C11E_CONTINUATION_MASTER_PROMPT_20261226_V84_E1B1_POSTINSTALL_CLOSEOUT.md",
+      "bytes": 1563,
+      "sha256": "0ca472c8531d848dbb5e57f5c94d86f6631b09a95de0643342732e4265fc6409",
+      "operation": "ADD_ONLY"
+    },
+    {
+      "path": "prompts/C11E_NEXT_WINDOW_START_PROMPT_20261226_V316_E1B1_PREPARE_ONLY_INTEGRATION.md",
+      "bytes": 1461,
+      "sha256": "6753dfa6a2f3b3f30bbbf3a33620a8885888422f4bbf5d507bfde04febd3cff1",
+      "operation": "ADD_ONLY"
+    }
+  ]
+}
