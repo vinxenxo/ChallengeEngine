@@ -31,5 +31,16 @@ def connect(path: Path) -> sqlite3.Connection:
         if {"size_bytes", "storage_path"} <= columns: conn.execute("INSERT INTO schema_migrations VALUES(1, datetime('now'))")
     for version, sql in MIGRATIONS:
         if not conn.execute("SELECT 1 FROM schema_migrations WHERE version=?", (version,)).fetchone():
-            conn.executescript(sql); conn.execute("INSERT INTO schema_migrations VALUES (?, datetime('now'))", (version,))
+            conn.execute("BEGIN IMMEDIATE")
+            try:
+                # sqlite3.executescript implicitly commits, so it cannot make the
+                # migration marker atomic. Statements here intentionally have no
+                # embedded semicolons.
+                for statement in (part.strip() for part in sql.split(";") if part.strip()):
+                    conn.execute(statement)
+                conn.execute("INSERT INTO schema_migrations(version, applied_at) VALUES (?, datetime('now'))", (version,))
+                conn.execute("COMMIT")
+            except Exception:
+                conn.execute("ROLLBACK")
+                raise
     return conn

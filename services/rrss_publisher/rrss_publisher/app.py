@@ -28,7 +28,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         try: row = conn.execute("SELECT * FROM assets WHERE asset_id=? ORDER BY revision DESC LIMIT 1", (asset_id,)).fetchone()
         finally: conn.close()
         if not row: raise HTTPException(404, detail="asset not found")
-        value = dict(row); value["manifest"] = json.loads(value.pop("manifest_json")); value["probe"] = json.loads(value.pop("probe_json")); value.pop("storage_path")
+        value = dict(row); value["manifest"] = json.loads(value.pop("manifest_json")); value["probe"] = json.loads(value.pop("probe_json"))
         return value
     @app.post("/api/v1/assets/{asset_id}/preflight")
     def preflight(asset_id: str) -> dict:

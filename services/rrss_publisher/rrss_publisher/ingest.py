@@ -34,8 +34,11 @@ def _probe(settings: Settings, video: Path) -> dict[str, Any]:
 def ingest(settings: Settings, video: Path, manifest_path: Path) -> dict[str, Any]:
     video = video.resolve()
     if not video.is_file() or video.suffix.lower() != ".mp4": raise ContractError("video must be an existing .mp4 file")
-    if video.is_relative_to(settings.checkout_root):
-        raise ContractError("explicit imports may not source files from this checkout; export the approved deliverable first")
+    # Explicit read-only operator selection may be anywhere, including this
+    # checkout. Only publisher-owned runtime paths are prohibited to avoid
+    # self-importing a staged or custodial blob.
+    if video.is_relative_to(settings.storage_root.resolve()):
+        raise ContractError("cannot import from publisher-owned storage")
     manifest = load_and_validate(manifest_path); payload_hash = canonical_hash(manifest)
     conn = connect(settings.database_path)
     try:
@@ -54,7 +57,7 @@ def ingest(settings: Settings, video: Path, manifest_path: Path) -> dict[str, An
             else: stage.unlink(missing_ok=True)
             now = _utc(); conn.execute("BEGIN IMMEDIATE")
             conn.execute("INSERT OR IGNORE INTO blobs VALUES(?,?,?,?)", (actual_hash, actual_size, str(destination), now))
-            conn.execute("INSERT INTO assets VALUES(?,?,?,?,?,?,?,?)", (manifest["asset_id"], manifest["asset_revision"], actual_hash, json.dumps(manifest, sort_keys=True), json.dumps(probe, sort_keys=True), "READY_FOR_REVIEW", now))
+            conn.execute("INSERT INTO assets(asset_id,revision,sha256,manifest_json,probe_json,state,created_at) VALUES(?,?,?,?,?,?,?)", (manifest["asset_id"], manifest["asset_revision"], actual_hash, json.dumps(manifest, sort_keys=True), json.dumps(probe, sort_keys=True), "READY_FOR_REVIEW", now))
             conn.execute("INSERT INTO ingest_events VALUES(?,?,?,?,?,?)", (manifest["event_id"], payload_hash, manifest["asset_id"], manifest["asset_revision"], "accepted", now))
             conn.execute("INSERT INTO audit_events(action,subject,detail_json,created_at) VALUES(?,?,?,?)", ("ASSET_INGESTED", f"{manifest['asset_id']}:{manifest['asset_revision']}", json.dumps({"sha256": actual_hash}), now)); conn.execute("COMMIT")
         except Exception:
@@ -64,3 +67,17 @@ def ingest(settings: Settings, video: Path, manifest_path: Path) -> dict[str, An
         return {"status": "accepted", "asset_id": manifest["asset_id"], "revision": manifest["asset_revision"], "sha256": actual_hash, "state": "READY_FOR_REVIEW", "probe": probe}
     finally:
         conn.close()
+
+def reconcile_storage(settings: Settings) -> dict[str, list[str]]:
+    """Report recoverable inconsistencies without deleting source or valid blobs."""
+    result: dict[str, list[str]] = {"abandoned_staging": [], "unreferenced_blobs": [], "missing_blobs": []}
+    staging = settings.storage_root / ".staging"
+    if staging.exists(): result["abandoned_staging"] = [str(p) for p in staging.iterdir() if p.is_file()]
+    conn = connect(settings.database_path)
+    try:
+        rows = conn.execute("SELECT b.sha256,b.storage_path,COUNT(a.asset_id) refs FROM blobs b LEFT JOIN assets a ON a.sha256=b.sha256 GROUP BY b.sha256,b.storage_path").fetchall()
+        for row in rows:
+            if not Path(row["storage_path"]).is_file(): result["missing_blobs"].append(row["sha256"])
+            elif row["refs"] == 0: result["unreferenced_blobs"].append(row["sha256"])
+    finally: conn.close()
+    return result
