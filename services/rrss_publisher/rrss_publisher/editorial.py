@@ -39,11 +39,12 @@ def audit(conn,draft_id,action,actor,version,digest,stamp,detail="{}"): conn.exe
 def transition(settings,draft_id,action,actor="operator"):
     conn=connect(settings.database_path)
     try:
+        conn.execute("BEGIN IMMEDIATE")
         row=conn.execute("SELECT * FROM editorial_drafts WHERE id=?",(draft_id,)).fetchone()
         if not row: raise LookupError("draft not found")
         transitions={"submit":("DRAFT","PENDING_REVIEW"),"approve":("PENDING_REVIEW","APPROVED"),"reject":("PENDING_REVIEW","REJECTED"),"cancel":(("DRAFT","PENDING_REVIEW","REJECTED"),"CANCELLED")}; source,target=transitions.get(action,(None,None))
         if row["state"] not in (source if isinstance(source,tuple) else (source,)): raise ValueError("invalid editorial transition")
-        stamp=now(); conn.execute("BEGIN IMMEDIATE")
+        stamp=now()
         if action=="approve":
             video_hash=conn.execute("SELECT sha256 FROM assets WHERE asset_id=? AND revision=?",(row["asset_id"],row["asset_revision"])).fetchone()[0]
             conn.execute("INSERT INTO editorial_approvals(id,draft_id,draft_version,content_hash,actor,created_at,asset_id,asset_revision,platform,privacy,video_sha256) VALUES(?,?,?,?,?,?,?,?,?,?,?)",(str(uuid4()),draft_id,row["version"],row["content_hash"],actor,stamp,row["asset_id"],row["asset_revision"],row["platform"],json.loads(row["content_json"])["privacy"],video_hash))

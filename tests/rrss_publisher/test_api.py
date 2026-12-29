@@ -15,3 +15,5 @@ class ApiTests(unittest.TestCase):
         response=self.client.post('/api/v1/editorial/drafts',json={**body,'unexpected':1}); self.assertEqual(response.status_code,422)
         response=self.client.post('/api/v1/editorial/drafts',json=body); self.assertEqual(response.status_code,200); draft=response.json(); self.assertNotIn('storage_path',draft)
         self.assertEqual(self.client.post(f"/api/v1/editorial/drafts/{draft['id']}/approve").status_code,409)
+        self.assertEqual(self.client.patch(f"/api/v1/editorial/drafts/{draft['id']}",json={'content':body['content']}).status_code,422)
+        self.assertEqual(self.client.get(f"/api/v1/editorial/drafts/{draft['id']}/history").status_code,200)

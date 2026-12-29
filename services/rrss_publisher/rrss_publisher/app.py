@@ -16,6 +16,7 @@ class DraftRequest(BaseModel):
 class EditRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     content: dict = Field(min_length=1)
+    expected_version: int = Field(ge=1)
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -58,8 +59,24 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         except LookupError as exc: raise HTTPException(404, detail=str(exc))
     @app.patch("/api/v1/editorial/drafts/{draft_id}")
     def edit_draft(draft_id: str, body: EditRequest):
-        try: return edit(settings, draft_id, body.content)
+        try: return edit(settings, draft_id, body.content, expected_version=body.expected_version)
+        except ValueError as exc: raise HTTPException(409, detail=str(exc))
         except (KeyError, ValueError, LookupError) as exc: raise HTTPException(422, detail=str(exc))
+    @app.get("/api/v1/editorial/drafts")
+    def draft_list(limit: int = 50, offset: int = 0):
+        conn=connect(settings.database_path)
+        try: rows=conn.execute("SELECT id,asset_id,asset_revision,platform,version,state,content_hash,created_at,updated_at FROM editorial_drafts ORDER BY updated_at DESC LIMIT ? OFFSET ?",(min(limit,100),max(offset,0))).fetchall()
+        finally: conn.close()
+        return [dict(row) for row in rows]
+    @app.get("/api/v1/editorial/drafts/{draft_id}/history")
+    def draft_history(draft_id: str):
+        conn=connect(settings.database_path)
+        try:
+            if not conn.execute("SELECT 1 FROM editorial_drafts WHERE id=?",(draft_id,)).fetchone(): raise HTTPException(404, detail="draft not found")
+            audits=[dict(r) for r in conn.execute("SELECT action,actor,version,content_hash,detail_json,created_at FROM editorial_audit WHERE draft_id=? ORDER BY id",(draft_id,))]
+            approvals=[dict(r) for r in conn.execute("SELECT draft_version,content_hash,video_sha256,platform,privacy,status,invalidation_reason,created_at,invalidated_at FROM editorial_approvals WHERE draft_id=? ORDER BY created_at",(draft_id,))]
+            return {"audit":audits,"approvals":approvals}
+        finally: conn.close()
     @app.post("/api/v1/editorial/drafts/{draft_id}/{action}")
     def draft_action(draft_id: str, action: str):
         if action not in {"submit", "approve", "reject", "cancel"}: raise HTTPException(404, detail="unknown editorial action")
