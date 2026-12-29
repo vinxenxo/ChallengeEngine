@@ -7,3 +7,5 @@ Command: `python -m unittest discover -s tests/rrss_publisher -v` using the RRSS
 API smoke: FastAPI TestClient returned `/health/live` 200, `/health/ready` 200 and `/api/v1/assets` `[]`; no physical storage path was returned.
 
 2026-12-29 — M4 editorial slice added: platform-neutral drafts, platform field validation, versioned edits, submit/reject/approve/cancel transitions, immutable approval records and audit rows. New tests cover exact-hash approval invalidation and invalid transitions.
+
+M4 hardening: independent platform validators and SQLite V4 approval-intent fields added. Test suite: 7 passed, 0 failed. Publication remains disabled and no external API calls were made.

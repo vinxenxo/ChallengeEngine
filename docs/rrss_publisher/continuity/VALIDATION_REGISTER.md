@@ -11,4 +11,6 @@
 | Source hash unchanged | PASS |
 | Event re-import idempotence | PASS |
 | FastAPI health/list smoke | PASS |
+| Independent platform validators | PASS |
+| Approval invalidation and immutable history | PASS |
 | Real social publishing | NOT RUN / unauthorized |
