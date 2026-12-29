@@ -2,9 +2,20 @@ from __future__ import annotations
 
 import json
 from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel, ConfigDict, Field
 
 from .database import connect
 from .settings import Settings
+from .editorial import create, edit, get, transition
+
+class DraftRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    asset_id: str = Field(min_length=3, max_length=128)
+    platform: str = Field(pattern=r"^(youtube|instagram|facebook|tiktok_manual)$")
+    content: dict = Field(min_length=1)
+class EditRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    content: dict = Field(min_length=1)
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -37,4 +48,22 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         finally: conn.close()
         if not row: raise HTTPException(404, detail="asset not found")
         return {"asset_id": asset_id, "eligible_for_draft": row["state"] == "READY_FOR_REVIEW", "publication_allowed": False, "reason": "editorial approval and configured account are required", "probe": json.loads(row["probe_json"])}
+    @app.post("/api/v1/editorial/drafts")
+    def create_draft(body: DraftRequest):
+        try: return create(settings, body.asset_id, body.platform, body.content)
+        except (KeyError, ValueError, LookupError) as exc: raise HTTPException(422, detail=str(exc))
+    @app.get("/api/v1/editorial/drafts/{draft_id}")
+    def draft_detail(draft_id: str):
+        try: return get(settings, draft_id)
+        except LookupError as exc: raise HTTPException(404, detail=str(exc))
+    @app.patch("/api/v1/editorial/drafts/{draft_id}")
+    def edit_draft(draft_id: str, body: EditRequest):
+        try: return edit(settings, draft_id, body.content)
+        except (KeyError, ValueError, LookupError) as exc: raise HTTPException(422, detail=str(exc))
+    @app.post("/api/v1/editorial/drafts/{draft_id}/{action}")
+    def draft_action(draft_id: str, action: str):
+        if action not in {"submit", "approve", "reject", "cancel"}: raise HTTPException(404, detail="unknown editorial action")
+        try: return transition(settings, draft_id, action)
+        except LookupError as exc: raise HTTPException(404, detail=str(exc))
+        except ValueError as exc: raise HTTPException(409, detail=str(exc))
     return app

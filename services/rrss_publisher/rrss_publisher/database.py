@@ -17,6 +17,20 @@ CREATE TABLE assets (asset_id TEXT NOT NULL, revision INTEGER NOT NULL, sha256 T
 INSERT INTO assets SELECT asset_id,revision,sha256,manifest_json,probe_json,state,created_at FROM assets_v1;
 DROP TABLE assets_v1;
 """),
+    (3, """
+CREATE TABLE editorial_drafts (id TEXT PRIMARY KEY, asset_id TEXT NOT NULL, asset_revision INTEGER NOT NULL, platform TEXT NOT NULL, version INTEGER NOT NULL, content_json TEXT NOT NULL, content_hash TEXT NOT NULL, state TEXT NOT NULL, created_at TEXT NOT NULL, updated_at TEXT NOT NULL, UNIQUE(asset_id,asset_revision,platform,version));
+CREATE TABLE editorial_approvals (id TEXT PRIMARY KEY, draft_id TEXT NOT NULL REFERENCES editorial_drafts(id), draft_version INTEGER NOT NULL, content_hash TEXT NOT NULL, actor TEXT NOT NULL, created_at TEXT NOT NULL, UNIQUE(draft_id,draft_version));
+CREATE TABLE editorial_audit (id INTEGER PRIMARY KEY AUTOINCREMENT, draft_id TEXT NOT NULL, action TEXT NOT NULL, actor TEXT NOT NULL, version INTEGER NOT NULL, content_hash TEXT NOT NULL, detail_json TEXT NOT NULL, created_at TEXT NOT NULL);
+"""),
+    (4, """
+ALTER TABLE editorial_approvals ADD COLUMN asset_id TEXT NOT NULL DEFAULT '';
+ALTER TABLE editorial_approvals ADD COLUMN asset_revision INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE editorial_approvals ADD COLUMN platform TEXT NOT NULL DEFAULT '';
+ALTER TABLE editorial_approvals ADD COLUMN privacy TEXT NOT NULL DEFAULT '';
+ALTER TABLE editorial_approvals ADD COLUMN status TEXT NOT NULL DEFAULT 'VALID';
+ALTER TABLE editorial_approvals ADD COLUMN invalidated_at TEXT;
+ALTER TABLE editorial_approvals ADD COLUMN invalidation_reason TEXT;
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:

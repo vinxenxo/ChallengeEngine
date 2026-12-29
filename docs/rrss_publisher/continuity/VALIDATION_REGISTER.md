@@ -1,0 +1,14 @@
+# Validation register
+
+| Check | Result |
+|---|---|
+| Python compileall | PASS |
+| VideoReady negative contract tests | PASS |
+| New SQLite schema | PASS |
+| V1→V2 data-preserving migration | PASS |
+| Reopen migration idempotence | PASS |
+| Synthetic MP4 FFmpeg/FFprobe ingest | PASS |
+| Source hash unchanged | PASS |
+| Event re-import idempotence | PASS |
+| FastAPI health/list smoke | PASS |
+| Real social publishing | NOT RUN / unauthorized |
