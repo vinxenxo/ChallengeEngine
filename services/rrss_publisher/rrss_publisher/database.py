@@ -31,6 +31,9 @@ ALTER TABLE editorial_approvals ADD COLUMN status TEXT NOT NULL DEFAULT 'VALID';
 ALTER TABLE editorial_approvals ADD COLUMN invalidated_at TEXT;
 ALTER TABLE editorial_approvals ADD COLUMN invalidation_reason TEXT;
 """),
+    (5, """
+ALTER TABLE editorial_approvals ADD COLUMN video_sha256 TEXT NOT NULL DEFAULT '';
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:

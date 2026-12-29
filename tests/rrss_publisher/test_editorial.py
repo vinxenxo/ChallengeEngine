@@ -11,7 +11,7 @@ class EditorialTests(unittest.TestCase):
         self.content={"language":"es","title":"Título","description":"Desc","hashtags":["#x"],"privacy":"private"}
     def tearDown(self): self.t.cleanup()
     def test_exact_approval_and_edit_invalidation(self):
-        d=create(self.s,'asset','youtube',self.content); self.assertEqual(d['state'],'DRAFT'); transition(self.s,d['id'],'submit'); approved=transition(self.s,d['id'],'approve'); self.assertEqual(approved['state'],'APPROVED'); changed=dict(self.content); changed['title']='Nuevo'; edited=edit(self.s,d['id'],changed); self.assertEqual(edited['state'],'DRAFT'); self.assertEqual(edited['version'],2)
+        d=create(self.s,'asset','youtube',self.content); self.assertEqual(d['state'],'DRAFT'); transition(self.s,d['id'],'submit'); approved=transition(self.s,d['id'],'approve'); self.assertEqual(approved['state'],'APPROVED'); conn=connect(self.s.database_path); old=conn.execute("SELECT video_sha256,content_hash,draft_version,status FROM editorial_approvals").fetchone(); self.assertEqual(old['video_sha256'],'a'*64); conn.close(); changed=dict(self.content); changed['title']='Nuevo'; edited=edit(self.s,d['id'],changed,expected_version=1); self.assertEqual(edited['state'],'DRAFT'); self.assertEqual(edited['version'],2); conn=connect(self.s.database_path); invalid=conn.execute("SELECT status,content_hash,draft_version FROM editorial_approvals").fetchone(); conn.close(); self.assertEqual((invalid['status'],invalid['content_hash'],invalid['draft_version']),('INVALIDATED',old['content_hash'],1))
     def test_invalid_transition(self):
         content=dict(self.content); content['privacy']='public'
         d=create(self.s,'asset','instagram',content)

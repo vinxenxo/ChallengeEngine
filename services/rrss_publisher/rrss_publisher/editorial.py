@@ -22,7 +22,7 @@ def validate_content(platform, content):
 def create(settings, asset_id, platform, content, actor="operator"):
     validate_content(platform, content); conn=connect(settings.database_path)
     try:
-        asset=conn.execute("SELECT revision FROM assets WHERE asset_id=? ORDER BY revision DESC LIMIT 1",(asset_id,)).fetchone()
+        asset=conn.execute("SELECT revision,sha256 FROM assets WHERE asset_id=? ORDER BY revision DESC LIMIT 1",(asset_id,)).fetchone()
         if not asset: raise LookupError("asset not found")
         draft_id=str(uuid4()); stamp=now(); digest=content_hash(content)
         conn.execute("BEGIN IMMEDIATE"); conn.execute("INSERT INTO editorial_drafts VALUES(?,?,?,?,?,?,?,?,?,?)",(draft_id,asset_id,asset[0],platform,1,json.dumps(content,sort_keys=True),digest,"DRAFT",stamp,stamp)); audit(conn,draft_id,"CREATED",actor,1,digest,stamp); conn.execute("COMMIT")
@@ -44,14 +44,18 @@ def transition(settings,draft_id,action,actor="operator"):
         transitions={"submit":("DRAFT","PENDING_REVIEW"),"approve":("PENDING_REVIEW","APPROVED"),"reject":("PENDING_REVIEW","REJECTED"),"cancel":(("DRAFT","PENDING_REVIEW","REJECTED"),"CANCELLED")}; source,target=transitions.get(action,(None,None))
         if row["state"] not in (source if isinstance(source,tuple) else (source,)): raise ValueError("invalid editorial transition")
         stamp=now(); conn.execute("BEGIN IMMEDIATE")
-        if action=="approve": conn.execute("INSERT INTO editorial_approvals(id,draft_id,draft_version,content_hash,actor,created_at,asset_id,asset_revision,platform,privacy) VALUES(?,?,?,?,?,?,?,?,?,?)",(str(uuid4()),draft_id,row["version"],row["content_hash"],actor,stamp,row["asset_id"],row["asset_revision"],row["platform"],json.loads(row["content_json"])["privacy"]))
+        if action=="approve":
+            video_hash=conn.execute("SELECT sha256 FROM assets WHERE asset_id=? AND revision=?",(row["asset_id"],row["asset_revision"])).fetchone()[0]
+            conn.execute("INSERT INTO editorial_approvals(id,draft_id,draft_version,content_hash,actor,created_at,asset_id,asset_revision,platform,privacy,video_sha256) VALUES(?,?,?,?,?,?,?,?,?,?,?)",(str(uuid4()),draft_id,row["version"],row["content_hash"],actor,stamp,row["asset_id"],row["asset_revision"],row["platform"],json.loads(row["content_json"])["privacy"],video_hash))
         conn.execute("UPDATE editorial_drafts SET state=?,updated_at=? WHERE id=?",(target,stamp,draft_id)); audit(conn,draft_id,action.upper(),actor,row["version"],row["content_hash"],stamp); conn.execute("COMMIT"); return get(settings,draft_id)
     finally: conn.close()
-def edit(settings,draft_id,content,actor="operator"):
+def edit(settings,draft_id,content,actor="operator",expected_version=None):
     conn=connect(settings.database_path)
     try:
+        conn.execute("BEGIN IMMEDIATE")
         row=conn.execute("SELECT * FROM editorial_drafts WHERE id=?",(draft_id,)).fetchone()
         if not row: raise LookupError("draft not found")
+        if expected_version is not None and row["version"] != expected_version: raise ValueError("stale draft version")
         validate_content(row["platform"],content); stamp=now(); digest=content_hash(content); version=row["version"]+1
-        conn.execute("BEGIN IMMEDIATE"); conn.execute("UPDATE editorial_approvals SET status='INVALIDATED',invalidated_at=?,invalidation_reason=? WHERE draft_id=? AND status='VALID'",(stamp,"editorial content changed",draft_id)); conn.execute("UPDATE editorial_drafts SET version=?,content_json=?,content_hash=?,state='DRAFT',updated_at=? WHERE id=?",(version,json.dumps(content,sort_keys=True),digest,stamp,draft_id)); audit(conn,draft_id,"EDITED",actor,version,digest,stamp); conn.execute("COMMIT"); return get(settings,draft_id)
+        conn.execute("UPDATE editorial_approvals SET status='INVALIDATED',invalidated_at=?,invalidation_reason=? WHERE draft_id=? AND status='VALID'",(stamp,"editorial content changed",draft_id)); conn.execute("UPDATE editorial_drafts SET version=?,content_json=?,content_hash=?,state='DRAFT',updated_at=? WHERE id=?",(version,json.dumps(content,sort_keys=True),digest,stamp,draft_id)); audit(conn,draft_id,"EDITED",actor,version,digest,stamp); conn.execute("COMMIT"); return get(settings,draft_id)
     finally: conn.close()

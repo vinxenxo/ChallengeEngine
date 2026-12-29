@@ -13,4 +13,6 @@
 | FastAPI health/list smoke | PASS |
 | Independent platform validators | PASS |
 | Approval invalidation and immutable history | PASS |
+| Approval stores video SHA-256 | PASS |
+| TestClient editorial API smoke | PASS |
 | Real social publishing | NOT RUN / unauthorized |

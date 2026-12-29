@@ -9,3 +9,5 @@ API smoke: FastAPI TestClient returned `/health/live` 200, `/health/ready` 200 a
 2026-12-29 — M4 editorial slice added: platform-neutral drafts, platform field validation, versioned edits, submit/reject/approve/cancel transitions, immutable approval records and audit rows. New tests cover exact-hash approval invalidation and invalid transitions.
 
 M4 hardening: independent platform validators and SQLite V4 approval-intent fields added. Test suite: 7 passed, 0 failed. Publication remains disabled and no external API calls were made.
+
+M4 final acceptance pass: SQLite V5 stores `video_sha256` on approvals; edits run under an immediate transaction with optional expected-version checking; TestClient coverage added. Full suite: 8 passed, 0 failed. Official references checked 2026-12-29: YouTube limits/privacy, Meta Page video permissions, TikTok Direct Post versus draft upload. No network publishing executed.
