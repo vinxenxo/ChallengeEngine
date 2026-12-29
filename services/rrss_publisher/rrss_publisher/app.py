@@ -1,12 +1,12 @@
 from __future__ import annotations
 
 import json
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel, ConfigDict, Field
 
 from .database import connect
 from .settings import Settings
-from .editorial import create, edit, get, transition
+from .editorial import create, edit, get, transition, NotFoundError, EditorialValidationError, StaleVersionError, InvalidTransitionError
 
 class DraftRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
@@ -60,10 +60,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.patch("/api/v1/editorial/drafts/{draft_id}")
     def edit_draft(draft_id: str, body: EditRequest):
         try: return edit(settings, draft_id, body.content, expected_version=body.expected_version)
-        except ValueError as exc: raise HTTPException(409, detail=str(exc))
-        except (KeyError, ValueError, LookupError) as exc: raise HTTPException(422, detail=str(exc))
+        except StaleVersionError as exc: raise HTTPException(409, detail=str(exc))
+        except NotFoundError as exc: raise HTTPException(404, detail=str(exc))
+        except EditorialValidationError as exc: raise HTTPException(422, detail=str(exc))
     @app.get("/api/v1/editorial/drafts")
-    def draft_list(limit: int = 50, offset: int = 0):
+    def draft_list(limit: int = Query(50, ge=1, le=100), offset: int = Query(0, ge=0)):
         conn=connect(settings.database_path)
         try: rows=conn.execute("SELECT id,asset_id,asset_revision,platform,version,state,content_hash,created_at,updated_at FROM editorial_drafts ORDER BY updated_at DESC LIMIT ? OFFSET ?",(min(limit,100),max(offset,0))).fetchall()
         finally: conn.close()
