@@ -1,0 +1,210 @@
+{
+  "schema": "C11DE-D9-E1VP4-REAL-PREPARE-ONLY-RECEIPT-V2",
+  "created_at_utc": "2026-12-30T21:23:53.417781+00:00",
+  "project_root": "C:\\Users\\vinxe\\Projects\\ChallengeEngineV01_STATELESS",
+  "installation_receipt_sha256": "583919a5a6cfb99bbca76e6e98a3b3a1ee856b6bb8f2b4a7fcfa3607d63060e3",
+  "installation_transaction_id": "20261230T121045Z_b5bf718f",
+  "installation_plan_sha256": "303efd1b887677e4d19063254151895e77986fddd2ad1e959389ac10356bf423",
+  "installation_package_sha256": "40871cb5f97b83cf9881ee6c7804adac7b5050464d58cb4b53ed493f464c5e7b",
+  "static_audit_receipt_sha256": "d699c5f823e2c639512136a19c1cf30944aac0b3794f788b75d48b3f831f6981",
+  "static_source_pin_count": 123,
+  "live_source_pins_pre_post": "123/123_MATCH",
+  "e1_service_sha256": "e155ede53ada04b32c1030b9490b1880cfd91f678e25962ed87b13f03f6f6dbb",
+  "gui_sha256": "4aa23f5299e6ea978b986b9c84f673a9f12a0990f24a109848221a6e3989ac12",
+  "cli_sha256": "f7ba079545e0bc74c32f570b7299d6b76c23aaefde1c9dde353dd4ae613bf62e",
+  "e1_binding_helper_sha256": "fe533734fc118efbbcaec18a2c26578ab66a2683c2de5521efb904a273c0b37f",
+  "test_scope": "REAL_E1VP4_D9_LOOP_DRILL_PREPARE_ONLY",
+  "dynamic_calls": [
+    {
+      "family": "visual_loops",
+      "origin": "GUI",
+      "request_id": "C11DE-D9P-LOOP-E1VP4-20261230",
+      "intent_status": "PREPARED_E1_NOT_DISPATCHED",
+      "intent_schema_version": "1.2",
+      "intent_sha256": "b380cf30ad5a4592373383503eac9ed90151a017d686fb1a433ed0643df8f3cf",
+      "boundary_status": "LOOP_FAMILY_STAGE_PREPARED_NOT_DISPATCHABLE",
+      "binding_status": "FAMILY_ADAPTER_BOUND_PREPARE_ONLY_NOT_DISPATCHED",
+      "binding_source_pin_count": 5,
+      "intent_source_pin_count": 20,
+      "intent_validation": "PASS_E1_PREPARATION_ONLY",
+      "audio_enabled": false,
+      "planned_output_created": false,
+      "release_authority": "NONE"
+    },
+    {
+      "family": "visual_loops",
+      "origin": "CLI",
+      "request_id": "C11DE-D9P-LOOP-E1VP4-20261230",
+      "intent_status": "PREPARED_E1_NOT_DISPATCHED",
+      "intent_schema_version": "1.2",
+      "intent_sha256": "6b75781cc80aecb392726883f4d11429eb96c0aa48bac1621db41d4bdf336f5d",
+      "boundary_status": "LOOP_FAMILY_STAGE_PREPARED_NOT_DISPATCHABLE",
+      "binding_status": "FAMILY_ADAPTER_BOUND_PREPARE_ONLY_NOT_DISPATCHED",
+      "binding_source_pin_count": 5,
+      "intent_source_pin_count": 20,
+      "intent_validation": "PASS_E1_PREPARATION_ONLY",
+      "audio_enabled": false,
+      "planned_output_created": false,
+      "release_authority": "NONE"
+    },
+    {
+      "family": "visual_drills",
+      "origin": "GUI",
+      "request_id": "C11DE-D9P-DRILL-E1VP4-20261230",
+      "intent_status": "PREPARED_E1_NOT_DISPATCHED",
+      "intent_schema_version": "1.3",
+      "intent_sha256": "578a900d935a240793dbe525b606d7acfe09ad20dc64428ce891b483068dd3b7",
+      "boundary_status": "DRILL_FAMILY_STAGE_PREPARED_NOT_DISPATCHABLE",
+      "binding_status": "FAMILY_ADAPTER_BOUND_PREPARE_ONLY_NOT_DISPATCHED",
+      "binding_source_pin_count": 2,
+      "intent_source_pin_count": 91,
+      "intent_validation": "PASS_E1_PREPARATION_ONLY",
+      "audio_enabled": false,
+      "planned_output_created": false,
+      "release_authority": "NONE"
+    },
+    {
+      "family": "visual_drills",
+      "origin": "CLI",
+      "request_id": "C11DE-D9P-DRILL-E1VP4-20261230",
+      "intent_status": "PREPARED_E1_NOT_DISPATCHED",
+      "intent_schema_version": "1.3",
+      "intent_sha256": "8b60b149fb7517c90cb2965690db1065280df9cda3fa577b329607dbba5b14b7",
+      "boundary_status": "DRILL_FAMILY_STAGE_PREPARED_NOT_DISPATCHABLE",
+      "binding_status": "FAMILY_ADAPTER_BOUND_PREPARE_ONLY_NOT_DISPATCHED",
+      "binding_source_pin_count": 2,
+      "intent_source_pin_count": 91,
+      "intent_validation": "PASS_E1_PREPARATION_ONLY",
+      "audio_enabled": false,
+      "planned_output_created": false,
+      "release_authority": "NONE"
+    }
+  ],
+  "dynamic_call_count": 4,
+  "gui_cli_parity": [
+    {
+      "family": "visual_loops",
+      "schema": "C11DE-E1-GUI-CLI-FAMILY-BINDING-PARITY-V1",
+      "status": "PASS_E1_GUI_CLI_FAMILY_BINDING_PARITY_PREPARE_ONLY",
+      "semantic_binding_equal": true,
+      "gui_request_origin": "GUI",
+      "cli_request_origin": "CLI",
+      "runtime_invocations": 0,
+      "media_created": false,
+      "release_authority": "NONE"
+    },
+    {
+      "family": "visual_drills",
+      "schema": "C11DE-E1-GUI-CLI-FAMILY-BINDING-PARITY-V1",
+      "status": "PASS_E1_GUI_CLI_FAMILY_BINDING_PARITY_PREPARE_ONLY",
+      "semantic_binding_equal": true,
+      "gui_request_origin": "GUI",
+      "cli_request_origin": "CLI",
+      "runtime_invocations": 0,
+      "media_created": false,
+      "release_authority": "NONE"
+    }
+  ],
+  "gui_cli_parity_count": 2,
+  "loaded_project_modules": [
+    {
+      "module": "_c11d_d99_gui_request",
+      "path": "c11c-suite/c11c-producer/c11d_gui_request.py"
+    },
+    {
+      "module": "c11de_d9_e1vp4_prepare_only_e1_v2",
+      "path": "c11c-suite/c11c-producer/c11e_production_service.py"
+    },
+    {
+      "module": "c11de_e1_family_adapter_binding_v1_pinned",
+      "path": "tools/c11d/e6/c11de_e1_family_adapter_binding_v1.py"
+    },
+    {
+      "module": "c11e_d9_universal_producer_shared",
+      "path": "tools/c11d/d9/universal_producer.py"
+    },
+    {
+      "module": "c11e_e4b_loop_family_stage_contract",
+      "path": "tools/c11d/d9/c11e_e4b_loop_family_stage_contract.py"
+    },
+    {
+      "module": "d_render_adapter",
+      "path": "tools/c11d/d9/d_render_adapter.py"
+    },
+    {
+      "module": "d_renderer_candidate",
+      "path": "tools/c11d/d9/d_renderer_candidate.py"
+    },
+    {
+      "module": "d_renderer_delivery_timebase_projection",
+      "path": "tools/c11d/d9/d_renderer_delivery_timebase_projection.py"
+    },
+    {
+      "module": "d_renderer_dynamic_request_payload_binding",
+      "path": "tools/c11d/d9/d_renderer_dynamic_request_payload_binding.py"
+    },
+    {
+      "module": "d_renderer_editorial_review_manifest",
+      "path": "tools/c11d/d9/d_renderer_editorial_review_manifest.py"
+    },
+    {
+      "module": "d_renderer_frame_program",
+      "path": "tools/c11d/d9/d_renderer_frame_program.py"
+    },
+    {
+      "module": "d_renderer_logical_composition",
+      "path": "tools/c11d/d9/d_renderer_logical_composition.py"
+    },
+    {
+      "module": "d_renderer_request_scoped_payload_binding",
+      "path": "tools/c11d/d9/d_renderer_request_scoped_payload_binding.py"
+    },
+    {
+      "module": "d_renderer_temporal_bound_preview",
+      "path": "tools/c11d/d9/d_renderer_temporal_bound_preview.py"
+    },
+    {
+      "module": "d_renderer_temporal_schedule",
+      "path": "tools/c11d/d9/d_renderer_temporal_schedule.py"
+    },
+    {
+      "module": "editorial_render_bridge",
+      "path": "tools/c11d/d9/editorial_render_bridge.py"
+    },
+    {
+      "module": "universal_editorial_model",
+      "path": "tools/c11d/d9/universal_editorial_model.py"
+    },
+    {
+      "module": "universal_producer",
+      "path": "tools/c11d/d9/universal_producer.py"
+    }
+  ],
+  "loaded_project_module_count": 18,
+  "guards": {
+    "project_write_attempts": 0,
+    "external_process_attempts": 0
+  },
+  "governance": {
+    "gui_entrypoint_executed": false,
+    "cli_entrypoint_executed": false,
+    "family_adapter_invoked": false,
+    "d9_real_loop_preparer_invoked": true,
+    "d9_real_drill_preparer_invoked": true,
+    "subprocess_invoked": false,
+    "godot_ffmpeg_ffprobe_invoked": false,
+    "qimage_runtime_invoked": false,
+    "audio_enabled": false,
+    "audio_generated": false,
+    "mux_invoked": false,
+    "capture_or_render_invoked": false,
+    "media_created": false,
+    "project_writes": 0,
+    "release_authority": "NONE",
+    "d4_8": "BLOCKED",
+    "g5_authorized": false,
+    "e6_acceptance": "0/18"
+  },
+  "result": "PASS_REAL_D9_E1VP4_PREPARE_ONLY_4_CALLS_2_PARITY_PAIRS",
+  "interpretation": "This proves the real E1 Loop/Drill D9 preparation functions and their E1-owned validators completed in memory under side-effect guards. It is not a GUI/CLI runtime test, family adapter test, Godot materialization test, renderer test, or media acceptance."
+}
