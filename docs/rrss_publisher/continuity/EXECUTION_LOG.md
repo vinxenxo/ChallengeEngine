@@ -11,3 +11,5 @@ API smoke: FastAPI TestClient returned `/health/live` 200, `/health/ready` 200 a
 M4 hardening: independent platform validators and SQLite V4 approval-intent fields added. Test suite: 7 passed, 0 failed. Publication remains disabled and no external API calls were made.
 
 M4 final acceptance pass: SQLite V5 stores `video_sha256` on approvals; edits run under an immediate transaction with optional expected-version checking; TestClient coverage added. Full suite: 8 passed, 0 failed. Official references checked 2026-12-29: YouTube limits/privacy, Meta Page video permissions, TikTok Direct Post versus draft upload. No network publishing executed.
+
+2026-12-30 — Removed premature generic HTTP catches, added concurrent approval test with two worker connections, and expanded missing-asset API coverage. Full suite: 10 passed, 0 failed.

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-EXPECTED_E1_SERVICE_SHA256 = "9a104d03e8d1fc62240430f080d73815330bee0d7bc001d367cc1879c2f6cfa7"
+EXPECTED_E1_SERVICE_SHA256 = "e155ede53ada04b32c1030b9490b1880cfd91f678e25962ed87b13f03f6f6dbb"
 E4C_AV_EXECUTION_AUTHORIZED = False
 
 
@@ -60,10 +60,17 @@ def _write_utf8(stream, value: str) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="C11-E shared production-intent CLI (E1B1 binding, preparation only).")
-    parser.add_argument("--request", required=True, help="D9.9 canonical universal request JSON")
+    parser.add_argument("--request", help="D9.9 canonical universal request JSON (required for PREPARE_ONLY mode)")
     parser.add_argument("--origin", choices=("CLI", "API", "TEST", "UNKNOWN"), default="CLI")
     parser.add_argument("--output", help="Optional output JSON path")
     parser.add_argument("--print-json", action="store_true")
+    parser.add_argument("--execute-challenge-viewport-batch", help="E1-owned one-shot TEST_ONLY Challenge viewport batch descriptor; no direct process ownership in CLI.")
+    parser.add_argument("--prepare-challenge-viewport-batch-from-r43", action="store_true", help="E1 PREPARE_ONLY: verify and bind the six historical H1 R4.3 Challenge prepares; creates no authorization or runtime.")
+    parser.add_argument("--batch-output-directory", help="New external directory for the PREPARE_ONLY batch descriptor.")
+    parser.add_argument("--binding-output-directory", help="New external directory for the six E1 viewport bindings.")
+    parser.add_argument("--cache-transaction-root", help="New external same-volume cache transaction root; preflight only, no redirect created.")
+    parser.add_argument("--godot-executable", help="Pinned Godot 4.7.1 executable path; hash checked, not executed.")
+    parser.add_argument("--godot-version", default="4.7.1-stable_mono", help="Exact structured Godot version label for the pinned executable.")
     parser.add_argument(
         "--execute-drill-av", action="store_true",
         help="Legacy E4C A/V execution switch; explicitly blocked pending separate one-shot authorization.",
@@ -71,6 +78,42 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     root = Path(__file__).resolve().parents[2]
     try:
+        if args.prepare_challenge_viewport_batch_from_r43:
+            if args.request or args.output or args.execute_drill_av or args.execute_challenge_viewport_batch or args.print_json:
+                raise C11EProductionServiceError("R4.3 viewport PREPARE_ONLY mode cannot be combined with request/output/execute flags")
+            required = {
+                "--batch-output-directory": args.batch_output_directory,
+                "--binding-output-directory": args.binding_output_directory,
+                "--cache-transaction-root": args.cache_transaction_root,
+                "--godot-executable": args.godot_executable,
+            }
+            missing = [key for key, value in required.items() if not value]
+            if missing:
+                raise C11EProductionServiceError("Missing PREPARE_ONLY arguments: " + ", ".join(missing))
+            result = E1_SERVICE.prepare_challenge_viewport_batch_from_r43(
+                batch_output_directory=args.batch_output_directory,
+                binding_output_directory=args.binding_output_directory,
+                cache_transaction_root=args.cache_transaction_root,
+                godot_executable_path=args.godot_executable,
+                godot_version=args.godot_version,
+                project_root=root,
+            )
+            rendered = json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            _write_utf8(sys.stdout, rendered)
+            return 0
+        if args.execute_challenge_viewport_batch:
+            if args.request or args.output or args.execute_drill_av or args.prepare_challenge_viewport_batch_from_r43:
+                raise C11EProductionServiceError("Viewport batch execute mode accepts only --execute-challenge-viewport-batch")
+            if any((args.batch_output_directory, args.binding_output_directory, args.cache_transaction_root, args.godot_executable)):
+                raise C11EProductionServiceError("Prepare-only path arguments cannot be combined with batch execution")
+            result = E1_SERVICE.execute_challenge_viewport_batch(args.execute_challenge_viewport_batch, root)
+            rendered = json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            _write_utf8(sys.stdout, rendered)
+            return 0
+        if any((args.batch_output_directory, args.binding_output_directory, args.cache_transaction_root, args.godot_executable)):
+            raise C11EProductionServiceError("R4.3 viewport path arguments require --prepare-challenge-viewport-batch-from-r43")
+        if not args.request:
+            raise C11EProductionServiceError("--request is required for PREPARE_ONLY mode")
         if args.execute_drill_av:
             if not E4C_AV_EXECUTION_AUTHORIZED:
                 raise C11EProductionServiceError(

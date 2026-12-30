@@ -6,8 +6,9 @@ For Visual Loop requests it prepares the existing D9.10 bridge, D-only adapter
 envelope and family-stage contract. Visual Drill uses the same D9.9/D9.10 chain
 and the existing D9 dynamic-request binder V2 (4 types × 5 tiers), in a strict
 non-rendering preparation preview. Neither path invokes a renderer or media.
-It never dispatches a C runner, invokes Godot/FFmpeg, emits renderer-native
-input, or creates audio/video media.
+The default API remains PREPARE_ONLY. A separately authorized TEST_ONLY
+Challenge viewport batch is the sole process route; E1 alone supervises its
+six sequential Godot children. No MovieWriter, audio, PCM, FFmpeg or mux.
 """
 from __future__ import annotations
 
@@ -17,12 +18,13 @@ import importlib.util
 import json
 import re
 import sys
+import os
 from collections.abc import Mapping
 from pathlib import Path, PurePosixPath
 from typing import Any
 
 SERVICE_SCHEMA = "C11-E-PRODUCTION-INTENT-V1"
-SERVICE_VERSION = "0.5.0-E1B1"
+SERVICE_VERSION = "0.6.0-E1B1-VIEWPORT-OWNER"
 EXPECTED_C11C_MANIFEST_SHA256 = "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953"
 EXPECTED_C11C_MANIFEST_BYTES = 796318
 SUPPORTED_CONTENT_TYPES = ("challenges", "visual_loops", "visual_drills")
@@ -1221,11 +1223,13 @@ def prepare_c11e_production_intent(
     }
 
 
-def validate_c11e_production_intent(
+def _validate_c11e_production_intent_with_expected_version(
     intent: Mapping[str, Any],
     project_root: Path | str | None = None,
+    *,
+    expected_service_version: str,
 ) -> dict[str, Any]:
-    """Validate self-seal, D9 hashes, seed separation, source pins and fail-closed flags."""
+    """Internal verifier. Public callers always use the current service version."""
     root = _root(project_root)
     if not isinstance(intent, Mapping) or intent.get("schema") != SERVICE_SCHEMA or intent.get("schema_version") not in {"1.1", "1.2", "1.3"}:
         raise C11EProductionServiceError("C11-E intent schema mismatch")
@@ -1234,7 +1238,7 @@ def validate_c11e_production_intent(
     unsigned.pop("intent_sha256", None)
     if not isinstance(supplied, str) or sha256(unsigned) != supplied:
         raise C11EProductionServiceError("C11-E intent self-hash mismatch")
-    if intent.get("service_version") != SERVICE_VERSION:
+    if intent.get("service_version") != expected_service_version:
         raise C11EProductionServiceError("C11-E service version mismatch")
     if intent.get("status") != "PREPARED_E1_NOT_DISPATCHED":
         raise C11EProductionServiceError("C11-E E1 status must remain preparation-only")
@@ -1494,3 +1498,534 @@ def validate_c11e_production_intent(
     if sha256(intent_semantics) != identity.get("intent_hash"):
         raise C11EProductionServiceError("C11-E semantic intent hash mismatch")
     return {"valid": True, "status": "PASS_E1_PREPARATION_ONLY", "intent_sha256": supplied, "source_pin_count": len(pinned), "renderer": False, "media_created": False}
+
+
+def validate_c11e_production_intent(
+    intent: Mapping[str, Any],
+    project_root: Path | str | None = None,
+) -> dict[str, Any]:
+    """Public E1 validator: current service-version intents only."""
+    return _validate_c11e_production_intent_with_expected_version(
+        intent, project_root, expected_service_version=SERVICE_VERSION
+    )
+
+
+# H4 Challenge Viewport V4: one E1-owned, R4.3-reuse batch path. Historical
+# intents are admitted only through the exact H1 R4.3 receipt verifier below.
+# pinned helper below is an internal implementation detail, never a GUI/CLI owner.
+CHALLENGE_VIEWPORT_PROCESS_OWNER_REL = "tools/c11d/e6/c11de_challenge_viewport_e1_process_owner_v2.py"
+CHALLENGE_VIEWPORT_PROCESS_OWNER_SHA256 = "0ce8b8e1c685037d251f3b019bd166df7b793288f0776b0dfba792c37a37eb8a"
+R43_MATERIALIZER_REL = "tools/c11d/e6/c11de_challenge_viewport_r43_materializer_v1.py"
+R43_MATERIALIZER_SHA256 = "565fa832e0ff873d79297a54f7a735c2e529267104c9f2198ee200cce0513fe8"
+CACHE_REDIRECT_REL = "tools/c11d/e6/c11de_godot_project_cache_redirect_v2.py"
+CACHE_REDIRECT_SHA256 = "b114a2e8aac55e8a4fc2275ddb0f214884415947124076dc92420f0b2b049923"
+
+
+def _load_challenge_viewport_process_owner(root: Path):
+    module_path = root / Path(*PurePosixPath(CHALLENGE_VIEWPORT_PROCESS_OWNER_REL).parts)
+    _safe_e1_path_components(module_path, "E1 Challenge Viewport process-owner implementation")
+    if not module_path.is_file():
+        raise C11EProductionServiceError("E1 Challenge Viewport process-owner implementation is missing or unsafe")
+    try:
+        resolved = module_path.resolve(strict=True)
+        resolved.relative_to(root.resolve(strict=True))
+    except (ValueError, FileNotFoundError) as exc:
+        raise C11EProductionServiceError("E1 Challenge Viewport process-owner implementation escapes project root") from exc
+    actual = _sha256_bytes(resolved.read_bytes())
+    if actual != CHALLENGE_VIEWPORT_PROCESS_OWNER_SHA256:
+        raise C11EProductionServiceError(f"E1 Challenge Viewport process-owner SHA-256 mismatch: {actual}")
+    name = "c11de_challenge_viewport_e1_process_owner_v2_pinned"
+    module = sys.modules.get(name)
+    if module is not None:
+        return module
+    spec = importlib.util.spec_from_file_location(name, resolved)
+    if spec is None or spec.loader is None:
+        raise C11EProductionServiceError("Unable to load pinned E1 Challenge Viewport process-owner implementation")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    try:
+        spec.loader.exec_module(module)
+    except Exception:
+        sys.modules.pop(name, None)
+        raise
+    return module
+
+
+def _safe_external_evidence_target(root: Path, output_path: Path | str) -> Path:
+    path = Path(output_path)
+    if not path.is_absolute():
+        raise C11EProductionServiceError("Viewport binding output path must be absolute")
+    current = Path(path.anchor)
+    for part in path.parts[1:]:
+        current = current / part
+        if current.exists():
+            junction = getattr(current, "is_junction", lambda: False)
+            if current.is_symlink() or bool(junction()):
+                raise C11EProductionServiceError("Viewport binding output path contains a reparse point")
+    parent = path.parent.resolve(strict=True)
+    try:
+        parent.relative_to(root.resolve(strict=True))
+    except ValueError:
+        pass
+    else:
+        raise C11EProductionServiceError("Viewport binding evidence must be outside the project")
+    if path.exists():
+        raise C11EProductionServiceError("Viewport binding output already exists; overwrite is forbidden")
+    return path
+
+
+def _load_pinned_viewport_module(root: Path, relative: str, expected_sha256: str, module_name: str):
+    module_path = root / Path(*PurePosixPath(relative).parts)
+    _safe_e1_path_components(module_path, f"E1 viewport helper {relative}")
+    if not module_path.is_file() or module_path.is_symlink():
+        raise C11EProductionServiceError(f"E1 viewport helper is missing or unsafe: {relative}")
+    try:
+        resolved = module_path.resolve(strict=True)
+        resolved.relative_to(root.resolve(strict=True))
+    except (ValueError, FileNotFoundError) as exc:
+        raise C11EProductionServiceError(f"E1 viewport helper escapes project root: {relative}") from exc
+    actual = _sha256_bytes(resolved.read_bytes())
+    if actual != expected_sha256:
+        raise C11EProductionServiceError(f"E1 viewport helper SHA-256 mismatch:{relative}:{actual}")
+    existing = sys.modules.get(module_name)
+    if existing is not None:
+        return existing
+    spec = importlib.util.spec_from_file_location(module_name, resolved)
+    if spec is None or spec.loader is None:
+        raise C11EProductionServiceError(f"Unable to load pinned E1 viewport helper: {relative}")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[module_name] = module
+    try:
+        spec.loader.exec_module(module)
+    except Exception:
+        sys.modules.pop(module_name, None)
+        raise
+    return module
+
+
+def prepare_challenge_viewport_binding_v3(
+    intent: Mapping[str, Any],
+    source_config_path: Path | str,
+    editorial_envelope_path: Path | str,
+    binding_output_path: Path | str,
+    project_root: Path | str | None = None,
+) -> dict[str, Any]:
+    """E1 creates one adjacent V3 viewport binding without changing the sealed intent."""
+    root = _root(project_root)
+    validation = validate_c11e_production_intent(intent, root)
+    if validation.get("status") != "PASS_E1_PREPARATION_ONLY":
+        raise C11EProductionServiceError("E1 Challenge Viewport binding requires a fully validated PREPARE_ONLY intent")
+    request = intent.get("request", {})
+    selection = request.get("selection", {}) if isinstance(request, Mapping) else {}
+    selector = selection.get("variant_id") if isinstance(selection, Mapping) else None
+    frame_contract = {
+        "CHALLENGE_001": (193847, 540), "CHALLENGE_002": (987654, 600),
+        "CHALLENGE_004": (314159, 900), "CHALLENGE_005": (998877, 420),
+        "CHALLENGE_006": (884422, 540), "CHALLENGE_007": (7770001, 600),
+    }
+    if request.get("content_type") != "challenges" or selector not in frame_contract:
+        raise C11EProductionServiceError("Viewport binding supports only the six canonical Smoke18 Challenge selectors")
+    expected_seed, expected_frames = frame_contract[selector]
+    if intent.get("seed_domains", {}).get("gameplay", {}).get("value") != expected_seed:
+        raise C11EProductionServiceError("Viewport binding gameplay seed differs from the canonical selector matrix")
+    if intent.get("delivery", {}).get("audio_enabled") is not False:
+        raise C11EProductionServiceError("Viewport capture requires audio_enabled=false")
+
+    def _inside_file(value: Path | str, label: str) -> Path:
+        candidate = Path(value)
+        if not candidate.is_absolute():
+            candidate = root / candidate
+        _safe_e1_path_components(candidate, label)
+        try:
+            resolved = candidate.resolve(strict=True)
+            resolved.relative_to(root.resolve(strict=True))
+        except (ValueError, FileNotFoundError) as exc:
+            raise C11EProductionServiceError(f"{label} is missing or escapes the project") from exc
+        junction = getattr(candidate, "is_junction", lambda: False)
+        if candidate.is_symlink() or bool(junction()) or not resolved.is_file():
+            raise C11EProductionServiceError(f"{label} is not a regular project file")
+        return resolved
+
+    config_path = _inside_file(source_config_path, "Challenge source config")
+    envelope_path = _inside_file(editorial_envelope_path, "Challenge D editorial envelope")
+    config = json.loads(config_path.read_text(encoding="utf-8-sig"))
+    if config.get("challenge_id", config.get("id")) != selector:
+        raise C11EProductionServiceError("Challenge source config selector mismatch")
+    if config.get("generation", {}).get("seed") != expected_seed:
+        raise C11EProductionServiceError("Challenge source config gameplay seed mismatch")
+    if config.get("audio") not in (None, {}, False):
+        raise C11EProductionServiceError("Canonical Challenge config contains audio; PCM-free viewport capture blocked")
+    envelope = json.loads(envelope_path.read_text(encoding="utf-8-sig"))
+    adapter = _load_d9_boundary_module(root, "d_render_adapter")
+    adapter.validate_d_only_adapter_envelope(envelope, root)
+    if envelope.get("content_type") != "challenges" or envelope.get("challenge_id") != selector:
+        raise C11EProductionServiceError("Challenge D envelope selector mismatch")
+    if envelope.get("intent_hash") != intent.get("identity", {}).get("intent_hash"):
+        raise C11EProductionServiceError("Challenge D envelope is not bound to the exact E1 intent")
+    envelope_sha = _sha256_bytes(envelope_path.read_bytes())
+    sidecar_path = Path(str(envelope_path) + ".sha256")
+    if not sidecar_path.is_file() or sidecar_path.is_symlink():
+        raise C11EProductionServiceError("Challenge D envelope SHA-256 sidecar is missing")
+    if sidecar_path.read_text(encoding="ascii").strip().split()[0].lower() != envelope_sha:
+        raise C11EProductionServiceError("Challenge D envelope SHA-256 sidecar mismatch")
+    config_sha = _sha256_bytes(config_path.read_bytes())
+    output_path = _safe_external_evidence_target(root, binding_output_path)
+    service_sha = _sha256_bytes(Path(__file__).resolve(strict=True).read_bytes())
+    binding: dict[str, Any] = {
+        "schema": "C11DE-E1-CHALLENGE-VIEWPORT-BINDING-V3",
+        "schema_version": "1.0",
+        "status": "CHALLENGE_VIEWPORT_BOUND_PREPARE_ONLY_NOT_DISPATCHED",
+        "request_id": request.get("request_id"),
+        "builder": "E1_SERVICE_ONLY",
+        "builder_service_sha256": service_sha,
+        "content_type": "challenges",
+        "selection": {"field": "variant_id", "value": selector},
+        "intent_sha256": intent.get("intent_sha256"),
+        "intent_hash": intent.get("identity", {}).get("intent_hash"),
+        "source_identity": {
+            "source_config_path": str(config_path), "source_config_sha256": config_sha,
+            "editorial_envelope_path": str(envelope_path), "editorial_envelope_sha256": envelope_sha,
+        },
+        "capture_route": {
+            "route_id": "C11DE_CHALLENGE_VIEWPORT_FRAME_POST_DRAW_V3",
+            "manifest_schema": "C11DE-CHALLENGE-VIEWPORT-FRAME-CAPTURE-MANIFEST-V3",
+            "fps": 60, "expected_frames": expected_frames, "viewport_size": [540, 960],
+            "sampling": "ALL_NATIVE_FRAMES_NO_DOWNSAMPLE", "movie_writer": False,
+            "audio_output": False,
+        },
+        "lifecycle": {
+            "process_owner": "E1_SERVICE_ONLY", "max_concurrent_godot_processes": 1,
+            "lock_scope": "OS_INTERPROCESS_EXCLUSIVE", "gui_process_owner": False, "cli_process_owner": False,
+        },
+        "d_editorial_gate": {
+            "required_visible_fields": ["title", "subtitle", "call_to_action"],
+            "required_blocked_fields": ["player_name", "challenge_label"],
+            "blocked_geometry_disposition_allowed": True, "blocked_geometry_fields_must_not_be_rendered": True,
+        },
+        "governance": {
+            "dispatch_authorized": False, "runtime_authorized": False, "media_created": False,
+            "movie_writer": False, "audio_output": False, "pcm_artifacts": False,
+            "ffmpeg": False, "ffprobe": False, "mux": False, "release_authority": "NONE",
+        },
+    }
+    binding["binding_sha256"] = sha256(binding)
+    payload = (json.dumps(binding, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    fd = os.open(str(output_path), os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    try:
+        with os.fdopen(fd, "wb", closefd=False) as stream:
+            stream.write(payload)
+            stream.flush()
+            os.fsync(stream.fileno())
+    finally:
+        os.close(fd)
+    return {"binding": binding, "binding_path": str(output_path), "binding_file_sha256": _sha256_bytes(payload), "status": "PASS_CHALLENGE_VIEWPORT_BINDING_PREPARE_ONLY"}
+
+
+def _safe_e1_path_components(path: Path, label: str) -> None:
+    current = Path(path.anchor)
+    for part in path.parts[1:]:
+        current = current / part
+        if current.exists():
+            junction = getattr(current, "is_junction", lambda: False)
+            if current.is_symlink() or bool(junction()):
+                raise C11EProductionServiceError(f"{label} contains a symlink/junction/reparse point")
+
+
+def prepare_challenge_viewport_binding_from_r43_v1(
+    verified_row: Mapping[str, Any],
+    binding_output_path: Path | str,
+    project_root: Path | str | None = None,
+    *,
+    r43_materializer_module=None,
+) -> dict[str, Any]:
+    """Create an adjacent E1 V3 binding for an immutable historical R4.3 intent."""
+    root = _root(project_root)
+    if not isinstance(verified_row, Mapping) or verified_row.get("legacy_service_version") != "0.4.0-E4C":
+        raise C11EProductionServiceError("Historical Challenge binding requires verified R4.3 provenance")
+    intent_path = Path(str(verified_row.get("intent_path", ""))).resolve(strict=True)
+    envelope_path = Path(str(verified_row.get("envelope_path", ""))).resolve(strict=True)
+    for path, label in ((intent_path, "R4.3 E1 intent"), (envelope_path, "R4.3 D envelope")):
+        _safe_e1_path_components(path, label)
+        try:
+            path.relative_to(root)
+        except ValueError as exc:
+            raise C11EProductionServiceError(f"{label} escapes active project") from exc
+        if not path.is_file():
+            raise C11EProductionServiceError(f"{label} is not a regular file")
+    intent_raw = intent_path.read_bytes()
+    envelope_raw = envelope_path.read_bytes()
+    if _sha256_bytes(intent_raw) != verified_row.get("intent_file_sha256") or _sha256_bytes(envelope_raw) != verified_row.get("envelope_file_sha256"):
+        raise C11EProductionServiceError("R4.3 historical Challenge payload identity changed")
+    intent = json.loads(intent_raw.decode("utf-8-sig"))
+    validation = _validate_c11e_production_intent_with_expected_version(
+        intent, root, expected_service_version="0.4.0-E4C"
+    )
+    if validation.get("status") != "PASS_E1_PREPARATION_ONLY" or intent.get("identity", {}).get("intent_hash") != verified_row.get("intent_hash"):
+        raise C11EProductionServiceError("Historical R4.3 intent failed legacy E1 semantic validation")
+    materializer = r43_materializer_module or _load_pinned_viewport_module(
+        root, R43_MATERIALIZER_REL, R43_MATERIALIZER_SHA256, "c11de_challenge_viewport_r43_materializer_v1_pinned"
+    )
+    envelope = json.loads(envelope_raw.decode("utf-8-sig"))
+    envelope_validation = materializer._validate_challenge_envelope(
+        envelope, intent, str(verified_row["selector"]), int(verified_row["expected_frames"])
+    )
+    selector = str(verified_row["selector"])
+    config_path = Path(str(verified_row["source_config_path"])).resolve(strict=True)
+    config_raw = config_path.read_bytes()
+    if _sha256_bytes(config_raw) != verified_row.get("source_config_sha256"):
+        raise C11EProductionServiceError("R4.3 source config changed after source-set verification")
+    config = json.loads(config_raw.decode("utf-8-sig"))
+    if config.get("challenge_id", config.get("id")) != selector or config.get("generation", {}).get("seed") != verified_row.get("gameplay_seed") or config.get("video", {}).get("fps") != 60:
+        raise C11EProductionServiceError("R4.3 source config selector/seed/fps mismatch")
+    if config.get("audio") not in (None, {}, False) or intent.get("delivery", {}).get("audio_enabled") is not False:
+        raise C11EProductionServiceError("R4.3 Challenge source is not PCM-free by contract")
+    output_path = _safe_external_evidence_target(root, binding_output_path)
+    service_sha = _sha256_bytes(Path(__file__).resolve(strict=True).read_bytes())
+    binding: dict[str, Any] = {
+        "schema": "C11DE-E1-CHALLENGE-VIEWPORT-BINDING-V3",
+        "schema_version": "1.0",
+        "status": "CHALLENGE_VIEWPORT_BOUND_PREPARE_ONLY_NOT_DISPATCHED",
+        "request_id": intent.get("request", {}).get("request_id"),
+        "builder": "E1_SERVICE_ONLY",
+        "builder_service_sha256": service_sha,
+        "content_type": "challenges",
+        "selection": {"field": "variant_id", "value": selector},
+        "intent_sha256": intent.get("intent_sha256"),
+        "intent_hash": intent.get("identity", {}).get("intent_hash"),
+        "historical_source": {
+            "source": "H1_R4_3_PREPARE_ONLY_VERIFIED_REUSE",
+            "legacy_service_version": "0.4.0-E4C",
+            "r43_receipt_sha256": verified_row.get("r43_receipt_sha256"),
+            "r43_row_identity_sha256": verified_row.get("r43_row_identity_sha256"),
+            "intent_file_sha256": verified_row.get("intent_file_sha256"),
+            "envelope_file_sha256": verified_row.get("envelope_file_sha256"),
+        },
+        "source_identity": {
+            "source_config_path": str(config_path), "source_config_sha256": verified_row["source_config_sha256"],
+            "editorial_envelope_path": str(envelope_path), "editorial_envelope_sha256": verified_row["envelope_file_sha256"],
+        },
+        "capture_route": {
+            "route_id": "C11DE_CHALLENGE_VIEWPORT_FRAME_POST_DRAW_V3",
+            "manifest_schema": "C11DE-CHALLENGE-VIEWPORT-FRAME-CAPTURE-MANIFEST-V3",
+            "fps": 60, "expected_frames": int(verified_row["expected_frames"]), "viewport_size": [540, 960],
+            "sampling": "ALL_NATIVE_FRAMES_NO_DOWNSAMPLE", "movie_writer": False,
+            "audio_output": False,
+        },
+        "lifecycle": {
+            "process_owner": "E1_SERVICE_ONLY", "max_concurrent_godot_processes": 1,
+            "lock_scope": "OS_INTERPROCESS_EXCLUSIVE", "gui_process_owner": False, "cli_process_owner": False,
+        },
+        "d_editorial_gate": {
+            "required_visible_fields": ["title", "subtitle", "call_to_action"],
+            "required_blocked_fields": ["player_name", "challenge_label"],
+            "blocked_geometry_disposition_allowed": True, "blocked_geometry_fields_must_not_be_rendered": True,
+            "validated_by": "C11E_CHALLENGE_ENVELOPE_CONTRACT_NOT_D9_10_GENERIC_ADAPTER",
+            "envelope_validation_status": "PASS_C11E_CHALLENGE_ENVELOPE",
+        },
+        "governance": {
+            "dispatch_authorized": False, "runtime_authorized": False, "media_created": False,
+            "movie_writer": False, "audio_output": False, "pcm_artifacts": False,
+            "ffmpeg": False, "ffprobe": False, "mux": False, "release_authority": "NONE",
+        },
+    }
+    binding["binding_sha256"] = sha256(binding)
+    payload = (json.dumps(binding, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    fd = os.open(str(output_path), os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+    try:
+        with os.fdopen(fd, "wb", closefd=False) as stream:
+            stream.write(payload); stream.flush(); os.fsync(stream.fileno())
+    finally:
+        os.close(fd)
+    return {"binding": binding, "binding_path": str(output_path), "binding_file_sha256": _sha256_bytes(payload), "status": "PASS_CHALLENGE_VIEWPORT_BINDING_PREPARE_ONLY"}
+
+
+def prepare_challenge_viewport_batch_from_r43(
+    *,
+    batch_output_directory: Path | str,
+    binding_output_directory: Path | str,
+    cache_transaction_root: Path | str,
+    godot_executable_path: Path | str,
+    godot_version: str,
+    project_root: Path | str | None = None,
+) -> dict[str, Any]:
+    """Materialize one six-selector PREPARE_ONLY batch from the accepted R4.3 evidence."""
+    root = _root(project_root)
+    materializer = _load_pinned_viewport_module(root, R43_MATERIALIZER_REL, R43_MATERIALIZER_SHA256, "c11de_challenge_viewport_r43_materializer_v1_pinned")
+    cache_module = _load_pinned_viewport_module(root, CACHE_REDIRECT_REL, CACHE_REDIRECT_SHA256, "c11de_godot_project_cache_redirect_v2_pinned")
+    process_owner = _load_challenge_viewport_process_owner(root)
+    source_set = materializer.verify_r43_source_set(root)
+    godot_path = Path(godot_executable_path)
+    _safe_e1_path_components(godot_path, "Pinned Godot executable")
+    try:
+        godot_resolved = godot_path.resolve(strict=True)
+    except (OSError, RuntimeError) as exc:
+        raise C11EProductionServiceError("Pinned Godot executable is missing") from exc
+    if not godot_resolved.is_file() or godot_resolved.is_symlink() or _sha256_bytes(godot_resolved.read_bytes()) != process_owner.EXPECTED_GODOT_SHA256:
+        raise C11EProductionServiceError("Godot executable does not match the reviewed 4.7.1 binary pin")
+    if godot_version != process_owner.EXPECTED_GODOT_VERSION:
+        raise C11EProductionServiceError("Godot version label differs from reviewed executable pin")
+    binding_dir = Path(binding_output_directory)
+    if not binding_dir.is_absolute() or binding_dir.exists():
+        raise C11EProductionServiceError("Viewport binding output directory must be a new absolute external path")
+    binding_parent = binding_dir.parent.resolve(strict=True)
+    try:
+        binding_parent.relative_to(root)
+    except ValueError:
+        pass
+    else:
+        raise C11EProductionServiceError("Viewport binding output directory must be outside project")
+    _safe_e1_path_components(binding_parent, "Viewport binding output parent")
+    binding_dir.mkdir(parents=False, exist_ok=False)
+    bindings: dict[str, dict[str, Any]] = {}
+    try:
+        for row in source_set["rows"]:
+            selector = row["selector"]
+            # Current E1 validates new intents strictly. This private path permits only
+            # the six exact, receipt-verified 0.4.0-E4C R4.3 historical intents.
+            _validate_c11e_production_intent_with_expected_version(
+                json.loads(Path(row["intent_path"]).read_text(encoding="utf-8-sig")), root,
+                expected_service_version="0.4.0-E4C"
+            )
+            bindings[selector] = prepare_challenge_viewport_binding_from_r43_v1(
+                row, binding_dir / f"{selector}_VIEWPORT_BINDING_V3.json", root,
+                r43_materializer_module=materializer
+            )
+        cache_plan = cache_module.build_cache_redirect_plan(root, cache_transaction_root)
+        descriptor_result = materializer.write_prepared_batch_descriptor(
+            project_root=root,
+            batch_output_directory=batch_output_directory,
+            verified_source_set=source_set,
+            bindings=bindings,
+            source_config_pins={row["selector"]: row["source_config_sha256"] for row in source_set["rows"]},
+            e1_service_sha256=_sha256_bytes(Path(__file__).resolve(strict=True).read_bytes()),
+            process_owner_sha256=_sha256_bytes((root / CHALLENGE_VIEWPORT_PROCESS_OWNER_REL).read_bytes()),
+            godot_executable_path=godot_resolved,
+            godot_executable_sha256=process_owner.EXPECTED_GODOT_SHA256,
+            godot_version=godot_version,
+            cache_redirect_plan=cache_plan,
+            canonical_lock_path=process_owner.canonical_project_lock_path(root),
+            wrapper_scene=process_owner.WRAPPER_SCENE,
+            capture_source_pins=process_owner.CAPTURE_RUNTIME_SOURCE_PINS,
+        )
+    except Exception:
+        # Binding outputs are external, but partial outputs are preserved for review;
+        # no project path is modified and no authorization is emitted.
+        raise
+    return {
+        "schema": "C11DE-E1-CHALLENGE-VIEWPORT-BATCH-PREPARE-RESULT-V1",
+        "status": "PASS_CHALLENGE_VIEWPORT_BATCH_PREPARE_ONLY",
+        "source_set_status": source_set["status"],
+        "source_set_receipt_sha256": source_set["receipt_sha256"],
+        "binding_count": len(bindings),
+        "descriptor_path": descriptor_result["descriptor_path"],
+        "descriptor_file_sha256": descriptor_result["descriptor_file_sha256"],
+        "total_frames": 3600,
+        "runtime_authorization_created": False,
+        "d4_8_resolution_created": False,
+        "runtime_invoked": False,
+        "project_cache_redirect_created": False,
+        "project_writes": 0,
+        "media_created": False,
+        "release_authority": "NONE",
+    }
+
+
+def execute_challenge_viewport_batch(
+    batch_descriptor_path: Path | str,
+    project_root: Path | str | None = None,
+) -> dict[str, Any]:
+    """E1-only execution entry for one receipt-verified historical H1 R4.3 batch.
+
+    This is deliberately separate from the public current-intent validator: the six
+    sealed 0.4.0-E4C intents are admitted only through the pinned R4.3 source-set
+    receipt, their payload sidecars and this private legacy semantic validation.
+    No intent is rewritten or re-signed.
+    """
+    root = _root(project_root)
+    descriptor_candidate = Path(batch_descriptor_path)
+    if not descriptor_candidate.is_absolute():
+        raise C11EProductionServiceError("E1 Challenge Viewport descriptor path must be absolute")
+    _safe_e1_path_components(descriptor_candidate, "E1 Challenge Viewport descriptor")
+    descriptor_path = descriptor_candidate.resolve(strict=True)
+    if not descriptor_path.is_file():
+        raise C11EProductionServiceError("E1 Challenge Viewport descriptor is not a regular file")
+    try:
+        descriptor_path.relative_to(root)
+    except ValueError:
+        pass
+    else:
+        raise C11EProductionServiceError("E1 Challenge Viewport descriptor must be outside project root")
+    try:
+        descriptor = json.loads(descriptor_path.read_text(encoding="utf-8-sig"))
+    except Exception as exc:
+        raise C11EProductionServiceError("E1 Challenge Viewport batch descriptor JSON is invalid") from exc
+    if not isinstance(descriptor, Mapping):
+        raise C11EProductionServiceError("E1 Challenge Viewport batch descriptor must be an object")
+    if descriptor.get("schema") != "C11DE-E1-CHALLENGE-VIEWPORT-BATCH-DESCRIPTOR-V2" or descriptor.get("status") != "PREPARED_E1_NOT_DISPATCHED":
+        raise C11EProductionServiceError("E1 Challenge Viewport descriptor is not the supported R4.3 PREPARE_ONLY V2")
+
+    materializer = _load_pinned_viewport_module(
+        root, R43_MATERIALIZER_REL, R43_MATERIALIZER_SHA256,
+        "c11de_challenge_viewport_r43_materializer_v1_pinned",
+    )
+    source_set = materializer.verify_r43_source_set(
+        root, descriptor.get("r43_source_set", {}).get("receipt_path")
+    )
+    supplied_source_set = descriptor.get("r43_source_set", {})
+    if source_set.get("receipt_sha256") != supplied_source_set.get("receipt_sha256") or source_set.get("receipt_sidecar_sha256") != supplied_source_set.get("receipt_sidecar_sha256"):
+        raise C11EProductionServiceError("R4.3 descriptor receipt/sidecar provenance mismatch")
+    by_selector = {row["selector"]: row for row in source_set["rows"]}
+    jobs = descriptor.get("jobs")
+    if not isinstance(jobs, list) or [row.get("selector") for row in jobs if isinstance(row, Mapping)] != list(by_selector):
+        raise C11EProductionServiceError("E1 Challenge Viewport batch must contain the six R4.3 selectors in canonical order")
+    for job in jobs:
+        if not isinstance(job, Mapping):
+            raise C11EProductionServiceError("E1 Challenge Viewport job row is invalid")
+        selector = str(job.get("selector"))
+        verified = by_selector.get(selector)
+        if verified is None:
+            raise C11EProductionServiceError(f"R4.3 provenance is missing for {selector}")
+        expected = {
+            "e1_intent_path": verified["intent_path"],
+            "e1_intent_file_sha256": verified["intent_file_sha256"],
+            "e1_intent_sha256": verified["intent_sha256"],
+            "e1_intent_hash": verified["intent_hash"],
+            "editorial_envelope_path": verified["envelope_path"],
+            "editorial_envelope_sha256": verified["envelope_file_sha256"],
+            "source_config_path": verified["source_config_path"],
+            "source_config_sha256": verified["source_config_sha256"],
+            "gameplay_seed": verified["gameplay_seed"],
+            "expected_frames": verified["expected_frames"],
+            "fps": 60,
+            "viewport_size": [540, 960],
+        }
+        if any(job.get(key) != value for key, value in expected.items()):
+            raise C11EProductionServiceError(f"R4.3 payload identity or frame contract mismatch: {selector}")
+        provenance = job.get("r43_provenance")
+        expected_provenance = {
+            "receipt_path": source_set["receipt_path"],
+            "receipt_sha256": source_set["receipt_sha256"],
+            "row_identity_sha256": verified["r43_row_identity_sha256"],
+            "legacy_service_version": "0.4.0-E4C",
+            "intent_payload_sha256": verified["intent_file_sha256"],
+            "envelope_payload_sha256": verified["envelope_file_sha256"],
+        }
+        if not isinstance(provenance, Mapping) or dict(provenance) != expected_provenance:
+            raise C11EProductionServiceError(f"R4.3 row provenance mismatch: {selector}")
+        intent_path = Path(verified["intent_path"])
+        intent = json.loads(intent_path.read_text(encoding="utf-8-sig"))
+        # Only the six receipt-proven historical intents may pass this private path.
+        validation = _validate_c11e_production_intent_with_expected_version(
+            intent, root, expected_service_version="0.4.0-E4C"
+        )
+        if validation.get("status") != "PASS_E1_PREPARATION_ONLY":
+            raise C11EProductionServiceError(f"Historical R4.3 E1 intent failed semantic validation: {selector}")
+        if intent.get("service_version") != verified["legacy_service_version"]:
+            raise C11EProductionServiceError(f"Historical R4.3 service lineage mismatch: {selector}")
+
+    process_owner = _load_challenge_viewport_process_owner(root)
+    try:
+        result = process_owner.execute_batch(root, descriptor_path, service_path=Path(__file__).resolve(strict=True))
+    except Exception as exc:
+        raise C11EProductionServiceError(f"E1 Challenge Viewport batch execution blocked: {exc}") from exc
+    return result

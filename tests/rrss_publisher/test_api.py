@@ -14,6 +14,7 @@ class ApiTests(unittest.TestCase):
         body={'asset_id':'asset','platform':'youtube','content':{'language':'es','title':'x','description':'d','hashtags':[],'privacy':'private'}}
         response=self.client.post('/api/v1/editorial/drafts',json={**body,'unexpected':1}); self.assertEqual(response.status_code,422)
         response=self.client.post('/api/v1/editorial/drafts',json=body); self.assertEqual(response.status_code,200); draft=response.json(); self.assertNotIn('storage_path',draft)
+        missing=dict(body); missing['asset_id']='missing'; self.assertEqual(self.client.post('/api/v1/editorial/drafts',json=missing).status_code,404)
         self.assertEqual(self.client.post(f"/api/v1/editorial/drafts/{draft['id']}/approve").status_code,409)
         self.assertEqual(self.client.patch(f"/api/v1/editorial/drafts/{draft['id']}",json={'content':body['content']}).status_code,422)
         self.assertEqual(self.client.get(f"/api/v1/editorial/drafts/{draft['id']}/history").status_code,200)

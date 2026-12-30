@@ -26,3 +26,12 @@ class EditorialTests(unittest.TestCase):
             except Exception as exc: return type(exc).__name__
         with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(attempt,['A','B']))
         self.assertEqual(results.count('ok'),1); self.assertEqual(results.count('StaleVersionError'),1)
+
+    def test_two_concurrent_approvals_one_valid(self):
+        d=create(self.s,'asset','youtube',self.content); transition(self.s,d['id'],'submit')
+        def attempt(_):
+            try: transition(self.s,d['id'],'approve'); return 'ok'
+            except Exception as exc: return type(exc).__name__
+        with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(attempt,[1,2]))
+        self.assertEqual(results.count('ok'),1); self.assertEqual(results.count('InvalidTransitionError'),1)
+        conn=connect(self.s.database_path); self.assertEqual(conn.execute("SELECT COUNT(*) FROM editorial_approvals WHERE status='VALID'").fetchone()[0],1); self.assertEqual(conn.execute("SELECT state FROM editorial_drafts WHERE id=?",(d['id'],)).fetchone()[0],'APPROVED'); conn.close()

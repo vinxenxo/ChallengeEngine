@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://Main.tscn" id="1_main"]
+[ext_resource type="Script" path="res://tools/c11d/e6/challenge_viewport_capture_v3/C11DEChallengeViewportCaptureHarnessV3.gd" id="2_harness"]
+
+[node name="ChallengeViewportCaptureHarnessV2" type="Node"]
+script = ExtResource("2_harness")
+
+[node name="Main" parent="." instance=ExtResource("1_main")]

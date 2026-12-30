@@ -83,7 +83,6 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     def draft_action(draft_id: str, action: str):
         if action not in {"submit", "approve", "reject", "cancel"}: raise HTTPException(404, detail="unknown editorial action")
         try: return transition(settings, draft_id, action)
-        except LookupError as exc: raise HTTPException(404, detail=str(exc))
         except (InvalidTransitionError, StaleVersionError) as exc: raise HTTPException(409, detail=str(exc))
         except NotFoundError as exc: raise HTTPException(404, detail=str(exc))
         except EditorialValidationError as exc: raise HTTPException(422, detail=str(exc))

@@ -1,0 +1,79 @@
+{
+  "schema": "C11DE-CHALLENGE-VIEWPORT-FRAME-CAPTURE-MANIFEST-V3",
+  "status": "TEMPLATE_ONLY_E1_MUST_MATERIALIZE_PER_SELECTOR",
+  "selector": "CHALLENGE_001",
+  "expected_gameplay_seed": 193847,
+  "expected_fps": 60,
+  "expected_frames": 540,
+  "expected_viewport_size": [
+    540,
+    960
+  ],
+  "source_config_path": null,
+  "source_config_sha256": null,
+  "editorial_envelope_path": null,
+  "editorial_envelope_sha256": null,
+  "e1_intent_path": null,
+  "e1_intent_file_sha256": null,
+  "e1_intent_sha256": null,
+  "e1_intent_hash": null,
+  "e1_family_binding_path": null,
+  "e1_family_binding_file_sha256": null,
+  "e1_family_binding_sha256": null,
+  "output_dir": null,
+  "runtime_authorization_path": null,
+  "runtime_authorization_file_sha256": null,
+  "authorization_consumption_receipt_path": null,
+  "authorization_consumption_receipt_sha256": null,
+  "d4_8_resolution_sha256": null,
+  "expected_frame_names": "frame_000000.png through frame_000539.png",
+  "required_cli_user_arguments": [
+    "--config=<absolute source config>",
+    "--c11e-editorial-envelope=<absolute D envelope>",
+    "--c11e-frame-capture-manifest=<absolute manifest>"
+  ],
+  "d_editorial_gate": {
+    "consumer_required": true,
+    "required_visible_fields": [
+      "title",
+      "subtitle",
+      "call_to_action"
+    ],
+    "required_blocked_fields": [
+      "player_name",
+      "challenge_label"
+    ],
+    "blocked_geometry_disposition_allowed": true,
+    "blocked_geometry_fields_must_not_be_rendered": true,
+    "minimum_mount_count": 1
+  },
+  "frame_mapping": {
+    "main_process_action_order": [
+      "apply_state_k",
+      "d_consumer_apply_state_k",
+      "timeline.advance_to_k_plus_1",
+      "render",
+      "frame_post_draw"
+    ],
+    "captured_timeline_cursor_first": 1,
+    "captured_timeline_cursor_last": 540,
+    "frame_index_rule": "frame_index = timeline_cursor_after_advance - 1",
+    "frame_time_rational": "frame_index/60",
+    "sampling": "ALL_NATIVE_FRAMES_NO_DOWNSAMPLE"
+  },
+  "governance": {
+    "process_owner": "E1_SERVICE_ONLY",
+    "max_concurrent_godot_processes": 1,
+    "movie_writer": false,
+    "headless": false,
+    "audio_output": false,
+    "pcm_artifacts": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "mux": false,
+    "project_output_writes": false,
+    "dispatch_authorized": false,
+    "runtime_authorized": false,
+    "release_authority": "NONE"
+  }
+}

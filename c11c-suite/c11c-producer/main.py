@@ -22,13 +22,14 @@ from c11d_gui_request import (
 )
 
 
-from PySide6.QtCore import QProcess, Qt
+from PySide6.QtCore import QProcess, QThread, Signal, Qt
 from PySide6.QtGui import QFont, QTextCursor
 from PySide6.QtWidgets import (
     QApplication,
     QCheckBox,
     QComboBox,
     QFrame,
+    QFileDialog,
     QGridLayout,
     QGroupBox,
     QHBoxLayout,
@@ -92,8 +93,26 @@ def _load_e1_production_service_module():
     return module
 
 
-EXPECTED_E1_SERVICE_SHA256 = "9a104d03e8d1fc62240430f080d73815330bee0d7bc001d367cc1879c2f6cfa7"
+EXPECTED_E1_SERVICE_SHA256 = "e155ede53ada04b32c1030b9490b1880cfd91f678e25962ed87b13f03f6f6dbb"
 E1_SERVICE = _load_e1_production_service_module()
+
+
+class ChallengeViewportBatchWorker(QThread):
+    """GUI worker thread; all OS process creation remains inside E1 service."""
+    succeeded = Signal(dict)
+    failed = Signal(str)
+
+    def __init__(self, descriptor_path: Path, parent=None):
+        super().__init__(parent)
+        self.descriptor_path = Path(descriptor_path)
+
+    def run(self) -> None:
+        try:
+            result = E1_SERVICE.execute_challenge_viewport_batch(self.descriptor_path, PROJECT)
+        except Exception as exc:
+            self.failed.emit(str(exc))
+        else:
+            self.succeeded.emit(result)
 
 
 def _load_universal_producer_module():
@@ -340,6 +359,7 @@ class MainWindow(QMainWindow):
         self.job_total = 0
         self.job_completed = 0
         self.proc: QProcess | None = None
+        self.challenge_viewport_worker: ChallengeViewportBatchWorker | None = None
         self.e3_process: QProcess | None = None
         self.e3_last_intent_path: Path | None = None
         self.e4c_drill_process: QProcess | None = None
@@ -819,6 +839,16 @@ class MainWindow(QMainWindow):
         self.d9_validate.setMinimumHeight(42)
         self.d9_validate.clicked.connect(self._run_d9_universal_plan)
         form.addWidget(self.d9_validate, row, 0, 1, 4)
+        row += 1
+        self.d9_viewport_batch_button = QPushButton(
+            "H4 CHALLENGE · CAPTURA VIEWPORT V3 · E1 ONE-SHOT (TEST_ONLY)"
+        )
+        self.d9_viewport_batch_button.setToolTip(
+            "Selecciona un descriptor de lote ya preparado. La GUI delega a E1; "
+            "no crea QProcess ni lanza Godot. Requiere autorización TEST_ONLY y D4.8 exactos."
+        )
+        self.d9_viewport_batch_button.clicked.connect(self._select_and_run_challenge_viewport_batch)
+        form.addWidget(self.d9_viewport_batch_button, row, 0, 1, 4)
         row += 1
         self.d9_loop_family_matrix_button = QPushButton(
             "C11-E E4B · VALIDAR 5 FAMILIAS / 27 GRAMÁTICAS · PLAN ONLY"
@@ -2377,12 +2407,72 @@ class MainWindow(QMainWindow):
                     existing.add(int(match.group(1)))
         return existing
 
+    def _select_and_run_challenge_viewport_batch(self) -> None:
+        if self.challenge_viewport_worker is not None and self.challenge_viewport_worker.isRunning():
+            QMessageBox.warning(self, "C11-E E1", "Ya existe una solicitud de captura Challenge activa.")
+            return
+        descriptor, _ = QFileDialog.getOpenFileName(
+            self,
+            "Seleccionar descriptor E1 Challenge Viewport TEST_ONLY",
+            str(Path.home()),
+            "E1 viewport batch descriptor (*.json)",
+        )
+        if not descriptor:
+            return
+        self.d9_viewport_batch_button.setEnabled(False)
+        self.statusBar().showMessage("E1 valida/consume la autorización y supervisa el lote Challenge…")
+        worker = ChallengeViewportBatchWorker(Path(descriptor), self)
+        self.challenge_viewport_worker = worker
+        worker.succeeded.connect(self._challenge_viewport_batch_succeeded)
+        worker.failed.connect(self._challenge_viewport_batch_failed)
+        worker.finished.connect(self._challenge_viewport_batch_worker_finished)
+        worker.start()
+
+    def _challenge_viewport_batch_succeeded(self, result: dict) -> None:
+        self.log.appendPlainText(
+            "[E1 CHALLENGE VIEWPORT] PASS · frames=" + str(result.get("total_frames"))
+            + " · receipt=" + str(result.get("batch_receipt_path"))
+        )
+        self.statusBar().showMessage("E1 Challenge Viewport one-shot completado · release NONE")
+        self.d9_evidence_label.setText(
+            "H4 Challenge Viewport · E1_SERVICE_ONLY · " + str(result.get("batch_receipt_path", ""))
+        )
+
+    def _challenge_viewport_batch_failed(self, message: str) -> None:
+        self.log.appendPlainText("[E1 CHALLENGE VIEWPORT] BLOCKED · " + message)
+        self.statusBar().showMessage("E1 Challenge Viewport bloqueado; consulta el LOG.")
+        QMessageBox.warning(self, "C11-E Challenge Viewport", message)
+
+    def _challenge_viewport_batch_worker_finished(self) -> None:
+        self.d9_viewport_batch_button.setEnabled(True)
+        self.challenge_viewport_worker = None
+
+    def closeEvent(self, event) -> None:
+        """Keep the GUI owner alive until E1 has completed or rolled back its viewport batch."""
+        worker = self.challenge_viewport_worker
+        if worker is not None and worker.isRunning():
+            QMessageBox.warning(
+                self,
+                "C11-E E1 Challenge Viewport",
+                "La captura one-shot sigue activa bajo supervisión de E1. "
+                "No cierres el Producer hasta que E1 confirme la terminación y la restauración de caché.",
+            )
+            event.ignore()
+            return
+        super().closeEvent(event)
+
     def _run_challenge_job(self) -> None:
         if not self.jobs:
             self._job_complete()
             return
         recipe = self.current_recipe
         if recipe is None:
+            return
+        if recipe.challenge_id in {"CHALLENGE_001", "CHALLENGE_002", "CHALLENGE_004", "CHALLENGE_005", "CHALLENGE_006", "CHALLENGE_007"}:
+            self._finish_error(
+                "Los seis selectores Smoke18 están bloqueados en la ruta C11-C Movie Maker. "
+                "Usa el descriptor TEST_ONLY de H4 Challenge Viewport a través de E1."
+            )
             return
         seed = self.jobs.pop(0)
         recipe.current_seed = seed

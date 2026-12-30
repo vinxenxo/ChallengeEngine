@@ -15,4 +15,6 @@
 | Approval invalidation and immutable history | PASS |
 | Approval stores video SHA-256 | PASS |
 | TestClient editorial API smoke | PASS |
+| Concurrent edits with stale version | PASS |
+| Concurrent approvals single-valid invariant | PASS |
 | Real social publishing | NOT RUN / unauthorized |

@@ -1,0 +1,41 @@
+{
+  "schema": "C11DE-E1-CHALLENGE-VIEWPORT-BINDING-V3",
+  "schema_version": "1.0",
+  "status": "TEMPLATE_ONLY_E1_MUST_BUILD_PER_REQUEST",
+  "binding_sha256": null,
+  "request_id": null,
+  "content_type": "challenges",
+  "selection": {
+    "field": "variant_id",
+    "value": "CHALLENGE_001"
+  },
+  "intent_sha256": null,
+  "intent_hash": null,
+  "capture_route": {
+    "route_id": "C11DE_CHALLENGE_VIEWPORT_FRAME_POST_DRAW_V3",
+    "manifest_schema": "C11DE-CHALLENGE-VIEWPORT-FRAME-CAPTURE-MANIFEST-V3",
+    "fps": 60,
+    "sampling": "ALL_NATIVE_FRAMES_NO_DOWNSAMPLE",
+    "movie_writer": false,
+    "audio_output": false
+  },
+  "lifecycle": {
+    "process_owner": "E1_SERVICE_ONLY",
+    "max_concurrent_godot_processes": 1,
+    "lock_scope": "OS_INTERPROCESS_EXCLUSIVE",
+    "gui_process_owner": false,
+    "cli_process_owner": false
+  },
+  "governance": {
+    "dispatch_authorized": false,
+    "runtime_authorized": false,
+    "media_created": false,
+    "movie_writer": false,
+    "audio_output": false,
+    "pcm_artifacts": false,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "mux": false,
+    "release_authority": "NONE"
+  }
+}
