@@ -1,4 +1,5 @@
 import json, tempfile, unittest
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from rrss_publisher.database import connect
 from rrss_publisher.editorial import create, edit, transition
@@ -16,3 +17,12 @@ class EditorialTests(unittest.TestCase):
         content=dict(self.content); content['privacy']='public'
         d=create(self.s,'asset','instagram',content)
         with self.assertRaises(ValueError): transition(self.s,d['id'],'approve')
+
+    def test_two_independent_edits_one_stale(self):
+        d=create(self.s,'asset','youtube',self.content)
+        def attempt(title):
+            value=dict(self.content); value['title']=title
+            try: edit(self.s,d['id'],value,expected_version=1); return 'ok'
+            except Exception as exc: return type(exc).__name__
+        with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(attempt,['A','B']))
+        self.assertEqual(results.count('ok'),1); self.assertEqual(results.count('StaleVersionError'),1)

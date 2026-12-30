@@ -52,11 +52,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.post("/api/v1/editorial/drafts")
     def create_draft(body: DraftRequest):
         try: return create(settings, body.asset_id, body.platform, body.content)
-        except (KeyError, ValueError, LookupError) as exc: raise HTTPException(422, detail=str(exc))
+        except NotFoundError as exc: raise HTTPException(404, detail=str(exc))
+        except EditorialValidationError as exc: raise HTTPException(422, detail=str(exc))
     @app.get("/api/v1/editorial/drafts/{draft_id}")
     def draft_detail(draft_id: str):
         try: return get(settings, draft_id)
-        except LookupError as exc: raise HTTPException(404, detail=str(exc))
+        except NotFoundError as exc: raise HTTPException(404, detail=str(exc))
     @app.patch("/api/v1/editorial/drafts/{draft_id}")
     def edit_draft(draft_id: str, body: EditRequest):
         try: return edit(settings, draft_id, body.content, expected_version=body.expected_version)
@@ -83,5 +84,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         if action not in {"submit", "approve", "reject", "cancel"}: raise HTTPException(404, detail="unknown editorial action")
         try: return transition(settings, draft_id, action)
         except LookupError as exc: raise HTTPException(404, detail=str(exc))
-        except ValueError as exc: raise HTTPException(409, detail=str(exc))
+        except (InvalidTransitionError, StaleVersionError) as exc: raise HTTPException(409, detail=str(exc))
+        except NotFoundError as exc: raise HTTPException(404, detail=str(exc))
+        except EditorialValidationError as exc: raise HTTPException(422, detail=str(exc))
     return app
