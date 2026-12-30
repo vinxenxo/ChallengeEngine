@@ -35,3 +35,16 @@ class EditorialTests(unittest.TestCase):
         with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(attempt,[1,2]))
         self.assertEqual(results.count('ok'),1); self.assertEqual(results.count('InvalidTransitionError'),1)
         conn=connect(self.s.database_path); self.assertEqual(conn.execute("SELECT COUNT(*) FROM editorial_approvals WHERE status='VALID'").fetchone()[0],1); self.assertEqual(conn.execute("SELECT state FROM editorial_drafts WHERE id=?",(d['id'],)).fetchone()[0],'APPROVED'); conn.close()
+
+    def test_edit_and_approval_race_is_consistent(self):
+        d=create(self.s,'asset','youtube',self.content); transition(self.s,d['id'],'submit')
+        def approve():
+            try: transition(self.s,d['id'],'approve'); return 'approved'
+            except Exception as exc: return type(exc).__name__
+        def edit_it():
+            changed=dict(self.content); changed['title']='raced'
+            try: edit(self.s,d['id'],changed,expected_version=1); return 'edited'
+            except Exception as exc: return type(exc).__name__
+        with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(lambda f:f(),[approve,edit_it]))
+        conn=connect(self.s.database_path); row=conn.execute("SELECT state,version,content_hash FROM editorial_drafts WHERE id=?",(d['id'],)).fetchone(); approvals=conn.execute("SELECT draft_version,content_hash,status FROM editorial_approvals").fetchall(); conn.close()
+        self.assertIn(row['state'], {'APPROVED','DRAFT'}); self.assertLessEqual(sum(a['status']=='VALID' for a in approvals),1)
