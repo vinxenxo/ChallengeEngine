@@ -1,0 +1,20 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-FAMILY-GATE-PLAN-V1",
+  "status": "APPROVED_POLICY_BASE_FAMILY_QUALIFICATION_PENDING",
+  "policy_revision": "V6",
+  "policy_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+  "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+  "matrix_v5_row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+  "family_gates": [
+    {"family":"challenge","order":1,"qualification":"STATIC_TEST_ONLY","status":"NEXT","must_verify":["R4.3 PREPARE_ONLY receipt and sidecar","56 source pins and protected pins","Challenge route/preparer contract","E1 sole process owner","no capture authority inferred","60-to-30 mapping remains NOT_ADOPTED"]},
+    {"family":"visual_loop","order":2,"qualification":"STATIC_TEST_ONLY","status":"INDEPENDENT_PENDING","blockers":["preparer/executor compatibility","colorimetry","full-sequence visual review"]},
+    {"family":"visual_drill","order":3,"qualification":"STATIC_TEST_ONLY","status":"INDEPENDENT_PENDING","blockers":["dedicated silent visual-only sink qualification","E4C A/V excluded","Media Foundation excluded"]}
+  ],
+  "architecture": {"factory":"single existing C11-C factory with additive D+E","process_owner":"E1 only","second_factory":false,"second_dispatcher":false,"native_cpp":false},
+  "execution_authorization": "SEPARATE_ONE_SHOT_APPROVAL_REQUIRED",
+  "runtime_allowed_by_this_plan": false,
+  "media_allowed_by_this_plan": false,
+  "g5": "NOT_AUTHORIZED",
+  "e6": "0/18",
+  "release_authority": "NONE"
+}

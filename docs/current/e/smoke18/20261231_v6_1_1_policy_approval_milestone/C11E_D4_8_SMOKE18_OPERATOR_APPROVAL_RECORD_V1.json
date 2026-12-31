@@ -1,0 +1,42 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-OPERATOR-APPROVAL-RECORD-V1",
+  "status": "APPROVED_POLICY_BASE_ONLY_QUALIFICATION_AND_EXECUTION_SEPARATE",
+  "approval_date": "2026-12-31",
+  "approved_policy_revision": "V6",
+  "approved_policy_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+  "approval_scope": {
+    "smoke18_policy_exception_base": true,
+    "independent_family_qualification": true,
+    "first_family": "challenge",
+    "factory_architecture": "EXISTING_C11_C_FACTORY_ADDITIVE_D_PLUS_E",
+    "sole_process_owner": "E1"
+  },
+  "not_approved_or_authorized": [
+    "TEST_ONLY qualification execution (requires its own explicit gate/approval)",
+    "Godot launch or scene execution",
+    "capture or rendering",
+    "FFmpeg or FFprobe",
+    "Media Foundation or any decoder launch",
+    "encoding or media writes",
+    "audio, PCM or mux",
+    "GUI/CLI dispatch",
+    "BatchId allocation",
+    "G5",
+    "E6 acceptance",
+    "release or production promotion"
+  ],
+  "challenge_prepare_only_evidence": {
+    "status": "PASS_E1_R43_CHALLENGE_BATCH_PREPARE_ONLY",
+    "receipt_sha256": "658382a8f54da0ae8f4ecf162d35e318f0edd412aec73a35f77ec2d0eb3f93ad",
+    "interpretation": "Preparation evidence only; not qualification PASS and not capture/execution authority."
+  },
+  "protected_pins": {
+    "d4_8_v2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "c11c_freeze_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "matrix_v5_row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9"
+  },
+  "release_authority": "NONE",
+  "g5": "NOT_AUTHORIZED",
+  "e6": "0/18"
+}
