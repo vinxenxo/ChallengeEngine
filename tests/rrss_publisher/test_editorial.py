@@ -2,7 +2,7 @@ import json, tempfile, unittest
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from rrss_publisher.database import connect
-from rrss_publisher.editorial import create, edit, transition
+from rrss_publisher.editorial import create, edit, transition, InvalidTransitionError
 from rrss_publisher.settings import Settings
 
 class EditorialTests(unittest.TestCase):
@@ -16,7 +16,7 @@ class EditorialTests(unittest.TestCase):
     def test_invalid_transition(self):
         content=dict(self.content); content['privacy']='public'
         d=create(self.s,'asset','instagram',content)
-        with self.assertRaises(ValueError): transition(self.s,d['id'],'approve')
+        with self.assertRaises(InvalidTransitionError): transition(self.s,d['id'],'approve')
 
     def test_invalid_nested_editorial_types(self):
         bad=dict(self.content); bad['language']=3
@@ -54,3 +54,20 @@ class EditorialTests(unittest.TestCase):
         with ThreadPoolExecutor(max_workers=2) as pool: results=list(pool.map(lambda f:f(),[approve,edit_it]))
         conn=connect(self.s.database_path); row=conn.execute("SELECT state,version,content_hash FROM editorial_drafts WHERE id=?",(d['id'],)).fetchone(); approvals=conn.execute("SELECT draft_version,content_hash,status FROM editorial_approvals").fetchall(); conn.close()
         self.assertIn(row['state'], {'APPROVED','DRAFT'}); self.assertLessEqual(sum(a['status']=='VALID' for a in approvals),1)
+
+    def test_transition_matrix(self):
+        # Matrix follows the implemented state machine; edit is the only
+        # operation that creates a new revision and is valid from any state.
+        expected = {'DRAFT': {'submit':'PENDING_REVIEW','edit':'DRAFT','approve':None,'reject':None,'cancel':'CANCELLED'}, 'PENDING_REVIEW': {'approve':'APPROVED','reject':'REJECTED','cancel':'CANCELLED','edit':'DRAFT','submit':None}, 'APPROVED': {'submit':None,'approve':None,'reject':None,'cancel':None,'edit':'DRAFT'}, 'REJECTED': {'submit':None,'approve':None,'reject':None,'cancel':'CANCELLED','edit':'DRAFT'}, 'CANCELLED': {'submit':None,'approve':None,'reject':None,'cancel':None,'edit':'DRAFT'}}
+        for state, actions in expected.items():
+            for action, target in actions.items():
+                d=create(self.s,'asset','youtube',self.content); conn=connect(self.s.database_path); conn.execute("UPDATE editorial_drafts SET state=? WHERE id=?",(state,d['id'])); conn.close()
+                if action == 'edit':
+                    result=edit(self.s,d['id'],{**self.content,'title':'matrix'},expected_version=1); self.assertEqual(result['state'],target)
+                else:
+                    try: result=transition(self.s,d['id'],action)
+                    except InvalidTransitionError:
+                        self.assertIsNone(target)
+                        cleanup=connect(self.s.database_path); cleanup.execute("DELETE FROM editorial_audit WHERE draft_id=?",(d['id'],)); cleanup.execute("DELETE FROM editorial_drafts WHERE id=?",(d['id'],)); cleanup.close(); continue
+                    self.assertEqual(result['state'],target)
+                cleanup=connect(self.s.database_path); cleanup.execute("DELETE FROM editorial_approvals WHERE draft_id=?",(d['id'],)); cleanup.execute("DELETE FROM editorial_audit WHERE draft_id=?",(d['id'],)); cleanup.execute("DELETE FROM editorial_drafts WHERE id=?",(d['id'],)); cleanup.close()
