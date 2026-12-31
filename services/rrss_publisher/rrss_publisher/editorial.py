@@ -19,7 +19,7 @@ def validate_content(platform, content):
     required = {"language", "title", "description", "hashtags", "privacy"}
     if set(content) - required or not required <= set(content): raise EditorialValidationError("invalid editorial fields")
     if not isinstance(content["title"], str) or not 1 <= len(content["title"]) <= (100 if platform == "youtube" else 2200): raise EditorialValidationError("title length invalid")
-    if not isinstance(content["description"], str) or not isinstance(content["hashtags"], list) or not isinstance(content["privacy"], str): raise EditorialValidationError("invalid editorial types")
+    if not isinstance(content["language"], str) or not isinstance(content["description"], str) or not isinstance(content["hashtags"], list) or not all(isinstance(h, str) and h.startswith("#") and len(h) > 1 for h in content["hashtags"]) or not isinstance(content["privacy"], str): raise EditorialValidationError("invalid editorial types")
     if platform == "tiktok_manual" and content["privacy"] not in {"private", "public"}: raise EditorialValidationError("invalid privacy")
     report=VALIDATORS[platform](content)
     if not report.valid: raise EditorialValidationError("platform validation: " + ",".join(report.blocking))

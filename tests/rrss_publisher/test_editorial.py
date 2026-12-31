@@ -18,6 +18,12 @@ class EditorialTests(unittest.TestCase):
         d=create(self.s,'asset','instagram',content)
         with self.assertRaises(ValueError): transition(self.s,d['id'],'approve')
 
+    def test_invalid_nested_editorial_types(self):
+        bad=dict(self.content); bad['language']=3
+        with self.assertRaisesRegex(ValueError,'types'): create(self.s,'asset','youtube',bad)
+        bad=dict(self.content); bad['hashtags']=['broken']
+        with self.assertRaisesRegex(ValueError,'types'): create(self.s,'asset','youtube',bad)
+
     def test_two_independent_edits_one_stale(self):
         d=create(self.s,'asset','youtube',self.content)
         def attempt(title):

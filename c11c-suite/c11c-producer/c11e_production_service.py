@@ -1513,12 +1513,12 @@ def validate_c11e_production_intent(
 # H4 Challenge Viewport V4: one E1-owned, R4.3-reuse batch path. Historical
 # intents are admitted only through the exact H1 R4.3 receipt verifier below.
 # pinned helper below is an internal implementation detail, never a GUI/CLI owner.
-CHALLENGE_VIEWPORT_PROCESS_OWNER_REL = "tools/c11d/e6/c11de_challenge_viewport_e1_process_owner_v2.py"
-CHALLENGE_VIEWPORT_PROCESS_OWNER_SHA256 = "0ce8b8e1c685037d251f3b019bd166df7b793288f0776b0dfba792c37a37eb8a"
+CHALLENGE_VIEWPORT_PROCESS_OWNER_REL = "tools/c11d/e6/c11de_challenge_viewport_e1_process_owner_v3.py"
+CHALLENGE_VIEWPORT_PROCESS_OWNER_SHA256 = "465755290f1e42c21d696b4d05f3b300a3879c4a2851dce33b9866d3be9d6903"
 R43_MATERIALIZER_REL = "tools/c11d/e6/c11de_challenge_viewport_r43_materializer_v1.py"
 R43_MATERIALIZER_SHA256 = "565fa832e0ff873d79297a54f7a735c2e529267104c9f2198ee200cce0513fe8"
-CACHE_REDIRECT_REL = "tools/c11d/e6/c11de_godot_project_cache_redirect_v2.py"
-CACHE_REDIRECT_SHA256 = "b114a2e8aac55e8a4fc2275ddb0f214884415947124076dc92420f0b2b049923"
+CACHE_REDIRECT_REL = "tools/c11d/e6/c11de_godot_project_cache_redirect_v3.py"
+CACHE_REDIRECT_SHA256 = "f73a16dc4de3d6c7491b309aa6656255ce1d51573fb1251e863ce5eafb8a6d71"
 
 
 def _load_challenge_viewport_process_owner(root: Path):
@@ -1534,7 +1534,7 @@ def _load_challenge_viewport_process_owner(root: Path):
     actual = _sha256_bytes(resolved.read_bytes())
     if actual != CHALLENGE_VIEWPORT_PROCESS_OWNER_SHA256:
         raise C11EProductionServiceError(f"E1 Challenge Viewport process-owner SHA-256 mismatch: {actual}")
-    name = "c11de_challenge_viewport_e1_process_owner_v2_pinned"
+    name = "c11de_challenge_viewport_e1_process_owner_v3_pinned"
     module = sys.modules.get(name)
     if module is not None:
         return module
@@ -1851,7 +1851,7 @@ def prepare_challenge_viewport_batch_from_r43(
     """Materialize one six-selector PREPARE_ONLY batch from the accepted R4.3 evidence."""
     root = _root(project_root)
     materializer = _load_pinned_viewport_module(root, R43_MATERIALIZER_REL, R43_MATERIALIZER_SHA256, "c11de_challenge_viewport_r43_materializer_v1_pinned")
-    cache_module = _load_pinned_viewport_module(root, CACHE_REDIRECT_REL, CACHE_REDIRECT_SHA256, "c11de_godot_project_cache_redirect_v2_pinned")
+    cache_module = _load_pinned_viewport_module(root, CACHE_REDIRECT_REL, CACHE_REDIRECT_SHA256, "c11de_godot_project_cache_redirect_v3_pinned")
     process_owner = _load_challenge_viewport_process_owner(root)
     source_set = materializer.verify_r43_source_set(root)
     godot_path = Path(godot_executable_path)

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-EXPECTED_E1_SERVICE_SHA256 = "e155ede53ada04b32c1030b9490b1880cfd91f678e25962ed87b13f03f6f6dbb"
+EXPECTED_E1_SERVICE_SHA256 = "8e9671170a715708b1b539fed9870cfba13799609c2ec06bb7cff642fb0c97ad"
 E4C_AV_EXECUTION_AUTHORIZED = False
 
 

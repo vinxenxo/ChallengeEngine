@@ -18,5 +18,6 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(self.client.post(f"/api/v1/editorial/drafts/{draft['id']}/approve").status_code,409)
         self.assertEqual(self.client.patch(f"/api/v1/editorial/drafts/{draft['id']}",json={'content':body['content']}).status_code,422)
         self.assertEqual(self.client.get(f"/api/v1/editorial/drafts/{draft['id']}/history").status_code,200)
+        history=self.client.get(f"/api/v1/editorial/drafts/{draft['id']}/history").json(); self.assertEqual(history['audit'][0]['action'],'CREATED'); self.assertEqual(history['audit'][0]['actor'],'operator')
         self.assertEqual(self.client.get('/api/v1/editorial/drafts?limit=0').status_code,422)
         self.assertEqual(self.client.get('/api/v1/editorial/drafts?limit=101').status_code,422)
