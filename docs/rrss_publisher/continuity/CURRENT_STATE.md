@@ -7,3 +7,5 @@ No social credentials, network publishing or OAuth are configured. The editorial
 M4 editorial draft/review/approval flow is implemented locally. Approval is bound to the exact content hash and editing increments the version and returns the draft to DRAFT. Publication remains disabled.
 
 M4 final validation slice now stores the approved asset SHA-256, preserves invalidated approval history, uses strict Pydantic draft input models, and has TestClient coverage for health/assets/draft validation.
+
+M5 first hardening slice: simulation completion is distinct from external success; jobs receive unique lease tokens and job completion plus attempt recording is transactional. Publication remains disabled.

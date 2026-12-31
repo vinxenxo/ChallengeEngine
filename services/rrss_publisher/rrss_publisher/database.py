@@ -39,6 +39,9 @@ CREATE TABLE distribution_intents (intent_id TEXT PRIMARY KEY, asset_id TEXT NOT
 CREATE TABLE distribution_jobs (job_id TEXT PRIMARY KEY, intent_id TEXT NOT NULL UNIQUE REFERENCES distribution_intents(intent_id), state TEXT NOT NULL, available_at TEXT NOT NULL, lease_owner TEXT, lease_until TEXT, attempts INTEGER NOT NULL DEFAULT 0, last_error TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL);
 CREATE TABLE distribution_attempts (id INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL, attempt_no INTEGER NOT NULL, outcome TEXT NOT NULL, provider_id TEXT, detail_json TEXT NOT NULL, created_at TEXT NOT NULL);
 """),
+    (7, """
+ALTER TABLE distribution_jobs ADD COLUMN lease_token TEXT;
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:

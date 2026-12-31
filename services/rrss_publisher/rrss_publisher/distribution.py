@@ -31,6 +31,8 @@ def work_once(settings, worker_id='sim-worker'):
     try:
         conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT * FROM distribution_jobs WHERE state='QUEUED' AND available_at<=? ORDER BY available_at LIMIT 1",(stamp(),)).fetchone()
         if not row: conn.execute("COMMIT"); return None
-        until=(datetime.now(UTC)+timedelta(minutes=5)).isoformat(); conn.execute("UPDATE distribution_jobs SET state='RUNNING',lease_owner=?,lease_until=?,attempts=attempts+1,updated_at=? WHERE job_id=?",(worker_id,until,stamp(),row['job_id'])); conn.execute("COMMIT")
-        now=stamp(); conn.execute("UPDATE distribution_jobs SET state='SUCCEEDED',updated_at=? WHERE job_id=?",(now,row['job_id'])); conn.execute("INSERT INTO distribution_attempts(job_id,attempt_no,outcome,provider_id,detail_json,created_at) VALUES(?,?,?,?,?,?)",(row['job_id'],row['attempts']+1,'SIMULATED_DISABLED',None,'{"publication_enabled":false}',now)); return 'SIMULATED_DISABLED'
+        token=str(uuid4()); until=(datetime.now(UTC)+timedelta(minutes=5)).isoformat(); conn.execute("UPDATE distribution_jobs SET state='RUNNING',lease_owner=?,lease_token=?,lease_until=?,attempts=attempts+1,updated_at=? WHERE job_id=?",(worker_id,token,until,stamp(),row['job_id'])); conn.execute("COMMIT")
+        now=stamp(); conn.execute("BEGIN IMMEDIATE"); current=conn.execute("SELECT * FROM distribution_jobs WHERE job_id=? AND state='RUNNING' AND lease_owner=? AND lease_token=?",(row['job_id'],worker_id,token)).fetchone()
+        if not current: conn.execute("ROLLBACK"); return 'LEASE_REJECTED'
+        conn.execute("UPDATE distribution_jobs SET state='SIMULATION_COMPLETED',updated_at=? WHERE job_id=? AND state='RUNNING' AND lease_token=?",(now,row['job_id'],token)); conn.execute("INSERT INTO distribution_attempts(job_id,attempt_no,outcome,provider_id,detail_json,created_at) VALUES(?,?,?,?,?,?)",(row['job_id'],row['attempts']+1,'SIMULATION_COMPLETED',None,'{"publication_enabled":false}',now)); conn.execute("COMMIT"); return 'SIMULATION_COMPLETED'
     finally: conn.close()
