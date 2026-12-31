@@ -42,6 +42,10 @@ CREATE TABLE distribution_attempts (id INTEGER PRIMARY KEY AUTOINCREMENT, job_id
     (7, """
 ALTER TABLE distribution_jobs ADD COLUMN lease_token TEXT;
 """),
+    (8, """
+CREATE UNIQUE INDEX IF NOT EXISTS ux_distribution_jobs_lease_token ON distribution_jobs(lease_token) WHERE lease_token IS NOT NULL;
+CREATE UNIQUE INDEX IF NOT EXISTS ux_distribution_attempts_job_attempt ON distribution_attempts(job_id, attempt_no);
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:
