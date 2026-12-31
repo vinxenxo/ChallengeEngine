@@ -1,0 +1,36 @@
+from __future__ import annotations
+import json
+from datetime import UTC, datetime, timedelta
+from hashlib import sha256
+from uuid import uuid4
+from .database import connect
+
+def stamp(): return datetime.now(UTC).isoformat()
+def canonical(value): return json.dumps(value, sort_keys=True, separators=(",", ":"))
+def intent(settings, draft_id):
+    conn=connect(settings.database_path)
+    try:
+        row=conn.execute("SELECT d.*,a.sha256 FROM editorial_drafts d JOIN assets a ON a.asset_id=d.asset_id AND a.revision=d.asset_revision WHERE d.id=?",(draft_id,)).fetchone()
+        if not row: raise LookupError("draft not found")
+        approval=conn.execute("SELECT id,video_sha256,status FROM editorial_approvals WHERE draft_id=? AND draft_version=? AND status='VALID' ORDER BY created_at DESC LIMIT 1",(draft_id,row['version'])).fetchone()
+        if row['state']!='APPROVED' or not approval or approval['video_sha256'] != row['sha256']: raise ValueError("draft has no matching valid approval")
+        content=json.loads(row['content_json']); data={'asset_id':row['asset_id'],'asset_revision':row['asset_revision'],'video_sha256':row['sha256'],'draft_id':draft_id,'draft_version':row['version'],'editorial_content_hash':row['content_hash'],'platform':row['platform'],'privacy':content['privacy'],'approval_id':approval['id'],'approval_status':approval['status'],'scheduled_at':None,'schema_version':'1.0','policy_version':'local-v1'}; digest=sha256(canonical(data).encode()).hexdigest(); data['intent_hash']=digest; body=canonical(data); existing=conn.execute("SELECT intent_id FROM distribution_intents WHERE intent_hash=?",(digest,)).fetchone()
+        if existing: return dict(conn.execute("SELECT * FROM distribution_intents WHERE intent_id=?",(existing[0],)).fetchone())
+        iid=str(uuid4()); conn.execute("BEGIN IMMEDIATE"); conn.execute("INSERT INTO distribution_intents VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",(iid,data['asset_id'],data['asset_revision'],data['video_sha256'],data['draft_id'],data['draft_version'],data['editorial_content_hash'],data['platform'],data['privacy'],data['approval_id'],data['approval_status'],None,data['schema_version'],data['policy_version'],body,digest,stamp())); conn.execute("COMMIT"); data['intent_id']=iid; return data
+    finally: conn.close()
+def enqueue(settings, intent_id):
+    conn=connect(settings.database_path)
+    try:
+        if not conn.execute("SELECT 1 FROM distribution_intents WHERE intent_id=?",(intent_id,)).fetchone(): raise LookupError("intent not found")
+        existing=conn.execute("SELECT job_id FROM distribution_jobs WHERE intent_id=?",(intent_id,)).fetchone()
+        if existing: return existing[0]
+        jid=str(uuid4()); now=stamp(); conn.execute("INSERT INTO distribution_jobs(job_id,intent_id,state,available_at,created_at,updated_at) VALUES(?,?,?,?,?,?)",(jid,intent_id,'QUEUED',now,now,now)); return jid
+    finally: conn.close()
+def work_once(settings, worker_id='sim-worker'):
+    conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT * FROM distribution_jobs WHERE state='QUEUED' AND available_at<=? ORDER BY available_at LIMIT 1",(stamp(),)).fetchone()
+        if not row: conn.execute("COMMIT"); return None
+        until=(datetime.now(UTC)+timedelta(minutes=5)).isoformat(); conn.execute("UPDATE distribution_jobs SET state='RUNNING',lease_owner=?,lease_until=?,attempts=attempts+1,updated_at=? WHERE job_id=?",(worker_id,until,stamp(),row['job_id'])); conn.execute("COMMIT")
+        now=stamp(); conn.execute("UPDATE distribution_jobs SET state='SUCCEEDED',updated_at=? WHERE job_id=?",(now,row['job_id'])); conn.execute("INSERT INTO distribution_attempts(job_id,attempt_no,outcome,provider_id,detail_json,created_at) VALUES(?,?,?,?,?,?)",(row['job_id'],row['attempts']+1,'SIMULATED_DISABLED',None,'{"publication_enabled":false}',now)); return 'SIMULATED_DISABLED'
+    finally: conn.close()

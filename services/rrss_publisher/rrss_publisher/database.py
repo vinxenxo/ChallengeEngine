@@ -34,6 +34,11 @@ ALTER TABLE editorial_approvals ADD COLUMN invalidation_reason TEXT;
     (5, """
 ALTER TABLE editorial_approvals ADD COLUMN video_sha256 TEXT NOT NULL DEFAULT '';
 """),
+    (6, """
+CREATE TABLE distribution_intents (intent_id TEXT PRIMARY KEY, asset_id TEXT NOT NULL, asset_revision INTEGER NOT NULL, video_sha256 TEXT NOT NULL, draft_id TEXT NOT NULL, draft_version INTEGER NOT NULL, editorial_content_hash TEXT NOT NULL, platform TEXT NOT NULL, privacy TEXT NOT NULL, approval_id TEXT NOT NULL, approval_status TEXT NOT NULL, scheduled_at TEXT, schema_version TEXT NOT NULL, policy_version TEXT NOT NULL, canonical_json TEXT NOT NULL, intent_hash TEXT NOT NULL UNIQUE, created_at TEXT NOT NULL);
+CREATE TABLE distribution_jobs (job_id TEXT PRIMARY KEY, intent_id TEXT NOT NULL UNIQUE REFERENCES distribution_intents(intent_id), state TEXT NOT NULL, available_at TEXT NOT NULL, lease_owner TEXT, lease_until TEXT, attempts INTEGER NOT NULL DEFAULT 0, last_error TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL);
+CREATE TABLE distribution_attempts (id INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL, attempt_no INTEGER NOT NULL, outcome TEXT NOT NULL, provider_id TEXT, detail_json TEXT NOT NULL, created_at TEXT NOT NULL);
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:
