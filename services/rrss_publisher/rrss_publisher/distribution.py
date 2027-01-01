@@ -58,3 +58,13 @@ def reclaim_expired(settings, worker_id='recovery', now=None):
             conn.execute("UPDATE distribution_jobs SET state='QUEUED',lease_owner=NULL,lease_token=NULL,lease_until=NULL,available_at=?,updated_at=? WHERE job_id=? AND state='RUNNING'",(now,now,row['job_id'])); recovered.append(row['job_id'])
         conn.execute("COMMIT"); return recovered
     finally: conn.close()
+
+def finalize_simulation(settings, job_id, worker_id, token, now=None):
+    now=now or stamp(); conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT * FROM distribution_jobs WHERE job_id=? AND state='RUNNING' AND lease_owner=? AND lease_token=? AND lease_until>?",(job_id,worker_id,token,now)).fetchone()
+        if not row: conn.execute("ROLLBACK"); return False
+        changed=conn.execute("UPDATE distribution_jobs SET state='SIMULATION_COMPLETED',updated_at=? WHERE job_id=? AND state='RUNNING' AND lease_owner=? AND lease_token=?",(now,job_id,worker_id,token)).rowcount
+        if changed != 1: conn.execute("ROLLBACK"); return False
+        conn.execute("UPDATE distribution_attempts SET outcome='SIMULATION_COMPLETED',detail_json=?,finished_at=? WHERE job_id=? AND attempt_no=? AND outcome='STARTED'",('{"publication_enabled":false}',now,job_id,row['attempts'])); conn.execute("COMMIT"); return True
+    finally: conn.close()
