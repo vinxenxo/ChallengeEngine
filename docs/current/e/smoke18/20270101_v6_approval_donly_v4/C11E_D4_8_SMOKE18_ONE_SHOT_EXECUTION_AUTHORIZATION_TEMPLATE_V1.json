@@ -1,0 +1,61 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-ONE-SHOT-EXECUTION-AUTHORIZATION-TEMPLATE-V1",
+  "status": "TEMPLATE_ONLY_NOT_AN_AUTHORIZATION",
+  "policy_v6_sha256": null,
+  "qualification_receipt_sha256": null,
+  "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+  "matrix_v5_row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+  "fresh_one_shot_run_id": null,
+  "expires_at": null,
+  "operator_approval": null,
+  "process_owner": "E1_ONLY",
+  "families": {
+    "challenge": {
+      "included": false,
+      "executable_path": null,
+      "executable_sha256": null,
+      "process_count": null,
+      "argv_allowlist": [],
+      "input_allowlist": [],
+      "output_allowlist": []
+    },
+    "visual_loop": {
+      "included": false,
+      "executable_path": null,
+      "executable_sha256": null,
+      "process_count": null,
+      "argv_allowlist": [],
+      "input_allowlist": [],
+      "output_allowlist": []
+    },
+    "visual_drill": {
+      "included": false,
+      "executable_path": null,
+      "executable_sha256": null,
+      "process_count": null,
+      "argv_allowlist": [],
+      "input_allowlist": [],
+      "output_allowlist": []
+    }
+  },
+  "execution_controls": {
+    "concurrency": 1,
+    "stop_first_failure": true,
+    "same_run_retry": false,
+    "preserve_partial_outputs_and_logs": true,
+    "timeout_seconds": null
+  },
+  "side_effect_allowlist": [],
+  "side_effect_denylist": [
+    "unlisted process",
+    "unlisted output",
+    "project source mutation",
+    "audio/PCM",
+    "mux",
+    "dispatch",
+    "BatchId",
+    "release",
+    "production promotion"
+  ],
+  "authorization_state": "NOT_ISSUED_NOT_AUTHORIZED"
+}

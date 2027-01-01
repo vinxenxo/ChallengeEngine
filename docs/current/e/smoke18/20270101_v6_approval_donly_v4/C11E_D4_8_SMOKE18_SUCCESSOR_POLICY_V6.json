@@ -1,0 +1,206 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-SUCCESSOR-POLICY-V6",
+  "revision": "V6",
+  "status": "DRAFT_FOR_OPERATOR_REVIEW_NOT_APPROVED_NOT_EXECUTION_AUTHORIZED",
+  "created_date": "2026-12-31",
+  "supersedes_draft": "C11E_D4_8_SMOKE18_VISUAL_SUCCESSOR_POLICY_DRAFT_V5_20261210.md",
+  "governing_original": {
+    "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+    "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "immutability": "MUST_REMAIN_BYTE_IDENTICAL"
+  },
+  "protected_baseline": {
+    "c11c_freeze_manifest_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "matrix_v5_row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9"
+  },
+  "scope": {
+    "program": "Smoke18",
+    "top_level_rows": 18,
+    "family_rows": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "challenge_nested_variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ],
+    "purpose": "TEST_ONLY",
+    "visual_gate": "G4_VISUAL_ONLY",
+    "excluded": [
+      "Matrix99",
+      "other matrices",
+      "production",
+      "release",
+      "global D9.11 policy amendment",
+      "G5"
+    ]
+  },
+  "authority_separation": {
+    "smoke18_policy_exception": {
+      "meaning": "A narrowly scoped proposed exception to the V2 Smoke18 prohibition, limited to the exact Matrix V5 identity and 18-row family scope.",
+      "does_not_authorize": [
+        "qualification execution",
+        "capture",
+        "rendering",
+        "encoding",
+        "media writes",
+        "audio",
+        "mux",
+        "dispatch",
+        "BatchId",
+        "release"
+      ],
+      "requires": "explicit operator approval of this exact V6 policy hash"
+    },
+    "test_only_qualification": {
+      "meaning": "A separate static qualification gate for source pins, schemas, AST, contracts, dependency graph, process ownership declarations, and negative governance assertions.",
+      "permitted": [
+        "read-only file/hash verification",
+        "JSON/schema validation",
+        "Python AST/compile without project imports or execution",
+        "PowerShell 5.1 AST parsing without invoking runners",
+        "static source/call-graph inspection",
+        "receipt and sidecar integrity verification",
+        "synthetic in-memory tests only where separately enumerated and proven not to invoke external processes or write media"
+      ],
+      "prohibited": [
+        "Godot launch or scene execution",
+        "FFmpeg or FFprobe launch",
+        "Media Foundation or any other media decoder launch",
+        "QImage pixel materialization beyond an explicitly qualified in-memory synthetic test",
+        "capture, rendering, encoding, mux, audio/PCM, media file creation",
+        "GUI/CLI dispatch or E1 runtime invocation",
+        "project writes, BatchId allocation, retries, release or production promotion"
+      ],
+      "required_result": "PASS_TEST_ONLY_STATIC_QUALIFICATION",
+      "does_not_authorize": [
+        "any media/runtime execution",
+        "one-shot capture",
+        "D9 materialization",
+        "G5",
+        "E6 acceptance"
+      ]
+    },
+    "execution_authorization": {
+      "meaning": "A third, independent, exact-hash, one-shot operator authorization issued only after policy approval and qualification PASS.",
+      "must_bind": [
+        "approved V6 policy SHA-256",
+        "qualification receipt SHA-256 and sidecar",
+        "exact Matrix V5 SHA-256 and row-root identity",
+        "source/tool executable paths, versions and SHA-256",
+        "per-family invocation counts and exact argument vectors",
+        "input/output path allowlists and expected output cardinalities",
+        "process owner, concurrency, timeout, stop-first-failure and no-retry semantics",
+        "allowed and forbidden side effects",
+        "fresh one-shot run identifier and expiry/consumption rules"
+      ],
+      "current_state": "NOT_ISSUED_NOT_AUTHORIZED",
+      "cannot_be_inferred_from": [
+        "policy approval",
+        "TEST_ONLY qualification PASS",
+        "Challenge R4.3 PREPARE_ONLY PASS",
+        "prior receipts",
+        "general continuation request"
+      ]
+    }
+  },
+  "architecture": {
+    "factory": "single existing C11-C factory extended additively by D+E",
+    "process_lifecycle_owner": "existing E1 service only",
+    "family_adapters": "distinct Challenge, Loop and Drill adapters; no family erasure",
+    "prohibited_architecture": [
+      "second factory or producer",
+      "parallel renderer or dispatcher",
+      "second process/lifecycle owner",
+      "C++",
+      "GDExtension",
+      "MSVC/SCons/godot-cpp native build",
+      "Godot MovieWriter native extension",
+      "Media Foundation Source Reader",
+      "Qt Multimedia decoder",
+      "standalone D+E producer"
+    ],
+    "challenge": "R4.3 PREPARE_ONLY receipt is preparation evidence only; it is not capture authority. Existing C launcher and family path must be bound through E1 after separate route qualification.",
+    "loop": "QImage full-sequence visual composition from canonical LSEQ source_frames; no legacy MP4/composited_frames fallback. Resolve prep/executor version compatibility, colorimetry and full-sequence visual review before any execution proposal.",
+    "drill": "Use existing video-only source provenance and QImage visual composition consumer; define a dedicated silent visual sink through the existing C+D+E/E1 ownership boundary. Never call E4C A/V execution engine. No Media Foundation.",
+    "audio": "Outside V6 TEST_ONLY scope. Existing family music sources remain preserved for later separately governed G5; no new Loop/Drill WAV generation."
+  },
+  "family_contracts": {
+    "challenge": {
+      "rows": 6,
+      "nested_variants_per_row": 3,
+      "source_frames": 3600,
+      "source_fps": 60,
+      "delivery_mapping_60_to_30": "NOT_ADOPTED",
+      "capture_processes": 0,
+      "capture_authorized": false,
+      "latest_prepare_evidence": {
+        "status": "PASS_E1_R43_CHALLENGE_BATCH_PREPARE_ONLY",
+        "receipt_sha256": "658382a8f54da0ae8f4ecf162d35e318f0edd412aec73a35f77ec2d0eb3f93ad",
+        "meaning": "6/6 selectors and 72/72 payloads prepared; no runtime or media authorization"
+      }
+    },
+    "visual_loop": {
+      "rows": 6,
+      "source_frames": 3990,
+      "duration_seconds": 133,
+      "canvas": [
+        720,
+        1280
+      ],
+      "native_viewport": {
+        "x": 108,
+        "y": 192,
+        "width": 504,
+        "height": 896
+      },
+      "resampler": "QImage_SmoothTransformation",
+      "canonical_source": "LSEQ_DIRECT_CAPTURE/source_frames",
+      "colorimetry": "UNRESOLVED_BLOCKING",
+      "full_sequence_visual_review": "PENDING_BLOCKING",
+      "prep_executor_compatibility": "UNRESOLVED_BLOCKING"
+    },
+    "visual_drill": {
+      "rows": 6,
+      "source_frames": 4380,
+      "composition": "QImage in-memory visual composition/readback",
+      "writer": "dedicated silent visual-only sink; implementation and qualification pending",
+      "e4c_av_execution_engine": "FORBIDDEN_FOR_D9_VISUAL_ONLY",
+      "media_foundation": "FORBIDDEN"
+    }
+  },
+  "qualification_exit_criteria": [
+    "verify protected C11-C and D4.8 V2 hashes without modifying either file",
+    "verify exact Matrix V5 file and row-root identities from active checkout",
+    "verify V6 JSON and Markdown cross-reference consistency",
+    "verify all source pins and evidence receipts required by the qualification inventory",
+    "statically prove E1 is the only lifecycle/process owner and no second factory/dispatcher exists",
+    "statically prove no Media Foundation, Qt Multimedia decoder, C++, GDExtension, MovieWriter or native build dependency",
+    "Challenge: verify R4.3 preparation receipt and explicitly classify it PREPARE_ONLY",
+    "Loop: resolve V1.7/V1.8 preparation-executor compatibility, colorimetry and full-sequence review evidence",
+    "Drill: prove visual-only consumer and sink contract excludes E4C A/V engine, audio, PCM and mux",
+    "verify no execution, media, project-write, dispatch, BatchId or release side effects in the qualification runner",
+    "emit a read-only qualification receipt with source pins, tests, logs and explicit zero-runtime counts"
+  ],
+  "hard_stop_conditions": [
+    "any protected pin mismatch",
+    "Matrix V5 identity or row-root mismatch",
+    "any missing or stale required evidence",
+    "any unresolved Loop colorimetry or prep/executor compatibility",
+    "any attempt to use Media Foundation or E4C A/V execution for Drill visual-only work",
+    "any second process owner, dispatcher, factory, native extension or C++ requirement",
+    "any project write, external process launch, media creation, audio/PCM/mux or unauthorized output",
+    "any ambiguity between qualification PASS and execution authorization"
+  ],
+  "current_governance": {
+    "policy_approved": false,
+    "test_only_qualified": false,
+    "execution_authorized": false,
+    "g5": "NOT_AUTHORIZED",
+    "e6_accepted": "0/18",
+    "release_authority": "NONE"
+  }
+}

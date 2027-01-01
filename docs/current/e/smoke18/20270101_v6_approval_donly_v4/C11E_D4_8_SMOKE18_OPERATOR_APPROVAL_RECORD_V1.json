@@ -1,0 +1,82 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-OPERATOR-POLICY-APPROVAL-RECORD-V1",
+  "record_version": 1,
+  "status": "APPROVED_POLICY_BASE_ONLY",
+  "approval_event_id": "SMOKE18-V6-GATE-A-20270101",
+  "approval_date_local": "2027-01-01",
+  "approval_time_local": null,
+  "approval_provenance": "EXPLICIT_OPERATOR_APPROVAL_IN_CONVERSATION",
+  "operator_statement": "aprobado, continua por favor no pierdas el foco vamos a cerrar smoke18 como sea",
+  "approved_artifact": {
+    "review_package_filename": "C11E_D4_8_SMOKE18_SUCCESSOR_V6_REVIEW_ONLY(1).zip",
+    "review_package_sha256": "3407211ffcc6eaa1515e9f9850279cd97f21df48f8cb34d50ba1074a0ca70928",
+    "policy_filename": "C11E_D4_8_SMOKE18_SUCCESSOR_POLICY_V6.json",
+    "policy_project_path": "docs/current/e/smoke18/20270101_v6_approval_donly_v4/C11E_D4_8_SMOKE18_SUCCESSOR_POLICY_V6.json",
+    "policy_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+    "policy_revision": "V6"
+  },
+  "approval_scope": {
+    "gate": "GATE_A_SMOKE18_POLICY_EXCEPTION_BASE",
+    "scope": "POLICY_BASE_ONLY_QUALIFICATION_AND_EXECUTION_SEPARATE",
+    "program": "Smoke18",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "matrix_v5_row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "top_level_rows": 18,
+    "family_rows": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "challenge_nested_variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ],
+    "purpose": "TEST_ONLY",
+    "visual_gate": "G4_VISUAL_ONLY"
+  },
+  "governing_immutable_policy": {
+    "path": "definitions/c11d/production/C11E_D4_8_R1V_QUALIFICATION_ONLY_POLICY_V2.json",
+    "sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+    "immutability": "MUST_REMAIN_BYTE_IDENTICAL"
+  },
+  "architecture_accepted": {
+    "factory": "SINGLE_EXISTING_C11C_FACTORY_ADDITIVE_D_PLUS_E",
+    "process_lifecycle_owner": "EXISTING_E1_SERVICE_ONLY",
+    "family_adapters": [
+      "CHALLENGE",
+      "VISUAL_LOOP",
+      "VISUAL_DRILL"
+    ],
+    "parallel_factory_or_dispatcher": false,
+    "native_cpp_or_gdextension": false,
+    "media_foundation": false,
+    "qt_multimedia_decoder": false
+  },
+  "does_not_authorize": [
+    "TEST_ONLY qualification execution",
+    "Godot runtime",
+    "capture",
+    "rendering",
+    "encoding",
+    "media writes",
+    "QImage pixel materialization",
+    "audio",
+    "PCM",
+    "mux",
+    "dispatch",
+    "BatchId",
+    "G5",
+    "E6 acceptance",
+    "release",
+    "production promotion"
+  ],
+  "independent_gates": {
+    "gate_b_test_only_static_qualification": "SEPARATE_NOT_YET_PASSED",
+    "gate_c_one_shot_execution_authorization": "NOT_ISSUED_NOT_AUTHORIZED",
+    "g5": "NOT_AUTHORIZED",
+    "e6_acceptance": "0/18",
+    "release_authority": "NONE"
+  },
+  "record_sha256": "2ed7647987a53e789e85f888cda03761dd023f9c63d4460acaf413093ce417db"
+}

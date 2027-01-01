@@ -1,0 +1,63 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-TEST-ONLY-QUALIFICATION-CONTRACT-V1",
+  "status": "DRAFT_CONTRACT_NOT_AUTHORIZED",
+  "policy_revision": "V6",
+  "purpose": "STATIC_READ_ONLY_QUALIFICATION_ONLY",
+  "allowed_checks": [
+    "SHA256 and byte-count verification",
+    "JSON/schema validation",
+    "PowerShell 5.1 AST parsing",
+    "Python AST/compile without imports or project execution",
+    "static source/call graph inspection",
+    "receipt/sidecar verification",
+    "negative governance assertions",
+    "synthetic in-memory tests only if individually listed and no process/media side effects"
+  ],
+  "forbidden": [
+    "Godot",
+    "FFmpeg",
+    "FFprobe",
+    "Media Foundation",
+    "Qt Multimedia decoder",
+    "E1 runtime",
+    "GUI/CLI dispatch",
+    "capture",
+    "render",
+    "encode",
+    "mux",
+    "audio",
+    "PCM",
+    "media writes",
+    "project writes",
+    "BatchId",
+    "retry",
+    "release"
+  ],
+  "required_family_checks": {
+    "challenge": "Verify R4.3 PREPARE_ONLY receipt identity; assert it is not capture authority; delivery mapping 60-to-30 remains NOT_ADOPTED.",
+    "loop": "Verify source_frames lineage; require explicit prep/executor compatibility, colorimetry and full-sequence review evidence; otherwise BLOCK.",
+    "drill": "Verify QImage visual consumer and dedicated silent sink contract; statically exclude E4C A/V execution and Media Foundation."
+  },
+  "required_receipt_fields": {
+    "status": "PASS_TEST_ONLY_STATIC_QUALIFICATION or BLOCKED",
+    "project_writes": 0,
+    "process_attempts": 0,
+    "godot": 0,
+    "ffmpeg": 0,
+    "ffprobe": 0,
+    "media_foundation": 0,
+    "media": false,
+    "audio": false,
+    "pcm": false,
+    "mux": false,
+    "dispatch": 0,
+    "batch_id": 0,
+    "release_authority": "NONE",
+    "source_pins": [],
+    "input_receipts": [],
+    "test_results": [],
+    "stdout_sha256": null,
+    "stderr_sha256": null
+  },
+  "qualification_does_not_authorize": "ANY_RUNTIME_OR_MEDIA_EXECUTION"
+}

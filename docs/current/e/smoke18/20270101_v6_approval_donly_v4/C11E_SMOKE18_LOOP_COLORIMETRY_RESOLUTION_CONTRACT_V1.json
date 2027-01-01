@@ -1,0 +1,21 @@
+{
+  "schema": "C11E-SMOKE18-LOOP-COLORIMETRY-RESOLUTION-CONTRACT-V1",
+  "status": "DRAFT_FOR_OPERATOR_EVIDENCE_NOT_RESOLVED",
+  "purpose": "RECORD_SOURCE_AND_DESTINATION_COLOR_SEMANTICS_WITHOUT_INFERENCE",
+  "required_fields": {
+    "source_branch": "LSEQ_DIRECT_CAPTURE/source_frames",
+    "source_encoding": "Godot SubViewport Image FORMAT_RGBA8 / PNG RGBA8",
+    "source_colorimetry": "must be evidenced; UNDECLARED is not a resolution",
+    "destination_colorimetry": "must be explicitly selected and approved",
+    "transform": "explicit NONE or exact transform; must be supported by evidence",
+    "evidence": "one or more exact path/size/SHA records",
+    "operator_approval": "explicit decision tied to this record SHA"
+  },
+  "prohibitions": [
+    "do not infer sRGB",
+    "do not infer BT.709",
+    "do not infer primaries/transfer/matrix/range/chroma",
+    "do not mutate canonical source frames"
+  ],
+  "current_state": "BLOCKED_UNRESOLVED"
+}

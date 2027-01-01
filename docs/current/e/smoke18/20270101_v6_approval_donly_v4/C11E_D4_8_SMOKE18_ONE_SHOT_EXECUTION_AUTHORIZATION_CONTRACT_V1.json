@@ -1,0 +1,66 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-ONE-SHOT-EXECUTION-AUTHORIZATION-CONTRACT-V1",
+  "status": "DRAFT_FOR_GATE_C_NOT_AN_AUTHORIZATION",
+  "purpose": "DEFINE_FAMILY_SCOPED_ONE_SHOT_EXECUTION_AUTHORIZATION_AFTER_GATE_B_PASS",
+  "required_top_level": {
+    "policy_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+    "qualification_receipt_sha256": "64-lowercase-hex-required",
+    "qualification_receipt_sidecar_sha256": "64-lowercase-hex-required",
+    "matrix_v5_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "matrix_v5_row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "execution_manifest_sha256": "64-lowercase-hex-required",
+    "schema": "C11E-D4-8-SMOKE18-ONE-SHOT-EXECUTION-AUTHORIZATION-V1",
+    "status": "APPROVED_ONE_SHOT_EXECUTION",
+    "authorization_state": "ISSUED_NOT_CONSUMED",
+    "fresh_one_shot_run_id": "non-empty unique id",
+    "expires_at": "ISO-8601 timestamp",
+    "process_owner": "E1_ONLY",
+    "authorized_scenarios": "exact union of included family scenario_ids",
+    "operator_approval": {
+      "approval_id": "non-empty",
+      "approval_record_sha256": "64-lowercase-hex"
+    }
+  },
+  "family_keys": [
+    "challenge",
+    "visual_loop",
+    "visual_drill"
+  ],
+  "included_family_requirements": {
+    "included": true,
+    "scenario_ids": "only qualified scenario ids for this family",
+    "executable_path": "absolute pinned path",
+    "executable_sha256": "64-lowercase-hex",
+    "process_count": "positive integer",
+    "argv_allowlist": "non-empty list of exact argument vectors",
+    "input_allowlist": "non-empty exact path/hash allowlist",
+    "output_allowlist": "non-empty exact path/cardinality allowlist"
+  },
+  "execution_controls": {
+    "concurrency": 1,
+    "stop_first_failure": true,
+    "same_run_retry": false,
+    "preserve_partial_outputs_and_logs": true,
+    "timeout_seconds": "positive integer"
+  },
+  "side_effect_rules": {
+    "allowlist": "explicit exact list only",
+    "denylist": [
+      "unlisted process",
+      "unlisted output",
+      "project source mutation",
+      "audio/PCM",
+      "mux",
+      "dispatch",
+      "BatchId",
+      "release",
+      "production promotion"
+    ]
+  },
+  "family_policy": {
+    "challenge": "Challenge first; 6 rows with A/B/C nested variants. 60-to-30 NOT_ADOPTED until separately resolved.",
+    "visual_loop": "excluded until colorimetry is explicitly resolved and the family is independently qualified.",
+    "visual_drill": "excluded until a dedicated silent visual-only sink and E1 integration are qualified."
+  },
+  "non_authorization_notice": "This contract is not an approval, manifest, executable authorization, or permission to launch any process."
+}
