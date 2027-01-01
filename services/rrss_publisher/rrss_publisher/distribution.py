@@ -48,3 +48,13 @@ def work_once(settings, worker_id='sim-worker'):
         if changed != 1: conn.execute("ROLLBACK"); return 'LEASE_REJECTED'
         conn.execute("UPDATE distribution_attempts SET outcome='SIMULATION_COMPLETED',detail_json=?,finished_at=? WHERE job_id=? AND attempt_no=? AND outcome='STARTED'",('{"publication_enabled":false}',now,row['job_id'],current['attempts'])); conn.execute("COMMIT"); return 'SIMULATION_COMPLETED'
     finally: conn.close()
+
+def reclaim_expired(settings, worker_id='recovery'):
+    conn=connect(settings.database_path)
+    try:
+        now=stamp(); conn.execute("BEGIN IMMEDIATE"); rows=conn.execute("SELECT job_id FROM distribution_jobs WHERE state='RUNNING' AND lease_until<=?",(now,)).fetchall(); recovered=[]
+        for row in rows:
+            conn.execute("UPDATE distribution_attempts SET outcome='LEASE_EXPIRED',finished_at=? WHERE job_id=? AND outcome='STARTED'",(now,row['job_id']))
+            conn.execute("UPDATE distribution_jobs SET state='QUEUED',lease_owner=NULL,lease_token=NULL,lease_until=NULL,available_at=?,updated_at=? WHERE job_id=? AND state='RUNNING'",(now,now,row['job_id'])); recovered.append(row['job_id'])
+        conn.execute("COMMIT"); return recovered
+    finally: conn.close()
