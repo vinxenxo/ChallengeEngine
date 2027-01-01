@@ -68,3 +68,39 @@ def finalize_simulation(settings, job_id, worker_id, token, now=None):
         if changed != 1: conn.execute("ROLLBACK"); return False
         conn.execute("UPDATE distribution_attempts SET outcome='SIMULATION_COMPLETED',detail_json=?,finished_at=? WHERE job_id=? AND attempt_no=? AND outcome='STARTED'",('{"publication_enabled":false}',now,job_id,row['attempts'])); conn.execute("COMMIT"); return True
     finally: conn.close()
+
+def retry_job(settings, job_id, transient=True, max_attempts=3, now=None):
+    now=now or stamp(); conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT * FROM distribution_jobs WHERE job_id=?",(job_id,)).fetchone()
+        if not row: raise LookupError("job not found")
+        if not transient: conn.execute("UPDATE distribution_jobs SET state='FAILED_PERMANENT',last_error='permanent',updated_at=? WHERE job_id=?",(now,job_id)); conn.execute("COMMIT"); return 'FAILED_PERMANENT'
+        if row['attempts'] >= max_attempts: conn.execute("UPDATE distribution_jobs SET state='FAILED_PERMANENT',last_error='max attempts',updated_at=? WHERE job_id=?",(now,job_id)); conn.execute("COMMIT"); return 'FAILED_PERMANENT'
+        delay=2 ** max(0,row['attempts']-1); available=(datetime.fromisoformat(now)+timedelta(seconds=delay)).isoformat(); conn.execute("UPDATE distribution_jobs SET state='RETRY_WAIT',available_at=?,updated_at=? WHERE job_id=?",(available,now,job_id)); conn.execute("COMMIT"); return 'RETRY_WAIT'
+    finally: conn.close()
+
+def mark_unknown(settings, job_id, reason='possible external effect'):
+    conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); changed=conn.execute("UPDATE distribution_jobs SET state='UNKNOWN_OUTCOME',last_error=? WHERE job_id=? AND state='RUNNING'",(reason,job_id)).rowcount
+        if changed != 1: conn.execute("ROLLBACK"); return False
+        conn.execute("UPDATE distribution_attempts SET outcome='UNKNOWN_OUTCOME',detail_json=? WHERE job_id=? AND outcome='STARTED'",(json.dumps({'reason':reason}),job_id)); conn.execute("COMMIT"); return True
+    finally: conn.close()
+
+def reconcile(settings, job_id, result):
+    if result not in {'CONFIRMED','NOT_PERFORMED','UNRESOLVED'}: raise ValueError('invalid reconciliation result')
+    conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT state FROM distribution_jobs WHERE job_id=?",(job_id,)).fetchone()
+        if not row or row['state']!='UNKNOWN_OUTCOME': raise ValueError('job is not uncertain')
+        state={'CONFIRMED':'SUCCEEDED','NOT_PERFORMED':'RETRY_WAIT','UNRESOLVED':'UNKNOWN_OUTCOME'}[result]; conn.execute("UPDATE distribution_jobs SET state=?,last_error=? WHERE job_id=?",(state,'reconciled:'+result,job_id)); conn.execute("COMMIT"); return state
+    finally: conn.close()
+
+def cancel(settings, job_id):
+    conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT state FROM distribution_jobs WHERE job_id=?",(job_id,)).fetchone()
+        if not row: raise LookupError('job not found')
+        if row['state'] not in {'QUEUED','RETRY_WAIT'}: raise ValueError('job cannot be cancelled in current state')
+        conn.execute("UPDATE distribution_jobs SET state='CANCELLED',updated_at=? WHERE job_id=?",(stamp(),job_id)); conn.execute("COMMIT"); return 'CANCELLED'
+    finally: conn.close()

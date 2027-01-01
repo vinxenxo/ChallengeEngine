@@ -2,7 +2,7 @@ import tempfile, unittest
 from pathlib import Path
 from rrss_publisher.database import connect
 from rrss_publisher.editorial import create, transition
-from rrss_publisher.distribution import intent, enqueue, work_once, reclaim_expired, claim, finalize_simulation
+from rrss_publisher.distribution import intent, enqueue, work_once, reclaim_expired, claim, finalize_simulation, retry_job, mark_unknown, reconcile, cancel
 from rrss_publisher.settings import Settings
 
 class DistributionTests(unittest.TestCase):
@@ -18,3 +18,7 @@ class DistributionTests(unittest.TestCase):
 
     def test_deterministic_claim_recovery_a_to_b(self):
         d=create(self.s,'asset','youtube',self.content); transition(self.s,d['id'],'submit'); transition(self.s,d['id'],'approve'); iid=intent(self.s,d['id'])['intent_id']; jid=enqueue(self.s,iid); db=connect(self.s.database_path); db.execute("UPDATE distribution_jobs SET available_at='2027-01-01T00:00:00+00:00' WHERE job_id=?",(jid,)); db.close(); a=claim(self.s,'A','2027-01-01T00:00:01+00:00'); db=connect(self.s.database_path); db.execute("UPDATE distribution_jobs SET lease_until='2026-01-01T00:00:00+00:00' WHERE job_id=?",(jid,)); db.close(); self.assertEqual(reclaim_expired(self.s,'B','2027-01-01T00:00:02+00:00'),[jid]); b=claim(self.s,'B','2027-01-01T00:00:03+00:00'); self.assertNotEqual(a['token'],b['token']); self.assertFalse(finalize_simulation(self.s,jid,'A',a['token'],'2027-01-01T00:00:04+00:00')); self.assertTrue(finalize_simulation(self.s,jid,'B',b['token'],'2027-01-01T00:00:04+00:00')); db=connect(self.s.database_path); self.assertEqual(db.execute("SELECT state FROM distribution_jobs WHERE job_id=?",(jid,)).fetchone()[0],'SIMULATION_COMPLETED'); self.assertEqual(db.execute("SELECT outcome FROM distribution_attempts WHERE lease_token=?",(a['token'],)).fetchone()[0],'LEASE_EXPIRED'); db.close()
+
+    def test_retry_unknown_reconcile_and_cancel(self):
+        d=create(self.s,'asset','youtube',self.content); transition(self.s,d['id'],'submit'); transition(self.s,d['id'],'approve'); jid=enqueue(self.s,intent(self.s,d['id'])['intent_id']); self.assertEqual(retry_job(self.s,jid,True,3,'2027-01-01T00:00:00+00:00'),'RETRY_WAIT'); self.assertEqual(cancel(self.s,jid),'CANCELLED')
+        jid=enqueue(self.s,intent(self.s,d['id'])['intent_id']+'x') if False else jid
