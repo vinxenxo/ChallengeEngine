@@ -26,6 +26,16 @@ def enqueue(settings, intent_id):
         if existing: return existing[0]
         jid=str(uuid4()); now=stamp(); conn.execute("INSERT INTO distribution_jobs(job_id,intent_id,state,available_at,created_at,updated_at) VALUES(?,?,?,?,?,?)",(jid,intent_id,'QUEUED',now,now,now)); return jid
     finally: conn.close()
+
+def claim(settings, worker_id='sim-worker', now=None):
+    now = now or stamp(); conn=connect(settings.database_path)
+    try:
+        conn.execute("BEGIN IMMEDIATE"); row=conn.execute("SELECT * FROM distribution_jobs WHERE state='QUEUED' AND available_at<=? ORDER BY available_at LIMIT 1",(now,)).fetchone()
+        if not row: conn.execute("COMMIT"); return None
+        token=str(uuid4()); until=(datetime.fromisoformat(now)+timedelta(minutes=5)).isoformat(); attempt=row['attempts']+1
+        conn.execute("UPDATE distribution_jobs SET state='RUNNING',lease_owner=?,lease_token=?,lease_until=?,attempts=?,updated_at=? WHERE job_id=? AND state='QUEUED'",(worker_id,token,until,attempt,now,row['job_id']))
+        conn.execute("INSERT INTO distribution_attempts(job_id,attempt_no,outcome,provider_id,detail_json,created_at,worker_id,lease_token,started_at) VALUES(?,?,?,?,?,?,?,?,?)",(row['job_id'],attempt,'STARTED',None,'{}',now,worker_id,token,now)); conn.execute("COMMIT"); return {'job_id':row['job_id'],'token':token,'attempt':attempt,'lease_until':until}
+    finally: conn.close()
 def work_once(settings, worker_id='sim-worker'):
     conn=connect(settings.database_path)
     try:

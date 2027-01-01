@@ -52,6 +52,9 @@ ALTER TABLE distribution_attempts ADD COLUMN lease_token TEXT;
 ALTER TABLE distribution_attempts ADD COLUMN started_at TEXT;
 ALTER TABLE distribution_attempts ADD COLUMN finished_at TEXT;
 """),
+    (10, """
+CREATE UNIQUE INDEX IF NOT EXISTS ux_distribution_attempts_lease_token ON distribution_attempts(lease_token) WHERE lease_token IS NOT NULL;
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:
