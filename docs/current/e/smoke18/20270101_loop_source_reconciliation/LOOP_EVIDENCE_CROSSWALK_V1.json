@@ -1,0 +1,518 @@
+{
+  "baseline": {
+    "bytes": 78620000,
+    "name": "ChallengeEngineV01_STATELESS_AI_WORK_20261231_140210_187_c3a6ece8.zip",
+    "sha256": "b4fddb05ea36fa460d04f0e8807ff56de303ffe13d9c5ad6319ce943b0b4856f",
+    "zip_members": 32415,
+    "zip_test": "PASS"
+  },
+  "colorimetry": {
+    "color_transform_applied": false,
+    "instruction": "Do not infer BT.709, sRGB, primaries, transfer, matrix, range or chroma metadata. Determine actual source/framebuffer semantics and destination encoding contract explicitly.",
+    "source_capture_format": "Godot SubViewport Image FORMAT_RGBA8 (PNG RGBA8 opaque per Matrix V5)",
+    "source_metadata": "UNDECLARED"
+  },
+  "created_utc": "2027-01-01T18:26:05.334105+00:00",
+  "governance": {
+    "E6_ACCEPTED": "0/18",
+    "G1_lseq": "PASS_TEST_ONLY; full-sequence visual review PASS 6/6",
+    "G3b": "NOT_COMPLETE",
+    "G5": "NOT_AUTHORIZED",
+    "Loop_independent_D4_8_qualification": "BLOCKED",
+    "dispatch": false,
+    "historical_G4_306_png_review": "PASS_ACCEPTED_PRESERVE",
+    "media_execution_authorized": false,
+    "new_family_visual_execution_authorized": false,
+    "release_authority": "NONE",
+    "renderer": "OFF"
+  },
+  "limitations": [
+    "This crosswalk proves matrix source-branch declarations and linked historical evidence identities; it does not rehash PNG payloads omitted by the Representative snapshot.",
+    "Matrix V5 identity reconciliation does not freeze Matrix V5 or grant G3b/G4/G5/E6.",
+    "The V6 approval record identifies the exact approved policy SHA, but the approved policy payload itself was not found in the baseline or Library (only the review ZIP SHA sidecar was found).",
+    "The current QImage compositor V3 embeds a different policy hash and must not be executed or treated as V6-bound.",
+    "LSEQ full-sequence review PASS supersedes the stale PENDING literal in the contemporaneous LSEQ receipt; synthetic resampler review is separate and remains pending.",
+    "The L4 frame-zero executor V1.7 / preparer V1.8 mismatch is a distinct legacy frame-zero lane. It must not be mischaracterized as a reason to repeat the separately executed LSEQ full-timebase lane."
+  ],
+  "lseq": {
+    "PNG_payloads_omitted_from_representative_snapshot": true,
+    "all_rows_qimage_composition_records_exist": true,
+    "do_not_infer_payload_absence_in_active_checkout": true,
+    "full_sequence_visual_review": "PASS_6_OF_6",
+    "incident_register_path": "docs/current/e/C11E_LOOP_SEQUENCE_INCIDENT_REGISTER_20261125_V9.md",
+    "incident_register_sha256": "13f62bc1efa697eb19a727615925b334bb7eb707c61ebdc1741288313a1f9257",
+    "receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+    "report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+    "rerun_required": false,
+    "run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+    "source_and_qimage_compositions": 3990
+  },
+  "matrix": {
+    "bytes": 267793,
+    "loop_rows": 6,
+    "matrix_frozen": false,
+    "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+    "row_identity_status": "18/18 identity status recorded by static qualification",
+    "row_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "rows": 18,
+    "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "status": "EVIDENCE_RECONCILED_SUCCESSOR_CANDIDATE_NOT_FROZEN_E6_NOT_ACCEPTED"
+  },
+  "policy_approval": {
+    "approval_record_path": "docs/current/e/smoke18/20261231_v6_1_1_policy_approval_milestone/C11E_D4_8_SMOKE18_OPERATOR_APPROVAL_RECORD_V1.json",
+    "approval_record_sha256": "7d50c6adefe9e71565b3376a8da923805d42702807df585eec4dc5f26f10ee60",
+    "approval_scope": "POLICY_BASE_ONLY_QUALIFICATION_AND_EXECUTION_SEPARATE",
+    "approved_policy_payload_in_latest_checkout_snapshot": false,
+    "approved_policy_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+    "family_gate_plan_path": "docs/current/e/smoke18/20261231_v6_1_1_policy_approval_milestone/C11E_D4_8_SMOKE18_FAMILY_GATE_PLAN_V1.json",
+    "family_gate_plan_sha256": "c3c0c16416b3e6a46009c660e28f7f7800a00a2f8d5f4800b373818163a8b373",
+    "milestone": "2026-12-31 V6.1.1",
+    "review_zip_payload_available_in_library": false,
+    "review_zip_sha256_sidecar_only": true
+  },
+  "rows": [
+    {
+      "canonical_input": "source_frames",
+      "canonical_source_branch": "LSEQ_DIRECT_CAPTURE",
+      "d_composition": {
+        "bands": {
+          "bottom": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 1088
+          },
+          "top": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "canonical_input": "source_frames_only",
+        "canvas": {
+          "height": 1280,
+          "width": 720
+        },
+        "colorimetry": "UNDECLARED",
+        "editorial_field_ownership": "HOLD_UNCHANGED",
+        "field_window_policy": "PROPOSED_NOT_APPROVED",
+        "open_contract": "D9.10 renderer binder/pointer destination and approved field ownership not defined/approved.",
+        "status": "NOT_EXECUTED_NOT_AUTHORIZED",
+        "transform": "QImage_SmoothTransformation",
+        "viewport": {
+          "crop": "NONE",
+          "height": 896,
+          "stretch": "NONE",
+          "width": 504,
+          "x": 108,
+          "y": 192
+        }
+      },
+      "duration_seconds": 22,
+      "e6_acceptance": "NOT_ACCEPTED",
+      "excluded_inputs": [
+        "historical_av_reference_only.mp4",
+        "lseq_historical_qimage_composition_evidence.composited_frames_manifest"
+      ],
+      "family_selector": "fractal_bloom/radial_bloom",
+      "fps": 30,
+      "frames": 660,
+      "gameplay_seed": 100006,
+      "historical_mp4_disposition": "REFERENCE_ONLY_NOT_FEED",
+      "lseq_receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "lseq_report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "lseq_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "operator_full_sequence_visual_review": "PASS_6_OF_6_HISTORICAL_G1_REVIEW",
+      "png_header_audit": {
+        "dimensions": {
+          "color_type": "RGBA",
+          "height": 1280,
+          "width": 720
+        },
+        "frames": 660,
+        "png_color_type_counts": {
+          "RGB": 0,
+          "RGBA": 660
+        },
+        "status": "PASS_HEADER_AND_PATH_ONLY_NO_IDAT_READ_NO_PIXEL_DECODE"
+      },
+      "row_id": "E6-L-01",
+      "row_identity_sha256": "0c631b95f2aef28367c22b40da784b29d00be8f2087797ea62dfe69c70124c00",
+      "source_frames_manifest_bytes": 245850,
+      "source_frames_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-01/source_frames.jsonl",
+      "source_frames_manifest_sha256": "d297a88ef6c597d0a9e669f45758749706843925c7666c7398354445a27bb1de"
+    },
+    {
+      "canonical_input": "source_frames",
+      "canonical_source_branch": "LSEQ_DIRECT_CAPTURE",
+      "d_composition": {
+        "bands": {
+          "bottom": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 1088
+          },
+          "top": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "canonical_input": "source_frames_only",
+        "canvas": {
+          "height": 1280,
+          "width": 720
+        },
+        "colorimetry": "UNDECLARED",
+        "editorial_field_ownership": "HOLD_UNCHANGED",
+        "field_window_policy": "PROPOSED_NOT_APPROVED",
+        "open_contract": "D9.10 renderer binder/pointer destination and approved field ownership not defined/approved.",
+        "status": "NOT_EXECUTED_NOT_AUTHORIZED",
+        "transform": "QImage_SmoothTransformation",
+        "viewport": {
+          "crop": "NONE",
+          "height": 896,
+          "stretch": "NONE",
+          "width": 504,
+          "x": 108,
+          "y": 192
+        }
+      },
+      "duration_seconds": 23,
+      "e6_acceptance": "NOT_ACCEPTED",
+      "excluded_inputs": [
+        "historical_av_reference_only.mp4",
+        "lseq_historical_qimage_composition_evidence.composited_frames_manifest"
+      ],
+      "family_selector": "geometric_waves/harmonic_membrane",
+      "fps": 30,
+      "frames": 690,
+      "gameplay_seed": 100001,
+      "historical_mp4_disposition": "REFERENCE_ONLY_NOT_FEED",
+      "lseq_receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "lseq_report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "lseq_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "operator_full_sequence_visual_review": "PASS_6_OF_6_HISTORICAL_G1_REVIEW",
+      "png_header_audit": {
+        "dimensions": {
+          "color_type": "RGBA",
+          "height": 1280,
+          "width": 720
+        },
+        "frames": 690,
+        "png_color_type_counts": {
+          "RGB": 0,
+          "RGBA": 690
+        },
+        "status": "PASS_HEADER_AND_PATH_ONLY_NO_IDAT_READ_NO_PIXEL_DECODE"
+      },
+      "row_id": "E6-L-02",
+      "row_identity_sha256": "a8d01ba56734e47706bc436353017e4f19263f0da926c26d2829e6ccbf793e7b",
+      "source_frames_manifest_bytes": 257040,
+      "source_frames_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-02/source_frames.jsonl",
+      "source_frames_manifest_sha256": "975e937d9c7d0135dc57c128a185b4ff71b1746d21cae1e2b1db179c4afbc29f"
+    },
+    {
+      "canonical_input": "source_frames",
+      "canonical_source_branch": "LSEQ_DIRECT_CAPTURE",
+      "d_composition": {
+        "bands": {
+          "bottom": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 1088
+          },
+          "top": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "canonical_input": "source_frames_only",
+        "canvas": {
+          "height": 1280,
+          "width": 720
+        },
+        "colorimetry": "UNDECLARED",
+        "editorial_field_ownership": "HOLD_UNCHANGED",
+        "field_window_policy": "PROPOSED_NOT_APPROVED",
+        "open_contract": "D9.10 renderer binder/pointer destination and approved field ownership not defined/approved.",
+        "status": "NOT_EXECUTED_NOT_AUTHORIZED",
+        "transform": "QImage_SmoothTransformation",
+        "viewport": {
+          "crop": "NONE",
+          "height": 896,
+          "stretch": "NONE",
+          "width": 504,
+          "x": 108,
+          "y": 192
+        }
+      },
+      "duration_seconds": 22,
+      "e6_acceptance": "NOT_ACCEPTED",
+      "excluded_inputs": [
+        "historical_av_reference_only.mp4",
+        "lseq_historical_qimage_composition_evidence.composited_frames_manifest"
+      ],
+      "family_selector": "invisible_forces/dipole_field",
+      "fps": 30,
+      "frames": 660,
+      "gameplay_seed": 100021,
+      "historical_mp4_disposition": "REFERENCE_ONLY_NOT_FEED",
+      "lseq_receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "lseq_report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "lseq_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "operator_full_sequence_visual_review": "PASS_6_OF_6_HISTORICAL_G1_REVIEW",
+      "png_header_audit": {
+        "dimensions": {
+          "color_type": "RGBA",
+          "height": 1280,
+          "width": 720
+        },
+        "frames": 660,
+        "png_color_type_counts": {
+          "RGB": 0,
+          "RGBA": 660
+        },
+        "status": "PASS_HEADER_AND_PATH_ONLY_NO_IDAT_READ_NO_PIXEL_DECODE"
+      },
+      "row_id": "E6-L-03",
+      "row_identity_sha256": "74836c02f7e492ce3644a485a05d0eea5c6e828ff7ccd0d37b308938245901db",
+      "source_frames_manifest_bytes": 245850,
+      "source_frames_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-03/source_frames.jsonl",
+      "source_frames_manifest_sha256": "f3df2393debd56db156770f25ffaa98c6f0556d65d98d2c176f7b6a897ca39eb"
+    },
+    {
+      "canonical_input": "source_frames",
+      "canonical_source_branch": "LSEQ_DIRECT_CAPTURE",
+      "d_composition": {
+        "bands": {
+          "bottom": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 1088
+          },
+          "top": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "canonical_input": "source_frames_only",
+        "canvas": {
+          "height": 1280,
+          "width": 720
+        },
+        "colorimetry": "UNDECLARED",
+        "editorial_field_ownership": "HOLD_UNCHANGED",
+        "field_window_policy": "PROPOSED_NOT_APPROVED",
+        "open_contract": "D9.10 renderer binder/pointer destination and approved field ownership not defined/approved.",
+        "status": "NOT_EXECUTED_NOT_AUTHORIZED",
+        "transform": "QImage_SmoothTransformation",
+        "viewport": {
+          "crop": "NONE",
+          "height": 896,
+          "stretch": "NONE",
+          "width": 504,
+          "x": 108,
+          "y": 192
+        }
+      },
+      "duration_seconds": 20,
+      "e6_acceptance": "NOT_ACCEPTED",
+      "excluded_inputs": [
+        "historical_av_reference_only.mp4",
+        "lseq_historical_qimage_composition_evidence.composited_frames_manifest"
+      ],
+      "family_selector": "living_particles/swarm",
+      "fps": 30,
+      "frames": 600,
+      "gameplay_seed": 100016,
+      "historical_mp4_disposition": "REFERENCE_ONLY_NOT_FEED",
+      "lseq_receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "lseq_report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "lseq_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "operator_full_sequence_visual_review": "PASS_6_OF_6_HISTORICAL_G1_REVIEW",
+      "png_header_audit": {
+        "dimensions": {
+          "color_type": "RGBA",
+          "height": 1280,
+          "width": 720
+        },
+        "frames": 600,
+        "png_color_type_counts": {
+          "RGB": 0,
+          "RGBA": 600
+        },
+        "status": "PASS_HEADER_AND_PATH_ONLY_NO_IDAT_READ_NO_PIXEL_DECODE"
+      },
+      "row_id": "E6-L-04",
+      "row_identity_sha256": "15c0e1a17c92d43e81a7299b1c8e1f8e29b85d25028f03c77b5b6c4335bfa111",
+      "source_frames_manifest_bytes": 223470,
+      "source_frames_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-04/source_frames.jsonl",
+      "source_frames_manifest_sha256": "61f29ac1dc4ad6ee21ca9b4cf49a16f5fcf6830d9ae229243f71ac6e3a0ab43b"
+    },
+    {
+      "canonical_input": "source_frames",
+      "canonical_source_branch": "LSEQ_DIRECT_CAPTURE",
+      "d_composition": {
+        "bands": {
+          "bottom": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 1088
+          },
+          "top": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "canonical_input": "source_frames_only",
+        "canvas": {
+          "height": 1280,
+          "width": 720
+        },
+        "colorimetry": "UNDECLARED",
+        "editorial_field_ownership": "HOLD_UNCHANGED",
+        "field_window_policy": "PROPOSED_NOT_APPROVED",
+        "open_contract": "D9.10 renderer binder/pointer destination and approved field ownership not defined/approved.",
+        "status": "NOT_EXECUTED_NOT_AUTHORIZED",
+        "transform": "QImage_SmoothTransformation",
+        "viewport": {
+          "crop": "NONE",
+          "height": 896,
+          "stretch": "NONE",
+          "width": 504,
+          "x": 108,
+          "y": 192
+        }
+      },
+      "duration_seconds": 23,
+      "e6_acceptance": "NOT_ACCEPTED",
+      "excluded_inputs": [
+        "historical_av_reference_only.mp4",
+        "lseq_historical_qimage_composition_evidence.composited_frames_manifest"
+      ],
+      "family_selector": "sacred_symmetry/astrolabe",
+      "fps": 30,
+      "frames": 690,
+      "gameplay_seed": 100011,
+      "historical_mp4_disposition": "REFERENCE_ONLY_NOT_FEED",
+      "lseq_receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "lseq_report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "lseq_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "operator_full_sequence_visual_review": "PASS_6_OF_6_HISTORICAL_G1_REVIEW",
+      "png_header_audit": {
+        "dimensions": {
+          "color_type": "RGBA",
+          "height": 1280,
+          "width": 720
+        },
+        "frames": 690,
+        "png_color_type_counts": {
+          "RGB": 0,
+          "RGBA": 690
+        },
+        "status": "PASS_HEADER_AND_PATH_ONLY_NO_IDAT_READ_NO_PIXEL_DECODE"
+      },
+      "row_id": "E6-L-05",
+      "row_identity_sha256": "d8dddcdcf2aafb5786ec44ab5d72a49d8c7cb1ab6b6196a6fc939518c1c58c56",
+      "source_frames_manifest_bytes": 257040,
+      "source_frames_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-05/source_frames.jsonl",
+      "source_frames_manifest_sha256": "562c30d1ad543915b2dbafe44e729ddfbc7dce84940f039922278ae186041541"
+    },
+    {
+      "canonical_input": "source_frames",
+      "canonical_source_branch": "LSEQ_DIRECT_CAPTURE",
+      "d_composition": {
+        "bands": {
+          "bottom": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 1088
+          },
+          "top": {
+            "height": 192,
+            "width": 720,
+            "x": 0,
+            "y": 0
+          }
+        },
+        "canonical_input": "source_frames_only",
+        "canvas": {
+          "height": 1280,
+          "width": 720
+        },
+        "colorimetry": "UNDECLARED",
+        "editorial_field_ownership": "HOLD_UNCHANGED",
+        "field_window_policy": "PROPOSED_NOT_APPROVED",
+        "open_contract": "D9.10 renderer binder/pointer destination and approved field ownership not defined/approved.",
+        "status": "NOT_EXECUTED_NOT_AUTHORIZED",
+        "transform": "QImage_SmoothTransformation",
+        "viewport": {
+          "crop": "NONE",
+          "height": 896,
+          "stretch": "NONE",
+          "width": 504,
+          "x": 108,
+          "y": 192
+        }
+      },
+      "duration_seconds": 23,
+      "e6_acceptance": "NOT_ACCEPTED",
+      "excluded_inputs": [
+        "historical_av_reference_only.mp4",
+        "lseq_historical_qimage_composition_evidence.composited_frames_manifest"
+      ],
+      "family_selector": "geometric_waves/interference_plane",
+      "fps": 30,
+      "frames": 690,
+      "gameplay_seed": 100002,
+      "historical_mp4_disposition": "REFERENCE_ONLY_NOT_FEED",
+      "lseq_receipt_sha256": "054932ed26a2af1ee349a51376c799e5e8bafb1ba577179061fc48cc3c66823f",
+      "lseq_report_sha256": "6895cd90001e9098d998741eb74141a846cf42cc55db33bceb3dcbd4b20e9fb6",
+      "lseq_run_id": "LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF",
+      "operator_full_sequence_visual_review": "PASS_6_OF_6_HISTORICAL_G1_REVIEW",
+      "png_header_audit": {
+        "dimensions": {
+          "color_type": "RGBA",
+          "height": 1280,
+          "width": 720
+        },
+        "frames": 690,
+        "png_color_type_counts": {
+          "RGB": 0,
+          "RGBA": 690
+        },
+        "status": "PASS_HEADER_AND_PATH_ONLY_NO_IDAT_READ_NO_PIXEL_DECODE"
+      },
+      "row_id": "E6-L-06",
+      "row_identity_sha256": "394b20625713e48ab57663c7a54c68df83a4bc695dcd7eefee03947688e02828",
+      "source_frames_manifest_bytes": 257040,
+      "source_frames_manifest_path": "artifacts/tests/c11e/e6_loop_full_timebase_sequence_v1/LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF/source/E6-L-06/source_frames.jsonl",
+      "source_frames_manifest_sha256": "2de87a4409800c13b4c9015422c325fb1636eb36c780b2e58136e595ffbb628f"
+    }
+  ],
+  "schema": "C11DE-SMOKE18-LOOP-EVIDENCE-CROSSWALK-V1",
+  "sources": {
+    "capture_source_bytes": 18766,
+    "capture_source_path": "tools/c11d/d9/c11e_e6_loop_full_timebase_sequence_v1/CaptureLoopFullSequence.gd",
+    "capture_source_sha256": "f7faa999f2136749b81c2e48501dd55a7160d9f083118d79b4add80d70671f89",
+    "qimage_compositor_embedded_policy_sha256": "246cb8e5c47d747fabcf00ed4664349120527b0a79ef7383a28d36d6e9439a2d",
+    "qimage_compositor_policy_matches_approved_v6": false,
+    "qimage_compositor_v3_bytes": 54949,
+    "qimage_compositor_v3_path": "tools/c11d/d9/c11e_smoke18_donly_qimage_pixel_compositor_v3.py",
+    "qimage_compositor_v3_sha256": "89b1cecefab10a1494b3fb033ec33feb1de93d66a176f9b7f365825d4a6c00ae"
+  }
+}

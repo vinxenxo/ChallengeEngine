@@ -5,15 +5,19 @@
 ## P0 — activar esta continuidad
 
 - [ ] Instalar este paquete en `docs/continuity/` con política ADD_ONLY. Verificar el ZIP/sidecar y los destinos; no sobrescribir nada distinto. La instalación no fue ejecutada por ChatGPT porque el checkout local no está montado.
-- [ ] Incorporar al expediente el recibo/sidecar original del resultado Challenge `PASS_TEST_ONLY_STATIC_QUALIFICATION` comunicado el 01-01; rehash desde bytes y comprobar pins. No repetir su runner si recibo y source pins siguen válidos.
-- [ ] Obtener el payload exacto de la política V6 aprobada (SHA citado por el registro del 31-12), no el JSON draft V6 que aparece en 20261210; rehash y sidecar. Hasta entonces ningún paquete operativo puede sustituir esa política.
+- [x] Challenge TEST_ONLY receipt/sidecar incorporados y rehashados; PASS confirmado para Challenge-only. No repetir el runner.
+- [ ] Recuperar el payload exacto del paquete de revisión V6 (su SHA está registrado en ambos artefactos de aprobación; el ZIP payload falta en Library y sólo está el sidecar). No sustituir por el draft V6 del 12-12. Tras recibirlo, rehash ZIP, manifiesto, policy payload y sidecars.
 
 ## P1 — cerrar Loop como siguiente cualificación familiar
 
-- [ ] Usar el preparer real ya demostrado por D9 E1VP4 y el contrato Loop del checkout actual. Resolver la discrepancia documental/técnica entre preparer V1.8 y executor V1.7: fijar una única pareja compatible con hashes/sidecars vivos y actualizar solamente los contratos/consumidores que deban cambiar, bajo autorización.
-- [ ] Cerrar el contrato de colorimetría desde la fuente hasta QImage/output: range, primaries, transfer, matrix, chroma location, bit depth, pixel format/planes/stride y algoritmo/calidad del resampler. No inferirlos desde `yuvj420p`, `pc` o un nombre de codec.
-- [ ] Reconciliar los 3.990 frames y el orden exacto de los seis Loop, preservando LSEQ y evidencia visual existente. La nueva evidencia debe cubrir la secuencia completa de cada fila o declarar claramente qué prueba sólo es estática.
-- [ ] Preparar un paquete de cualificación TEST_ONLY Loop acotado y hash-bound. Antes de ejecutarlo, mostrar al operador scope, pins, argv/call graph y efectos; exigir aprobación one-shot específica. No producir MP4 ni audio en esa cualificación si el manifiesto no lo habilita.
+- [x] Fuente canónica reconciliada: los seis rows Matrix V5 seleccionan `LSEQ_DIRECT_CAPTURE` / `source_frames`; MP4 históricos y LSEQ composited manifest son excluidos como D input.
+- [x] G1 full-timebase: 3.990 source + 3.990 QImage composites; review humana full sequence PASS 6/6 (V9). No repetir captura/composición/review.
+- [ ] Recuperar y revisar el payload exacto de política V6 aprobada; ambos approval records contienen el mismo SHA, pero el ZIP payload no está disponible en Library.
+- [ ] Preparar compositor D-only successor ADD_ONLY del QImage V3: actualizar policy binding sólo después de leer V6 completo; conservar `QImage_SmoothTransformation`; no usar el Option C Box compositor ni modificar V3.
+- [ ] Cerrar color source contract desde la salida SubViewport RGBA8/PNG: primaries/transfer/color-space interpretation y destino de encode. Hoy fuente explícitamente `UNDECLARED`, transformación false. No inferir BT.709/sRGB.
+- [ ] Conectar compositor D-only a la frontera E1/D9 en PREPARE_ONLY (renderer input aún false); fijar frame ordering, pixel format, stride, frame bytes, dimensions, timestamps y fail-closed authorization. Sin ejecución todavía.
+- [ ] Reconciliar editorial ownership/windows para los seis Loop; `HOLD_UNCHANGED` / `PROPOSED_NOT_APPROVED` no se modifican por inferencia.
+- [ ] Sólo después de cerrar lo anterior, preparar un manifiesto de cualificación Loop TEST_ONLY con pins/argv/call graph/efectos/STOP_FIRST_FAILURE y pedir one-shot separada antes de ejecutar.
 
 ## P2 — cerrar Drill sin A/V mixto
 
@@ -24,7 +28,7 @@
 
 ## P3 — Challenge y contrato audiovisual común
 
-- [ ] Preservar el TEST_ONLY static PASS comunicado por el operador, sujeto a validar su recibo/sidecar.
+- [x] Preservar el Challenge TEST_ONLY static PASS con receipt y sidecar ya rehashados.
 - [ ] Cerrar un método de adquisición PCM-free alineado con el estado real de escena/render-loop y E1. El Movie Maker AVI histórico se descarta como fuente PCM-free porque se observó PCM aunque audio estuviera desactivado.
 - [ ] Mantener 60 fps/3.600 frames nativos Challenge. No adoptar 30 fps/1.800 ni `source_index=2*k` hasta decisión explícita de timebase y prueba de fases/umbrales.
 

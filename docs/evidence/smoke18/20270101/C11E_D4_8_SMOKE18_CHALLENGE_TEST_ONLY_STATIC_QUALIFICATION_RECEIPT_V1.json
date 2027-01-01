@@ -1,0 +1,512 @@
+{
+  "schema": "C11E-D4-8-SMOKE18-TEST-ONLY-STATIC-QUALIFICATION-RECEIPT-V1",
+  "status": "PASS_TEST_ONLY_STATIC_QUALIFICATION",
+  "qualification_date": "2026-12-31",
+  "scope": {
+    "program": "Smoke18",
+    "family": "challenge",
+    "coverage": "CHALLENGE_ONLY",
+    "challenge_rows": 6,
+    "selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "nested_variants": [
+      "A",
+      "B_REPEAT",
+      "C_CHANGED_MUSIC_SEED"
+    ],
+    "whole_smoke18_qualification": false,
+    "loop": "NOT_RUN_OUT_OF_SCOPE",
+    "drill": "NOT_RUN_OUT_OF_SCOPE"
+  },
+  "contract": {
+    "schema": "C11E-D4-8-SMOKE18-TEST-ONLY-QUALIFICATION-CONTRACT-V1",
+    "sha256": "3daf7b6faa12d250badbe195710cdc7f4391d0b1a9e26708442dbe10b1c87837",
+    "status_in_contract": "DRAFT_CONTRACT_NOT_AUTHORIZED",
+    "purpose": "STATIC_READ_ONLY_QUALIFICATION_ONLY"
+  },
+  "authorization_basis": {
+    "source": "EXPLICIT_USER_APPROVAL_IN_CONVERSATION",
+    "authorized_scope": "Challenge static TEST_ONLY qualification only",
+    "authorization_does_not_extend_to": "Loop, Drill, capture, rendering, encoding, media/audio/PCM/mux, runtime, dispatch, BatchId, retries or release"
+  },
+  "policy_base": {
+    "revision": "V6",
+    "policy_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+    "operator_approval_record_sha256": "7d50c6adefe9e71565b3376a8da923805d42702807df585eec4dc5f26f10ee60",
+    "family_gate_plan_sha256": "c3c0c16416b3e6a46009c660e28f7f7800a00a2f8d5f4800b373818163a8b373",
+    "factory": "EXISTING_C11C_FACTORY_ADDITIVE_D_PLUS_E",
+    "sole_process_owner": "E1"
+  },
+  "snapshot": {
+    "name": "ChallengeEngineV01_STATELESS_AI_WORK_20261231_140210_187_c3a6ece8.zip",
+    "sha256": "b4fddb05ea36fa460d04f0e8807ff56de303ffe13d9c5ad6319ce943b0b4856f",
+    "bytes": 78620000,
+    "zip_crc": "PASS",
+    "member_count": 32415,
+    "outer_snapshot_receipt_status": "PASS_AI_WORK_SNAPSHOT_CREATED_AND_ARCHIVE_REHASHED"
+  },
+  "matrix": {
+    "path": "docs/current/e/smoke18/20261210/C11E_E6_SMOKE18_ROW_IDENTITY_RECONCILIATION_V5_CANDIDATE_20261210.json",
+    "sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+    "row_identity_root_sha256": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+    "row_hashes": "18/18_PASS",
+    "family_rows": {
+      "challenge": 6,
+      "visual_loop": 6,
+      "visual_drill": 6
+    },
+    "challenge_selectors": [
+      "CHALLENGE_001",
+      "CHALLENGE_002",
+      "CHALLENGE_004",
+      "CHALLENGE_005",
+      "CHALLENGE_006",
+      "CHALLENGE_007"
+    ],
+    "embedded_reference_snapshot_sha256": "f57a254965fcff649ed9362b60142f1d3f23641ca597fd28f91b915beda90b6f"
+  },
+  "source_pin_summary": {
+    "catalog_sha256": "a534455d5665d771c0aac215dd04819c47f464968f1db71c54726a9451063b5d",
+    "source_pins": "56/56_PASS",
+    "add_only": "23/23_PASS",
+    "replacement_candidates": "3/3_PASS",
+    "protected": "4/4_PASS",
+    "runtime_source_pins": "37/37_PASS",
+    "python_ast_compile": "22/22_PASS",
+    "pinned_json_parse": "15/15_PASS"
+  },
+  "challenge_route": {
+    "root": "prepare_challenge_viewport_batch_from_r43",
+    "ast_call_graph_nodes": 34,
+    "ast_call_graph_edges": 74,
+    "execute_challenge_viewport_batch_reachable": false,
+    "execute_batch_reachable": false,
+    "E1_process_owner": "E1_SERVICE_ONLY",
+    "cache_redirect": "PLAN_ONLY_IN_PREPARE_CLOSURE; NO_CACHE_REDIRECT_TRANSACTION_INVOKED",
+    "dynamic_loader_functions_present_but_not_invoked": true,
+    "metadata_writer_functions_present_but_not_invoked": true
+  },
+  "R4_3_prepare_only": {
+    "receipt_sha256": "b24ece04b960812fc3e3b1ea92bb00c2767aea7c6fcdb242e34d8ebc8d794d1c",
+    "status": "PASS_PREPARE_ONLY_6_OF_6_RUNTIME_AND_POLICY_HELD",
+    "selectors": 6,
+    "source_frames": 3600,
+    "delivery_frames": 1800,
+    "mapping_status": "PROPOSAL_ONLY_VERIFIED_ALL_SIX_NOT_ADOPTED",
+    "execution_authorized": false,
+    "media_created": false,
+    "runtime_invocations": {
+      "audio": 0,
+      "d3": 0,
+      "dispatch": 0,
+      "ffmpeg": 0,
+      "ffprobe": 0,
+      "godot": 0,
+      "mux": 0
+    }
+  },
+  "prior_operator_evidence": {
+    "challenge_prepare_only_v3": {
+      "receipt_sha256": "658382a8f54da0ae8f4ecf162d35e318f0edd412aec73a35f77ec2d0eb3f93ad",
+      "sidecar_sha256": "cf5b91f34ad897b60d80438b8ca42112bce0bb7fdd5d8a6589a410234f541289",
+      "reported_result": "PASS_E1_R43_CHALLENGE_BATCH_PREPARE_ONLY_V3",
+      "reported_checks": "INPUT_RECEIPTS=4/4;SOURCE_PINS=56/56;PYTHON_AST_COMPILE=4/4;SELECTORS=6/6;PAYLOADS=72/72;SOURCE_FRAMES=3600@60FPS;PROJECT_WRITES=0;PROCESS_ATTEMPTS=0;MEDIA=FALSE",
+      "raw_rehashed_in_this_audit": false,
+      "verification_basis": "User supplied run output and subsequent V2 input preflight."
+    },
+    "challenge_test_only_input_preflight_v2": {
+      "receipt_sha256": "ee3480e3c718b1d22606989c048b84ef315a2d7f69852669b7c2bcfe4e7ac37d",
+      "sidecar_sha256": "51b1d62152c83fded90adf82edd0f311ba9ab4686dd382b20b49bbde6784ba3d",
+      "reported_result": "PASS_INPUT_PREFLIGHT_ONLY_NOT_QUALIFICATION",
+      "reported_checks": "22 checks; failed=0; receipts=4/4; protected/source evidence validated by user-run preflight.",
+      "raw_rehashed_in_this_audit": false,
+      "verification_basis": "User supplied run output in conversation; not represented as a fresh raw-file rehash."
+    },
+    "e1_install_receipt_v4": {
+      "receipt_sha256": "61aec51cee4074b78389ecb73df946876e8e824d68894e06a30db95f6a6b6886",
+      "status": "PASS_INSTALLED_STATIC_ONLY",
+      "raw_rehashed_in_this_audit": false,
+      "verification_basis": "Referenced by successful user-run V2 preflight and V3 PREPARE_ONLY package manifest."
+    },
+    "d9_static_receipt_v2": {
+      "receipt_sha256": "d699c5f823e2c639512136a19c1cf30944aac0b3794f788b75d48b3f831f6981",
+      "raw_rehashed_in_this_audit": false,
+      "verification_basis": "Referenced by successful user-run V2 preflight and V3 PREPARE_ONLY package manifest."
+    },
+    "d9_prepare_receipt_v2": {
+      "receipt_sha256": "06f4a3fa1aff01a2c50ead7c91ae9a19a784a80c0b2c3f66abaa85cad8fa9f84",
+      "raw_rehashed_in_this_audit": false,
+      "verification_basis": "Referenced by successful user-run V2 preflight and V3 PREPARE_ONLY package manifest."
+    },
+    "challenge_viewport_static_receipt_v2": {
+      "receipt_sha256": "c2e8a4c578ead054e21aef1a3a12930ff75b506d8f39aafc2b7dc30737c701f6",
+      "raw_rehashed_in_this_audit": false,
+      "verification_basis": "Referenced by successful user-run V2 preflight and V3 PREPARE_ONLY package manifest."
+    }
+  },
+  "warnings": [
+    {
+      "matrix_v5_reference_snapshot": "ChallengeEngineV01_STATELESS_AI_WORK_20261208_162100_262_08cf0d89.zip",
+      "matrix_v5_reference_snapshot_sha256": "f57a254965fcff649ed9362b60142f1d3f23641ca597fd28f91b915beda90b6f",
+      "source_pin_catalog_baseline_snapshot": "ChallengeEngineV01_STATELESS_AI_WORK_20261223_121114_506_b6aea467.zip",
+      "source_pin_catalog_baseline_sha256": "e90db9a72e655711c0902a35888e8c1fc5e84dfcb41921c53744ab61974fb0fc",
+      "current_supplied_snapshot": "ChallengeEngineV01_STATELESS_AI_WORK_20261231_140210_187_c3a6ece8.zip",
+      "current_supplied_snapshot_sha256": "b4fddb05ea36fa460d04f0e8807ff56de303ffe13d9c5ad6319ce943b0b4856f",
+      "assessment": "The embedded Matrix V5 and source-pin catalogue retain older provenance snapshot references. This audit does not rewrite either immutable document. The exact Matrix V5 file/root and all 56 catalogue source pins were independently rechecked against the supplied 2026-12-31 snapshot; all matched.",
+      "severity": "NONBLOCKING_PROVENANCE_NOTE"
+    },
+    {
+      "dynamic_module_loading_in_source": [
+        {
+          "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+          "lineno": 123,
+          "call": "spec.loader.exec_module"
+        },
+        {
+          "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+          "lineno": 145,
+          "call": "spec.loader.exec_module"
+        },
+        {
+          "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+          "lineno": 179,
+          "call": "spec.loader.exec_module"
+        },
+        {
+          "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+          "lineno": 1547,
+          "call": "spec.loader.exec_module"
+        },
+        {
+          "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+          "lineno": 1599,
+          "call": "spec.loader.exec_module"
+        },
+        {
+          "path": "tools/c11d/e6/c11de_challenge_viewport_e1_process_owner_v3.py",
+          "lineno": 375,
+          "call": "spec.loader.exec_module"
+        }
+      ],
+      "interpretation": "The Challenge prepare route contains loader helpers which call importlib exec_module when invoked. This TEST_ONLY qualification did not invoke the route or those helpers and imported/executed zero project modules. The service source also contains a separate execute_challenge_viewport_batch entry point and the E1 process-owner source contains execute_batch/subprocess.Popen; neither entry point is reachable in the AST-resolved PREPARE_ONLY call-graph closure. The preparation helpers also define metadata writes to the selected external output folder; they were not called during this qualification.",
+      "cache_redirect": "PREPARE_ONLY call-graph closure reaches build_cache_redirect_plan, not CacheRedirectTransaction construction/begin/restore.",
+      "msvcrt_note": "The process-owner imports Python msvcrt for Windows file locking; this is not an MSVC compiler/native build dependency."
+    }
+  ],
+  "test_results": [
+    {
+      "test_id": "SNAPSHOT_SHA_SIDECAR_RECEIPT",
+      "status": "PASS",
+      "detail": {
+        "sha256": "b4fddb05ea36fa460d04f0e8807ff56de303ffe13d9c5ad6319ce943b0b4856f",
+        "bytes": 78620000,
+        "sidecar_filename": "ChallengeEngineV01_STATELESS_AI_WORK_20261231_140210_187_c3a6ece8.zip"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "SNAPSHOT_ZIP_CRC",
+      "status": "PASS",
+      "detail": {
+        "bad_member": null,
+        "members": 32415
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "CONTRACT_SCHEMA_AND_V6_BYTE_IDENTITY",
+      "status": "PASS",
+      "detail": {
+        "contract_sha256": "3daf7b6faa12d250badbe195710cdc7f4391d0b1a9e26708442dbe10b1c87837",
+        "matches_v6_package": true
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "V6_PACKAGE_MANIFEST_AND_CROSS_REFERENCES",
+      "status": "PASS",
+      "detail": {
+        "policy_json_sha256": "ee81773173890f31c8e8dfc4758da3cf41d2bcdf7682739ba81ef98fe6946587",
+        "policy_markdown_sha256": "47ddea643727114f65aaaa2b6ae3b6d42a9c4dda275d77be6b518132de4ca0f1",
+        "manifest_files": 5
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "OPERATOR_APPROVED_V6_BASE_AND_CHALLENGE_FIRST_GATE",
+      "status": "PASS",
+      "detail": {
+        "approval_sha256": "7d50c6adefe9e71565b3376a8da923805d42702807df585eec4dc5f26f10ee60",
+        "gate_plan_sha256": "c3c0c16416b3e6a46009c660e28f7f7800a00a2f8d5f4800b373818163a8b373"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "C11C_AND_D48_V2_PROTECTED_PINS",
+      "status": "PASS",
+      "detail": {
+        "C11C_sha256": "e405d08e4d166b1ad95953558f4a088e73eea9527e6e89244beb4096eac4b953",
+        "D4_8_V2_sha256": "0866b53ad4fcdebe74d01f66864b2dfb00eb644ca28dcd59301c8f3208239c07",
+        "C11C_bytes": 796318,
+        "D4_8_V2_bytes": 12996
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "MATRIX_V5_FILE_ROW_HASHES_AND_ROW_ROOT",
+      "status": "PASS",
+      "detail": {
+        "matrix_sha256": "aa3d95a7e3c43fe36c8066a611e061a4382a84936531caf2813e576523f0148f",
+        "rows_passed": 18,
+        "rows_total": 18,
+        "computed_root": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9",
+        "stored_root": "7ba818f084577d2cbaf10a61d623ec8a041507d00dc1f716dc6045bb5335ecd9"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "MATRIX_FAMILY_SCOPE_AND_CHALLENGE_SELECTOR_SET",
+      "status": "PASS",
+      "detail": {
+        "family_counts": {
+          "challenge": 6,
+          "visual_loop": 6,
+          "visual_drill": 6
+        },
+        "challenge_selectors": [
+          "CHALLENGE_001",
+          "CHALLENGE_002",
+          "CHALLENGE_004",
+          "CHALLENGE_005",
+          "CHALLENGE_006",
+          "CHALLENGE_007"
+        ]
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "SOURCE_PIN_UNION_56",
+      "status": "PASS",
+      "detail": {
+        "matched": 56,
+        "total": 56,
+        "catalog_sha256": "a534455d5665d771c0aac215dd04819c47f464968f1db71c54726a9451063b5d"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "SOURCE_PIN_GROUPS",
+      "status": "PASS",
+      "detail": {
+        "add_only": "23/23",
+        "replacements": "3/3",
+        "protected": "4/4",
+        "runtime_sources": "37/37"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "PINNED_PYTHON_AST_AND_COMPILE",
+      "status": "PASS",
+      "detail": {
+        "passed": 22,
+        "total": 22,
+        "imports": 0,
+        "module_execution": 0
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "PINNED_JSON_SYNTAX",
+      "status": "PASS",
+      "detail": {
+        "passed": 15,
+        "total": 15
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "CHALLENGE_E1_PREPARE_ROUTE_CALL_GRAPH",
+      "status": "PASS",
+      "detail": {
+        "root": "prepare_challenge_viewport_batch_from_r43",
+        "reachable_function_nodes": 34,
+        "edges": 74,
+        "execute_batch_reachable": false,
+        "execute_challenge_viewport_batch_reachable": false,
+        "dynamic_loader_calls_in_source": [
+          {
+            "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+            "lineno": 123,
+            "call": "spec.loader.exec_module"
+          },
+          {
+            "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+            "lineno": 145,
+            "call": "spec.loader.exec_module"
+          },
+          {
+            "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+            "lineno": 179,
+            "call": "spec.loader.exec_module"
+          },
+          {
+            "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+            "lineno": 1547,
+            "call": "spec.loader.exec_module"
+          },
+          {
+            "path": "c11c-suite/c11c-producer/c11e_production_service.py",
+            "lineno": 1599,
+            "call": "spec.loader.exec_module"
+          },
+          {
+            "path": "tools/c11d/e6/c11de_challenge_viewport_e1_process_owner_v3.py",
+            "lineno": 375,
+            "call": "spec.loader.exec_module"
+          }
+        ]
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "E1_SOLE_PROCESS_OWNER_SEPARATION",
+      "status": "PASS",
+      "detail": {
+        "public_lifecycle_owner": "E1_SERVICE_ONLY",
+        "process_factory_location": "PRIVATE_E1_HELPER_ONLY",
+        "single_factory": "EXISTING_C11C_PLUS_D_PLUS_E",
+        "service_execute_entry_line": 1933,
+        "service_calls_execute_batch_at_lines": [
+          2028
+        ],
+        "process_owner_execute_batch_line": 655
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "NO_FORBIDDEN_DECODER_OR_NATIVE_IMPORTS_IN_CHALLENGE_ROUTE",
+      "status": "PASS",
+      "detail": {
+        "forbidden_imports": [],
+        "checked_modules": [
+          "c11c-suite/c11c-producer/c11e_production_service.py",
+          "tools/c11d/e6/c11de_challenge_viewport_r43_materializer_v1.py",
+          "tools/c11d/e6/c11de_godot_project_cache_redirect_v3.py",
+          "tools/c11d/e6/c11de_challenge_viewport_e1_process_owner_v3.py"
+        ]
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "R43_PREPARE_ONLY_RECEIPT_AND_SIDECAR",
+      "status": "PASS",
+      "detail": {
+        "receipt_sha256": "b24ece04b960812fc3e3b1ea92bb00c2767aea7c6fcdb242e34d8ebc8d794d1c",
+        "sidecar_sha256": "b24ece04b960812fc3e3b1ea92bb00c2767aea7c6fcdb242e34d8ebc8d794d1c",
+        "sidecar_file": "R4_3_SMOKE18_CHALLENGE_PREPARE_ONLY_RECEIPT_V1.json",
+        "status": "PASS_PREPARE_ONLY_6_OF_6_RUNTIME_AND_POLICY_HELD",
+        "rows": 6
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "R43_NOT_CAPTURE_AUTHORITY_AND_MAPPING_NOT_ADOPTED",
+      "status": "PASS",
+      "detail": {
+        "execution_authorized": false,
+        "media_created": false,
+        "runtime_authorization_files_created": 0,
+        "runtime_invocations": {
+          "audio": 0,
+          "d3": 0,
+          "dispatch": 0,
+          "ffmpeg": 0,
+          "ffprobe": 0,
+          "godot": 0,
+          "mux": 0
+        },
+        "mapping_status": "PROPOSAL_ONLY_VERIFIED_ALL_SIX_NOT_ADOPTED"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "NO_PROJECT_IMPORTS_OR_EXECUTION_DURING_THIS_QUALIFICATION",
+      "status": "PASS",
+      "detail": {
+        "project_imports": 0,
+        "project_execution": false,
+        "process_attempts": 0,
+        "method": "ZIP member hashing, JSON parsing, AST parsing/compile and static graph construction only"
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "NO_PROJECT_WRITES_OR_MEDIA_SIDE_EFFECTS_DURING_THIS_QUALIFICATION",
+      "status": "PASS",
+      "detail": {
+        "project_writes": 0,
+        "godot": 0,
+        "ffmpeg": 0,
+        "ffprobe": 0,
+        "media_foundation": 0,
+        "media": false,
+        "audio": false,
+        "pcm": false,
+        "mux": false,
+        "dispatch": 0,
+        "batch_id": 0,
+        "cache_redirect_transactions": 0
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    },
+    {
+      "test_id": "V6_JSON_MARKDOWN_CROSS_REFERENCE_CONSISTENCY",
+      "status": "PASS",
+      "detail": {
+        "c11c": true,
+        "d4_8": true,
+        "matrix": true,
+        "row_root": true,
+        "challenge_prepare_receipt": true,
+        "mapping_not_adopted": true
+      },
+      "verification_basis": "DIRECT_STATIC_READ_ONLY_AUDIT"
+    }
+  ],
+  "project_writes": 0,
+  "project_imports": 0,
+  "project_execution": false,
+  "process_attempts": 0,
+  "godot": 0,
+  "ffmpeg": 0,
+  "ffprobe": 0,
+  "media_foundation": 0,
+  "qt_multimedia_decoder": 0,
+  "media": false,
+  "audio": false,
+  "pcm": false,
+  "mux": false,
+  "dispatch": 0,
+  "batch_id": 0,
+  "capture": false,
+  "render": false,
+  "encode": false,
+  "cache_redirect_transactions": 0,
+  "retry": 0,
+  "release_authority": "NONE",
+  "g5": "NOT_AUTHORIZED",
+  "e6": "0/18",
+  "capture_authorized": false,
+  "execution_authorization": "NOT_ISSUED",
+  "one_shot_authorization_template": "TEMPLATE_ONLY_NOT_AN_AUTHORIZATION",
+  "stdout_sha256": null,
+  "stderr_sha256": null,
+  "qualification_does_not_authorize": "ANY_RUNTIME_OR_MEDIA_EXECUTION"
+}

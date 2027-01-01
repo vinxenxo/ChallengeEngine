@@ -13,11 +13,11 @@ Este registro prevalece sobre propuestas antiguas que hayan quedado supersedidas
 | ADR-007 | Excluir el wrapper E4C A/V del camino D-only Drill. | Contiene audio/música, FFmpeg/FFprobe y mux; cruza la frontera silenciosa y mezcla responsabilidades. |
 | ADR-008 | Preservar los 306 PNG y la revisión humana G4 ya aceptada. | Evita repetir adquisición/review sin drift; los PNG G4 no son vídeos finales E6. |
 | ADR-009 | Challenge conserva 60 fps y 3.600 frames nativos hasta aprobación de otro timebase. | 30 fps/1.800 y `2*k` son propuestas; downsampling puede afectar fases/umbrales y no puede asumirse. |
-| ADR-010 | Loop usa LSEQ/direct capture; no inferir fallback, colorimetría o resampler. | La secuencia, color pipeline y transform son materialmente relevantes para parity. La discrepancia preparer/executor debe resolverse por hashes y contrato. |
+| ADR-010 | Loop usa LSEQ direct capture y `source_frames` como única entrada D canónica, tal como declara Matrix V5 para las seis filas. No usar MP4 histórico ni QImage composited LSEQ como fallback/input D. | Matrix V5 crosswalk marca ambos como excluidos. La revisión full-sequence de G1 es PASS 6/6; preservar sin repetir. Colorimetría de la fuente SubViewport RGBA8 sigue UNDECLARED. |
 | ADR-011 | El compositor QImage D-only es una etapa de composición en memoria, no un writer ni propietario de procesos. | Separar frame transform de fuente/decoder/sink. El writer debe ser silencioso, explícito y ejecutado por E1. |
 | ADR-012 | Editorial actual permanece `HOLD_UNCHANGED`; sentinel copy no es copy de producción. | Crosswalk de 30 targets no prueba que texto/layout se consuman en píxeles; copy/ventanas requieren aprobación y QA por fila. |
 | ADR-013 | Reutilizar 12 WAV Loop + 18 WAV Drill existentes; 18 slots Challenge D3 se rigen por manifiesto/semillas aprobados. | No regenerar fuentes aceptadas ni cambiar semillas/sonido sin decisión. Mapping 48 slots no equivale a autorización G5. |
-| ADR-014 | La aprobación V6 Smoke18 del 31-12 es sólo una base de política; cada familia tiene cualificación propia; Challenge fue primero. | Aprobación de policy no autoriza TEST_ONLY runner, ejecución multimedia, G5 o release. Los gates siguen separados. |
+| ADR-014 | La aprobación V6 Smoke18 del 31-12 es sólo una base de política; cada familia tiene cualificación propia; Challenge fue primero. El SHA exacto de V6 está registrado en el approval record y family gate plan; el payload aún debe recuperarse. | Aprobación de policy no autoriza TEST_ONLY runner, ejecución multimedia, G5 o release. Los gates siguen separados. |
 | ADR-015 | D4.8 V2 y C11-C freeze manifest permanecen inmutables. | Son anclas protegidas. V6 es un sucesor limitado, no edición de V2. |
 | ADR-016 | SHA-256 siempre se calcula desde bytes; nunca se copia manualmente a un paquete. | Evita errores de longitud/transcripción y sidecar mismatch. Valida 64 hex lowercase, sidecar y referencias cruzadas. |
 | ADR-017 | No repetir pruebas/capturas aceptadas salvo drift reproducible. | G4 306 PNG, LSEQ, audio readback, DR-01 y D9 PREPARE_ONLY son activos de evidencia; volver a ejecutarlos sin causa desperdicia tiempo y puede crear divergencia. |
@@ -26,10 +26,22 @@ Este registro prevalece sobre propuestas antiguas que hayan quedado supersedidas
 ## Decisiones aún no cerradas (no ADR aprobados)
 
 - Timebase de entrega Challenge 60→30 y selección de índices.
-- Colorimetría y resampling final Loop.
+- Colorimetría de la fuente Loop SubViewport RGBA8/PNG y resampling final.
+- Compositor successor D-only QImage policy-bound a la política V6 aprobada; V3 actual tiene un pin de política anterior.
 - Contrato exacto del writer visual silencioso Drill.
 - Copy editorial final, ownership y ventanas de campos.
 - Contrato de 48 slots de G5, seeds/BPM/duración/mezcla y criterios de sync/listening.
 - Congelación efectiva/autoridad operativa de Matrix V5 tras el status `CANDIDATE_NOT_FROZEN` del inventario.
 
 No convertir estas propuestas en decisiones silenciosamente.
+
+
+## ADRs añadidos — reconciliación 01-01-2027
+
+| ADR | Decisión / estado | Motivo / consecuencia |
+|---|---|---|
+| ADR-019 | **Ratifica** Matrix V5 `LSEQ_DIRECT_CAPTURE` → `source_frames` como única entrada D canónica de las seis filas Loop. | Es una decisión declarada en cada fila de Matrix V5. MP4 histórico R1V/Loop22 es `REFERENCE_ONLY_NOT_FEED`; `composited_frames_manifest` histórico también está excluido. No crear fallback automático. Matrix sigue sin freeze. |
+| ADR-020 | **Preservar** G1 LSEQ 3.990+3.990 y review full-sequence PASS 6/6 del registro V9. | El 25-11 el operador cerró la revisión de toda la secuencia y el registro indica no repetir. La etiqueta pending del recibo es supersedida para ese subgate. El synthetic resampler review permanece separado/pending. |
+| ADR-021 | **No declarar ni transformar** colorimetría Loop por inferencia. | Source capture obtiene SubViewport RGBA8 y declara `UNDECLARED` / no transform. No asumir BT.709, sRGB, primaries, transfer, matrix ni range. Resolver desde el pipeline real antes de encode. |
+| ADR-022 | **No ejecutar compositor QImage V3** hasta una sucesión ADD_ONLY ligada al payload V6 real. | V3 lleva un policy SHA distinto del SHA aprobado V6. No editar V3 ni usar una policy draft/sidecar suelto como sustituto. |
+

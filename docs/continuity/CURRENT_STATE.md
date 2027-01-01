@@ -17,7 +17,7 @@
 - G5: `NOT_AUTHORIZED`.
 - Release/promotion: `NONE`.
 - G4: la revisión humana del conjunto de 306 PNG consta como aceptada el 18-12; no repetirla ni regenerar los PNG salvo drift real demostrado. Esta aceptación de review no es aceptación E6 de vídeos finales.
-- Cualificación familiar V6: el baseline deja Challenge como primer tramo; el usuario informó después, en la sesión del 01-01, `PASS_TEST_ONLY_STATIC_QUALIFICATION` para Challenge. Se trata como **resultado comunicado por el operador**, todavía pendiente de incorporar/rehash del recibo original para considerarlo evidencia documental adjunta. No autoriza captura ni medios.
+- Challenge V6 TEST_ONLY static qualification: **PASS directo verificado**. El recibo original y su sidecar están en Library; el SHA calculado desde los 19.700 bytes del recibo coincide con el sidecar. Alcance exclusivo Challenge (6 selectores / 18 variantes A-B-C), sin runtime ni medios. No autoriza captura.
 
 ## 2. Baseline y autoridad
 
@@ -34,14 +34,14 @@ Pins calculados desde los miembros del ZIP y registrados también en `CONTINUITY
 
 El 31-12 existe un registro de aprobación de operador para V6 como base limitada de la excepción Smoke18, con Challenge primero y cualificación independiente por familia. **No** autoriza una cualificación TEST_ONLY concreta, ni captura, runtime, Godot, FFmpeg/FFprobe, D3, audio, PCM, mux, dispatch, BatchId, G5, E6 o release. La aprobación separa expresamente esas autorizaciones.
 
-Límite de integridad: el recibo/gate plan registran un SHA exacto para la política V6 aprobada, pero el payload de política correspondiente no aparece como miembro identificable en este baseline. El JSON V6 en `docs/current/e/smoke18/20261210/` es un borrador de política con un SHA calculado distinto. Antes de cualquier acto dependiente de V6, el payload exacto aprobado debe estar disponible y su SHA debe calcularse desde bytes y coincidir con el registro; no sustituirlo por el borrador ni deducirlo.
+Límite de integridad: los registros de aprobación y plan de familia identifican el SHA exacto de la política V6 aprobada (`ee8177…46587`). Los bytes del payload aprobado no están en el baseline ni en Library; sólo está el sidecar del ZIP de revisión, no el ZIP. El JSON V6 de 12-12 es otro draft con hash diferente. Recuperar el ZIP/payload aprobado y verificarlo desde bytes antes de crear cualquier sucesor dependiente; nunca sustituirlo por el draft.
 
 ## 3. Estado por familia
 
 | Familia | Completado que se preserva | Estado real y siguiente hueco |
 |---|---|---|
 | Challenge (6 filas; 001, 002, 004, 005, 006, 007) | Matriz 18/18 identity reconciliation; R4.3 PREPARE_ONLY 6/6 selectores, 72/72 payloads, 3.600 frames nativos @60 FPS; qualification static TEST_ONLY PASS comunicado por el operador el 01-01. | No hay captura Smoke18 ni MP4 D9 aceptado. Movie Maker AVI histórico contiene PCM incluso cuando se desactiva audio; no usar como fuente PCM-free. Ruta candidata: lectura post `RenderingServer.frame_post_draw`, aún sin implementación/contrato integrado con E1 y sin one-shot. No adoptar 60→30 ni `source_index=2*k`. |
-| Visual Loop (6 filas) | LSEQ/direct capture, linaje WAV, auditorías de source/audio y composiciones QImage históricas preservadas; 3.990 frames/133 s; 18 PNG G4 revisados dentro del conjunto de 306. E1VP4 tuvo cuatro llamadas reales PREPARE_ONLY para Loop/Drill. | Cualificación TEST_ONLY Loop bloqueada según ejecución comunicada el 01-01: preparer V1.8 frente a executor V1.7; colorimetría/resampler incompletos; revisión de secuencia completa pendiente. Sin D9 media 6/6. No repetir LSEQ ni readback ya aceptados. |
+| Visual Loop (6 filas) | Matrix V5 fija `LSEQ_DIRECT_CAPTURE` / `source_frames` como canonical D input para las seis filas; 3.990 source frames + 3.990 QImage compositions de G1; revisión humana de secuencia completa **PASS 6/6** (incidente V9, 25-11); 18 PNG G4 ya dentro de los 306 aceptados; linaje WAV reconciliado. | Cualificación independiente Loop sigue BLOCKED: colorimetría de fuente RGBA8/SubViewport `UNDECLARED`; compositor QImage V3 aún lleva pin de una política anterior, no V6 aprobado; D9.10 no emite renderer input; editorial ownership permanece HOLD. No repetir LSEQ ni review 6/6. El mismatch V1.7/V1.8 corresponde al lane L4 frame-zero, no al LSEQ full-timebase canónico. |
 | Visual Drill (6 filas) | 4.380 composiciones QImage históricas en memoria; seis planes derivados; fuentes WAV existentes y revisión PNG G4 preservadas. DR-01 real MP4→QImage→MP4 diagnosticado 810/810 frames, QImage RGB byte identity y salida H.264 silenciosa. | Cualificación TEST_ONLY Drill bloqueada según ejecución comunicada el 01-01: falta un sink/escritor visual silencioso dedicado cualificado y límites/argv exactos. El diagnóstico DR-01 no constituye integración Smoke18. No usar E4C A/V ni Media Foundation. No hay D9 media 6/6. |
 
 ## 4. Arquitectura y pipeline vigentes
@@ -58,7 +58,7 @@ Límite de integridad: el recibo/gate plan registran un SHA exacto para la polí
 - Crosswalk V2: 18 filas Matrix V5; 30 targets editoriales (Challenge A/B/C 18, Loop 6, Drill 6), todos vinculados a row_id.
 - Copy actual: `TEST_ONLY_SENTINEL_COPY_NOT_APPROVED_PRODUCTION_COPY`. Field ownership `HOLD_UNCHANGED`; ventanas editoriales `PROPOSED_NOT_APPROVED`; no se ha probado consumo efectivo del copy en píxeles finales.
 - Layout Challenge: 540×960, header/body/footer 144/672/144, cadencia nativa 60 fps y 3.600 frames. La opción de 30 fps/1.800 frames es propuesta, no adoptada.
-- Loop: 720×1280; viewport 504×896 en (108,192); bandas 192 px; `QImage_SmoothTransformation`; colorimetría completa todavía no declarada/cerrada.
+- Loop: 720×1280; viewport 504×896 en (108,192); bandas 192 px; `QImage_SmoothTransformation`; Matrix V5 consume sólo `source_frames` de LSEQ. Fuente: SubViewport PNG RGBA8 opaco; `colorimetry=UNDECLARED`, `color_transform_applied=false`; no asumir BT.709/sRGB ni aplicar transform sin contrato.
 - Drill: 720×1280; header/body/footer 192/896/192; PRE_ROLL/GAME/END_CTA suman 4.380 frames.
 - 10.170 frames es un **presupuesto de entrega propuesto** (Challenge 1.800 + Loop 3.990 + Drill 4.380), condicionado por la adopción de 30 fps Challenge; no reemplaza los 11.970 frames de cadencia nativa actualmente documentados (Challenge 3.600 + Loop 3.990 + Drill 4.380).
 - 48 slots de audio mapeados: 18 Challenge D3, 12 WAV Loop ya existentes, 18 WAV Drill ya existentes. Mapping no equivale a aprobación G5. No generar WAV Loop/Drill nuevos.
@@ -70,3 +70,16 @@ C11-C 2.19.12 cuenta con aceptación funcional consolidada: Suite 0.1.4, Produce
 ## 7. Regla anti-regresión
 
 Nunca convertir `PASS` de una capa en `PASS` de la siguiente. Preparación ≠ qualification; qualification TEST_ONLY ≠ captura; captura ≠ vídeo validado; vídeo validado ≠ G5; G5 ≠ E6; E6 ≠ release. Ningún recibo se considera vigente para otra identidad de fuente sin rehash pre/post y reconciliación.
+
+
+## 8. Reconciliación Loop — actualización 01-01-2027
+
+- Matrix V5 SHA calculado desde el baseline: `aa3d95a7…f0148f`; 18/18 row identity; 6/6 Loop señalan `LSEQ_DIRECT_CAPTURE` y `canonical_D_input=source_frames`. Matrix sigue `CANDIDATE_NOT_FROZEN`; no elevar a G3b.
+- G1 LSEQ run `LSEQFULLTIMEBASEV1_20261125T164231Z_FCF608BF`: 3.990 source PNG + 3.990 composiciones; revisión humana full-sequence `PASS 6/6` confirmada por `C11E_LOOP_SEQUENCE_INCIDENT_REGISTER_20261125_V9.md`; no repetir captura, QImage ni review.
+- El informe Loop/Drill del 31-12 aún da `BLOCKED` a la familia, pero su afirmación de “full-sequence review pending” quedó supersedida por V9. La composición D-only de Smoke18 sigue sin ejecutarse.
+- El snapshot `Representative` omite las carpetas PNG grandes; eso no demuestra que falten en checkout. No marcar pérdida ni recapturar sin live drift.
+- `CaptureLoopFullSequence.gd` captura de SubViewport (`FORMAT_RGBA8`), escribe PNG y deja colorimetría `UNDECLARED` / transformación false. Los MP4 históricos R1V/Loop22 son referencia-only, no feed. Los composited LSEQ frames tampoco son feed D.
+- El compositor QImage V3 embebe una policy SHA distinta de V6 aprobada. No invocarlo. Su sucesor debe ser ADD_ONLY y revisado contra el payload real V6.
+- Challenge recibo: SHA calculado desde bytes y sidecar coincidente; `PASS_TEST_ONLY_STATIC_QUALIFICATION`, Challenge-only. No captura ni medios.
+
+Documento técnico y crosswalk por fila: `docs/current/e/smoke18/20270101_loop_source_reconciliation/`.

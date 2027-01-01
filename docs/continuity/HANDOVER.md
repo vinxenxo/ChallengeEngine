@@ -25,7 +25,7 @@ Orden de prioridad:
 4. Estos documentos de continuidad, que resumen y enlazan lo anterior.
 5. Handovers/prompts antiguos, sólo como contexto histórico si no contradicen lo más reciente.
 
-No asumir que `docs/current/e/` es una fuente cronológica uniforme: contiene muchas revisiones sucesivas y decisiones supersedidas. El milestone 31-12 V6.1.1 tiene prioridad para la base de política Smoke18, con las limitaciones anotadas en OI-001.
+No asumir que `docs/current/e/` es una fuente cronológica uniforme: contiene muchas revisiones sucesivas y decisiones supersedidas. El milestone 31-12 V6.1.1 tiene prioridad para la base de política Smoke18. Su policy SHA exacto se identifica en dos artefactos de aprobación; el payload/ZIP no se ha recuperado aún (OI-001). La continuidad 01-01 añade la reconciliación Matrix V5 → LSEQ direct source y la revisión G1 6/6 ya aceptada.
 
 ## 3. Contexto técnico inmutable
 
@@ -46,7 +46,7 @@ Salvo drift objetivo, no repetir:
 
 - C11-C 2.19.12 acceptance / 52-video review.
 - Smoke18 G4 306 PNG y revisión humana aceptada.
-- LSEQ Loop full timebase/QImage/review, WAV source readbacks, R1V/L06 y auditorías ya aceptadas.
+- LSEQ Loop full timebase: 3.990 source + 3.990 QImage compositions y review full-sequence PASS 6/6; WAV source readbacks, R1V/L06 y auditorías aceptadas.
 - 4,380-frame QImage Drill composition/readback histórico.
 - D9 E1VP4 PREPARE_ONLY de 30-12: cuatro llamadas / dos pares de paridad.
 - DR-01 real MP4→QImage→MP4 diagnostic.
@@ -56,10 +56,10 @@ Primero comparar los hashes actuales con los pins de receipts. Sólo drift abre 
 
 ## 5. Próximo tramo
 
-Challenge static qualification se comunicó PASS el 01-01, pendiente de añadir y rehashar su receipt/sidecar. La siguiente cualificación familiar es Loop: cerrar el mismatch preparer V1.8/executor V1.7, colorimetría/resampler y secuencia completa; preparar paquete acotado y solicitar one-shot TEST_ONLY antes de ejecutarlo. Después Drill: especificar sink silencioso dedicado y límites exactos usando la evidencia DR-01 existente, sin volver a correr diagnóstico ni usar E4C A/V. Editorial y G5 vienen después de que exista un recorrido de vídeo real que los consuma.
+Challenge static qualification PASS está respaldado por receipt/sidecar rehashados; no repetir. Loop: Matrix V5 ya declara LSEQ `source_frames` como entrada D canónica; G1 full-timebase review PASS 6/6; no repetir captura/QImage/review. Los huecos actuales son recuperar el payload aprobado V6, actualizar en un successor ADD_ONLY el policy binding del compositor QImage (V3 lleva hash anterior), resolver colorimetría SubViewport/PNG y enlazar la composición a E1/D9 sin dispatch. La discrepancia V1.7/V1.8 sólo condiciona reutilizar el lane histórico L4 frame-zero, no LSEQ. Después Drill: especificar sink silencioso dedicado y límites exactos usando DR-01 existente; no repetir diagnóstico ni usar E4C A/V. Editorial y G5 después de que exista un recorrido de vídeo que consuma su contract.
 
 ## 6. Instalación/actualización de la continuidad
 
-La versión de este ZIP aún no está aplicada al checkout local. Instalar en `docs/continuity/` como overlay ADD_ONLY, sólo si destinos ausentes o byte-idénticos; cualquier colisión distinta es STOP. La actualización futura de estos mismos ocho ficheros se realiza como overlay documental controlado: registrar preimage SHA, nueva versión, sidecars y receipt; conservar copia/registro de la versión reemplazada. Nunca cambiar otras anclas para “hacer coincidir” la continuidad.
+La versión de continuidad V1 se preparó en el turno anterior; V2 incluye una actualización documental controlada y dos artefactos técnicos bajo `docs/current/e/smoke18/20270101_loop_source_reconciliation/`. El overlay V2 debe verificar preimages de continuidad (V1 exacto o destino ausente) y postimages; cualquier contenido distinto es STOP. Conservar V1. No cambia fuentes del proyecto ni anclas. El ZIP no está instalado en el checkout local por ChatGPT.
 
 Después de cada acción: añadir entrada a `EXECUTION_LOG.md`; actualizar `CURRENT_STATE.md`, `VALIDATION_REGISTER.md`, `OPEN_ISSUES.md` y `NEXT_ACTIONS.md`; actualizar ADR sólo si cambia una decisión; refrescar `HANDOVER.md` y `NEXT_SESSION_PROMPT.md`. No esperar a que un handover antiguo se vuelva incoherente.
