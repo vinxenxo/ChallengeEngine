@@ -46,6 +46,12 @@ ALTER TABLE distribution_jobs ADD COLUMN lease_token TEXT;
 CREATE UNIQUE INDEX IF NOT EXISTS ux_distribution_jobs_lease_token ON distribution_jobs(lease_token) WHERE lease_token IS NOT NULL;
 CREATE UNIQUE INDEX IF NOT EXISTS ux_distribution_attempts_job_attempt ON distribution_attempts(job_id, attempt_no);
 """),
+    (9, """
+ALTER TABLE distribution_attempts ADD COLUMN worker_id TEXT;
+ALTER TABLE distribution_attempts ADD COLUMN lease_token TEXT;
+ALTER TABLE distribution_attempts ADD COLUMN started_at TEXT;
+ALTER TABLE distribution_attempts ADD COLUMN finished_at TEXT;
+"""),
 )
 
 def connect(path: Path) -> sqlite3.Connection:

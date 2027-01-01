@@ -59,7 +59,7 @@ class IngestTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM audit_events").fetchone()[0], 1)
         conn.close()
         conn = connect(Path(db)); self.assertEqual([r[0] for r in conn.execute("SELECT version FROM schema_migrations ORDER BY version")], versions); conn.close()
-        self.assertEqual(versions, [1, 2, 3, 4, 5, 6, 7])
+        self.assertEqual(versions, [1, 2, 3, 4, 5, 6, 7, 8, 9])
 
     @unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg unavailable")
     def test_real_synthetic_mp4_is_probed(self):
